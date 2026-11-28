@@ -1,9 +1,143 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T12:45:10.038161+00:00",
-  "total_journals": 6,
-  "total_articles": 18,
+  "generated_at": "2026-11-28T22:25:11.203617+00:00",
+  "total_journals": 7,
+  "total_articles": 29,
   "journals": {
+    "Water Research": [
+      {
+        "title": "Microbial transformation and defluorination of PFAS under diverse redox regimes: Evidence, mechanisms, and functional implications.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43103299/",
+        "pub_date": null,
+        "authors": [
+          "Yu Q",
+          "Zhao C",
+          "Wang Y",
+          "Zhang L",
+          "Cheng D",
+          "Liu H",
+          "Zhang J"
+        ],
+        "doi": "10.1016/j.watres.2026.127421",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43103299",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are generally resistant to biodegradation, yet increasing evidence indicates that selected PFAS undergo microbial transformation and, in some cases, C-F bond cleavage. However, our current understanding is fragmented across different microbial systems and electron acceptor conditions, and a conventional oxic-anoxic classification does not adequately resolve these condition-specific differences. Here, we review microbial transformation and defluorination across oxic, nitrate-reducing, sulfate-reducing, iron-reducing, methanogenic, Feammox, and mixed-reducing conditions. This review encompasses 103 PFAS structures, of which 74 were transformed under at least one tested condition. Across these studies, transformation rates, product profiles, and defluorination varied among electron acceptor conditions, including for the same or structurally related PFAS. However, differences in inoculum, microbial biomass, and primary-substrate supply across studies limit direct comparisons and prevent these variations from being attributed solely to electron acceptor conditions. These findings suggest that PFAS molecular structure alone does not fully explain the reported variability, while the specific contributions of electron-accepting processes and microbial activities remain unresolved. We further distinguish parent-compound loss from evidence of C-F bond cleavage and evaluate complementary information provided by parent-compound loss, transformation products, and fluorine mass balance. Previous studies have shown that microbial associations and protein annotations can be used to identify candidate microorganisms and proteins, but these candidates still require validation against the corresponding PFAS. This review provides an electron acceptor-resolved framework for evaluating the biotransformation of PFAS and identifies controlled cross-condition experiments, rigorous fluorine accounting, and direct microbial and biochemical validation as priorities for assessing PFAS biodegradation potential."
+      },
+      {
+        "title": "Rethinking anammox self-enrichment: Ecological selection, metabolic plasticity and engineering opportunities.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43103298/",
+        "pub_date": null,
+        "authors": [
+          "Tang M",
+          "Chang F",
+          "Du R",
+          "Peng Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127410",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43103298",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Although anaerobic ammonium oxidation (anammox) represents a cornerstone of low-carbon nitrogen removal, its full-scale deployment remains constrained by the reliance on scarce, externally cultivated seed sludge and the frequent ecological maladaptation of bioaugmented biomass. In situ anammox self-enrichment offers a transformative paradigm shift from exogenous biomass transplantation to the directional selection of indigenous anammox bacteria (AnAOB). Unlike routine anammox acclimation or process enhancement, anammox self-enrichment uses in situ regulation. It wakes up and selectively enriches native AnAOB without relying on external seeding. However, insights into self-enrichment remain fragmented across isolated operational studies, lacking a unified mechanistic framework. Here, we critically review AnAOB self-enrichment by bridging ecological selection, metabolic plasticity, molecular regulation, and engineering control. We first elucidate how multidimensional environmental filtering, substrate partitioning, and initial inoculum legacies define the realized niches for rare AnAOB proliferation. Beyond canonical lithoautotrophy, we highlight how mixotrophic flexibility and alternative energy-conserving pathways-particularly extracellular electron transfer coupled with iron, sulfur, manganese, or conductive materials-Provide crucial metabolic buffering during transient nitrite starvation. At the molecular level, interspecies quorum sensing and the transcriptional reprogramming of central nitrogen-carbon cascades orchestrate the transition from low-abundance persistence to functional dominance. Translating these principles into practice requires multi-pressure synergistic engineering that integrates sustained nitrite supply-demand matching (especially via partial denitrification), spatial retention (granulation and biofilms), selective chemical inhibition, and material-assisted stimulation. Finally, we propose a roadmap integrating ecological theory, single-cell and multi-omics technologies, and artificial intelligence to advance anammox self-enrichment from empirical trial-and-error toward predictive trajectory forecasting and intelligent mainstream implementation."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "Generalizable neural signatures of emotional-context memory reactivation during sleep",
+        "link": "https://www.nature.com/articles/s42003-026-11343-0",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Mahmoud E. A. Abdellahi",
+          "Tia Tsimpanouli",
+          "Penelope A. Lewis"
+        ],
+        "doi": "10.1038/s42003-026-11343-0",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 28 November 2026; doi:10.1038/s42003-026-11343-0Auditory cues reactivate memories with negative or neutral contexts during human non-REM sleep. EEG classifiers trained on theta power decode the emotional context of reactivation, generalizing to new participants without fine-tuning."
+      },
+      {
+        "title": "TDP-43-dependent repression of SETD5 cryptic exon inclusion preserves translational capacity and neuronal viability",
+        "link": "https://www.nature.com/articles/s42003-026-11466-4",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Rintaro Shibata",
+          "Tadashi Nakagawa",
+          "Yasuaki Watanabe",
+          "Naotoshi Kageyama",
+          "Daiki Hiramatsu",
+          "Eri Nitta",
+          "Shoko Sashiyama",
+          "Makiko Nakagawa",
+          "Tomoki Tsuchida",
+          "Naoki Suzuki",
+          "Keiko Nakayama",
+          "Toru Hosoi"
+        ],
+        "doi": "10.1038/s42003-026-11466-4",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 28 November 2026; doi:10.1038/s42003-026-11466-4TDP-43-dependent repression of SETD5 cryptic exon inclusion preserves translational capacity and neuronal viability"
+      },
+      {
+        "title": "Fine-scale spatiotemporal metabarcoding survey reveals food-plant communities as a key driver shaping insect assemblages in a warm-temperate forest",
+        "link": "https://www.nature.com/articles/s42003-026-11445-9",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Lei Duan",
+          "Xinyu Fu",
+          "Xixi Wu",
+          "Yifeng Zhang",
+          "Chen Li",
+          "Ruoyue Li",
+          "Wang Cai",
+          "Xiaochao Yang",
+          "Zizhuo Wang",
+          "Xianghui Zhang",
+          "Kaizong Wei",
+          "Xuan Yang",
+          "Mingji Chu",
+          "Zheng Zhou",
+          "Huimeng Lu",
+          "Shihong Jia",
+          "Wenyu Zhang"
+        ],
+        "doi": "10.1038/s42003-026-11445-9",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 28 November 2026; doi:10.1038/s42003-026-11445-9Dual-amplicon metabarcoding of 144 Malaise-trap samples from a 25-ha warm-temperate forest plot shows insect diversity is highly heterogeneous in space and time and tightly coupled to food-plant communities."
+      },
+      {
+        "title": "Why the aperiodic slope is not a simple proxy for excitation–inhibition balance",
+        "link": "https://www.nature.com/articles/s42003-026-11390-7",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Hiba Sheheitli",
+          "Luke A. Johnson",
+          "Jerrold L. Vitek"
+        ],
+        "doi": "10.1038/s42003-026-11390-7",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 28 November 2026; doi:10.1038/s42003-026-11390-7Why the aperiodic slope is not a simple proxy for excitation–inhibition balance"
+      }
+    ],
     "Nature Communications": [
       {
         "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
@@ -175,6 +309,60 @@
         "translation": null,
         "article_type": null,
         "abstract": "Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79448-yCell-surface protein degraders can eliminate disease-relevant proteins, but most require custom engineering for each target. Here, the authors develop Z-TAC, a plug-and-play platform that converts existing antibodies into degraders for diverse cell-surface proteins."
+      },
+      {
+        "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+        "link": "https://www.nature.com/articles/s41467-026-79776-z",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Jianche Liu",
+          "Xinlu Zhu",
+          "Yao An",
+          "Yang Yin",
+          "Zhoutong Xu",
+          "Aowen Wang",
+          "Zexiang Zhou",
+          "Jialin He",
+          "Lei Xiong",
+          "Xiaoyu Li",
+          "Xushen Xiong"
+        ],
+        "doi": "10.1038/s41467-026-79776-z",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79776-zRNA-binding proteins and m6A modifications are key regulators of RNA fate, but their interplay remains poorly understood. Here, the authors develop TransRBP, a deep-learning framework that predicts m6A-dependent RBP binding and reveals how disease-associated variants can disrupt RNA regulation in disorders including Alzheimer’s disease and cardiomyopathy."
+      },
+      {
+        "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+        "link": "https://www.nature.com/articles/s41467-026-79699-9",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Gabriel Soares Guerra",
+          "Hassan Zafar",
+          "Xueliang Ge",
+          "Ritwika S. Basu",
+          "Chenhui Huang",
+          "Ahmed H. Hassan",
+          "Nicolette A. Valdez",
+          "Sylva Brabencova",
+          "Lucie Slamova",
+          "Chandra Sekhar Mandava",
+          "Howard Gamper",
+          "Ya-Ming Hou",
+          "Matthieu G. Gagnon",
+          "Suparna Sanyal",
+          "Gabriel Demo"
+        ],
+        "doi": "10.1038/s41467-026-79699-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 28 November 2026; doi:10.1038/s41467-026-79699-9Protein synthesis begins when ribosomes assemble into an active initiation complex. Here, authors reveal how IF1 and IF2 coordinate ribosome assembly and how GTP hydrolysis drives the final steps that prepare the ribosome for protein synthesis in bacteria."
       }
     ],
     "Scientific Data": [
@@ -244,6 +432,176 @@
         "translation": null,
         "article_type": null,
         "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08963-wA chromosome-scale genome assembly of the Halophyte Kalidium schrenkianum"
+      },
+      {
+        "title": "Russian Crime Victimization Survey: Pooled cross-sections and a longitudinal panel, 2018–2024",
+        "link": "https://www.nature.com/articles/s41597-026-08598-x",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Ruslan Kuchakov",
+          "Dmitriy Serebrennikov",
+          "Dmitrii Bobrikov",
+          "Alex Knorre",
+          "Dmitriy Skougarevskiy"
+        ],
+        "doi": "10.1038/s41597-026-08598-x",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08598-xRussian Crime Victimization Survey: Pooled cross-sections and a longitudinal panel, 2018–2024"
+      },
+      {
+        "title": "An Annotated Dataset for Plastic Waste Detection and Classification Across Diverse Outdoor Environments Using Deep Learning",
+        "link": "https://www.nature.com/articles/s41597-026-08685-z",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Md. Mijanur Rahman",
+          "Tarek Rahman",
+          "Mst Asifa Khatun",
+          "Afsana Mimi",
+          "Mst. Farha Musharrat Monira"
+        ],
+        "doi": "10.1038/s41597-026-08685-z",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08685-zAn Annotated Dataset for Plastic Waste Detection and Classification Across Diverse Outdoor Environments Using Deep Learning"
+      },
+      {
+        "title": "Genome sequence and annotation of the gray mold fungus Botrytis cinerea (Sclerotiniaceae) UCA992 strain",
+        "link": "https://www.nature.com/articles/s41597-026-08639-5",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Víctor Coca-Ruiz",
+          "Ivonne Suarez",
+          "Nuria Cabrera-Gómez",
+          "Andrea L. Herrera",
+          "Vlad Paul Mihaila Novac",
+          "Nélida Brito",
+          "Jesús Cantoral",
+          "Ernesto Pérez Benito",
+          "Carlos Garrido",
+          "Josefina Aleu",
+          "Isidro G. Collado"
+        ],
+        "doi": "10.1038/s41597-026-08639-5",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08639-5Genome sequence and annotation of the gray mold fungus Botrytis cinerea (Sclerotiniaceae) UCA992 strain"
+      },
+      {
+        "title": "Global Work-Injury Policy Dataset: Laws, Coverage and Replacement Rates in 188 Countries since the Industrial Revolution",
+        "link": "https://www.nature.com/articles/s41597-026-08920-7",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Nate Breznau"
+        ],
+        "doi": "10.1038/s41597-026-08920-7",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08920-7Global Work-Injury Policy Dataset: Laws, Coverage and Replacement Rates in 188 Countries since the Industrial Revolution"
+      },
+      {
+        "title": "Haplotype-resolved chromosome-level genomes of the fish Megaleporinus macrocephalus and Leporinus friderici (Teleostei, Characoidei) obtained via trio binning of an interspecific hybrid",
+        "link": "https://www.nature.com/articles/s41597-026-08957-8",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Carolina Heloisa de Souza-Borges",
+          "Arno Juliano Butzge",
+          "Alessandro de Mello Varani",
+          "Fábio Porto-Foresti",
+          "Ricardo Utsunomia",
+          "Cédric Cabau",
+          "Christophe Klopp",
+          "Yann Guiguen",
+          "Fausto Foresti",
+          "Marcelo de Belo Cioffi",
+          "Diogo Teruo Hashimoto"
+        ],
+        "doi": "10.1038/s41597-026-08957-8",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 28 November 2026; doi:10.1038/s41597-026-08957-8Haplotype-resolved chromosome-level genomes of the fish Megaleporinus macrocephalus and Leporinus friderici (Teleostei, Characoidei) obtained via trio binning of an interspecific hybrid"
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Portuguese cave atmospheres reveal rich biosignatures of subterranean life",
+        "link": "https://www.nature.com/articles/s43247-026-04260-x",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Kajsa Roslund",
+          "Ana Sofia Reboleira",
+          "Michael Poulsen",
+          "Kasun H. Bodawatta",
+          "Riikka Rinnan"
+        ],
+        "doi": "10.1038/s43247-026-04260-x",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04260-xMicrobial degradation of plant matter and methanotrophic activity are key processes in cave atmospheric compositions, according to analyses of air chemical composition in two caves of the Algarve and Estremenho karst massifs in Portugal."
+      },
+      {
+        "title": "Subtropical island vegetation in southern Central Europe during Middle Miocene global cooling",
+        "link": "https://www.nature.com/articles/s43247-026-04228-x",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Thomas Denk",
+          "Alizée Ramecourt",
+          "Johannes Bergsten",
+          "Martin Gross",
+          "Mathias Harzhauser",
+          "Vlasta Krklec",
+          "Oleg Mandic",
+          "Jasenka Sremac",
+          "Vasilis Teodoridis",
+          "Jian Yang",
+          "Benjamin Adroit"
+        ],
+        "doi": "10.1038/s43247-026-04228-x",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04228-xLand-sea distribution is an important factor in modulating regional terrestrial climate and latitudinal gradients and has significant implications for understanding vegetation responses to climate change, as shown using plant and animal fossils of Miocene age from Croatia."
+      },
+      {
+        "title": "Heterogeneous cycling of molybdenum and other trace metals in oxic to suboxic Pacific pelagic sediments",
+        "link": "https://www.nature.com/articles/s43247-026-04210-7",
+        "pub_date": "2026-11-28",
+        "authors": [
+          "Sophie A. L. Paul",
+          "Katja Schmidt",
+          "Anna V. Wegorzewski",
+          "Thomas Kuhn",
+          "Jessica B. Volz",
+          "Sabine Kasten",
+          "Andrea Koschinsky"
+        ],
+        "doi": "10.1038/s43247-026-04210-7",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04210-7Different redox conditions and Mn-oxide mineral phases drive contrasting trace-metal cycling, particularly for molybdenum, in sediments underlying polymetallic nodule areas, according to analysis of trace metal heterogeneity of two exploration contract areas for polymetallic nodule mining in the Pacific."
       }
     ],
     "Microbiological Research": [
@@ -320,114 +678,6 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": null
-      }
-    ],
-    "Communications Earth & Environment": [
-      {
-        "title": "Portuguese cave atmospheres reveal rich biosignatures of subterranean life",
-        "link": "https://www.nature.com/articles/s43247-026-04260-x",
-        "pub_date": "2026-11-28",
-        "authors": [
-          "Kajsa Roslund",
-          "Ana Sofia Reboleira",
-          "Michael Poulsen",
-          "Kasun H. Bodawatta",
-          "Riikka Rinnan"
-        ],
-        "doi": "10.1038/s43247-026-04260-x",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04260-xMicrobial degradation of plant matter and methanotrophic activity are key processes in cave atmospheric compositions, according to analyses of air chemical composition in two caves of the Algarve and Estremenho karst massifs in Portugal."
-      },
-      {
-        "title": "Subtropical island vegetation in southern Central Europe during Middle Miocene global cooling",
-        "link": "https://www.nature.com/articles/s43247-026-04228-x",
-        "pub_date": "2026-11-28",
-        "authors": [
-          "Thomas Denk",
-          "Alizée Ramecourt",
-          "Johannes Bergsten",
-          "Martin Gross",
-          "Mathias Harzhauser",
-          "Vlasta Krklec",
-          "Oleg Mandic",
-          "Jasenka Sremac",
-          "Vasilis Teodoridis",
-          "Jian Yang",
-          "Benjamin Adroit"
-        ],
-        "doi": "10.1038/s43247-026-04228-x",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04228-xLand-sea distribution is an important factor in modulating regional terrestrial climate and latitudinal gradients and has significant implications for understanding vegetation responses to climate change, as shown using plant and animal fossils of Miocene age from Croatia."
-      },
-      {
-        "title": "Heterogeneous cycling of molybdenum and other trace metals in oxic to suboxic Pacific pelagic sediments",
-        "link": "https://www.nature.com/articles/s43247-026-04210-7",
-        "pub_date": "2026-11-28",
-        "authors": [
-          "Sophie A. L. Paul",
-          "Katja Schmidt",
-          "Anna V. Wegorzewski",
-          "Thomas Kuhn",
-          "Jessica B. Volz",
-          "Sabine Kasten",
-          "Andrea Koschinsky"
-        ],
-        "doi": "10.1038/s43247-026-04210-7",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 28 November 2026; doi:10.1038/s43247-026-04210-7Different redox conditions and Mn-oxide mineral phases drive contrasting trace-metal cycling, particularly for molybdenum, in sediments underlying polymetallic nodule areas, according to analysis of trace metal heterogeneity of two exploration contract areas for polymetallic nodule mining in the Pacific."
-      }
-    ],
-    "Water Research": [
-      {
-        "title": "Microbial transformation and defluorination of PFAS under diverse redox regimes: Evidence, mechanisms, and functional implications.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43103299/",
-        "pub_date": null,
-        "authors": [
-          "Yu Q",
-          "Zhao C",
-          "Wang Y",
-          "Zhang L",
-          "Cheng D",
-          "Liu H",
-          "Zhang J"
-        ],
-        "doi": "10.1016/j.watres.2026.127421",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43103299",
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are generally resistant to biodegradation, yet increasing evidence indicates that selected PFAS undergo microbial transformation and, in some cases, C-F bond cleavage. However, our current understanding is fragmented across different microbial systems and electron acceptor conditions, and a conventional oxic-anoxic classification does not adequately resolve these condition-specific differences. Here, we review microbial transformation and defluorination across oxic, nitrate-reducing, sulfate-reducing, iron-reducing, methanogenic, Feammox, and mixed-reducing conditions. This review encompasses 103 PFAS structures, of which 74 were transformed under at least one tested condition. Across these studies, transformation rates, product profiles, and defluorination varied among electron acceptor conditions, including for the same or structurally related PFAS. However, differences in inoculum, microbial biomass, and primary-substrate supply across studies limit direct comparisons and prevent these variations from being attributed solely to electron acceptor conditions. These findings suggest that PFAS molecular structure alone does not fully explain the reported variability, while the specific contributions of electron-accepting processes and microbial activities remain unresolved. We further distinguish parent-compound loss from evidence of C-F bond cleavage and evaluate complementary information provided by parent-compound loss, transformation products, and fluorine mass balance. Previous studies have shown that microbial associations and protein annotations can be used to identify candidate microorganisms and proteins, but these candidates still require validation against the corresponding PFAS. This review provides an electron acceptor-resolved framework for evaluating the biotransformation of PFAS and identifies controlled cross-condition experiments, rigorous fluorine accounting, and direct microbial and biochemical validation as priorities for assessing PFAS biodegradation potential."
-      },
-      {
-        "title": "Rethinking anammox self-enrichment: Ecological selection, metabolic plasticity and engineering opportunities.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43103298/",
-        "pub_date": null,
-        "authors": [
-          "Tang M",
-          "Chang F",
-          "Du R",
-          "Peng Y"
-        ],
-        "doi": "10.1016/j.watres.2026.127410",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43103298",
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "Although anaerobic ammonium oxidation (anammox) represents a cornerstone of low-carbon nitrogen removal, its full-scale deployment remains constrained by the reliance on scarce, externally cultivated seed sludge and the frequent ecological maladaptation of bioaugmented biomass. In situ anammox self-enrichment offers a transformative paradigm shift from exogenous biomass transplantation to the directional selection of indigenous anammox bacteria (AnAOB). Unlike routine anammox acclimation or process enhancement, anammox self-enrichment uses in situ regulation. It wakes up and selectively enriches native AnAOB without relying on external seeding. However, insights into self-enrichment remain fragmented across isolated operational studies, lacking a unified mechanistic framework. Here, we critically review AnAOB self-enrichment by bridging ecological selection, metabolic plasticity, molecular regulation, and engineering control. We first elucidate how multidimensional environmental filtering, substrate partitioning, and initial inoculum legacies define the realized niches for rare AnAOB proliferation. Beyond canonical lithoautotrophy, we highlight how mixotrophic flexibility and alternative energy-conserving pathways-particularly extracellular electron transfer coupled with iron, sulfur, manganese, or conductive materials-Provide crucial metabolic buffering during transient nitrite starvation. At the molecular level, interspecies quorum sensing and the transcriptional reprogramming of central nitrogen-carbon cascades orchestrate the transition from low-abundance persistence to functional dominance. Translating these principles into practice requires multi-pressure synergistic engineering that integrates sustained nitrite supply-demand matching (especially via partial denitrification), spatial retention (granulation and biofilms), selective chemical inhibition, and material-assisted stimulation. Finally, we propose a roadmap integrating ecological theory, single-cell and multi-omics technologies, and artificial intelligence to advance anammox self-enrichment from empirical trial-and-error toward predictive trajectory forecasting and intelligent mainstream implementation."
       }
     ]
   }
