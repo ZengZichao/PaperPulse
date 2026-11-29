@@ -1,28 +1,72 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T12:59:39.833617+00:00",
-  "total_journals": 3,
-  "total_articles": 6,
+  "generated_at": "2026-11-29T22:31:10.860881+00:00",
+  "total_journals": 5,
+  "total_articles": 10,
   "journals": {
-    "Communications Biology": [
+    "Scientific Data": [
       {
-        "title": "SMART database for stress metabolite analysis and research",
-        "link": "https://www.nature.com/articles/s42003-026-11318-1",
+        "title": "A chromosome-level genome and haplotype assembly of Quasipaa robertingeri (Anura, Dicroglossidae)",
+        "link": "https://www.nature.com/articles/s41597-026-08937-y",
         "pub_date": "2026-11-29",
         "authors": [
-          "Xiange Zhong",
-          "Qingzhen Wei",
-          "Jiucun Wang",
-          "Jingjing Xia",
-          "Lianyi Han"
+          "Yuanpeng Xiang",
+          "Tonghui Xie",
+          "Yun Xia"
         ],
-        "doi": "10.1038/s42003-026-11318-1",
-        "journal": "Communications Biology",
+        "doi": "10.1038/s41597-026-08937-y",
+        "journal": "Scientific Data",
         "source": "rss",
         "pmid": null,
         "translation": null,
         "article_type": null,
-        "abstract": "Communications Biology, Published online: 29 November 2026; doi:10.1038/s42003-026-11318-1SMART database for stress metabolite analysis and research"
+        "abstract": "Scientific Data, Published online: 29 November 2026; doi:10.1038/s41597-026-08937-yA chromosome-level genome and haplotype assembly of Quasipaa robertingeri (Anura, Dicroglossidae)"
+      },
+      {
+        "title": "Chromosome-level genome assembly and annotation of Opisthopappus longilobus in Asteraceae",
+        "link": "https://www.nature.com/articles/s41597-026-08927-0",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Li Liu",
+          "Minghui Yang",
+          "Jinghui Han",
+          "Bingui Ma",
+          "Zehua Liang",
+          "Risheng Fan",
+          "Yiling Wang"
+        ],
+        "doi": "10.1038/s41597-026-08927-0",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 29 November 2026; doi:10.1038/s41597-026-08927-0Chromosome-level genome assembly and annotation of Opisthopappus longilobus in Asteraceae"
+      },
+      {
+        "title": "Chromosome-level genome assembly and annotation of the bay snook, Petenia splendida",
+        "link": "https://www.nature.com/articles/s41597-026-08940-3",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Yuanyuan Wang",
+          "Zhigang Xiao",
+          "Haiyang Liu",
+          "Yexin Yang",
+          "Renjun Luo",
+          "Yi Liu",
+          "Chao Liu",
+          "Huizi Chen",
+          "Xidong Mu",
+          "Yannan Tong",
+          "Jianmeng Cao"
+        ],
+        "doi": "10.1038/s41597-026-08940-3",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 29 November 2026; doi:10.1038/s41597-026-08940-3Chromosome-level genome assembly and annotation of the bay snook, Petenia splendida"
       }
     ],
     "Nature Communications": [
@@ -158,6 +202,48 @@
         "translation": null,
         "article_type": null,
         "abstract": "npj Biodiversity, Published online: 29 November 2026; doi:10.1038/s44185-026-00174-1Two contradictory narratives of biodiversity change in the Yangtze River—biodiversity recovery after a fishing ban versus dam-driven fish decline—have been promoted to inform river management elsewhere, despite the failure of post-1983 strategies to mitigate the effects of dam construction. Freshwater biodiversity conservation in the Yangtze has been hostage to prolonged scientific disagreement and institutional interests, yet it nonetheless offers lessons that can inform international conservation practice."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "SMART database for stress metabolite analysis and research",
+        "link": "https://www.nature.com/articles/s42003-026-11318-1",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Xiange Zhong",
+          "Qingzhen Wei",
+          "Jiucun Wang",
+          "Jingjing Xia",
+          "Lianyi Han"
+        ],
+        "doi": "10.1038/s42003-026-11318-1",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 29 November 2026; doi:10.1038/s42003-026-11318-1SMART database for stress metabolite analysis and research"
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Subaerial volcanic trigger of ocean productivity recovery after the Toarcian Oceanic Anoxic Event",
+        "link": "https://www.nature.com/articles/s43247-026-04245-w",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Yanjie Gong",
+          "Caineng Zou",
+          "Thomas J. Algeo",
+          "Ruoyu Sun",
+          "Zihu Zhang"
+        ],
+        "doi": "10.1038/s43247-026-04245-w",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 29 November 2026; doi:10.1038/s43247-026-04245-wRegional arc volcanism drove post-Toarcian Oceanic Anoxic Event marine primary productivity recovery by modulating weathering and nutrient cycling, according to geochemical analysis of ash and shale layers from Neuquén back-arc basin in Argentina."
       }
     ]
   }
