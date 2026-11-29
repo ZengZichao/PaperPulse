@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:59:39.833617+00:00",
+  "total_journals": 3,
+  "total_articles": 6,
+  "journals": {
+    "Communications Biology": [
+      {
+        "title": "SMART database for stress metabolite analysis and research",
+        "link": "https://www.nature.com/articles/s42003-026-11318-1",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Xiange Zhong",
+          "Qingzhen Wei",
+          "Jiucun Wang",
+          "Jingjing Xia",
+          "Lianyi Han"
+        ],
+        "doi": "10.1038/s42003-026-11318-1",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 29 November 2026; doi:10.1038/s42003-026-11318-1SMART database for stress metabolite analysis and research"
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Genomic characterisation of Mycoplasma genitalium in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+        "link": "https://www.nature.com/articles/s41467-026-79847-1",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Francesca Azzato",
+          "George Taiaroa",
+          "Janath Fernando",
+          "Mona L. Taouk",
+          "Vesna De Petra",
+          "Lenka A. Vodstrcil",
+          "Erica L. Plummer",
+          "Kerry Raios",
+          "Niamh Meagher",
+          "Jacqueline Prestedge",
+          "Eloise Williams",
+          "Leon Caly",
+          "Danielle J. Ingle",
+          "Benjamin P. Howden",
+          "Shivani Pasricha",
+          "Catriona S. Bradshaw",
+          "Deborah A. Williamson"
+        ],
+        "doi": "10.1038/s41467-026-79847-1",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79847-1Gaining deeper understanding of antimicrobial resistant Mycoplasma genitalium has been challenging due to its difficulty growing in laboratory conditions. Here, they developed a new culture-independent sequencing method that enables detailed genetic analysis directly from clinical samples."
+      },
+      {
+        "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
+        "link": "https://www.nature.com/articles/s41467-026-79385-w",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Mengjun Huang",
+          "Ming Xiao",
+          "Ruilin Liu",
+          "Ruijiang Zeng",
+          "Wanyang Guo",
+          "Yuanqiao Zhao",
+          "Huaiyuan Liang",
+          "Zhihan Ouyang",
+          "Zhuo Xing",
+          "Dongzi Peng",
+          "Kun Ye",
+          "Shuiqing Wu",
+          "Yongbao Wei",
+          "Xin Jin"
+        ],
+        "doi": "10.1038/s41467-026-79385-w",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79385-wCBX5 lactylation is a driver of corpus cavernosum smooth muscle cell aging in diabetic erectile dysfunction; blocking CBX5 lactylation or FOXO4 signaling can restore erectile function in mice."
+      },
+      {
+        "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
+        "link": "https://www.nature.com/articles/s41467-026-79778-x",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Yuwei Zhang",
+          "Yuting Cai",
+          "Xuran Chen",
+          "Yuanyuan Huang",
+          "Jun Pan",
+          "Yu Wang",
+          "Miya Su",
+          "Chenxi Tian",
+          "Qielan Wu",
+          "Shiyu Bai",
+          "Pingyong Xu",
+          "Wei Jiang",
+          "Zhi Zhang",
+          "Sicheng Fu",
+          "Huimin Zhang",
+          "Li Bai"
+        ],
+        "doi": "10.1038/s41467-026-79778-x",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79778-xT cells have characteristics of aging in aged individuals. Here the authors show that reduction of etoposide-induced protein 2.4 (EI24) in T cells is associated with aging and frailty, and T cells lacking Ei24 show enhanced characteristics of aging and this is associated with enhanced ER stress and mitochondrial ROS production through increase of IRE1α."
+      },
+      {
+        "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+        "link": "https://www.nature.com/articles/s41467-026-79074-8",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Jianing Wang",
+          "Hu Dong",
+          "Tianci Liu",
+          "Suyu Mu",
+          "Shuzhen Tan",
+          "Lingbo Chen",
+          "Manyuan Bai",
+          "Dahai Luo",
+          "Yun Zhang",
+          "Yaozhong Ding",
+          "Shiqi Sun",
+          "Huichen Guo"
+        ],
+        "doi": "10.1038/s41467-026-79074-8",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 29 November 2026; doi:10.1038/s41467-026-79074-8In this work, two potent nanobodies targeting distinct epitopes on the canine parvovirus capsid were engineered into a bispecific antibody. This antibody achieves effective viral clearance in both mouse and canine infection models, offering a promising therapeutic strategy against antigenically diverse CPV variants."
+      }
+    ],
+    "npj Biodiversity": [
+      {
+        "title": "Conflicting Yangtze experiences in conservation of freshwater biodiversity: a critical appraisal",
+        "link": "https://www.nature.com/articles/s44185-026-00174-1",
+        "pub_date": "2026-11-29",
+        "authors": [
+          "Zhenli Huang",
+          "David Dudgeon"
+        ],
+        "doi": "10.1038/s44185-026-00174-1",
+        "journal": "npj Biodiversity",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biodiversity, Published online: 29 November 2026; doi:10.1038/s44185-026-00174-1Two contradictory narratives of biodiversity change in the Yangtze River—biodiversity recovery after a fishing ban versus dam-driven fish decline—have been promoted to inform river management elsewhere, despite the failure of post-1983 strategies to mitigate the effects of dam construction. Freshwater biodiversity conservation in the Yangtze has been hostage to prolonged scientific disagreement and institutional interests, yet it nonetheless offers lessons that can inform international conservation practice."
+      }
+    ]
+  }
+}
