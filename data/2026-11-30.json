@@ -1,0 +1,1106 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T14:57:54.791055+00:00",
+  "total_journals": 16,
+  "total_articles": 53,
+  "journals": {
+    "Nucleic Acids Research": [
+      {
+        "title": "The miRBase microRNA database: improving the sustainability and quality of microRNA gene annotation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108794/",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Doran S",
+          "Fan Z",
+          "Vanek A",
+          "Nakano M",
+          "Lewis SA",
+          "Pramanik D",
+          "Axtell MJ",
+          "Meyers BC",
+          "Griffiths-Jones S"
+        ],
+        "doi": "10.1093/nar/gkag1249",
+        "journal": "Nucleic Acids Research",
+        "source": "pubmed",
+        "pmid": "43108794",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The miRBase database provides names to novel microRNA sequences and catalogs and distributes microRNA annotations in animals, plants, and viruses. The latest release (v23.1) includes 46 603 hairpin microRNA loci, from 322 species, producing 74 463 mature microRNA sequences. We describe here updates and developments to the database and website, focussed on long-term sustainability. In order to reduce the curation burden of assigning names to microRNA discoveries, we have implemented a semi-automated naming pipeline, backed by curator review. We also describe an increase in small RNAseq datasets collected in miRBase, from 1491 in 33 species in the previous release to 5867 in 101 species. These datasets along with revised confidence criteria support a large increase in the proportion of microRNAs classified as high confidence annotations, from 9% to 29% of the database. These datasets have also supported the review and removal of over 950 dubious annotations from miRBase in the latest release. We outline website developments and collaborations to facilitate the sustainable maintenance of RNA databases, including sequence search and literature summaries (with RNAcentral) and family classifications (with Rfam). All miRBase data are publicly and freely available at https://mirbase.org/."
+      },
+      {
+        "title": "EMBL's European Bioinformatics Institute (EMBL-EBI) in 2026.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108792/",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Thakur M",
+          "Bateman A",
+          "Zulueta-Coarasa T",
+          "Ernst C",
+          "Fairbrother-Browne Á",
+          "Fexova S",
+          "Gurwitz KT",
+          "Hartley M",
+          "Hermjakob H",
+          "Lo SW",
+          "Marks D",
+          "Martin M",
+          "Mithani A",
+          "O'Boyle NM",
+          "Parkinson H",
+          "Perez-Riverol Y",
+          "Staudt N",
+          "Surapaneni L",
+          "Tzampatzopoulou E",
+          "Vizcaíno JA",
+          "Zdrazil B",
+          "Zucchi I",
+          "McEntyre J"
+        ],
+        "doi": "10.1093/nar/gkag1184",
+        "journal": "Nucleic Acids Research",
+        "source": "pubmed",
+        "pmid": "43108792",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The European Molecular Biology Laboratory's European Bioinformatics Institute (EMBL-EBI) is one of the world's leading sources of public biomolecular data. Based at the Wellcome Genome Campus in Hinxton, UK, EMBL-EBI is one of six sites of the European Molecular Biology Laboratory (EMBL), Europe's only intergovernmental life sciences organization. This overview summarizes the latest developments in services that EMBL-EBI data resources provide (https://www.ebi.ac.uk/services/) to scientific communities globally."
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "Metagenomic data from four hydrothermal vent fields along the Central Indian Ridge",
+        "link": "https://www.nature.com/articles/s41597-026-08604-2",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Jun Won Lee",
+          "Teddy Namirimu",
+          "Jiwon Jeong",
+          "Hyein Jin",
+          "Jaewoo Jung",
+          "Jonguk Kim",
+          "Jung-Hyun Lee",
+          "Kae Kyoung Kwon",
+          "Yun Jae Kim"
+        ],
+        "doi": "10.1038/s41597-026-08604-2",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08604-2Metagenomic data from four hydrothermal vent fields along the Central Indian Ridge"
+      },
+      {
+        "title": "MobileCN: A Large-Scale Synthetic Gridded Cellular Network Dataset of Active User Counts and Downlink Traffic in China",
+        "link": "https://www.nature.com/articles/s41597-026-08220-0",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Haoye Chai",
+          "Xiaoqian Qi",
+          "Yuming Lin",
+          "Mugen Peng",
+          "Yong Li"
+        ],
+        "doi": "10.1038/s41597-026-08220-0",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08220-0MobileCN: A Large-Scale Synthetic Gridded Cellular Network Dataset of Active User Counts and Downlink Traffic in China"
+      },
+      {
+        "title": "A clinical urine metabolomics dataset for urological malignancies",
+        "link": "https://www.nature.com/articles/s41597-026-08966-7",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Zhenkun Dong",
+          "Qiang Li",
+          "Xutong Qu",
+          "Zhaodu Liu",
+          "Fei Shi",
+          "Yan Li",
+          "Hui Chen",
+          "Yan Cui"
+        ],
+        "doi": "10.1038/s41597-026-08966-7",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08966-7A clinical urine metabolomics dataset for urological malignancies"
+      },
+      {
+        "title": "RGBS2K: A RGB-Sonar Dataset for Underwater Scenes Semantic Segmentation",
+        "link": "https://www.nature.com/articles/s41597-026-08847-z",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Xiaojun Zhu",
+          "Zhe Zeng",
+          "Yunlei Shen",
+          "Xiangcheng Wu",
+          "Jian Xin"
+        ],
+        "doi": "10.1038/s41597-026-08847-z",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08847-zRGBS2K: A RGB-Sonar Dataset for Underwater Scenes Semantic Segmentation"
+      },
+      {
+        "title": "Brazilian federal environmental infraction records linked to establishment industry classification 1981 to 2025",
+        "link": "https://www.nature.com/articles/s41597-026-08857-x",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Claudiano Carneiro da Cruz Neto",
+          "Leila Bispo da Silva"
+        ],
+        "doi": "10.1038/s41597-026-08857-x",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08857-xBrazilian federal environmental infraction records linked to establishment industry classification 1981 to 2025"
+      },
+      {
+        "title": "A chromosome-scale genome assembly of Stachys geobombycis",
+        "link": "https://www.nature.com/articles/s41597-026-08942-1",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Ziwei Wang",
+          "Yanbo Chen",
+          "Huiting Deng",
+          "Yueyun Wang",
+          "Weiqi Zheng",
+          "Baiyin Yu",
+          "Shengxin Chang",
+          "Chunxia Li",
+          "Donglin Li",
+          "Zheli Lin"
+        ],
+        "doi": "10.1038/s41597-026-08942-1",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 30 November 2026; doi:10.1038/s41597-026-08942-1A chromosome-scale genome assembly of Stachys geobombycis"
+      }
+    ],
+    "Nature": [
+      {
+        "title": "Biologists are learning to love quantum computers. Here’s why",
+        "link": "https://www.nature.com/articles/d41586-026-03882-7",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Michael Brooks"
+        ],
+        "doi": "10.1038/d41586-026-03882-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application."
+      },
+      {
+        "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+        "link": "https://www.nature.com/articles/d41586-026-03883-6",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Matthew Cobb"
+        ],
+        "doi": "10.1038/d41586-026-03883-6",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery."
+      },
+      {
+        "title": "Fisheries are smarter — but will they be sustainable?",
+        "link": "https://www.nature.com/articles/d41586-026-03886-3",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Lee Hannah",
+          "Zack Kass",
+          "Will O’Brien"
+        ],
+        "doi": "10.1038/d41586-026-03886-3",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03886-3Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck."
+      },
+      {
+        "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+        "link": "https://www.nature.com/articles/d41586-026-03889-0",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Elizabeth Gibney"
+        ],
+        "doi": "10.1038/d41586-026-03889-0",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03889-0Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it."
+      },
+      {
+        "title": "The history of peer review is messy and modern",
+        "link": "https://www.nature.com/articles/d41586-026-03884-5",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Dan Garisto"
+        ],
+        "doi": "10.1038/d41586-026-03884-5",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03884-5Political battles over scientific independence thrust peer review onto its current pedestal. Will it stay there?"
+      },
+      {
+        "title": "Science spies: researchers have long been at the centre of espionage",
+        "link": "https://www.nature.com/articles/d41586-026-03771-z",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Elizabeth Gibney"
+        ],
+        "doi": "10.1038/d41586-026-03771-z",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03771-zDoubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries."
+      }
+    ],
+    "eLife": [
+      {
+        "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics",
+        "link": "https://elifesciences.org/articles/111731",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Aurélien Laguerre",
+          "Carsten Schultz",
+          "Frank Stein",
+          "Jian Qiu",
+          "Ksenija Korac",
+          "Martha A Bosch",
+          "Martin J Kelly",
+          "Megha Rajendran",
+          "Mya S Wolfe",
+          "Oline K Rønnekleiv",
+          "Philip F Copenhaver",
+          "Scotland E Farley",
+          "Sean M Ronnekleiv-Kelly",
+          "Sergey M Bezrukov",
+          "Stefano Rizzo",
+          "Tatiana K Rostovtseva",
+          "Todd L Stincic",
+          "Wendy Fitzgerald"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Loss of estrogens at menopause is linked to impaired brain metabolism and increased risk of Alzheimer’s disease (AD). However, estrogen replacement therapies are limited due to the deleterious effects of estrogen on peripheral organs, and an increased risk of vascular dementia. We have developed a non-steroidal estrogenic compound, STX, which does not bind to the classical estrogen receptors α and β but mimics estrogenic signaling in the central nervous system (CNS) without eliciting peripheral reproductive actions. STX protects against neurodegeneration in stroke and AD models, but its molecular targets are unknown. Here, we identified and validated molecular targets of STX using chemoproteomic, molecular biological, electrophysiological, and metabolic assays in hypothalamic proopiomelanocortin (POMC) neurons. Chemoproteomic profiling identified voltage-dependent anion channels (VDAC1–3) as major intracellular binding partners in mHypo43 (POMC) cells. Quantitative single-cell PCR identified Vdac2 as the dominant isoform in hypothalamic POMC neurons from female mice. Seahorse metabolic flux analysis showed that STX increased glycolysis, oxidative respiration, and mitochondrial ATP production in mHypo43 cells. STX altered the voltage-dependent gating of VDAC2 in reconstituted lipid membranes and shifted low-conductance states toward anion selectivity, consistent with increased ATP flux. Together, these findings identify VDACs as mitochondrial targets of STX and demonstrate that STX modulates VDAC2 channel properties, potentially contributing to altered bioenergetics. This STX–VDAC mitochondrial mechanism in an estrogen-responsive neuronal system provides a molecular framework for future studies examining how this pathway contributes to the neuroprotective actions of STX in neurodegenerative diseases."
+      },
+      {
+        "title": "Staphylococcus aureus counters organic acid anion-mediated inhibition of peptidoglycan cross-linking through robust alanine racemase activity",
+        "link": "https://elifesciences.org/articles/95389",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Amanda Stastny",
+          "Blake P Bertrand",
+          "Dhananjay D Shinde",
+          "Donald R Ronning",
+          "Emilio Bueno",
+          "Felipe Cava",
+          "Sasmita Panda",
+          "Sujata S Chaudhari",
+          "Tammy Kielian",
+          "Vinai C Thomas",
+          "Yahani P Jayasinghe"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Microbiology and Infectious Disease",
+        "abstract": "Weak organic acids are commonly found in host niches colonized by bacteria, and they can inhibit bacterial growth as the environment becomes acidic. This inhibition is often attributed to the toxicity resulting from the accumulation of high concentrations of organic anions in the cytosol, which disrupts cellular homeostasis. However, the precise cellular targets that organic anions poison and the mechanisms used to counter organic anion intoxication in bacteria have not been elucidated. Here, we utilize acetic acid, a weak organic acid abundantly found in the gut, to investigate its impact on the growth of Staphylococcus aureus. We demonstrate that acetate anions bind to and inhibit d-alanine–d-alanine ligase (Ddl) activity in S. aureus. Ddl inhibition reduces intracellular d-alanyl-d-alanine (d-Ala-d-Ala) levels, compromising staphylococcal peptidoglycan cross-linking and cell wall integrity. To overcome the effects of acetate-mediated Ddl inhibition, S. aureus maintains a substantial intracellular d-Ala pool through alanine racemase (Alr1) activity and additionally limits the flux of d-Ala to d-glutamate by controlling d-alanine aminotransferase (Dat) activity. Surprisingly, the modus operandi of acetate intoxication in S. aureus is common to multiple biologically relevant weak organic acids, indicating that Ddl is a conserved target of small organic anions. These findings suggest that S. aureus may have evolved to maintain high intracellular d-Ala concentrations, partly to counter organic anion intoxication."
+      },
+      {
+        "title": "Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits",
+        "link": "https://elifesciences.org/articles/111303",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Carie R Boychuk",
+          "Grace E Bostic",
+          "Jamie L Maguire",
+          "Jeffery A Boychuk",
+          "Kaylie E Dow",
+          "Sandy E Saunders"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Neuroscience",
+        "abstract": "Sudden unexpected death in epilepsy (SUDEP) is the leading cause of death in epilepsy. Although SUDEP results from cardiorespiratory arrest, its underlying mechanisms are poorly understood. Considering the association between stress-related disorders and epilepsy, we hypothesized that stress exaggerates autonomic reflexes critical in cardiorespiratory function to increase SUDEP susceptibility. Experiments were performed using a novel mouse model of SUDEP where hyperreactivity of central corticotropin-releasing hormone (CRH) neurons, produced by conditional deletion of Kcc2 in CRH neurons (Kcc2 conditional knockout [cKO]), predisposes mice to SUDEP following seizure induction using the ventral intrahippocampal kainate (vIHKA) model of chronic epilepsy. In our study, both wild-type (WT) and Kcc2 cKO mice underwent vIHKA while monitored with EEG and ECG using in vivo telemetry and subsequently underwent terminal autonomic reflex testing. A resting tachycardia developed following vIHKA but subsided within a month in both WT and Kcc2 cKO mice. During spontaneous seizures, Kcc2 cKO mice had more pronounced reflex-like ictal bradycardias compared to WTs that notably occurred prior to seizure termination. vIHKA injection promoted time-dependent exaggeration of autonomic reflexes, with Kcc2 cKO mice exhibiting a pronounced serotonin-mediated Bezold–Jarisch reflex. Taken together, our findings indicate that increased autonomic disturbance burden parallels SUDEP susceptibility in mice with hyperreactive stress circuits."
+      },
+      {
+        "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+        "link": "https://elifesciences.org/articles/107993",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Ichiro Miyai",
+          "Keiichi Kitajo",
+          "Megumi Hatakenaka",
+          "Noriaki Hattori",
+          "Teiji Kawano",
+          "Yuka O Okazaki"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Neuroscience",
+        "abstract": "Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3–30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating its specificity to sensory processing. The enhanced 9 Hz entrainment in the intact hemisphere was accompanied by increased phase-amplitude coupling between alpha phase and gamma amplitude, reflecting systematic coordination of high-frequency activity. Transfer entropy analysis further revealed increased feedforward information flow from the right visual to the left frontal cortex, highlighting large-scale asymmetry. To explore the mechanism underlying this frequency-specific bias, we implemented a coupled-oscillator model. The model showed that the hemispheric asymmetry arises from resonance between intrinsic alpha rhythms and external input, amplified by asymmetric right-to-left interhemispheric coupling. These findings suggest that USN arises from a selective impairment of alpha-band synchrony capacity. This study offers a novel framework conceptualizing USN as a disorder of disrupted oscillatory dynamics underlying spatial attention and points toward frequency-specific neuromodulatory intervention as a potential therapeutic approach."
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "Air-Quality Improvement alongside Economic Growth in China: Health Evidence and Governance Experience",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00401-7?rss=yes",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Tiantian Li, Xiuqing Cui, Jie Ban, Qing Wang, Yonghong Li, Qin Wang, Lin Wang, Maria Neira, Xiaoming Shi, Hongbing Shen"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": null
+      },
+      {
+        "title": "From Performance Records to Route Decisions: A Framework for Industrial CO2 Electroreduction",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00400-5?rss=yes",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Chen Qin, Song Bing, Zhenhua Xie, Bo Shen, Wenlei Zhu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": null
+      },
+      {
+        "title": "Receptor-guided dissection of carbohydrate-based adjuvants: mechanisms, structural insights, and therapeutic perspectives",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00399-1?rss=yes",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Yichen Wei, Jing Zhang, Suwei Dong, De-Cai Xiong"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "The shift from whole-pathogen to subunit vaccines has enhanced safety but created a significant immunogenicity challenge. Without the complex pathogen-associated molecular patterns (PAMPs) found in whole organisms, subunit antigens often fail to trigger sufficient innate immune activation, making adjuvants essential. Despite decades of research, only a limited number of adjuvant systems have reached clinical approval, and the mechanisms underlying most approved formulations remain only partially elucidated."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Author Correction: Controlled living ring expansion polymerization for the precision synthesis of cyclic poly(aryl isocyanides)",
+        "link": "https://www.nature.com/articles/s41467-026-80394-y",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Eiichi Kayahara",
+          "Iori Arai",
+          "Takashi Kajitani"
+        ],
+        "doi": "10.1038/s41467-026-80394-y",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80394-yAuthor Correction: Controlled living ring expansion polymerization for the precision synthesis of cyclic poly(aryl isocyanides)"
+      },
+      {
+        "title": "Author Correction: Photocatalytic CO2 reduction to syngas using metallosalen covalent organic frameworks",
+        "link": "https://www.nature.com/articles/s41467-026-80453-4",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Wei Zhou",
+          "Xiao Wang",
+          "Wenling Zhao",
+          "Naijia Lu",
+          "Die Cong",
+          "Zhen Li",
+          "Peigeng Han",
+          "Guoqing Ren",
+          "Lei Sun",
+          "Chengcheng Liu",
+          "Wei-Qiao Deng"
+        ],
+        "doi": "10.1038/s41467-026-80453-4",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80453-4Author Correction: Photocatalytic CO2 reduction to syngas using metallosalen covalent organic frameworks"
+      },
+      {
+        "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
+        "link": "https://www.nature.com/articles/s41467-026-80003-y",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Shuai Dou",
+          "Yaning Zhang",
+          "Jing Xu",
+          "Ying Zhang",
+          "Yang Lou",
+          "Jiawei Zhang",
+          "Yuming Dong",
+          "Yongfa Zhu",
+          "Chengsi Pan"
+        ],
+        "doi": "10.1038/s41467-026-80003-y",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80003-yAuthor Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis"
+      },
+      {
+        "title": "Author Correction: Aperiodic 1/f noise drives ripple activity in humans",
+        "link": "https://www.nature.com/articles/s41467-026-80008-7",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Frank J. van Schalkwijk",
+          "Randolph F. Helfrich"
+        ],
+        "doi": "10.1038/s41467-026-80008-7",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80008-7Author Correction: Aperiodic 1/f noise drives ripple activity in humans"
+      },
+      {
+        "title": "Author Correction: Ultra-low power-consumption OLEDs via phosphor-assisted thermally-activated-delayed-fluorescence-sensitized narrowband emission",
+        "link": "https://www.nature.com/articles/s41467-026-79463-z",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Chen Yin",
+          "Yangyang Xin",
+          "Tianyu Huang",
+          "Qisheng Zhang",
+          "Lian Duan",
+          "Dongdong Zhang"
+        ],
+        "doi": "10.1038/s41467-026-79463-z",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-79463-zAuthor Correction: Ultra-low power-consumption OLEDs via phosphor-assisted thermally-activated-delayed-fluorescence-sensitized narrowband emission"
+      },
+      {
+        "title": "Author Correction: Structural basis for 3C and 3CD recruitment by enteroviral genomes during negative-strand RNA synthesis",
+        "link": "https://www.nature.com/articles/s41467-026-80152-0",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Naba Krishna Das",
+          "Alisha Patel",
+          "Reem Abdelghani",
+          "Deepak Koirala"
+        ],
+        "doi": "10.1038/s41467-026-80152-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80152-0Author Correction: Structural basis for 3C and 3CD recruitment by enteroviral genomes during negative-strand RNA synthesis"
+      },
+      {
+        "title": "Author Correction: Systemic impacts of disruptions at maritime chokepoints",
+        "link": "https://www.nature.com/articles/s41467-026-80185-5",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Jasper Verschuur",
+          "Johannes Lumma",
+          "Jim W. Hall"
+        ],
+        "doi": "10.1038/s41467-026-80185-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-80185-5Author Correction: Systemic impacts of disruptions at maritime chokepoints"
+      },
+      {
+        "title": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
+        "link": "https://www.nature.com/articles/s41467-026-79999-0",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Shreya Kumbhakar",
+          "Tuhin Kumar Maji",
+          "Binita Tongbram",
+          "Shinjan Mandal",
+          "Shri Hari Soundararaj",
+          "Banashree Debnath",
+          "Phanindra Sai T",
+          "Manish Jain",
+          "H. R. Krishnamurthy",
+          "Anshu Pandey",
+          "Arindam Ghosh"
+        ],
+        "doi": "10.1038/s41467-026-79999-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 30 November 2026; doi:10.1038/s41467-026-79999-0Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces"
+      }
+    ],
+    "Nature Methods": [
+      {
+        "title": "Expanding the enzymatic toolkit for recording RNA fate",
+        "link": "https://www.nature.com/articles/s41592-026-03307-3",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1038/s41592-026-03307-3",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 30 November 2026; doi:10.1038/s41592-026-03307-3Existing genetically encoded tools for recording RNA−protein interactions in human cells mostly rely on RNA deaminases, which limits enzyme choice and combinatorial applications. By screening approximately 50 RNA-modifying enzymes from 8 enzyme classes and from organisms across the tree of life, we identified several highly active enzymes and repurposed them to record RNA−protein interactions and RNA localization histories."
+      },
+      {
+        "title": "Interpreting MS-based imaging analyses of lipids",
+        "link": "https://www.nature.com/articles/s41592-026-03315-3",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Tore Skotland",
+          "Gerhard Liebisch",
+          "Robert Ahrends",
+          "Kirsten Sandvig",
+          "Kim Ekroos"
+        ],
+        "doi": "10.1038/s41592-026-03315-3",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 30 November 2026; doi:10.1038/s41592-026-03315-3Interpreting MS-based imaging analyses of lipids"
+      },
+      {
+        "title": "Reply to: Interpreting MS-based imaging analyses of lipids",
+        "link": "https://www.nature.com/articles/s41592-026-03377-3",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Marieke E. Ijsselsteijn",
+          "Nina Ogrinc",
+          "Martin Giera",
+          "Noel F. C. C. de Miranda"
+        ],
+        "doi": "10.1038/s41592-026-03377-3",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 30 November 2026; doi:10.1038/s41592-026-03377-3Reply to: Interpreting MS-based imaging analyses of lipids"
+      },
+      {
+        "title": "An expanded enzymatic toolkit for recording RNA interaction and localization history",
+        "link": "https://www.nature.com/articles/s41592-026-03306-4",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Monika Witzenberger",
+          "Anatoly Kustanovich",
+          "Ronit Nir",
+          "Sharon Grinstein-Zvulun",
+          "Joe Georgeson",
+          "Etienne Boileau",
+          "Isabel S. Naarmann-de Vries",
+          "Christoph Dieterich",
+          "Schraga Schwartz"
+        ],
+        "doi": "10.1038/s41592-026-03306-4",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 30 November 2026; doi:10.1038/s41592-026-03306-4Cross-evolutionary screening of ~50 RNA-modifying enzymes across eight enzyme classes identifies several highly active enzymes that were repurposed to record RNA–protein interactions and RNA localization histories in cells."
+      }
+    ],
+    "Molecular Biology and Evolution": [
+      {
+        "title": "Branched-chain amino acids activate goblet-cell NF-κB2–CXCL9 via mTORC1 to recruit inflammatory macrophages and amplify inflammation in inflammatory bowel disease",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag165/9136744?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag165",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractBackground & AimsInflammatory bowel disease (IBD) is a chronic, relapsing disorder of the gastrointestinal tract with a rising global incidence. Beyond immune dysregulation, metabolic reprogramming has emerged as a key driver of mucosal inflammation. Branched-chain amino acids (BCAA; leucine, isoleucine, and valine) function as both nutrients and signaling molecules, yet how altered BCAA homeostasis promotes inflammation through epithelial–immune crosstalk remains incompletely understood. We investigated the mechanisms by which excess BCAA aggravates intestinal inflammation.MethodsWe integrated single-cell RNA sequencing, mechanistic validation, and functional rescue experiments to investigate BCAA-induced inflammatory signaling and evaluate pharmacological inhibition in dextran sulfate sodium (DSS)-induced colitis.ResultsSingle-cell RNA sequencing and subsequent mechanistic analyses delineated a BCAA–mTOR–NF-κB2–CXCL9 axis linking excess BCAA to goblet-cell dysfunction and macrophage recruitment. Mechanistic validation implicated mTOR–NF-κB2 signaling in the induction of CXCL9 in goblet cells, highlighting a potential mechanism through which epithelial cells contribute to macrophage-associated inflammation. Pharmacological inhibition of noncanonical Nuclear Factor kappa B (NF-κB) signaling with SN52 reversed CXCL9 induction in goblet cells and mitigated macrophage hyperactivation. Moreover, SN52 treatment alleviated DSS-induced colitis, supporting a functional role for NF-κB2 signaling in BCAA-driven intestinal inflammation.ConclusionsThese findings link BCAA dysregulation to an epithelial–immune inflammatory circuit and highlight noncanonical NF-κB signaling as a mediator of BCAA-driven intestinal inflammation. Dietary BCAA modulation combined with pathway-selective inhibition may represent a potential strategy for restoring mucosal immune homeostasis."
+      }
+    ],
+    "Nature Genetics": [
+      {
+        "title": "Multiview learning of mutational patterns improves pancancer prediction of homologous recombination deficiency and platinum response",
+        "link": "https://www.nature.com/articles/s41588-026-02861-y",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Andy Jialun Wu",
+          "Aakansha Narain",
+          "Hannan Wong",
+          "Vedant Sandhu",
+          "Akila Perera",
+          "Ziwei Meng",
+          "C. Pawan K. Patro",
+          "Vaibhav Rajan",
+          "Peter Van Loo",
+          "Anand D. Jeyasekharan",
+          "Ashok R. Venkitaraman",
+          "Jason J. Pitt"
+        ],
+        "doi": "10.1038/s41588-026-02861-y",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02861-yHRD-Fuse is a multiview artificial intelligence model trained on pancancer whole-genome sequences that integrates multiple variant classes to improve prediction of homologous recombination deficiency and platinum therapy response."
+      },
+      {
+        "title": "Multi-ancestry genome-wide association study of adolescent-onset depression",
+        "link": "https://www.nature.com/articles/s41588-026-02849-8",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Poppy Z. Grimes",
+          "Brittany L. Mitchell",
+          "Katherine N. Thompson",
+          "Jodi T. Thomas",
+          "Qingkun Deng",
+          "Xueyi Shen",
+          "Jareth C. Wolfe",
+          "Ang Li",
+          "Robyn E. Wootton",
+          "Daniel E. Adkins",
+          "Saranya Arirangan",
+          "Elham Assary",
+          "Chris Chatzinakos",
+          "Charlotte A. Dennison",
+          "Arvid Harder",
+          "Swathi Hassan Gangaraju",
+          "Andreas Jangmo",
+          "Yeongmi Jeong",
+          "Siim Kurvits",
+          "Qingqin S. Li",
+          "Ehsan Motazedi",
+          "Joonas Naamanka",
+          "Thuy-Dung Nguyen",
+          "Laurence N. Nisbet",
+          "Ilja M. Nolte",
+          "Vanessa K. Ota",
+          "Joëlle A. Pasman",
+          "Mina Shahisavandi",
+          "Amy Shakeshaft",
+          "John R. Shorter",
+          "Chloe Slaney",
+          "Carol A. Wang",
+          "Uxue Zubizarreta-Arruti",
+          "Silvia Alemany",
+          "Ole A. Andreassen",
+          "Helga Ask",
+          "Sintia I. Belangero",
+          "Rosa Bosch",
+          "Gerome Breen",
+          "Rodrigo A. Bressan",
+          "Alfonso Buil",
+          "Enda M. Byrne",
+          "Miquel Casas",
+          "William E. Copeland",
+          "Thalia C. Eley",
+          "Laurie J. Hannigan",
+          "Catharina A. Hartman",
+          "Alexandra Havdahl",
+          "Ian B. Hickie",
+          "Golam M. Khandaker",
+          "Kelli Lehto",
+          "Hermine Maes",
+          "Nicholas G. Martin",
+          "Alexander Neumann",
+          "Albertine J. Oldehinkel",
+          "Hong Pan",
+          "Pedro M. Pan",
+          "Craig E. Pennell",
+          "Roseann E. Peterson",
+          "Alina Rodriguez",
+          "Giovanni A. Salum",
+          "Martin Tesli",
+          "Tanja G. M. Vrijkotte",
+          "Robbee Wedow",
+          "Andrew J. O. Whitehouse",
+          "Andrew M. McIntosh",
+          "Anita Thapar",
+          "Henrik Larsson",
+          "Christel M. Middeldorp",
+          "Mark J. Adams",
+          "Yi Lu",
+          "Heather C. Whalley",
+          "Alex S. F. Kwong",
+          "Nathalie Kingston"
+        ],
+        "doi": "10.1038/s41588-026-02849-8",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 30 November 2026; doi:10.1038/s41588-026-02849-8This study identifies genetic variants linked to adolescent-onset depression, revealing age-specific biological mechanisms, drug repurposing targets and links to puberty timing."
+      }
+    ],
+    "Briefings in Bioinformatics": [
+      {
+        "title": "Onto-LncFun: ontology-consistent lncRNA function prediction over the gene ontology hierarchy",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag670/9137490?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag670",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractLong noncoding RNAs (lncRNAs) play important regulatory roles in biological processes and diseases, but most lncRNAs still lack experimentally validated functional annotations. Although computational methods have been developed to infer lncRNA functions, many of them rely on isolated biological evidence or network propagation and treat gene ontology (GO) terms as independent labels. This ignores the directed acyclic graph (DAG) structure of GO and may produce function predictions that are accurate at the label level but semantically fragmented or inconsistent within the ontology hierarchy. In this study, we propose Onto-LncFun, an ontology-consistent model for lncRNA function prediction over the GO hierarchy. It first captures complementary lncRNA evidence by integrating sequence, co-expression, lncRNA–protein interaction, and lncRNA–miRNA interaction information. GO textual descriptions are encoded with BioBERT, and cross-attention further adapts their semantic representations to each target lncRNA. The final prediction step operates on the GO DAG, using DAG-based long short-term memory (DAG-LSTM) and causal self-attention to model parent–child dependencies among GO terms and enhance ontology-consistent functional annotations . Experiments on the independent lncRNA2GO-55 and lncRNA2GO-68 datasets show that Onto-LncFun achieves leading performance across multiple prediction metrics, with correct-child ancestor consistency exceeding 0.95 on both datasets. The H19 case study shows that Onto-LncFun recovers known annotations and prioritizes candidate GO terms, with protein and disease associations providing indirect biological support. These findings demonstrate Onto-LncFun is a biologically informed framework for coherent lncRNA functional annotation and functional interpretation."
+      },
+      {
+        "title": "Early prediction of preeclampsia using multi-modal transformer models integrating clinical, multi-omics data",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag658/9137483?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag658",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractPreeclampsia (PE) remains a leading cause of maternal-fetal morbidity worldwide, yet robust early prediction tools are lacking due to substantial disease heterogeneity. This study aimed to develop subtype-specific multi-modal transformer models for preterm PE (PTPE) and term PE (TPE) prediction by integrating clinical and multi-omics data. A retrospective model development cohort of 932 pregnancies and an external validation (EV) cohort of 109 samples underwent targeted metabolomics and proteomics profiling. Differential expression analyses identified biomarker panels. Multi-modal transformer architectures were trained on model development dataset, with performance evaluated in the EV dataset using area under the receiver operating characteristic curve (AUC) and metrics at 90% specificity. We identified 8 metabolites and 4 proteins for PTPE, and 39 metabolites and 9 proteins for TPE. The multi-modal fusion models achieved superior discriminative performance [PTPE: AUC = 0.895, 95% confidence interval (CI): 0.789–0.973; TPE: AUC = 0.913, 95% CI: 0.848–0.978] in the EV dataset. At 90% specificity, the multi-modal fusion models exhibited sensitivities of 72.7% (95% CI: 43.4%–90.3%) for PTPE and 69.2% (95% CI: 42.4%–87.3%) for TPE. Early-pregnancy ("
+      },
+      {
+        "title": "GRaSP: multi-relation gene regulatory network inference from single-cell multi-omics without experimental edge supervision",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag661/9137482?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag661",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractReconstructing gene regulatory networks from single-cell expression and chromatin accessibility requires linking transcription factors (TFs), regulatory elements (REs), and target genes (TGs) despite sparse experimental evidence. We introduce GRaSP, a framework that infers TF–RE, RE–TG, and TF–TG associations without experimentally validated regulatory-edge supervision. Motif-supported TF–RE pairs and RE–TG pairs within 1 Mb of a transcription start site define the sparse candidate space in which GRaSP estimates context-dependent association strength. Two predictive branches learn complementary expression mappings through shared chromatin representations, and a relation-specific decoder combines rank-normalized attributions and latent interactions. Evaluation spans paired PBMC, K562, and A549 measurements and independently sampled BMMC modalities connected by shared cell-type labels. GRaSP achieves mean relation-level AUROCs of 0.792 in K562 and 0.756 in A549 and wins 162 of 213 prespecified dataset–relation–TF tasks against the original prespecified comparators. Distance-stratified evaluation supports RE–TG ranking beyond genomic proximity: in the 500–1000 kb K562 bin, the full-universe AUPR Ratio is 3.21 for GRaSP, 1.51 for controlled SMOGT, and 0.82 for inverse distance. Additional comparisons with scTFBridge retain higher GRaSP population-level AUROC. Self-input masking, fixed-checkpoint fusion, and sample-size-matched temporal controls characterize the contributions and limits of the predictive design. GRaSP provides a framework for prioritizing multi-layer regulatory hypotheses when context-matched experimental regulatory graphs are limited."
+      },
+      {
+        "title": "PheScape: dissecting multiscale phenotypic landscapes of spatial niches via diffusion bridge and hierarchical alignment of unmatched samples",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag656/9137481?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag656",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractSpatial multiomics integration has advanced the joint interpretation of tissue ecosystems and clinical outcomes. However, challenges such as distribution heterogeneity and limited sample correspondence across omics layers impede the construction of clinically interpretable phenotypic landscapes. Here, we propose PheScape, a diffusion framework that bridges multisource transcriptomics of unmatched samples to construct spatially resolved phenotypic landscapes of tissue niches. Specifically, PheScape aggregates information across transcriptomics via hierarchical distribution matching in latent space. Then, PheScape aligns unmatched samples by generating spatial anchors via a soft correspondence strategy coupled with geometric harmonization, which projects phenotypic information onto spatial niches. PheScape identifies Alzheimer-associated vulnerable niches co-localized with microglial activation, alongside hepatocellular niches with distinct survival outcomes and tertiary lymphoid structures-associated niches with prognosis-correlated spatial gradients. It further scores spatial niches by clinical stage in oral cancer and spatially resolved cisplatin sensitivity in ovarian cancer, linking differentiation heterogeneity to disease progression and revealing subclone-specific prognosis across tumor niches. These findings are validated by manual annotations and independent clinical evidence. Notably, PheScape excels at integrating unmatched multisource transcriptomics through its diffusion-based projection mechanism and facilitates spatial niche delineation, cellular composition inference, and prognosis association, making it a valuable tool for transcriptomics studies."
+      },
+      {
+        "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag659/9137472?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag659",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractCharacterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles. scMutEx enhances mutation detection sensitivity in single-cell RNA sequencing (scRNA-seq) data through optimized parameter settings, barcode-aware genotype assignment, and a multi-step filtering process. Benchmarking against simulated datasets and matched whole-exome sequencing data demonstrates that scMutEx consistently outperforms existing methodologies. Beyond mutation identification, scMutEx offers extensive functional and clinical annotations and incorporates downstream analytical modules that facilitate the integrated exploration of transcriptomic characteristics and mutational landscapes at cell-population resolution. Application of scMutEx to non-small cell lung cancer samples enabled a multidimensional assessment of intratumoral heterogeneity across spatially distinct tumor regions and diverse cellular populations. Overall, scMutEx constitutes an integrated platform for the concurrent analysis of somatic mutations and gene expression derived from scRNA-seq, supporting the investigation of tumor heterogeneity, clonal evolution, and their interactions with the tumor microenvironment."
+      },
+      {
+        "title": "Validating folding energy estimates as a method for variant interpretation",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag654/9137468?rss=1",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": "10.1093/bib/bbag654",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractInterpretation of variants of uncertain significance remains a significant challenge in genomic analysis. Whilst statistical models can be used to predict pathogenicity, they provide limited insight into the biophysical mechanism of variant action. Protein misfolding has been found to act as a frequent mechanism for loss of protein or domain activity, where it accounts for the functional impact of ~2/3 of disease-causing variants and somatic mutations. The accuracy of ΔΔG of folding predictions has however been brought into question by variable correlation coefficients reported across different proteins, and the unknown impact of alternative structures. Here we present a systematic assessment of ΔΔG prediction accuracy using mega-scale experimental folding data, implemented through a fully automated predictive pipeline based on FoldX. We find that whilst absolute correlation coefficients are mediocre for three highly studied proteins (0.30–0.31), the correlation coefficient alone does not capture the full predictive power of the estimates. Specifically, we find a linear relationship between experimental and theoretical result, with a small number of outlier residues responsible for reducing the correlation. The quantitative accuracy of predictions can be improved by aggregating estimates taken from different structures, and that the problematic outlier residues can be both empirically and theoretically identified, allowing us to flag low-confidence predictions. Our findings provide a framework for identifying problematic mutations in advance but also new insights into improvements of the FoldX protocol for accurate protein stability predictions. These results advocate for the use of FoldX in computational saturation screens to aid variant analysis."
+      }
+    ],
+    "npj Biofilms & Microbiomes": [
+      {
+        "title": "Effects of maternal zinc supplementation on sow and piglet microbiome assembly, functional potential, and resistome",
+        "link": "https://www.nature.com/articles/s41522-026-01203-4",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Kelsey Hammers",
+          "Andres Gomez",
+          "Stephanie Rutschke",
+          "Noor E. Huma",
+          "Mark Schwartz",
+          "Moon-Suhn Ryu",
+          "Pedro E. Urriola",
+          "Lee Johnston"
+        ],
+        "doi": "10.1038/s41522-026-01203-4",
+        "journal": "npj Biofilms & Microbiomes",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biofilms and Microbiomes, Published online: 30 November 2026; doi:10.1038/s41522-026-01203-4Effects of maternal zinc supplementation on sow and piglet microbiome assembly, functional potential, and resistome"
+      },
+      {
+        "title": "Integrated plant metabolic and microbiome signatures distinguish phytoprotection mechanisms underpinning single- vs dual-pathosystem soil suppressiveness",
+        "link": "https://www.nature.com/articles/s41522-026-01195-1",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Alix Catry",
+          "Danis Abrouk",
+          "Anna Passelergue",
+          "Ana-Isabel Serrano-Mendoza",
+          "Marjolaine Rey",
+          "Marie-Lara Bouffaud",
+          "François Buscot",
+          "Adriana Giongo",
+          "Kornelia Smalla",
+          "Gilles Comte",
+          "Christoph Keel",
+          "Daniel Muller",
+          "Yvan Moënne-Loccoz"
+        ],
+        "doi": "10.1038/s41522-026-01195-1",
+        "journal": "npj Biofilms & Microbiomes",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biofilms and Microbiomes, Published online: 30 November 2026; doi:10.1038/s41522-026-01195-1Integrated plant metabolic and microbiome signatures distinguish phytoprotection mechanisms underpinning single- vs dual-pathosystem soil suppressiveness"
+      }
+    ],
+    "Nature Ecology & Evolution": [
+      {
+        "title": "Fred L. Bookstein (1947–2026)",
+        "link": "https://www.nature.com/articles/s41559-026-03264-2",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Philipp Gunz",
+          "Philipp Mitteroecker",
+          "Katrin Schaefer"
+        ],
+        "doi": "10.1038/s41559-026-03264-2",
+        "journal": "Nature Ecology & Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Ecology & Evolution, Published online: 30 November 2026; doi:10.1038/s41559-026-03264-2A brilliant architect of morphometrics who transformed and continuously challenged the field"
+      }
+    ],
+    "Biogeosciences": [
+      {
+        "title": "Contrasting sediment carbon storage and turnover in vegetated littoral and open water habitats of boreal lakes",
+        "link": "https://doi.org/10.5194/bg-23-8673-2026",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Contrasting sediment carbon storage and turnover in vegetated littoral and open water habitats of boreal lakes Max O. A. Kankainen, Ana Lúcia Lindroth Dauner, Tuomas Junna, Asko Simojoki, Karoliina Koho, and Tom Jilbert Biogeosciences, 23, 8673–8696, https://doi.org/10.5194/bg-23-8673-2026, 2026 Lakes are important for the global carbon cycle, yet the variability in carbon burial and degradation, especially in vegetated shorelines, is not well understood. We found that vegetated shorelines can accumulate sediment carbon over long periods with low degradation or over short periods with high degradation, depending on hydrodynamic energy. In contrast, open water sediments accumulate less carbon but do so more reliably over time, with degradation influenced by the source of organic matter."
+      },
+      {
+        "title": "Reviews and syntheses: From coccolith counts to quantitative carbonate fluxes: three decades of AI-assisted automated coccolith analysis",
+        "link": "https://doi.org/10.5194/bg-23-8655-2026",
+        "pub_date": "2026-11-30",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Reviews and syntheses: From coccolith counts to quantitative carbonate fluxes: three decades of AI-assisted automated coccolith analysis Luc Beaufort, Denis Dollfus, Yves Gally, Nicolas Barbarin, Martin Tetard, Baptiste Sucheras-Marx, Alexander Nistor, and Mathieu Biaut Biogeosciences, 23, 8655–8672, https://doi.org/10.5194/bg-23-8655-2026, 2026 Microscopic marine algae produce much of the calcium carbonate that sinks to the deep ocean and plays an important role in the carbon cycle. We describe how thirty years of advances in automated microscopy and artificial intelligence have improved the analysis of these tiny fossils. Using the same samples studied decades ago, the new approach provides more detailed information, helping scientists better understand changes in marine ecosystems and the carbon cycle through time."
+      }
+    ],
+    "Nature Climate Change": [
+      {
+        "title": "Exploring stratospheric aerosol injection to mask methane-driven warming",
+        "link": "https://www.nature.com/articles/s41558-026-02825-4",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Philip B. Duffy",
+          "Ilissa Ocko",
+          "David Mann"
+        ],
+        "doi": "10.1038/s41558-026-02825-4",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 30 November 2026; doi:10.1038/s41558-026-02825-4Methane is a major driver of climate change, and rising emissions are increasing urgency to limit methane’s warming impact. Now a study examines whether stratospheric aerosol injection could temporarily mask methane-driven warming, arguing that it could complement, not replace, methane mitigation and other climate solutions."
+      },
+      {
+        "title": "Unpacking the social cost of carbon",
+        "link": "https://www.nature.com/articles/s41558-026-02810-x",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "James Rising",
+          "Frances C. Moore",
+          "Peter H. Howard"
+        ],
+        "doi": "10.1038/s41558-026-02810-x",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 30 November 2026; doi:10.1038/s41558-026-02810-xThe social cost of carbon is a central metric for climate policy design, capturing global damages from further emissions. This Review shows recent advances and ongoing debates in its estimation, highlighting the roles of model structure, discounting and ethical choices and future research directions."
+      },
+      {
+        "title": "Solar geoengineering to offset short-lived greenhouse gases",
+        "link": "https://www.nature.com/articles/s41558-026-02822-7",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Pietro Andreoni",
+          "David W. Keith"
+        ],
+        "doi": "10.1038/s41558-026-02822-7",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 30 November 2026; doi:10.1038/s41558-026-02822-7Solar geoengineering is better suited to offsetting climate impacts from short-lived GHGs than those from CO2, as no long-term commitments are required. This research shows that stratospheric aerosol injection can potentially provide a temporary and cost-effective response to methane warming."
+      }
+    ],
+    "Genomics Proteomics & Bioinformatics": [
+      {
+        "title": "COMRADE: Hybrid Machine Learning Using Biophysicochemical Insights for Protein-Ligand Interaction Discovery.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108490/",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Rayakar AA",
+          "Jaladanki CK",
+          "Ong Q",
+          "Tan B",
+          "Chen J",
+          "Tan AQL",
+          "Lim LTR",
+          "Kohaal N",
+          "Chen Y",
+          "Wang J",
+          "Han W",
+          "Hu J",
+          "Lee HK",
+          "Fan H"
+        ],
+        "doi": "10.1093/gpbjnl/qzag114",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43108490",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Improving in silico compound-protein interaction (CPI) predictability is critical for productive drug discovery. Current deep learning approaches largely rely on end-to-end models trained on limited labeled CPI datasets, overlooking the representational power of large-scale biochemical foundation models. We present the Contrastive Multirepresentation Accelerated Docking Engine (COMRADE), a hybrid virtual screening framework that accelerates docking by triaging compounds using Contrastive Embedding-Screen (CE-Screen). CE-Screen leverages seven high-dimensional pretrained representations - including those from protein language models and molecular transformers, along with an original physics-based interaction potential encoding - for rapid first-pass screening ∼ 100× faster than docking. Its contrastive compression neural network maps these inputs onto a single compact, discriminative representation optimized for CPI prediction via a lightweight ensemble classifier. CE-Screen markedly outperforms state-of-the-art end-to-end models on retrospective benchmarks and is successfully used to triage ∼ 10.8 million compounds against five targets, yielding hits for each one - including a new scaffold for the branched-chain ketoacid dehydrogenase kinase, an understudied yet high-value target in metabolic disease and oncology. COMRADE can be accessed at https://ngdc.cncb.ac.cn/biocode/tool/BT008159. Three-panel, left-to-right workflow for the Contrastive Multirepresentation Accelerated Docking Engine (COMRADE). The left panel shows multimodal inputs comprising the three-dimensional surface structure and amino-acid sequence of a protein target, together with a compound represented by its Simplified Molecular Input Line Entry System (SMILES) string. The center panel shows the Contrastive Embedding-Screen (CE-Screen), a machine-learning (ML) method which combines seven pretrained, descriptor-based, and physics-based feature sets representing the target, compound, and their interaction potential. A residual contrastive neural network compresses the combined features, after which an Extra Trees ensemble assigns compound-protein interaction scores for rapid library triage. The highest-scoring compounds proceed to molecular docking for detailed pose analysis. The right panel summarizes retrospective and prospective evaluation. The colored feature representations and miniature plots are schematic: colours distinguish illustrative components, and bar heights and curves do not represent quantitative measurements. These schematic elements have no numerical scales or units. Retrospective evaluation of approximately one million protein-compound pairs compares CE-Screen with five machine-learning methods, indicating stronger early ligand enrichment and assessing performance across protein families. Prospective evaluation screens approximately 10.8 million compounds against five protein targets, followed by docking and experimental testing. Overall, COMRADE uses rapid hybrid machine learning to focus computationally intensive docking and experimental validation on a substantially smaller set of candidate compounds."
+      },
+      {
+        "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43108489/",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Hu Z",
+          "He D",
+          "Li L",
+          "Cao H",
+          "Jiang W",
+          "Wang S",
+          "Meng J",
+          "Shen T",
+          "Sun S",
+          "King I",
+          "Li Y"
+        ],
+        "doi": "10.1093/gpbjnl/qzag107",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43108489",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign."
+      }
+    ],
+    "Trends in Ecology & Evolution": [
+      {
+        "title": "Fruiting lawns: the effect of frugivores on nutrient cycling",
+        "link": "https://www.cell.com/trends/ecology-evolution/fulltext/S0169-5347(26)00290-9?rss=yes",
+        "pub_date": "2026-11-30",
+        "authors": [
+          "Letícia G. Ribeiro, Mauro Galetti, Nacho Villar"
+        ],
+        "doi": null,
+        "journal": "Trends in Ecology & Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Ecological frameworks linking large herbivores to nutrient cycling are predominantly based on the cascading effects of foliar consumption, with frugivory receiving limited attention despite the importance of fruit in the diets of many tropical mammalian herbivores. We propose that spatially and temporally aggregated fruit resources generate predictable hotspots of frugivore activity, where repeated foraging concentrates physical disturbance, nutrient deposition, and plant–herbivore–soil feedbacks, creating ‘fruiting lawns’. These localized mechanisms can scale up as frugivore movements redistribute nutrients across the landscape, linking patch-level processes to broader biogeochemical patterns. The concept of fruiting lawns provides a framework for integrating frugivory into nutrient cycling theory, highlighting a pathway through which mammalian herbivores influence ecosystem functioning."
+      }
+    ]
+  }
+}
