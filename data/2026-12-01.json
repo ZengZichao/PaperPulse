@@ -1,0 +1,922 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:31:32.963785+00:00",
+  "total_journals": 9,
+  "total_articles": 42,
+  "journals": {
+    "Genome Biology and Evolution": [
+      {
+        "title": "A map of positive selection in the small carpenter bee (Ceratina calcarata) links gene regulation with social evolution.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113513/",
+        "pub_date": "2026-12-01",
+        "authors": [
+          "Brenman-Suttner DB",
+          "Rehan SM",
+          "Zayed A"
+        ],
+        "doi": "10.1093/gbe/evag291",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43113513",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Understanding the evolution of eusocial behaviour involves elucidating the genetic mechanisms driving the transition from solitary behaviour to cooperative altruistic behaviours. Small carpenter bees (Ceratina spp.) are an interesting group to study the mechanisms underpinning the early stages of social evolution because they exhibit a wide range of social behaviours. For example, Ceratina calcarata exhibits either subsocial or social nests, where its close relative C. strenua only exhibits social nests. Comparing the genomes of these two closely related species may thus offer insights into the genetic differences that may have underpinned the evolution of sociality in C. calcarata. Here, we first identify genes with population genomic signatures of positive selection on protein coding genes in C. calcarata to better understand the adaptive evolutionary forces acting during the early-stages of eusocial evolution in this incipiently social bee. We used a Bayesian implementation of the McDonald-Kreitman test to identify 1,123 genes under strong positive selection. Genes with signatures of strong positive selection were both evolutionarily ancient and highly enriched for functions associated with gene regulation, consistent with 'toolkit' hypotheses for the evolution of sociality. We then examined if any genes with signatures of positive selection also showed genetic differentiation between social and subsocial nests in C. calcarata; we identified 20 such genes which are involved in signal transduction and chromatin remodeling. Comparisons with Apis mellifera, Bombus impatiens, and Polistes dominula revealed significant overlap in genes experiencing positive selection, and such genes were enriched for functions relating to metabolism and gene regulation. Together, our study supports the importance of regulatory genes during the evolution of primitive societies. While we find significant overlap with Apis mellifera specifically, the broader cross-species comparison reveals that the specific genes under selection are not consistently shared across all social lineages, suggesting that conserved molecular functions rather than specific sets of gene may represent the common underlying mechanism of social evolution."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "A gapless genome assembly together with transcriptomics and metabolomics provide insights into melatonin-mediated mechanisms alleviating drought stress in paper mulberry (Broussonetia papyrifera)",
+        "link": "https://www.nature.com/articles/s42003-026-11342-1",
+        "pub_date": "2026-12-01",
+        "authors": [
+          "Bo Chen",
+          "Qian Li",
+          "Ziyu Yang",
+          "Xiangxue Yu",
+          "Rui Ni",
+          "ChenJing Li",
+          "Guoqing Hou",
+          "Pengzhi Mao",
+          "Dongqing Fu",
+          "Fanfan Zhang",
+          "Li Zhang",
+          "Xinyong Guo"
+        ],
+        "doi": "10.1038/s42003-026-11342-1",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 01 December 2026; doi:10.1038/s42003-026-11342-1A T2T-level genome assembly of paper mulberry is generated, and a regulatory network associated with mitigation of drought stress by exogenous melatonin is constructed."
+      },
+      {
+        "title": "Grass carp reovirus VP7 hijacks NF-κB signaling to facilitate infection via IL-1β and HSP70/90",
+        "link": "https://www.nature.com/articles/s42003-026-11375-6",
+        "pub_date": "2026-12-01",
+        "authors": [
+          "Chun Li",
+          "Qiushi Zhang",
+          "Liang Hu",
+          "Yang Xu",
+          "Xinglang Feng",
+          "Ziyu Xie",
+          "Wei Wang",
+          "Haoyang Xia",
+          "Chunya Wu",
+          "Xinyu Liang",
+          "Guihong Fu",
+          "Zhao Lv",
+          "Huanyu Zhang",
+          "Yu Huang",
+          "Tiaoyi Xiao",
+          "Zhen Xu",
+          "Yuding Fan",
+          "Weiguang Kong",
+          "Junhua Li"
+        ],
+        "doi": "10.1038/s42003-026-11375-6",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 01 December 2026; doi:10.1038/s42003-026-11375-6Grass carp reovirus VP7 hijacks NF-κB signaling to facilitate infection via IL-1β and HSP70/90"
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "A collection of human single-cell transcriptomic datasets with hierarchical cell annotations for foundational models",
+        "link": "https://www.nature.com/articles/s41597-026-08961-y",
+        "pub_date": "2026-12-01",
+        "authors": [
+          "Jiayue Meng",
+          "Xinhao Zhuang",
+          "Jiaxin Yang",
+          "Ruifang Cao",
+          "Yujie Chen",
+          "Liyun Yuan",
+          "Guoqing Zhang"
+        ],
+        "doi": "10.1038/s41597-026-08961-y",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 01 December 2026; doi:10.1038/s41597-026-08961-yA collection of human single-cell transcriptomic datasets with hierarchical cell annotations for foundational models"
+      }
+    ],
+    "Astrobiology": [
+      {
+        "title": "Astroecology: Theory and Models of the Universal Structure and Distribution of Life.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42875436/",
+        "pub_date": null,
+        "authors": [
+          "Brodie JF"
+        ],
+        "doi": "10.1177/15311074261499019",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42875436",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Astroecology has been proposed as a scientific field to study the diversity, structure, and function of ecosystems on Earth and other worlds; it is increasingly important as new space-borne observatories expand the search for inhabited planets and moons. Recent work has highlighted the relevance of ecological concepts across hierarchical levels from organisms to biospheres. However, we still lack general predictions about how processes such as species interactions and tradeoffs scale to affect food-web structure, biodiversity patterns, and life-planet feedbacks. Ecological processes emerge from basic physical and biological constraints. They generate patterns in biodiversity, ecosystem structure, and energy flow that are replicated across ecosystems, biomes, and taxa. These patterns generate \"ecosignatures\"-large-scale spatial or temporal signatures that reveal not just life but aspects of its ecological organization. Astroecological models thus provide a theoretical foundation for biosignature interpretation, comparative planetary habitability, and the universality of ecology."
+      },
+      {
+        "title": "Ancient Endorheic Lake Basins: Promising Sampling Sites for the Tianwen-3 Mars Sample Return Mission.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42875410/",
+        "pub_date": null,
+        "authors": [
+          "Li YL",
+          "Wu B"
+        ],
+        "doi": "10.1177/15311074261499439",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42875410",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The China National Space Administration has announced its Mars Sample Return mission Tianwen-3 to search for life on Mars. Tianwen-3 will be launched in 2028 and return ∼500 g of samples in 2031. Since the Tianwen-3's stationary lander will use a built-in 2 m drill to retrieve samples from depth and a robotic arm to scoop surface deposits, the strategy for selecting the landing site should differ from that of missions with rovers. Based on discoveries by the Curiosity and Perseverance rovers, we suggest that Tianwen-3 should land in an ancient endorheic lake basin where aqueous sediments and rich authigenic minerals are preserved due to the past presence of a stable body of water and high likelihood of a sustained period of vertical cycling of deep fluids. Our recent observations of brines and iron oxides precipitated by iron bacterial metabolism in a hyperarid, highly evaporative Mars analog basin further support the hypothesis that low-lying, closed crater basins on Mars are of high astrobiological value for upcoming sample return missions."
+      },
+      {
+        "title": "A Proposal to Make Mars Sample Return a Collaborative NASA, ESA, and CNSA Effort.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42864773/",
+        "pub_date": null,
+        "authors": [
+          "Li YL"
+        ],
+        "doi": "10.1177/15311074261499442",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42864773",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Humanity's self-awareness drives the quest to understand the origins of life. Although Earth history has erased much of our planet's early biological evidence, Mars preserves ancient environments that may hold clues to life's emergence. Robotic explorations have confirmed that Mars once had liquid water and organic compounds, which suggests it was once habitable. However, definitive answers require analysis of pristine samples with advanced techniques in laboratories on Earth, which makes Mars Sample Return (MSR) missions a scientific imperative. NASA's Perseverance rover has begun caching samples, and China's Tianwen-3 mission plans a 2031 return. Yet NASA's MSR program faces cancellation, jeopardizing global efforts. Collaboration among NASA, the European Space Agency, and China's space agency may be the key to retrieving uncontaminated samples before human missions compromise them. A joint mission among these agencies could target the subsurface of an endorheic basin, where minerals such as magnetite may indicate recent vertical fluid cycles from the deep basin. Despite the low surface temperatures, hypersaline brines may transport subsurface microbes toward the martian regolith surface and carry fluids that could deposit authigenic minerals, enhancing preservation of mineral and organic biosignatures. International cooperation would maximize the likelihood of a successful mission, preserve the scientific integrity of samples returned to Earth, and offer humanity a unique opportunity to determine collaboratively whether life exists beyond Earth, fostering unity and shared progress in space exploration."
+      },
+      {
+        "title": "A Review of the Geochemical Environment at Selk Crater on Titan: Applications to Dragonfly.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42844211/",
+        "pub_date": null,
+        "authors": [
+          "Neish CD",
+          "Hörst SM",
+          "Radebaugh J",
+          "Trainer MG",
+          "Boulesteix D",
+          "Buch A",
+          "Cable ML",
+          "Czaplinski EC",
+          "Farnsworth KK",
+          "Lorenz RD",
+          "MacKenzie S",
+          "Pasek M",
+          "Soderblom JM"
+        ],
+        "doi": "10.1177/15311074261493711",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42844211",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "This article summarizes the current state of knowledge regarding the destination for NASA's Dragonfly mission: Titan's Selk crater. We aim to foster an enhanced understanding of the environment in which Selk crater formed and how it evolved over time so that this knowledge may be used to interpret the data collected by the Dragonfly mission. In particular, we seek to constrain the likely products of the organic chemistry that occurred in its impact melt deposits. As such, we focus here on the crustal composition in the region where Selk crater formed, the molecules delivered by the impactor, the likely duration and evolution of aqueous chemistry in its melt deposits, and their expected reactants and chemical pathways. We conclude this article with recommendations for the best locations to sample the products of these reactions and describe how Dragonfly may use its instrumentation to identify and characterize the products of the aqueous chemistry at Selk crater."
+      },
+      {
+        "title": "Assessing the Preservation of Polysaccharides from a Sea-Ice Bacterium Through Analog Icy Moon Plume Ejection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42844208/",
+        "pub_date": null,
+        "authors": [
+          "Kanaan G",
+          "Stull M",
+          "Aspin A",
+          "Naseem M",
+          "Yang Z",
+          "Neveu M"
+        ],
+        "doi": "10.1177/15311074261494441",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42844208",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Detection of complex organics emitted from Saturn's moon Enceladus has intensified the search for biosignatures accessible to future missions. Extracellular polysaccharides (EPSs) from sea-ice bacteria such as Colwellia psychrerythraea are promising analogs for potential biosignatures due to their prevalence in cold, saline environments analogous to the subsurface oceans on icy worlds. Here, we investigate experimentally the effect of a direct transition from liquid to vacuum environments on the detectability and composition of EPSs from C. psychrerythraea 34H using gas chromatography-mass spectrometry. EPSs from the bacterium were isolated and resuspended in solutions prepared with 1 wt. % NaCl and pH 9 to match properties inferred from enceladan plume grains. The primary monomers detected, including fatty acid methyl esters and sugars such as glucuronic acid, galacturonic acid, and glucosamine, remained detectable after injection into the vacuum, with slight shifts in relative abundances. These findings support the potential for EPS detection in icy moon plume samples. Our analytical approach is comparable to that of gas chromatograph-mass spectrometer payloads planned for the exploration of Enceladus and Europa, which aim to characterize organic material in plume or surface ice. These findings highlight microbial EPSs as potentially viable biosignature candidates and inform the interpretation of future in situ organic detections on ocean worlds."
+      },
+      {
+        "title": "Intimate Link Between Prebiotic Chemistry and Meteorites: Mechanisms of Organic Molecule Formation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42844200/",
+        "pub_date": null,
+        "authors": [
+          "Tunney LD",
+          "Harrison PHM",
+          "Slater GF"
+        ],
+        "doi": "10.1177/15311074261493342",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42844200",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Whether meteorites brought ingredients necessary for the origin of life exogenously or they were produced endogenously on early Earth, having a prebiotic chemical inventory of organic compounds associated with meteorites is critical, as it represents a window into the organic compound building blocks available for the emergence of life. Understanding the prebiotic chemical reaction mechanisms of our solar system can aid in the distinction between abiotic and biotic processes in Earth's early history, which remains poorly constrained. In addition, these mechanisms can provide insight into what can be considered an abiosignature versus a biosignature. Such insight is key when considering the inventory of organic compounds intrinsic to meteorites, since extant life on Earth easily and readily contaminates meteorites. Formation mechanisms proposed for the organic compounds identified in meteorites demonstrate that complex compounds can arise from nine simple precursors found in the interstellar medium: water (H2O), ammonia (NH3), hydrogen cyanide (HCN), carbon monoxide (CO), carbon dioxide (CO2), methane (CH4), hydrogen (H2), nitric oxide (NO), and sulfur dioxide (SO2). Here we combine the mechanisms proposed for the formation of synthetically produced prebiotic organic compounds, noting their links to organic compounds observed on meteorites, and discuss the current weaknesses in our understanding of reaction yields and/or missing or poorly constrained processes. This review and analysis provide a resource of current knowledge of laboratory-based experimental data and identify future directions that are, or we recommend should, be explored."
+      },
+      {
+        "title": "A Detailed Characterization of Protocells and Solid Organic Films (SOFs) Forming in Miller-Urey-Type Spark-Discharge Experiments.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42844159/",
+        "pub_date": null,
+        "authors": [
+          "Jenewein C",
+          "Rull-Perez F",
+          "Veneranda M",
+          "García-Ruiz JM"
+        ],
+        "doi": "10.1177/15311074261493395",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42844159",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The original Miller-Urey experiment demonstrated the abiotic synthesis of organic compounds under early Earth conditions, yet the physicochemical properties and internal organization of the associated insoluble solid organic films (SOFs) remain poorly constrained. Here we present a spatially resolved characterization of SOFs formed in prebiotic discharge experiments, focusing on their chemical heterogeneity, structural organization, and role in the emergence of hollow organic biomorphs. Using a combination of electron microscopy and spectroscopic techniques, we show that the insoluble SOF is a continuous but chemically heterogeneous matrix whose molecular composition varies systematically across the reactor as a function of local gas-liquid-solid interactions. Distinct regions of the SOF are enriched in aliphatic amine-rich polymers, aromatic carbon domains, cyanide-derived intermediates, and amorphous carbon, indicating that hydrogen cyanide (HCN)-derived chemistry evolves differently within specific microenvironments rather than proceeding uniformly throughout the system. We further demonstrate that spherical, caterpillar-like, and polyp-like hollow biomorphs preferentially emerge at hydrated interfacial regions of the SOF, thereby directly linking their morphogenesis to spatial chemical heterogeneity and phase-boundary chemistry in spark-driven systems. The SOF's capacity to shield chemically fragile solutes and emerging biopolymers through near-ultraviolet chromophore absorption, combined with its abiotic compartmentalization properties, suggests a potentially important role in abiogenesis."
+      },
+      {
+        "title": "Oxidation of Photochemical Organic Hazes: A Prebiotic Source of Oxygen-Bearing Organics in Titan's Atmosphere and Early Earth?",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42827089/",
+        "pub_date": null,
+        "authors": [
+          "Maratrat L",
+          "Millan M",
+          "Moulay V",
+          "Vettier L",
+          "Abello A",
+          "Freissinet C",
+          "Carrasco N"
+        ],
+        "doi": "10.1177/15311074261493349",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "42827089",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Photochemical organic hazes such as those found in the atmosphere of Titan, the largest satellite of Saturn, are mainly composed of reduced chemical components. However, in these predominantly reduced atmospheres favorable to the formation of hazes, oxidized species can be produced transiently by one-off events such as surface impacts or via episodic outgassing of water ice particles. Due to their native reduced composition, organic hazes may interact with these oxidative species. This mechanism thus appears as a potential source of oxidized organics in Titan and more generally in hazy planetary atmospheres. To investigate the reactivity of reduced organic photochemical hazes, Titan's aerosol laboratory analogs (or Titan's tholins) have been chosen as a proxy. Two types of tholins were synthetized and systematically compared using gas chromatography coupled with mass spectrometry: a tholin sample exposed to air and an air-preserved tholin sample. This approach allowed us to identify several oxygen-bearing species, mainly urea, oxalic acid, hydroxy-amino-1,3,5-triazine, and carboxylic acids. Mechanisms that explain the formation of these latter oxidized organics were proposed. Possible precursors for urea, oxalic acid, and hydroxy-amino-1,3,5-triazine were identified. These results provide new input in the discussion of the existence of heterogeneous oxidation of photochemical hazes in planetary atmospheres. Two cases are developed here: Titan and Hadean early Earth. In these two contexts, oxidation of photochemical hazes could have provided prebiotic matter as oxidized organics."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Improving yield in 'Moneymaker' tomatoes exposed to salinity by applying a commercial microbial consortium.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110474/",
+        "pub_date": null,
+        "authors": [
+          "Abdullah M",
+          "Martínez-Lüscher J",
+          "Goicoechea N"
+        ],
+        "doi": "10.1016/j.micres.2026.128854",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43110474",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Salinity is a major limiting factor for tomato cultivation, influencing yield and fruit quality. The objective of our study was to verify the efficacy of a commercial microbial formulation of beneficial rhizospheric microbial consortium (BRMC) containing plant-growth promoting rhizobacteria (PGPR) and arbuscular mycorrhizal fungi (AMF) in alleviating the effects of moderate (60 mM sodium chloride) or high (120 mM sodium chloride) salinity on the development and yield of Moneymaker tomatoes. Plant vigor, yield, and fruit nutritional attributes were evaluated. In tomatoes that did not receive the BRMC, high salinity (120 mM NaCl) decreased total fruit fresh weight (FW) yield by around 560 g per plant and increased the incidence of blossom-end rot (BER), thus reducing marketable yield by around 360 g FW per plant. Application of the BRMC mitigated these negative effects, enabling plants to achieve a total fruit yield of around 750 g FW and reducing BER, thereby achieving a marketable yield that was around 50% higher than that of non-inoculated plants under high salinity. Furthermore, the harvest index of inoculated plants was almost double that of non-inoculated plants under high salinity. Moreover, BRMC modified the amino acid profiles in fruits. The results corroborated some beneficial effects of the tested commercial inoculum on productivity while modulating fruit quality attributes of Moneymaker tomatoes undergoing high salinity stress. These promising results should be tested under field conditions."
+      },
+      {
+        "title": "Drought and rewatering reveal a resilient root microbiome and cross-host functionality of beneficial taxa.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110475/",
+        "pub_date": null,
+        "authors": [
+          "Mazzarino S",
+          "Castiglione AM",
+          "Bortolot M",
+          "Novero M",
+          "Adamo M",
+          "Clouse S",
+          "Romano I",
+          "Agliassa C",
+          "Vigliante I",
+          "Robin A",
+          "Martino E",
+          "Clément M",
+          "Bonfante P",
+          "Perotto S",
+          "Magurno F",
+          "Ventorino V",
+          "Hoff G",
+          "Contartese V",
+          "Salvioli di Fossalunga A"
+        ],
+        "doi": "10.1016/j.micres.2026.128831",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43110475",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Climate change is intensifying drought events, posing a major threat to crop productivity and highlighting the need to understand how plant-associated microbiomes respond to and recover from water limitation. Here, we investigated the dynamics of bacterial and fungal communities in the rhizosphere and endosphere of two phylogenetically distant crops, tomato and rice, under drought and subsequent rewatering, integrating culture-independent and culture-dependent approaches. Amplicon sequencing revealed that drought consistently reshaped the root-associated microbiota across hosts, leading to a marked reduction in rhizosphere diversity and the enrichment of specific bacterial taxa, notably Bacillus and Streptomyces, indicative of a conserved drought-associated microbial signature. Upon rewatering, microbial communities largely reverted to pre-stress configurations, highlighting the strong resilience of the plant microbiome while retaining signatures of prior stress exposure. Guided by these patterns, we isolated drought-enriched bacteria and characterized their plant growth-promoting traits. In parallel, we isolated and identified drought-adapted strains of arbuscular mycorrhizal fungi, one of them likely belonging to a new species. Selected Bacillus strains were further evaluated in a greenhouse assay using lettuce, where they mitigated drought-induced oxidative stress and improved physiological performance. Collectively, our results support a model in which drought selects for a taxonomically convergent set of drought-responsive microbial taxa across different plant hosts, whose beneficial traits can be harnessed beyond their original host context. By linking microbiome dynamics, recovery processes, and cross-host functional validation, this study provides a framework for the identification of transferable, drought-adapted microbial resources for sustainable agriculture."
+      }
+    ],
+    "Molecular Phylogenetics and Evolution": [
+      {
+        "title": "Phylogenomics reveals multiple evolutionary origins masked by morphological similarity in Macaronesian Lewinskya (Orthotrichaceae, Bryophyta).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110369/",
+        "pub_date": null,
+        "authors": [
+          "Aguado-Ramsay P",
+          "Draper I",
+          "Garilleti R",
+          "Calleja JA",
+          "Patiño J",
+          "Fernández-Mazuecos M",
+          "Vanderpoorten A",
+          "Vigalondo B",
+          "Flagmeier M",
+          "Mazimpaka V",
+          "Lara F"
+        ],
+        "doi": "10.1016/j.ympev.2026.108785",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43110369",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Oceanic islands provide natural systems for investigating the roles of in situ diversification and repeated colonization in shaping species diversity. For bryophytes, where island radiations appear to be exceptionally rare, most documented cases of speciation involve long-distance dispersal followed by the evolution of a single endemic taxon. Extensive field sampling across Macaronesia revealed unexpected morphological variation among specimens traditionally assigned to Lewinskya affinis. We tested whether this variability reflects an insular diversification by combining morphological evaluation and genotyping-by-sequencing data within a broad phylogenomic framework. Despite their striking morphological similarity, phylogenomic analyses resolved Macaronesian L. affinis-like populations into three distantly related lineages, corresponding to L. scissa, L. lamyana, and a previously unrecognized species described here as L. macaronesica sp. nov. Divergence-time estimation showed that these lineages originated asynchronously, while probabilistic historical biogeographic analyses supported multiple colonizations of Macaronesia from continental source regions. Our results show that morphological similarity among Macaronesian Lewinskya masks independent evolutionary histories and repeated colonization events rather than an insular diversification, highlighting how long-distance dispersal and morphological similarity can jointly shape patterns of diversity in island bryophytes."
+      },
+      {
+        "title": "Phylogenomics reveals complex diversification and extensive gene-tree discordance in Ophiorrhiza s.l. (Rubiaceae).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110370/",
+        "pub_date": null,
+        "authors": [
+          "Wang Y",
+          "Zhan M",
+          "Yan MF",
+          "Liao XW",
+          "Yang CL",
+          "Song F",
+          "Guo PR",
+          "Sheng S",
+          "Wu L"
+        ],
+        "doi": "10.1016/j.ympev.2026.108781",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43110370",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ophiorrhiza sensu lato (s.l.) is a species-rich lineage of Rubiaceae whose generic boundaries and internal phylogenetic relationships remain incompletely resolved. Here, we integrated plastome, nuclear ribosomal DNA (nrDNA), and genome-wide nuclear SNP data to investigate its phylogenetic relationships, divergence history, and patterns of gene-tree discordance. Broad taxonomic sampling recovered a strongly supported clade consistent with the expanded circumscription of Ophiorrhiza, encompassing Ophiorrhiza sensu stricto (s.str.), Spiradiclis, and taxa formerly assigned to Keenania. The sampled Lerchea sinica and several Leptomischus species were also recovered within this clade, highlighting additional taxonomic questions. Plastome comparisons revealed substantial structural conservation, whereas nuclear phylogenomic analyses based on 16,088 SNPs consistently recovered four principal clades and three additional lineages. Molecular dating placed the crown diversification of Ophiorrhiza s.l. in the early Late Miocene, at approximately 11 Ma. Quartet-based analyses revealed heterogeneous patterns of nuclear phylogenetic discordance consistent with a complex history of lineage diversification. Together, these findings establish a nuclear phylogenomic framework for Ophiorrhiza s.l. and provide new insights into its evolutionary diversification and taxonomic relationships."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Postnatal antibiotic exposure and a NICU outbreak drive nasopharyngeal microbiota development in preterm infants",
+        "link": "https://www.nature.com/articles/s41467-026-79670-8",
+        "pub_date": "2026-12-01",
+        "authors": [
+          "Polona Rajar",
+          "Achal Dhariwal",
+          "Gabriela Salvadori",
+          "Heidi Aarø Åmdal",
+          "Dag Berild",
+          "Ulf R. Dahle",
+          "Drude Fugelseth",
+          "Gorm Greisen",
+          "Ulrik Lausten-Thomsen",
+          "Ola Didrik Saugstad",
+          "Fernanda Cristina Petersen",
+          "Kirsti Haaland"
+        ],
+        "doi": "10.1038/s41467-026-79670-8",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 01 December 2026; doi:10.1038/s41467-026-79670-8Here, by tracking the nasopharyngeal microbiome of preterm infants, the authors capture an unexpected Serratia marcescens outbreak with persistent colonization in over 90% of post-outbreak infants at six months corrected age, while antibiotics reduced microbial diversity and stability."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Oligomeric sulfur donor as a multi-organ protector of metabolic syndrome via harnessing protein sulfhydration in gut-liver-brain axis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109855/",
+        "pub_date": null,
+        "authors": [
+          "Wu Z",
+          "Han H",
+          "Zhang M",
+          "Wang Y",
+          "Guo Y",
+          "Zhang Y",
+          "Chen F",
+          "Cheng C",
+          "Zhang S",
+          "Guan F",
+          "Zhao Y",
+          "Wang A",
+          "Yang X",
+          "Zhang M",
+          "Shao D",
+          "Leong KW",
+          "Chen L"
+        ],
+        "doi": "10.1016/j.scib.2026.11.029",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43109855",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Harnessing the gut-liver-brain axis provides an opportunity to manage liver-brain comorbidities during metabolic syndrome. This potential needs to be wielded by exploring multi-organ therapeutics, which remains a challenge. Here, we identify microbiota-associated suppression of sulfur metabolism, particularly the lowered hydrogen sulfide (H2S) production in gut, as a prominent feature of metabolic dysfunction-associated steatotic liver disease (MASLD). Hypothesizing that sulfur supplement strategy will benefit the alleviation of metabolic pressure, we develop polythioctic acid (PolyTA), an orally administered polydisulfide that undergoes gut microbiota-dependent metabolism, enabling sustained H2S generation and spread across the gut-liver-brain axis. Such an oligomeric sulfur donor outperforms its small-molecule counterpart on sustained release and organ transfer of H2S, leading to remarkable protection against liver dysfunction, cognitive impairment, and gut injury. Mechanistically, refueled H2S acts as a gaseous sulfur donor that sulfhydrates the Cys199 and Cys218 of glycogen synthase kinase 3β (GSK3β), a shared regulatory protein targeting both glucolipid metabolism in liver and tau-associated neuropathology in brain. This study highlights the advantages of microbiota-metabolized oligomeric sulfur donor on protein sulfhydration, offering a unifying and multi-organ tool for gut-liver-brain axis control, with potential for managing liver-brain comorbidities and other metabolic syndromes."
+      },
+      {
+        "title": "Resolving the scaling problem in proton-radius measurements of exotic nuclei.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109854/",
+        "pub_date": null,
+        "authors": [
+          "Scheidenberger C"
+        ],
+        "doi": "10.1016/j.scib.2026.11.019",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43109854",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "A moderately stable MgCO(3) passivation layer enables dynamic corrosion resistance in alkaline seawater oxidation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113456/",
+        "pub_date": null,
+        "authors": [
+          "Yang S",
+          "Ren J",
+          "Tian W",
+          "Sun M",
+          "Ji Z",
+          "Wang S",
+          "Guo X",
+          "Bi J",
+          "Zhao Y",
+          "Jiang L"
+        ],
+        "doi": "10.1016/j.scib.2026.11.022",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113456",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Constructing passivation layers is an effective strategy to mitigate anodic chloride corrosion in alkalized seawater. However, maximizing passivation layer stability does not necessarily ensure optimal protection. Here, we show that a moderately stable passivation layer provides superior corrosion resistance by balancing interfacial persistence with dynamic renewability. Using in situ formed insoluble-salt interphases on FeNiX layered double hydroxides, a volcano-type correlation is established between corrosion resistance and passivation layer dissolution thermodynamics, identifying MgCO3 as the optimum within the tested series. Specifically, the moderate dissolution thermodynamics of MgCO3 may permit limited interfacial dissociation, exposing under-coordinated sites that are proposed to exhibit a preferential affinity for OH- over Cl-. Meanwhile, the finite solubility of MgCO3 may supply mobile ionic species for dissolution-redeposition self-healing, consistent with Ostwald ripening assisted interphase renewal. Guided by this dynamic passivation mechanism, an Mg-doped FeNi layered double hydroxide (FNM-LDH) anode sustains alkalized seawater oxidation for over 13,000 h."
+      },
+      {
+        "title": "From self-saving to call-for-help: bacteria as partners in plant phosphorus nutrition.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109853/",
+        "pub_date": null,
+        "authors": [
+          "Jia Z",
+          "Zhang F"
+        ],
+        "doi": "10.1016/j.scib.2026.11.024",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43109853",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Intelligent materials and precision imaging at the nano-bio interface.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43109852/",
+        "pub_date": null,
+        "authors": [
+          "Jiang X",
+          "Lamb DC"
+        ],
+        "doi": "10.1016/j.scib.2026.11.026",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43109852",
+        "translation": null,
+        "article_type": "Editorial",
+        "abstract": null
+      },
+      {
+        "title": "Layered genetic history of East Asian cattle illuminated by ancient genomes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113457/",
+        "pub_date": null,
+        "authors": [
+          "Chen S",
+          "Chen N"
+        ],
+        "doi": "10.1016/j.scib.2026.11.013",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113457",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "DrSai: an agentic AI system toward autonomous physics analysis workflows at BESIII.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113455/",
+        "pub_date": null,
+        "authors": [
+          "He M",
+          "Jiang F",
+          "Jiao J",
+          "Li M",
+          "Li K",
+          "Liao Y",
+          "Liu B",
+          "Liu T",
+          "Qi F",
+          "Shang Z",
+          "Song W",
+          "Sun Y",
+          "Wang H",
+          "Wang X",
+          "Xiong D",
+          "Yuan C",
+          "Zhang B",
+          "Zhang Z",
+          "Zhu X"
+        ],
+        "doi": "10.1016/j.scib.2026.10.072",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113455",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Material design for bacterial dormancy, storage, and activation in living therapeutic implants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113454/",
+        "pub_date": null,
+        "authors": [
+          "Regmi A",
+          "Liu B",
+          "Xiang L",
+          "Cui W"
+        ],
+        "doi": "10.1016/j.scib.2026.11.016",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113454",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Rethinking urban emission accounting in the era of dual control of carbon emissions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113453/",
+        "pub_date": null,
+        "authors": [
+          "Li X",
+          "Liu Q",
+          "Yang C",
+          "Ouyang X",
+          "Ma L",
+          "Liu G"
+        ],
+        "doi": "10.1016/j.scib.2026.11.014",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113453",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Antitumor activity of 5T4-targeting ADC ACR246 and its correlation with 5T4 expression in patient-derived models and a first-in-human study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43113452/",
+        "pub_date": null,
+        "authors": [
+          "Jiao X",
+          "Zhang P",
+          "Zhuo N",
+          "Wang F",
+          "Zhang M",
+          "Gong J",
+          "Dai Y",
+          "Shen L",
+          "Shi W",
+          "Miao Z",
+          "Li Y",
+          "Lu Z",
+          "Shen L"
+        ],
+        "doi": "10.1016/j.scib.2026.11.005",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43113452",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Baseline bias shapes apparent skill changes under rainfall-input scaling in an urban flood surrogate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110829/",
+        "pub_date": null,
+        "authors": [
+          "Lee BJ",
+          "Kim H",
+          "Kim B",
+          "Chang YS"
+        ],
+        "doi": "10.1016/j.watres.2026.127445",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110829",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Rainfall scaling can improve an urban-flood surrogate's agreement with an unchanged reference while masking errors in its response to greater rainfall. We examined this distinction in lower Naengcheon, South Korea, using spatially uniform Huff design storms. At 180 min, the ensemble trained through the 500-year tier produced 47.9% of the held-out 1000-year reference's grid-integrated depth index at a 0.03-m threshold. With history fixed, a 2.5-fold forecast-rainfall input lowered the critical success index (CSI) in all 20 withheld 300- and 500-year scenarios of the ensemble trained through 200 years, but raised it in all 10 1000-year scenarios. The false alarm ratio (FAR) rose in all 30. Across 708 origin-tier combinations, area matching reduced the absolute CSI gap from a uniform-scaling control by 80.8-99.7%. Controlled retraining showed that longer history modestly improved regular-tier CSI yet deepened extreme-tier underprediction; removing forecast rainfall impaired regular-tier depth estimates. Complementary whole-event reruns changed antecedent states and surrogate histories with rainfall. At 2.5-fold rainfall, hydraulic depth-index factors (2.49-3.57) exceeded surrogate factors (1.95-2.47). Matched depth-index ratios declined in all four cases, although matched CSI increased in the two 1000-year cases; FAR increased in all four. Propagating tighter SWMM settings through the hydraulic model and surrogate preserved the response gap in the critical case. Baseline accounting, spatial controls, and whole-event comparisons together distinguish apparent score gains from rainfall-matched numerical agreement and reveal their false-alarm costs."
+      },
+      {
+        "title": "A meta-analysis and hierarchical decision framework for green treatment modes in domestic wastewater systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110825/",
+        "pub_date": null,
+        "authors": [
+          "Chen Y",
+          "Schilstra M",
+          "Solis E",
+          "Xin Y",
+          "Zhu Y",
+          "Zheng Y",
+          "Liu L"
+        ],
+        "doi": "10.1016/j.watres.2026.127448",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110825",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Selecting green domestic wastewater treatment systems remains challenging because heterogeneous sustainability evidence cannot directly support engineering decisions across wastewater service contexts. Here, this study developed an evidence-to-mode framework integrating systematic evidence synthesis, evidence-regularized hierarchical multi-criteria decision analysis (MCDA) and context qualification. A Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)-guided review synthesized 138 treatment cases from 71 publications covering 17 countries and eight process families. Water-quality removal performance was the most mature dimension, with median removals of organic matter, ammonium and suspended solids of 83.1-93.0%. Energy and carbon burden remained process-dependent, with median greenhouse-gas intensity and energy consumption of 0.470 kg CO2-eq m-3 and 0.330 kWh m-3, respectively, while actual nitrogen and phosphorus recovery occurred in only 3.6% of cases. Consequently, no individual process family simultaneously optimized all three dimensions. Service-context analysis showed that activated sludge was concentrated in urban/town centralized systems, whereas constructed wetland/nature-based systems and Pond/lagoon were more strongly represented in rural/decentralized systems. This evidence yielded seven context-qualified treatment modes and identified two potential green treatment modes. The urban/town centralized mode combines activated sludge with Hybrid for treatment reliability and burden control, whereas the rural/decentralized mode combines constructed wetland/nature-based systems with Pond/lagoon for low-input, ecologically buffered treatment. Overall, the framework shifts sustainability assessment from ranking individual process families toward designing context-responsive treatment systems, providing a transparent pathway for green infrastructure planning."
+      },
+      {
+        "title": "New insights into anaerobic electrochemical digestion under long-chain fatty acids (LCFA) stress: viral functions and virus-host interactions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110837/",
+        "pub_date": null,
+        "authors": [
+          "Zhang M",
+          "Zhao Z",
+          "Xu Q",
+          "Lan S",
+          "Wang T",
+          "Han Y",
+          "Wang A",
+          "Liu W"
+        ],
+        "doi": "10.1016/j.watres.2026.127439",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110837",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Long-chain fatty acids (LCFAs) are major inhibitors of lipid-rich anaerobic digestion (AD). Anaerobic electrochemical digestion (AED) has been explored to alleviate LCFA inhibition, with bioelectrodes such as carbon brushes serving as both conductive materials and polarized interfaces that enrich microorganisms capable of extracellular electron transfer. Nevertheless, how spatially confined electrode-associated processes extend to the broader suspension, where most substrate conversion typically occurs, remains unclear. As abundant yet overlooked microbial regulators, viruses may influence community metabolism and facilitate the dissemination of electrode-associated functions. Here, we investigated DNA viral community responses in LCFA-stressed AD systems configured with carbon brush, pre-acclimated electroactive biofilm, and anode potential. A total of 1306 non-redundant vOTUs were recovered and broadly detected across 176 global metagenomic sampling sites. Different strategies distinctly shaped bacterial and virus community composition. Enhanced systems without applied potential showed pronounced viral auxiliary metabolic gene (AMG) signatures indicative of metabolic support, whereas sustained electrical stimulation further shortened the methanogenic lag phase and produced the clearest phase-specific viral signatures. In AED systems, virulent virus-host associations involving electroactive anode hosts, together with polyvalent virus-host linkages and putative HGT events, pointed to a potential route for extending electron transfer-related genetic information from anode biofilms into and within suspended communities. Fatty acid metabolism-related AMGs and higher virus-to-host abundance ratios of temperate vOTUs in the bulk solution further suggest that lysogeny-associated interactions may support LCFA adaptation beyond the electrode interface. This study highlights viruses as integral components of cross-phase microbial adaptation in AED systems."
+      },
+      {
+        "title": "Chemical characterization of transthyretin-binding activity in drinking water sources using effect-directed analysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110836/",
+        "pub_date": null,
+        "authors": [
+          "de Schepper JKH",
+          "Farsani AB",
+          "van Poelgeest B",
+          "Hijzelendoorn B",
+          "van Oorschot YGM",
+          "Lamoree MH",
+          "Hamers T",
+          "Houtman CJ"
+        ],
+        "doi": "10.1016/j.watres.2026.127419",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110836",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Chemical pollution of surface water is a subject of global concern, and mixture assessment of the compounds for effects such as endocrine disruption remains challenging. Many compounds have been found to inhibit binding of the thyroid hormone thyroxine (T4) to its distributor protein transthyretin (TTR). This study uses the FITC-T4 bioassay to assess in vitro TTR-binding activity of compounds present in surface water used for the production of drinking water, and in drinking water itself for a period of 1.5 years. TTR-binding activity was detected in 20 out of 22 surface water extracts and posed a potential environmental risk based on the use of a suggested effect-based trigger value. TTR-binding activity in drinking waters was less frequently detected than in the corresponding source waters, in 6 out of 22 drinking water extracts. The contribution of 18 known PFAS to the detected TTR-binding activity was minor (≤1.26%), confirming that these PFAS were not the main effect drivers. Effect-directed analysis was applied to identify TTR-binding compounds and resulted in 66 candidate compounds. Twenty-five compounds were selected for confirmatory testing in the FITC-T4 bioassay, from which 15 compounds were found to have TTR-binding potency. These comprised pesticides, a transformation product thereof, and a pharmaceutical. Azoxystrobin was identified as the most potent TTR-binding compound in this study with an RPF of 1.86. To our knowledge, this is the first study combining long-term monitoring of TTR-binding activity in drinking water and its sources with effect-directed analysis to identify relevant chemical contributors."
+      },
+      {
+        "title": "Coupled PINN and analytical model for inversion of anomalous tracer breakthrough curves regarding leachate leakage detection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110827/",
+        "pub_date": null,
+        "authors": [
+          "Shi Y",
+          "Xie H",
+          "Fei S",
+          "Thomas HR",
+          "Chen Y",
+          "Chen Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127444",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110827",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Waste disposal facility leakage poses a critical risk to groundwater quality and public health worldwide, yet reliable detection remains challenging in highly heterogeneous waste environments. This paper develops a novel, cost-effective, and user-friendly framework for detecting leakage in landfill liner systems by integrating field tracer experiments, a dual-phase lag analytical solution, and physics-informed neural networks (PINNs). Field tracer breakthrough curves from in-site monitoring wells are first analyzed to determine the approximate groundwater flow direction and identify potential leakage regions. A dual-phase lag analytical solution accounting for anomalous tracer transport and multiple preferential flow pathways is then embedded into a PINN to facilitate the inversion of leakage locations using off-site monitoring data. The framework is applied to the Tianziling landfill, one of China's largest landfills. Two potential leakage regions are initially identified on the eastern and western sides of the landfill, with a 24-m-radius semicircular area and a 29-m-radius circular area, respectively. The subsequent inversion identifies two leakage points, with estimated leakage-hole diameters of 3.31 m and 1.52 m, respectively. The predicted tracer breakthrough curves agree well with the field monitoring data, with an average coefficient of determination (R2) of 0.9. These findings demonstrate the potential of the proposed framework for identifying leachate leakage in complex landfill systems and supporting targeted remediation and groundwater protection."
+      },
+      {
+        "title": "Redesigning micellar-enhanced ultrafiltration for PFAS removal: toward improved short-chain rejection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110832/",
+        "pub_date": null,
+        "authors": [
+          "Ghanbari R",
+          "Bhat S",
+          "Farahbakhsh J",
+          "Permala R",
+          "Iglauer S",
+          "Kabiri S",
+          "Zargar M"
+        ],
+        "doi": "10.1016/j.watres.2026.127422",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110832",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Removing per- and polyfluoroalkyl substances (PFAS), particularly short-chain perfluorobutanoic acid (PFBA), from water remains a critical challenge because conventional ultrafiltration (UF) cannot retain molecules below its pore size, while nanofiltration (NF) and reverse osmosis (RO) achieve high rejection, but require high operating pressure and associated energy demand. Here, a redesigned micellar-enhanced ultrafiltration (MEUF) platform was reported with high PFAS rejection at UF operating conditions, through incorporating a MXene@MOF into polysulfone membrane and using three structurally distinct cationic surfactant/polymers, cetyltrimethylammonium bromide (CTAB), benzalkonium chloride (BAC), and polyquaternium-10 (PQ-10). The optimized system (optimized membrane + 0.30 mM CTAB, 2-bar) achieved ≥ 93% rejection for long and mid chain PFAS and 75.9 ± 2.1% for PFBA, approaching the NF90 benchmark of 83.6 ± 2.0% measured at 5-bar using the same PFAS mixture, with nearly 10 times the permeance of NF90. Adding CTAB led to formation of PFAS-CTAB mixed aggregation enhancing the rejection rate of four tested PFAS (16-24% without CTAB). PFAS rejection remained stable across pH 3-9, conductivities up to 5400 µS cm-1, coexisting Ca2+/alginate matrices, a 100-fold PFAS concentration range, 10-day operation, and real surface water. PQ-10 provided an effective alternative, achieving 98.1 ±1.9% rejection of perfluorooctanoic acid (PFOA) with 0.53% additive leakage, compared with 9.0% for CTAB and 26.3% for BAC, highlighting its potential to limit secondary additive release. These results demonstrate that membrane-interface engineering combined with sub-critical micelle concentration (CMC) surfactant operation can achieve high PFAS rejection while maintaining high permeance at low operating pressure."
+      },
+      {
+        "title": "Cascading effects of landscape pattern changes on river water quality and N(2)O emissions: New insights for integrated land-water-air management in watersheds.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110828/",
+        "pub_date": null,
+        "authors": [
+          "Xu Q",
+          "Guo S",
+          "Huang Y",
+          "Min X",
+          "Yin Y",
+          "Zhai L"
+        ],
+        "doi": "10.1016/j.watres.2026.127418",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110828",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Watershed landscape pattern shifts degrade fluvial water quality, which in turn may stimulate nitrous oxide (N2O) emissions, yet the cascaded mechanistic pathways remain poorly understood. Two seasonal sampling campaigns from 13 typical plateau rivers in southwest China, combined with isotopic and molecular biological analyses, were used to quantify the variation in landscape metrics, water quality, microbial community, and N2O fluxes along headwater to estuary watersheds gradients. Structural equation modeling, as an exploratory analysis, indicated that landscape patterns may drive riverine N2O emissions through three interconnected pathways: modulating nutrient concentrations (β = 0.57, p < 0.001), shaping denitrifier assemblages (β = 0.76, p < 0.05), and regulating dissolved N₂O (β = 0.63, p < 0.05). This cascade amplification was associated with significantly higher N2O flux in the estuary (wet season median: 949.6 μmol m-2 d-1, IQR: 587.1-2146.7; dry season median: 219.4 μmol m-2 d-1, IQR: 174.2-476.7) than at the headwaters (wet season median: 52.3 μmol m-2 d-1, IQR: 43.1-213.4; dry season median: 119.6 μmol m-2 d-1, IQR: 29.3-216.8). Accordingly, this study proposes a preliminary landscape-optimized watershed water and gas co-management framework, calibrated against preliminary candidate landscape metric breakpoints under different landscape matrices. For headwater watersheds dominated by natural landscapes, preliminary candidate breakpoints suggest that maintaining high edge density of grassland and forest (Gra_ED > 53.82 m/ha, For_ED > 35.57 m/ha) and elevated forest patch adjacency index (For_PLADJ > 78.24%) may help strengthen pollutant retention capacity. By contrast, in human-dominated estuarine watersheds, preliminary candidate breakpoints suggest that controlled human activity intensity (HAI < 0.38) and compact construction land configurations (Con_LSI < 4.79) may help mitigate pollutant export loads. These values are preliminary candidate breakpoints derived from a single dataset and require independent validation before operational application. This study conceptualizes the landscape pattern - fluvial water quality - microbial metabolism - N2O emissions cascade as an integrated interactive system. This offers a quantitative basis and potential management strategies for jointly mitigating water quality degradation and greenhouse gas emissions under global land-use transitions."
+      },
+      {
+        "title": "Spontaneous anaerobic granulation in a full-scale two-phase sludge-fed continuous stirred-tank reactor (CSTR) through soluble-carbon selection, hydrodynamic screening and organic-inorganic stabilization.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110824/",
+        "pub_date": null,
+        "authors": [
+          "Yang J",
+          "Zhou S",
+          "Gong H",
+          "Liu X",
+          "Shao K",
+          "Li C",
+          "Chen D",
+          "Dai X",
+          "Wang K"
+        ],
+        "doi": "10.1016/j.watres.2026.127432",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110824",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Establishing anaerobic granular sludge (AnGS) from particulate waste activated sludge (WAS) in completely mixed anaerobic digesters is generally considered difficult because particulate substrates impose severe mass-transfer limitations and continuous stirred-tank reactor (CSTR) hydraulics provide little conventional hydraulic selection. Here, this study reports the spontaneous, unseeded formation of mature granular sludge in the mesophilic methanogenesis CSTR of a full-scale 75 t/d two-phase anaerobic digestion (TPAD) plant treating WAS. A combination of particle-size fractionation, microscopy, settling measurements, X-ray fluorescence, extracellular polymeric substance (EPS) characterization, genome-resolved metagenomics, metatranscriptomics, and reactor-scale mass-transfer and hydrodynamic calculations was employed to resolve the granulation process. Dark-brown spherical aggregates of approximately 500-1000 μm coexisted with flocculent sludge. Large granules reached a settling velocity of 22.01 ± 0.21 m/h and were enriched in Al2O3 (32.41%), Ca (3.18%), and P (5.13%), indicating strong mineral ballasting and potential cation-mediated cross-linking. Their total EPS concentration reached 197.70 mg/g VSS, approximately 6.5-fold that of the mixed sludge, with tightly bound EPS and hydrophobic proteins predominating. Genome-resolved analyses identified particle-size-dependent enrichment of EPS-associated bacterial populations and pathways, while metatranscriptomics showed enhanced amino-acid and polysaccharide biosynthetic activity in granular fractions. Methanothrix dominated the archaeal community of the large granules (76.18%), consistent with selection under low steady-state acetate concentrations (<100 mg/L). The calculated acetate penetration depth (∼720 μm) exceeded the granule radius (∼500 μm), indicating that the granule core could remain accessible to acetate. Hydrodynamic calculations further indicated a mild macroscopic shear regime (G ≈ 0.80 s-1), while biogas production generated an additional microscale shear field and density-dependent retention. Collectively, these results support a complex mechanism in which TPAD process decoupling first creates an accessible soluble-carbon niche, Methanothrix-centered microbial self-assembly and EPS production then initiate and reinforce aggregates, and hydrodynamic screening together with mineral ballasting stabilizes mature granules. The findings expand the conceptual boundary of anaerobic granulation and suggest that process-level redesign may enable granular biomass development in existing sludge-digestion infrastructure."
+      },
+      {
+        "title": "Branched- and medium-chain carboxylate production from H(2)/CO(2) gas fermentation in membrane biofilm reactors.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43112773/",
+        "pub_date": null,
+        "authors": [
+          "Zhou L",
+          "Wu M",
+          "Lai CY",
+          "Guo J"
+        ],
+        "doi": "10.1016/j.watres.2026.127411",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43112773",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microbial gas fermentation provides a promising biological route for producing high-value, energy-dense branched- and medium-chain carboxylates from waste or synthesis gasses. However, the mechanisms by which environmental conditions regulate carbon partitioning and product selectivity remain poorly understood. Here, an H2/CO2-fed membrane biofilm reactor (MBfR) was employed to investigate how gas pressure, pH, and H2:CO2 ratio are associated with microbial carbon partitioning and product distribution in mixed-culture CO2 fermentation. Results showed that increasing gas pressure from 5 to 10 psi improved acetate production, whereas 20 psi suppressed the formation of elongated carboxylates. Decreasing pH from 7 to 6 was associated with increases of up to 10-fold in the production rates of n-butyrate (n-C4) and i-butyrate (i-C4), and up to 30-fold in the production rate of hexanoate (C6). Adjusting the H2:CO2 ratio revealed that a moderate ratio of 4:1 maximized C4-C6 acid selectivity, whereas low (1.5:1) or high (8:1) ratios shifted product distribution toward acetate and ethanol. Among the conditions tested, the conditions of pH 6, a gas pressure of 10 psi, and an H2:CO2 ratio of 4:1 were associated with stable production of C4 and C6 carboxylates, with carbon selectivities of 62 % and 30 %, respectively. High-throughput 16S rRNA gene amplicon sequencing results revealed that Acetobacterium and Clostridium sensu stricto 12 were the potential microorganisms converting carbon dioxide to acetate and elongating acetate to butyrate/hexanoate, respectively. These findings provide a mechanistic framework for understanding product partitioning in mixed-culture gas fermentation and offer practical insights for directing CO2 fermentation toward higher-value products."
+      },
+      {
+        "title": "Agricultural expansion and forest degradation accelerate riverine phosphorus export across Africa under hydrological amplification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110835/",
+        "pub_date": null,
+        "authors": [
+          "Koshuma AE",
+          "Wang F",
+          "Zhao G"
+        ],
+        "doi": "10.1016/j.watres.2026.127407",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110835",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Phosphorus (P) loss from land to freshwater threatens water quality and food security, yet multi-decadal assessments across Africa remain limited. This study reconstructs daily total phosphorus (TP) concentrations and fluxes for 66 African river basins (1984-2024) using a hybrid Landsat-machine learning framework. Results show that, despite persistently low fertilizer application, riverine TP loss increased by 16.4 ± 7.5% per decade, with agricultural and forest basins experiencing sharper rises of 48.1% and 46% per decade respectively. Critically, 86.4% of basins show increasing TP flux, versus only 52.3% for concentration, indicating that intensifying hydrological drivers, primarily increased runoff, amplify phosphorus mobilization and export beyond what land-use change alone would predict. TP concentration and area-normalized flux vary systematically with land cover, with the highest values in agricultural and mixed basins and the lowest in grasslands. Cropland expansion coincided with declining agricultural soil-P content and increasing riverine TP export, signaling widespread soil nutrient mining under low-input agriculture. Forest-dominated basins show a weakening phosphorus sink as tropical moist forests degrade. These findings establish the first Africa-wide nutrient benchmark, reveal that hydrological amplification must be considered alongside land-use change in P export assessments, and identify priority basins for urgent intervention to mitigate water quality degradation and soil fertility loss."
+      },
+      {
+        "title": "Genome-resolved and kinetic insights into microaerobic nitrification, partial denitrification, and anammox-associated nitrogen removal in IFAS biofilms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110830/",
+        "pub_date": null,
+        "authors": [
+          "Meng Z",
+          "Johnston J",
+          "Bian K",
+          "Bachmann M",
+          "Parsons M",
+          "Robinson F",
+          "Bott C",
+          "Popat S",
+          "Pinto A"
+        ],
+        "doi": "10.1016/j.watres.2026.127415",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110830",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mainstream anammox implementation for nitrogen removal is constrained by unstable nitrite supply and organic carbon requirements for nitrate byproduct removal. This study evaluated integrated fixed-film activated sludge (IFAS) biofilms to enhance anammox activity by coupling microaerobic ammonium oxidation with volatile fatty acid (VFA)-driven nitrate reduction. Nanopore long-read metagenomic assembly recovered a high-quality, circular single-contig Candidatus Brocadia sapporoensis metagenome-assembled genome (MAG) from full-scale IFAS biofilms. This MAG encodes complete anammox metabolism, dissimilatory nitrate reduction to ammonium (DNRA), and acetate/propionate carbon transformation pathways. Full-scale IFAS biofilm metatranscriptomics showed that low bulk dissolved oxygen (DO) upregulated Ca. B. sapporoensis genes involved in anammox, nitrate reduction, and carbon metabolism. Among the three DO setpoints tested in low bulk DO assays, 0.7 mg/L was favorable for sustaining ammonium oxidation alongside anammox-associated total inorganic nitrogen (TIN) loss. Anoxic tests conducted in secondary effluent indicated that external acetate amendment promoted greater partial nitrate reduction and TIN loss than additional propionate amendment. Microaerobic-stage results suggested concurrent nitrification, nitrate reduction, and anammox-associated TIN loss. During the subsequent acetate-amended anoxic stage, multiple nitrate-reduction pathways may have supplied nitrite for anammox-associated nitrogen removal. Anoxic-stage nxrAB upregulation supported the hypothesis that Ca. B. sapporoensis may supplement its own nitrite supply through reverse NXR activity. These findings highlight the potential of integrating microaerobic nitrification with acetate-stimulated nitrate reduction for anammox-associated nitrogen removal in IFAS biofilms."
+      },
+      {
+        "title": "Solid-phase humin mitigates nitrite inhibition of Anammox: Redox turnover involving nitrite-to-nitrate transformation and subsequent nitrate reduction.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110833/",
+        "pub_date": null,
+        "authors": [
+          "Pei C",
+          "Chen D",
+          "Xiao Z"
+        ],
+        "doi": "10.1016/j.watres.2026.127402",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110833",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrite is an essential substrate for anaerobic ammonium oxidation (Anammox), but its accumulation to inhibitory levels can severely suppress Anammox activity, making nitrite inhibition a key operational challenge. Here, we show that solid-phase humin (HM), a naturally occurring redox-active material, mitigates this inhibition. At 100 mg/L NH4+-N, exposure to 200 mg/L NO2--N severely suppressed Anammox activity, whereas HM substantially mitigated the resulting activity loss. Nitrogen mass balance analysis and 15NO2- tracing results indicate a HM-associated additional nitrite-to-nitrate transformation occurred during active Anammox. Redox state analysis showed that the electron equivalents associated with HM reduction closely matched those released by excess nitrite oxidation. Reduced HM was re-oxidized during subsequent nitrate reduction, revealing HM redox turnover. Quinone and Fe-containing moieties in HM likely functioned as redox-active sites for electron exchange. Metagenomic and reverse-transcription quantitative PCR analyses suggested that this nitrite transformation occurred without detectable Nitrolancea enrichment or nxrA/nxrB transcriptional upregulation, while may have involved cytochrome-associated electron transfer between HM and the Anammox consortium. Additionally, the mitigation effect of HM was further supported by the functional gene responses, which suggested enhanced nitrogen metabolism, electron transfer, ATP synthesis, and nitrite transport within the Anammox consortium. UASB operation further supported the role of HM in mitigating nitrite-induced performance loss under continuous-flow conditions. This study suggests a previously unrecognized role for HM in mitigating nitrite inhibition of Anammox through redox-associated shifts in nitrogen conversion and electron flow, highlighting its potential as a complementary strategy for managing nitrite stress in Anammox systems."
+      },
+      {
+        "title": "Photochemical transformation of Pterins in aquatic systems: decoupling parent-compound attenuation from detoxification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110834/",
+        "pub_date": null,
+        "authors": [
+          "Shi M",
+          "Yin Q",
+          "Tian C",
+          "Chovelon JM",
+          "Zhou L"
+        ],
+        "doi": "10.1016/j.watres.2026.127397",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110834",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pterins are ubiquitous nitrogen-containing heterocycles released into natural waters through phytoplankton exudation, cell lysis, and wastewater discharge. Understanding their transformation, persistence, and toxicity is essential for assessing their roles in aquatic environment and ecological risks. Herein, we systematically investigated the photochemical behavior and time-resolved ecotoxicity of four representative members of this class, namely biopterin (Bip), neopterin (Nep), 6-carboxypterin (Cap), and unsubstituted pterin (Ptr) under 365-nm UV irradiation and natural sunlight. Upon UV365 irradiation, Bip (2.15 min-1) and Nep (2.04 min-1) were highly photolabile, with photodegradation rate constants approximately two orders of magnitude higher than those of Cap (2.07 × 10-2 min-1) and Ptr (7.10 × 10-3 min-1), and the same relative order of photolability was also observed under natural sunlight. Photoproduct analysis revealed that Bip and Nep underwent side-chain cleavage and stepwise oxidation to form Cap as a pivotal intermediate, which subsequently decarboxylated into the highly persistent Ptr, demonstrating a decoupling between parent-compound attenuation and detoxification process. Additionally, toxicity assessments identified Cap as a potential major contributor to the transient toxicity increase during early Bip and Nep photolysis, whereas Ptr showed the highest intrinsic toxicity among the tested analogs. The lower photoreactivity of Cap and Ptr could therefore sustain product-associated toxicity after Bip and Nep degradation. These findings demonstrated that parent-compound decay alone did not indicate detoxification, product-resolved assessments integrating transformation pathways, persistence, and toxicity were therefore needed to evaluate pterin fate and ecological risk in sunlit surface waters."
+      },
+      {
+        "title": "Seasonal thermal dynamics shape microbially mediated nitrogen cycling in a subtropical stratified reservoir.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110831/",
+        "pub_date": null,
+        "authors": [
+          "Wang S",
+          "Xu X",
+          "Wang J",
+          "Deng C",
+          "Zheng T",
+          "Yu X",
+          "Nie R",
+          "Zhuge Y",
+          "Tan H",
+          "Li G"
+        ],
+        "doi": "10.1016/j.watres.2026.127386",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110831",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrogen cycling is crucial for regulating water quality and ecosystem stability, yet how the dynamics of nitrogen cycling genes (NCGs) and their microbial hosts in deep-water reservoirs are systematically associated with seasonal thermal regimes remains poorly understood. Here, we profiled the vertical water column of a typical stratified reservoir across mixing, formative, and stationary periods, identifying 47 NCGs and reconstructing 302 metagenome-assembled genomes (MAGs) harboring these genes. NCG compositions and host community structures differed significantly among periods, with the stationary period showing the highest NCG abundance. The thermocline and oxycline acted as physical barriers, promoting the vertical accumulation of denitrification genes. Metagenomic analysis further suggested that thermal stratification intensification strongly simplified and destabilized the NCG host network in the reservoir, with carbon sources primarily shaping network complexity and dissolved oxygen mainly sustaining network stability. Our study highlighted the critical role of thermal stratification in shaping microbial-mediated nitrogen cycling in deep-water reservoirs, and emphasized the importance of controlling carbon inputs and maintaining DO levels to mitigate the adverse impacts of thermal stratification on nitrogen transformation, thereby sustaining a healthy reservoir ecosystem."
+      },
+      {
+        "title": "Stabilizing triple-phase interfaces with plastron-inspired oxygen pockets for sustained nanofiltration concentrate treatment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43110826/",
+        "pub_date": null,
+        "authors": [
+          "Cheng Y",
+          "Tan L",
+          "Li DM",
+          "Hu Y",
+          "Lan T",
+          "Ju Y",
+          "Bai L",
+          "Yang J",
+          "Wang S",
+          "Zhang H",
+          "Liang H"
+        ],
+        "doi": "10.1016/j.watres.2026.127381",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43110826",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Electrochemical advanced oxidation processes hold promise for remediating high-salinity, refractory wastewaters, but electrowetting-induced flooding in gas diffusion electrodes severely limits long-term pollutant removal. Traditional superhydrophobic mitigations hinder ion transport and fail to sustain stable triple-phase interfaces. Inspired by the air-retaining architecture of Argyroneta aquatica, we anchored an oxygen-capturing framework within confined carbon nanotube channels to sustain self-supporting plastron-like pockets (SPPs) during operation. These nanoconfined structures continuously capture and retain oxygen (O2), forming stable intra-channel O2 pockets that prevent complete flooding while restricting electrolyte intrusion, establishing a self-regulated interface that preserves both gas accessibility and ion transport. The nearly unchanged hydrogen peroxide (H2O2) generation rate after aeration ceased, together with the spectroscopic and time-resolved wetting results, indicates enhanced local O2 availability and delayed oxygen depletion within the confined channels. Continuous-flow treatment of real nanofiltration concentrate maintained over 95% pollutant removal over 50 h. By redefining electrocatalytic flooding as a gas-phase stability challenge, this durable interfacial strategy offers a promising low-aeration route for upgrading water quality in complex saline matrices."
+      }
+    ]
+  }
+}
