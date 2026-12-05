@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:59:45.281869+00:00",
+  "total_journals": 9,
+  "total_articles": 37,
+  "journals": {
+    "Environmental Science & Technology": [
+      {
+        "title": "Real-World Emissions at Sea and in Port from Tier III-Compliant Ocean-Going Vessels.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43139657/",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Eckel TWA",
+          "Drover RW",
+          "Miller JW",
+          "Cocker DR 3rd"
+        ],
+        "doi": "10.1021/acs.est.6c05097",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43139657",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Most pollution from ocean-going ships occurs far from where people live. However, some ports have nitrogen oxide (NOx) pollution that raises local ozone levels, making the air unhealthy. The International Maritime Organization (IMO) set Tier III NOx emission limits about 85% below those for ships without controls. Real-time emissions, engine parameters, and locations for two ships were recorded as they sailed the open sea, near coastal cities, and into ports. The results showed the engines met the Tier III limit within the Emission Control Area (ECA) and the Tier II limit outside the ECA when operating above 25% power. However, below 25% power, where no certification for emissions exists, the NOx emission rate reached 23 g kW-1h-1, 7 times the Tier III limit. Predicting emission factors during low-load operation remains difficult due to limited data, especially before and after emission control devices are deactivated. These findings highlight the urgent need for more real-time data on engine performance, pollutant concentrations, and vessel locations. Such data are critical for developing low-power emission standards to achieve the intended health benefits of Tier III regulations."
+      },
+      {
+        "title": "Pore Structure Drives Air-Water Interfacial Retention and PFAS Transport.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43139497/",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Rong Y",
+          "El Marga C",
+          "Grenier V",
+          "Usman M",
+          "Bihannic I",
+          "Heyman J",
+          "Le Borgne T",
+          "Boily JF",
+          "Hanna K"
+        ],
+        "doi": "10.1021/acs.est.6c10376",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43139497",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Adsorption at the air-water interface (AWI) is a key control on PFAS mobility in the vadose zone, yet the coupled effects of pore architecture and hydrodynamics remain poorly constrained. Here, we investigate PFOS/PFOA transport through unsaturated porous media with contrasting grain-size distributions (coarse, fine, and mixed) across flow rates of 0.1-1.0 mL min-1, and further examine the roles of electrolyte composition and goethite-coated sand (GCS). PFOS exhibited greater retention than PFOA, with pronounced grain-size dependence and maximum retention in fine and mixed media. Pore-scale X-ray microcomputed tomography revealed air-water interfacial areas (Aai) of 1.99, 16.1, and 7.97 mm-1 for coarse, fine, and mixed sands, respectively, indicating that finer grains and greater pore-scale heterogeneity fragment the gas phase and increase Aai. Tracer experiments independently evidenced transport limitations in fine and mixed media, supporting enhanced nonequilibrium mass transfer associated with heterogeneous air clusters structures. Both AWI (Kai-app) and solid-water interface (SWI; Ksi) retention parameters exhibited Péclet-number dependence. However, combining independently derived Kai-app and Ksi values overpredicted PFAS retardation in unsaturated GCS. Overall, PFAS transport reflects the coupled effects of pore-scale gas topology, hydrodynamics, solution chemistry, and mineral reactivity, which collectively regulate AWI- and SWI-controlled retention."
+      },
+      {
+        "title": "Repurposing Bromate as a Radical Precursor to Accelerate Organic Micropollutant Removal under Far-UVC (222 nm) Irradiation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43139495/",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Li B",
+          "Hai C",
+          "Zhang TY",
+          "Xu B"
+        ],
+        "doi": "10.1021/acs.est.6c14488",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43139495",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Bromate (BrO3-) and trace organic micropollutants (OMPs) in drinking water pose carcinogenic and other chronic health risks yet are often poorly removed by conventional treatment. This study demonstrates that far-UVC irradiation at 222 nm enables efficient BrO3- abatement while simultaneously generating reactive radicals that accelerate OMP degradation. At a fluence of 2448 mJ cm-2, 222 nm irradiation removed 85.5% of BrO3-, whereas removal at 254 nm was negligible. In the presence of 2.0 μM BrO3-, kinetic modeling evaluated with probe experiments predicted irradiance-normalized steady-state concentrations of HO•, BrO•, and Br• as 3.67 × 10-13, 8.20 × 10-11, and 3.33 × 10-13 M cm2 mW-1, respectively. Bicarbonate, dissolved organic matter, and nitrate inhibited BrO3- photolysis, while nitrate concurrently promoted HO• production via its own photolysis. The kinetic model, validated with seven representative OMPs, predicted that UV222/BrO3- degraded 9 of 32 OMPs faster than UV254/H2O2 in pure water, although its mean fluence-based rate constant was 28.8% lower. In drinking water, this mean increased 2.60-fold, mainly through HO• and CO3•- from nitrate photolysis, whereas BrO3- photolysis supplied reactive bromine species that degraded electron-rich OMPs. These results indicate that far-UVC activation of BrO3- can integrate BrO3- control with OMP abatement in complex water matrices."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Dynamic salinity transitions enhance mineral carbon sequestration by decoupling CaCO(3) nucleation and growth.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138675/",
+        "pub_date": null,
+        "authors": [
+          "Zhang M",
+          "Liu D",
+          "Li Q",
+          "Chen C"
+        ],
+        "doi": "10.1016/j.watres.2026.127464",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138675",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Carbonate mineral precipitation is a key process for carbon sequestration in natural and engineered systems, yet the role of dynamic salinity transitions in regulating CaCO3 mineralization and mineral carbon sequestration remains poorly understood. Here, we investigated how salinity and salinity transitions affect CaCO3 nucleation, growth, and mineral carbon sequestration using in situ microfluidic visualization and bulk mineralization assays. Microfluidic observations revealed that low salinity conditions promoted abundant CaCO3 nucleation, producing numerous small crystals and a larger total precipitated area. In contrast, high salinity conditions suppressed widespread nucleation but favored the growth of fewer, larger crystals. Quantitative mineralization experiments then showed that the low-salinity-derived minerals acted as reactive seeds and markedly enhanced carbonate sequestration under high salinity conditions. Extending this analysis to natural water matrices, dynamic salinity transition experiments using actual river-estuary waters further showed that low-to-high dynamic salinity transitions enhanced mineral carbon sequestration compared with constant salinity conditions. This enhancement occurred because the low salinity stage first promoted the formation of abundant CaCO3 nuclei, and the subsequent high salinity stage promoted further growth of these preformed nuclei. These findings establish a salinity-regulated nucleation-growth decoupling mechanism, providing new insight into how dynamic aquatic environments may regulate mineral carbon sequestration."
+      },
+      {
+        "title": "A global-scale methodology for estimating chromophoric dissolved organic matter from soft-classification products.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138673/",
+        "pub_date": null,
+        "authors": [
+          "Jin J",
+          "Zhang Y",
+          "Lai L",
+          "Chen X",
+          "Wu S",
+          "Chang B",
+          "Zhao Z",
+          "Chen F",
+          "Bi S"
+        ],
+        "doi": "10.1016/j.watres.2026.127467",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138673",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Remote sensing holds great potential for estimating chromophoric dissolved organic matter (CDOM) at the global scale. However, due to the complexity of global water systems and the lack of relevant databases, research on CDOM models applicable to waters at the global scale remains insufficient. To address the high temporal and spatial variability of water optical conditions, this study extensively collected data worldwide (N = 17,376) and introduced a soft-classification product for global waters. Furthermore, given that the reference bands used in empirical CDOM methods are often affected by suspended sediment and chlorophyll a, this study employed radiative transfer modeling to select bands that are less susceptible to the effects of suspended sediment and chlorophyll a and that exhibit distinct CDOM characteristics, and adjusted the relevant parameters based on soft-classified products to build the CDOM estimation model. Tests have shown that the CDOM estimation method based on soft-classification products offers advantages over other traditional methods under various global water optical conditions (R2 = 0.708, RMSE = 0.587 m-1, MAPE = 72.7%, and Bias = 0.61%). Based on validation with multi-source satellite data, the new model can be directly applied to Sentinel-2 data and corrected Landsat data, whereas its application to MODIS data requires caution. Furthermore, the modeling framework was applied to eight previously investigated lakes from different continents, each with distinct bio-optical characteristics, achieving satisfactory accuracy without retraining. Overall, the newly proposed model reduces the influence of other substances on remote sensing estimates and effectively addresses the spatiotemporal variability of water optical conditions, providing a valuable framework for the effective estimation of CDOM on a global scale."
+      },
+      {
+        "title": "Method-dependent chlorinated paraffin measurements and complementary nontarget screening in wastewater using LC- and GC × GCHRMS.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138672/",
+        "pub_date": null,
+        "authors": [
+          "Yu Z",
+          "Xu D",
+          "Zhao Q",
+          "Li S",
+          "Zhu G",
+          "Yang Y",
+          "Liu Y",
+          "Lin B",
+          "Jin R",
+          "Gao L",
+          "Zheng M"
+        ],
+        "doi": "10.1016/j.watres.2026.127462",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138672",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Chlorinated paraffins (CPs) are difficult to characterize in wastewater because of their homologue diversity, platform-dependent responses, and matrix interferences. How these differences affect the assessment of CP composition and treatment-related changes remains unclear. Here, LC/ESI-HRMS and GC × GC/NCI-HRMS were combined to compare analytical performance and characterize CPs in wastewater from eight treatment plants. Technical-standard experiments revealed that GC × GC/NCI-HRMS favored highly chlorinated SCCP/MCCP homologues and provided higher SCCP sensitivity, whereas LC/ESI-HRMS gave broader homologue coverage and more stable responses for MCCPs and LCCPs. Influent concentrations measured by the two platforms were strongly correlated for SCCPs and MCCPs (r = 0.97 and 0.99, respectively), while the mean LC/GC ratio for Σ(SCCPs + MCCPs) increased from 1.06 in influents to 1.19 in effluents. Nevertheless, the cross-platform similarity of influent homologue fingerprints was relatively low (Cosine similarity: 0.753-0.836 for SCCPs and 0.761-0.838 for MCCPs). Mean apparent removal of Σ(SCCPs + MCCPs) was 54.6% by LC/ESI-HRMS and 60.9% by GC × GC/NCI-HRMS, with larger differences observed in non-industrial WWTPs. Quantification of SCCPs, MCCPs, and LCCPs across eight WWTPs (suburban, urban, and industrial) showed ΣCP concentrations of 784-4674 ng L-1 in influents and 244-1200 ng L-1 in effluents, with MCCPs as the dominant group. Industrial WWTPs had higher influent burdens and generally stronger apparent aqueous-phase removal (70-93%). Nontarget screening yielded 204 nonredundant chlorinated candidate annotations, including seven tentative aliphatic candidates consistent with reported CP transformation pathways and four matching reported CP-associated byproduct families. These findings demonstrate that platform-dependent responses can influence the interpretation of CP composition and apparent removal, while combined LC- and GC-based HRMS provides complementary information for characterizing CPs and associated chlorinated chemicals in wastewater."
+      },
+      {
+        "title": "Molecular reorganization and downstream export of dissolved organic matter along contrasting river-lake continua.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138671/",
+        "pub_date": null,
+        "authors": [
+          "Han J",
+          "Su X",
+          "Wen Z",
+          "Shang Y",
+          "Tao H",
+          "Hou J",
+          "Zhu H",
+          "Song K"
+        ],
+        "doi": "10.1016/j.watres.2026.127461",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138671",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "River-lake continua are critical interfaces for dissolved organic matter (DOM) transformation and downstream DOM export, yet it remains unclear how DOM signatures persist or change under contrasting watershed and disturbance regimes. Here, we investigated DOM dynamics along inflowing river-lake-outflow continua in three representative lake systems in northeastern China: Songhua, Hulun, and Chagan. Dissolved organic carbon (DOC), chromophoric DOM absorption, excitation-emission matrix fluorescence with parallel factor analysis, and Fourier transform ion cyclotron resonance mass spectrometry (FT-ICR MS) were combined to resolve both optical changes and molecular-level differences. The three systems exhibited distinct DOM backgrounds and compartment contrasts. Songhua had the lowest mean lake-water DOC (4.97 mg C L-1), the highest SUVA254, and similar intensity-weighted m/z across compartments. Hulun had the highest DOC (23.28 mg C L-1), but lower lake-water SUVA254, weighted m/z, and modified aromaticity than its rivers. Sulfur-containing formulas accounted for 50.7% of lake-water formula-count proportions in Hulun, compared with 20.9% in Songhua and 29.6% in Chagan. Chagan was marked by CDOM-rich inflows and lower mean CDOM absorption and absolute protein-like fluorescence in lake and outlet waters, despite relatively small changes in fluorescent component fractions. DOC and optical measurements captured differences in carbon concentration, light absorption, and fluorescence character, while FT-ICR MS revealed additional variation in molecular formula assemblages. Together, these observations link the persistence and redistribution of DOM signatures along contrasting river-lake continua to the quality of DOM reaching downstream waters."
+      },
+      {
+        "title": "Ligand defects in metal-organic frameworks enable spin-state control for efficient photo-Fenton catalysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138676/",
+        "pub_date": null,
+        "authors": [
+          "Zhou Z",
+          "Ma D",
+          "Dontsova TA",
+          "Zhang W",
+          "Sun Y",
+          "Liu W",
+          "Li Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127423",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138676",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The photo-Fenton process is a promising approach for water decontamination but is fundamentally limited by inefficient H2O2 activation and excessive oxidant consumption. Here, we demonstrate that coordination environment engineering can be used to regulate the spin state of catalytic metal centers, thereby control reaction pathways. By introducing ligand defects into a metal-organic framework, we generate coordination-unsaturated Fe sites that stabilize a high-spin configuration (M88A@TA-2). Combined experimental and theoretical analyses reveal that the high-spin Fe sites exhibit an upshifted d-band center, which enhances H2O2 adsorption and lowers the energy barriers for the formation of reactive oxygen species (ROS). In addition, the increased number of unpaired electrons facilitates the formation of ROS under light irradiation. As a result, M88A@TA-2 achieves a 32.8-fold increase in atrazine degradation rate relative to MIL-88A, while requiring only an 8.3-fold increase in H2O2 consumption. The catalyst also demonstrates sustained performance in a continuous-flow reactor, maintaining ∼80% atrazine removal over 600 min. These findings establish spin-state regulation via coordination defect engineering as an effective strategy to enhance H2O2 utilization efficiency and provide a general framework for designing low-oxidant-consumption Fenton catalysts."
+      },
+      {
+        "title": "Regime-dependent proxy non-stationarity limits cross-catchment transferability of machine-learning nutrient retrieval across the lotic-lentic continuum.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138674/",
+        "pub_date": null,
+        "authors": [
+          "Li Y",
+          "Nong X",
+          "Chen L",
+          "Wei J"
+        ],
+        "doi": "10.1016/j.watres.2026.127440",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43138674",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Machine learning is now widely used to retrieve non-optically active nutrients (Total Nitrogen [TN], Total Phosphorus [TP], and Ammonia Nitrogen [NH₃‑N]) from satellite data. However, the spatial robustness of these unified models remains uncertain. Using an in-situ dataset of 61,488 quality-controlled measurements across nine major catchments in China (March 2021-March 2026), we assess the spatial transferability of these models. Under Leave-One-Basin-Out Cross-Validation (LOBOCV), unified models exhibited severe generalization collapse, with validation R2 distributions expanding into negative territory (minimum per-catchment LOBOCV R2 of -2.63 for TN, compared with random cross-validation R2 of 0.56-0.61). The collapse is consistent with regime-dependent proxy non-stationarity along the lotic-lentic continuum. Event-based lag analysis and Shapley Additive Explanations (SHAP) show divergent proxy responses between rivers and lakes/reservoirs (LakeRes). In the Yellow River basin, rivers showed rapid post-storm TN responses (2-day lag) while LakeRes showed delayed buffering (6-day lag), based on 40 declustered extreme events. This hydrographic setting is linked to proxy reorganization: TP couples with turbidity in both regimes, more strongly in LakeRes than in rivers (Δρ = -0.36), TN shifts between environmental forcings across settings, and NH₃‑N exhibits setting-specific model dependencies. Hard-split modeling and static hydrological priors do not rectify these mismatches. Three levels of retrievability are proposed. TP exhibits within-catchment optical separability but fails cross-catchment spatial transfer; mixed-state TN is conditional on specific environmental contexts; and highly dissolved NH₃‑N lies at the limit of optical retrieval. To overcome this bottleneck, future aquatic remote sensing will require hydrology-aware architectures that encode macro-scale flow topologies and hydrographic constraints."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+        "link": "https://www.nature.com/articles/s41467-026-79950-3",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Jitao Ji",
+          "Junyi Wang",
+          "Chengting Shen",
+          "Chen Wang",
+          "Zhizhang Wang",
+          "Xueyun Li",
+          "Jiacheng Sun",
+          "Zhenxing Sun",
+          "Kelan Chen",
+          "Xian Long",
+          "Yuxin Ma",
+          "Xiangfei Chen",
+          "Weiji He",
+          "Shining Zhu",
+          "Tao Li"
+        ],
+        "doi": "10.1038/s41467-026-79950-3",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79950-3A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images."
+      },
+      {
+        "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+        "link": "https://www.nature.com/articles/s41467-026-80486-9",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Fan Bu",
+          "Ting Zhang",
+          "Wenbo Zhao",
+          "Yong Gao",
+          "Qiwen Wu",
+          "Jipeng Chen",
+          "Jingzhu Chen",
+          "Ru Shen",
+          "Cao Guan"
+        ],
+        "doi": "10.1038/s41467-026-80486-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80486-9Low-temperature Zn-ion batteries are limited by corrosion and uneven Zn deposition. Here, authors develop a raw lacquer-derived interface that implements a molecular sieving effect, enabling stable and high-rate Zn-ion battery operation at −50 °C."
+      },
+      {
+        "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+        "link": "https://www.nature.com/articles/s41467-026-80175-7",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Li Shao",
+          "Qitong Ye",
+          "Tongzhou Wang",
+          "Xiaokun Sheng",
+          "Yipu Liu",
+          "Lei Shi",
+          "Jihong Li",
+          "Xiaopeng Han",
+          "Yida Deng"
+        ],
+        "doi": "10.1038/s41467-026-80175-7",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80175-7Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis."
+      },
+      {
+        "title": "Nanostructured indium tin oxide interfacial contact layers for enhanced light harvesting and carrier transport in all-perovskite tandems",
+        "link": "https://www.nature.com/articles/s41467-026-79842-6",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Shun Zhou",
+          "Dexin Pu",
+          "Ze Zhang",
+          "Shining Zhang",
+          "Kexin Ming",
+          "Guang Li",
+          "Weiqing Chen",
+          "Wei Ai",
+          "Qingxian Lin",
+          "Hongyi Fang",
+          "Yinghao Xu",
+          "Kailian Dong",
+          "Hongsen Cui",
+          "Shuxin Wang",
+          "Jiahao Wang",
+          "Yingying Xu",
+          "Fang Yao",
+          "Zhenhua Yu",
+          "Zhe Kong",
+          "Guojia Fang",
+          "Weijun Ke"
+        ],
+        "doi": "10.1038/s41467-026-79842-6",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79842-6Tin–lead perovskite solar cells require thick absorbers but face limited charge transport and unstable interfaces. Zhou et al. develop nanostructured indium tin oxide contact layers, enabling efficient, stable single-junction and tandem solar cells."
+      },
+      {
+        "title": "Recovery Dynamics and Operational Stability of Proton-Irradiated Perovskite Solar Cells",
+        "link": "https://www.nature.com/articles/s41467-026-79531-4",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Minwoo Lee",
+          "Youngmin Kim",
+          "Dong Gyu Lee",
+          "Chanhyeok Kim",
+          "Kihoon Kim",
+          "Jinsoo Park",
+          "Sangheon Lee",
+          "Dong Hoe Kim",
+          "Bong Joo Kang",
+          "Jun Hyeok Choi",
+          "Jincheol Kim",
+          "Jan Seidel",
+          "Martin A. Green",
+          "Tae Kyung Lee",
+          "Xiaojing Hao",
+          "Hanul Min",
+          "Jae Sung Yun"
+        ],
+        "doi": "10.1038/s41467-026-79531-4",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79531-4Perovskite solar cells show promise for space applications due to their radiation tolerance and recovery. Lee et al. use controlled cesium incorporation to probe post-proton irradiation lattice recovery, showing that recovered efficiency does not necessarily reflect full lattice and device recovery."
+      },
+      {
+        "title": "Aromatic grafting reprograms rituximab for enhanced CD20 recognition and potent complement-driven tumor clearance",
+        "link": "https://www.nature.com/articles/s41467-026-80378-y",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Ander Ramos-Caballero",
+          "Sara Insausti",
+          "Juan García Valero",
+          "Ainhoa Goenaga",
+          "Carla Amador-Hernández",
+          "Luis Fonseca-Ornelas",
+          "Lina Susana Silva-Bermudez",
+          "Arkaitz Cano",
+          "Noelia Sandoval-Hellín",
+          "Isabel Gris-Cárdenas",
+          "Matthias Peipp",
+          "Patricia Pérez-Galán",
+          "José L. Nieva",
+          "Edurne Rujas"
+        ],
+        "doi": "10.1038/s41467-026-80378-y",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-80378-yEnhancing antibody binding to CD20 remains challenging due to its small, membrane proximal epitope. The authors here show that grafting a polycyclic aromatic compound onto rituximab promotes lipid-mediated engagement, strengthens complement activation, and improves antitumor activity."
+      },
+      {
+        "title": "Reversible control of T cell exhaustion by NR4A transcription factors revealed through targeted protein degradation",
+        "link": "https://www.nature.com/articles/s41467-026-79678-0",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Erik Ehinger",
+          "Kristy C. Perez",
+          "Emi Sanchez",
+          "Barsha Dash",
+          "Bruno Villalobos Reveles",
+          "Leo J. Arteaga-Vazquez",
+          "Eric Johnson",
+          "Anjana Rao",
+          "Patrick G. Hogan"
+        ],
+        "doi": "10.1038/s41467-026-79678-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79678-0The NR4A family of transcription factors drive CD8+ T cell exhaustion downstream of NFAT. However, the individual contribution of each NR4A protein is still elusive. Here, the authors achieve acute and reversible depletion of individual NR4A proteins in mouse and primary human T cells, dissecting shared and non-redundant functions of NR4A factors in promoting features of T cell exhaustion."
+      },
+      {
+        "title": "Breaking ties with land drives axial functional convergence and repatterning in aquatic mammals",
+        "link": "https://www.nature.com/articles/s41467-026-79180-7",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Amandine Gillet",
+          "Catherine R. C. Strong",
+          "Katrina E. Jones",
+          "Stephanie E. Pierce"
+        ],
+        "doi": "10.1038/s41467-026-79180-7",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 05 December 2026; doi:10.1038/s41467-026-79180-7Mammals reinvaded aquatic environments repeatedly, evolving new ways to move in the process. Here the authors quantify spine flexibility in a range of terrestrial to fully aquatic species and show that vertebral function changes only when quadrupedal locomotion is lost and replaced by fluke-powered swimming."
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Synergistic coastal flood protection by coral reefs and mangroves",
+        "link": "https://www.nature.com/articles/s43247-026-04254-9",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Kees Nederhoff",
+          "Karen M. Thorne",
+          "Kevin J. Buffington",
+          "Ken W. Krauss",
+          "Mike W. Beck",
+          "Curt D. Storlazzi"
+        ],
+        "doi": "10.1038/s43247-026-04254-9",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 05 December 2026; doi:10.1038/s43247-026-04254-9Coral reefs and mangroves synergistically reduce coastal flooding and protect more land together than either habitat alone, but these benefits decline with sea-level rise, according to process-based modeling of storms and sea-level scenarios at two U.S. Virgin Islands sites."
+      },
+      {
+        "title": "Ecosystem carbon mapping reduces global land use change flux estimates",
+        "link": "https://www.nature.com/articles/s43247-026-04264-7",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Raphael Ganzenmüller",
+          "Wolfgang A. Obermeier",
+          "Julia Pongratz"
+        ],
+        "doi": "10.1038/s43247-026-04264-7",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 05 December 2026; doi:10.1038/s43247-026-04264-7Spatially explicit carbon maps reveal that global land-use change carbon flux estimates were 4–14% lower during 1960–2023 than estimates using default carbon values, and regional differences exceeded 20% in over one-third of IPCC regions, according to machine learning, semi-empirical carbon data, and dynamic global vegetation model simulations."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Linking conidiation to naphtho-γ-pyrones production in Aspergillus tubingensis: Insights from brlA deletion and stirred cultures.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43138858/",
+        "pub_date": null,
+        "authors": [
+          "Snini SP",
+          "Maud L",
+          "Eid L",
+          "Naylies C",
+          "Payros G",
+          "Lippi Y",
+          "Bornot J",
+          "Mathieu F"
+        ],
+        "doi": "10.1016/j.micres.2026.128862",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43138858",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Naphto-γ-pyrones (NGPs) produced by A. tubingensis are specialized metabolites showing anticancer and antibiotic properties and powerful antioxidant activity. Based on previous results, this study aimed to demonstrate that NGPs production is linked to conidiation in A. tubingensis G131. For that, two methodologies were employed. First, wild-type A. tubingensis G131 was cultivated in permissive (static culture) and restrictive (stirred culture) conditions for conidiation, and second, an A. tubingensis ∆brlA-deficient strain, unable to conidiate, was generated by homologous recombination. In stirred cultures, the wild-type A. tubingensis G131 formed pellets without conidiation, and NGPs were not detected. The deletion of brlA in A. tubingensis G131 resulted in a non-conidiating strain with elongated hyphae stalks instead of conidiophores and conidia, giving the mutant strain a \"bristle-like\" appearance. Moreover, the deleted strain produced non-quantifiable amounts of NGPs. The RNA-Seq transcriptomic analysis revealed that more than three hundred genes were significantly differentially expressed in the tested conditions. Furthermore, the stirred condition and the brlA deletion had a strong impact on the expression of genes involved in fungal development, particularly in conidiation and in pigmentation, but also on genes encoding key enzymes involved in specialized metabolism, which have a significant impact on the latter. Thus, even though the putative NGPs biosynthetic cluster exhibited markedly different transcriptional responses under stirred conditions and in A. tubingensis ∆brlA, this resulted in the absence of NGPs production in both conditions. Taken together, these observations suggest that NGPs biosynthesis is not associated with vegetative growth but rather with the conidiation process."
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "Mt. Etna Earthquake Environmental Effects dataset from 1865 to 2018: application of the ESI-07 scale in a volcano-tectonic environment",
+        "link": "https://www.nature.com/articles/s41597-026-08687-x",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Giorgio Tringali",
+          "Marco Pizza",
+          "M. Francesca Ferrario",
+          "Franz A. Livio",
+          "Domenico Bella",
+          "Alessandro M. Michetti"
+        ],
+        "doi": "10.1038/s41597-026-08687-x",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08687-xMt. Etna Earthquake Environmental Effects dataset from 1865 to 2018: application of the ESI-07 scale in a volcano-tectonic environment"
+      },
+      {
+        "title": "Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems",
+        "link": "https://www.nature.com/articles/s41597-026-08932-3",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Jianyi Feng",
+          "Songze Chen",
+          "Shengwei Hou"
+        ],
+        "doi": "10.1038/s41597-026-08932-3",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08932-3Recovery of 1,565 giant virus metagenome-assembled genomes from polar ecosystems"
+      },
+      {
+        "title": "A telomere-to-telomere genome assembly and 99.8% complete genome annotation of Sparus aurata",
+        "link": "https://www.nature.com/articles/s41597-026-08862-0",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Kecheng Zhu",
+          "Guangwen Lai",
+          "Baosuo Liu",
+          "Huayang Guo",
+          "Nan Zhang",
+          "Lin Xian",
+          "Tengfei Zhu",
+          "Chao Bian",
+          "Dianchang Zhang"
+        ],
+        "doi": "10.1038/s41597-026-08862-0",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08862-0A telomere-to-telomere genome assembly and 99.8% complete genome annotation of Sparus aurata"
+      },
+      {
+        "title": "A Large-Scale Dataset and Benchmark for Semantic Segmentation of Diffusion-Based Facial Manipulations",
+        "link": "https://www.nature.com/articles/s41597-026-08872-y",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Rodrigo Eduardo Arevalo-Ancona",
+          "Manuel Cedillo-Hernandez",
+          "Antonio Cedillo-Hernandez"
+        ],
+        "doi": "10.1038/s41597-026-08872-y",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08872-yA Large-Scale Dataset and Benchmark for Semantic Segmentation of Diffusion-Based Facial Manipulations"
+      },
+      {
+        "title": "Short-term rental market occupancy - daily time series for 2017–2022 on 500 markets worldwide",
+        "link": "https://www.nature.com/articles/s41597-026-08882-w",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Marthe Elisabeth Aastveit",
+          "Andreas Buschermöhle",
+          "Alex Lenkoski",
+          "Thordis Thorarinsdottir"
+        ],
+        "doi": "10.1038/s41597-026-08882-w",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08882-wShort-term rental market occupancy - daily time series for 2017–2022 on 500 markets worldwide"
+      },
+      {
+        "title": "Soybean Harvest Quality Hyperspectral Image Dataset(SHQ-HSI)",
+        "link": "https://www.nature.com/articles/s41597-026-09006-0",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Zhichang Chang",
+          "Gong Cheng",
+          "Man Chen",
+          "Tengxiang Yang",
+          "Chengqian Jin",
+          "Zhong Li"
+        ],
+        "doi": "10.1038/s41597-026-09006-0",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-09006-0Soybean Harvest Quality Hyperspectral Image Dataset(SHQ-HSI)"
+      },
+      {
+        "title": "The Age-Related Synaptic Proteomic and Phosphoproteomic Landscape of the Primate Brain",
+        "link": "https://www.nature.com/articles/s41597-026-08991-6",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Zhifu Wang",
+          "Yaru Wang",
+          "Zicheng Ruan",
+          "Chunyu Chen",
+          "Kecheng Chen",
+          "Yanting Liu",
+          "Peisi Huang",
+          "Fei Zhang",
+          "Qintian Guo",
+          "Shihua Li",
+          "Xiao-Jiang Li",
+          "Weili Yang"
+        ],
+        "doi": "10.1038/s41597-026-08991-6",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-08991-6The Age-Related Synaptic Proteomic and Phosphoproteomic Landscape of the Primate Brain"
+      },
+      {
+        "title": "A single-cell transcriptomics dataset of skeletal muscle aging in African Turquoise Killifish",
+        "link": "https://www.nature.com/articles/s41597-026-09001-5",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Akriti Varshney",
+          "Yansong Lu",
+          "Peter D. Currie",
+          "Fernando J. Rossello",
+          "Mirana Ramialison",
+          "Avnika A. Ruparelia"
+        ],
+        "doi": "10.1038/s41597-026-09001-5",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 05 December 2026; doi:10.1038/s41597-026-09001-5A single-cell transcriptomics dataset of skeletal muscle aging in African Turquoise Killifish"
+      }
+    ],
+    "Genome Biology and Evolution": [
+      {
+        "title": "Genomic Analysis of Anaplasma phagocytophilum Ecotypes Reveals Extensive Divergence, Consistent With Species-Level Separation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43114631/",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Brierley S",
+          "Dirks R",
+          "Plantard O",
+          "Nijhof AM",
+          "Zweygarth EP",
+          "Sprong H",
+          "Goodhead I",
+          "Birtles R"
+        ],
+        "doi": "10.1093/gbe/evag292",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43114631",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Anaplasma phagocytophilum is a tick-borne pathogen maintained in complex host-vector transmission cycles and traditionally regarded as a broadly generalist species. Molecular typing has identified four (I to IV) ecotypes correlating with distinct host and vector assemblages in Europe, suggesting ecological structuring within the species. The extent to which this structuring reflects genomic divergence remains unclear due to limited representation outside ecotype I. Here, we generated whole-genome sequences for R1592 (ecotype II) and FG22045, the first genome representative of ecotype IV, and integrated these with publicly available data. Phylogenetic reconstruction based on single-copy core genes revealed deeply divergent intraspecific lineages. Ecotype IV lies on one of three highly distinct lineages, the other two of which carry strains of Asian provenance, consistent with long-term evolutionary separation. Ecotype II occupies an intermediate position, showing substantial divergence from the \"central\" lineage that carries ecotype I and all strains of North American provenance but retaining near-species-level genomic similarity. Average nucleotide identity supports these patterns, with ecotype IV falling below commonly accepted species thresholds. Comparative analysis of genes encoding host-interaction systems revealed conserved p44 expression site architecture across lineages, alongside substantial variation in multigene family repertoires. In particular, within the operons encoding the virB/D4 type IV secretion system, virB2 diversification follows a structured, dosage-based pattern, whereas the locus-associated VirB6 repertoire remains comparatively stable in copy number despite extensive sequence and structural diversification. The observed patterns demonstrate that the recognized ecotypes encompass different levels of evolutionary divergence, with important implications for taxonomy, host specificity, and zoonotic risk."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "PDK1 promotes placental inflammation through lactate accumulation in preterm labor",
+        "link": "https://www.nature.com/articles/s42003-026-11397-0",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Tiantian Fu",
+          "Chaolu Chen",
+          "Shiguang Li",
+          "Yanmin Chen",
+          "Yongqing Zhang",
+          "Luyang Han",
+          "Zhaoxia Liang",
+          "Danqing Chen"
+        ],
+        "doi": "10.1038/s42003-026-11397-0",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11397-0PDK1 promotes placental inflammation through lactate accumulation in preterm labor"
+      },
+      {
+        "title": "Deep ensemble-driven mining of human antimicrobial encrypted peptides for anti-infective therapy",
+        "link": "https://www.nature.com/articles/s42003-026-11508-x",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Lingyun Zhao",
+          "Yang Zhang",
+          "Zhe Ren",
+          "Jianuo He",
+          "Yule Yao",
+          "Yingxue Feng",
+          "Tongliang Li",
+          "Hongwei Liu"
+        ],
+        "doi": "10.1038/s42003-026-11508-x",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11508-xDeep ensemble-driven mining of human antimicrobial encrypted peptides for anti-infective therapy"
+      },
+      {
+        "title": "N120 glycosylation modulates Trop2 assembly and hRS7-mediated internalization",
+        "link": "https://www.nature.com/articles/s42003-026-11401-7",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Ting Zhou",
+          "Bei Tong",
+          "Zibin Wang",
+          "Weiwei Ren",
+          "Shi Chen",
+          "Keke Li",
+          "Zheng Wang",
+          "Gege Zhang",
+          "Rutian Li",
+          "Xianchi Dong"
+        ],
+        "doi": "10.1038/s42003-026-11401-7",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11401-7N120 glycosylation modulates Trop2 assembly and hRS7-mediated internalization"
+      },
+      {
+        "title": "Implication of Aster-mediated transport and endocytosis in intestinal absorption and human bioavailability of fat-soluble vitamins",
+        "link": "https://www.nature.com/articles/s42003-026-11338-x",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Angélique Berthomé",
+          "Donato Vairo",
+          "Marine Chotard",
+          "Charles Desmarchelier",
+          "Mark Pretzel Zumaraga",
+          "Patrick Borel",
+          "Ángela Bravo-Núñez",
+          "Charlotte Sabran",
+          "Charlène Sirvins",
+          "Emmanuelle Reboul"
+        ],
+        "doi": "10.1038/s42003-026-11338-x",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11338-xImplication of Aster-mediated transport and endocytosis in intestinal absorption and human bioavailability of fat-soluble vitamins"
+      },
+      {
+        "title": "Role of myeloid cells and leukotriene signalling in uveal melanoma progression",
+        "link": "https://www.nature.com/articles/s42003-026-11402-6",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Francesca Lorenzini",
+          "Vittorio Bontempi",
+          "Irene Pecchini",
+          "Viviana Anelli",
+          "Antonella Calore",
+          "Michael Pancher",
+          "Andre Bortolini Silveira",
+          "Viktoryia Sidarovich",
+          "Alessandro Mattè",
+          "Chiara Valentini",
+          "Emma Busarello",
+          "Nourhan Abdelfattah",
+          "Martin Distel",
+          "Marc-Henri Stern",
+          "Toma Tebaldi",
+          "Kyuson Yun",
+          "Fabio Zanini",
+          "Maria Caterina Mione"
+        ],
+        "doi": "10.1038/s42003-026-11402-6",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11402-6Role of myeloid cells and leukotriene signalling in uveal melanoma progression"
+      },
+      {
+        "title": "Beyond anti-fungal defence: the expanding roles of DECTIN-1 in immunity and disease",
+        "link": "https://www.nature.com/articles/s42003-026-11528-7",
+        "pub_date": "2026-12-05",
+        "authors": [
+          "Cynthia Turnbull"
+        ],
+        "doi": "10.1038/s42003-026-11528-7",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 05 December 2026; doi:10.1038/s42003-026-11528-7Beyond anti-fungal defence: the expanding roles of DECTIN-1 in immunity and disease"
+      }
+    ],
+    "Briefings in Bioinformatics": [
+      {
+        "title": "Ribosomal gene signatures of prostate cancer quiescence revealed by artificial intelligence-guided single-cell analysis",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag655/9191076?rss=1",
+        "pub_date": "2026-12-05",
+        "authors": [],
+        "doi": "10.1093/bib/bbag655",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractCellular heterogeneity is a hallmark of cancer, influencing tumor progression, therapy resistance, and disease recurrence. While tumor subtypes have provided insight into inter-tumoral diversity, intra-tumor heterogeneity (ITH) remains a major challenge, particularly in identifying quiescent cancer cells that evade detection and drive relapse. Here, we leverage single-cell RNA sequencing (scRNA-seq) to classify quiescent (G0) and proliferative (non-G0) prostate cancer cells using an autoencoder-based neural network. As ground truth, we utilize two human and one mouse prostate cancer cell lines expressing fluorescent reporters for p27 and CDT1 stability, cultured under high and low serum conditions to account for serum-driven quiescence. Within each sequencing library, the model distinguishes quiescent from proliferating cells, and ribosomal protein genes recur among its top-ranked features. The genes selected are context-dependent: top-ranked sets overlap little across cell lines and serum conditions, so we report transfer of predictive performance rather than a reproducible biomarker list. Removing ribosomal protein genes reduced classification performance about three times more under full serum than under serum withdrawal, linking ribosomal gene regulation to spontaneous quiescence, a state that arises without a starvation cue and is less well studied than starvation-induced arrest. These findings provide a computational framework for studying tumor cell quiescence and highlight ribosomal gene regulation as an understudied factor in prostate cancer heterogeneity."
+      },
+      {
+        "title": "Downstream drug response prediction reveals biological utility of perturbation response models",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag676/9191075?rss=1",
+        "pub_date": "2026-12-05",
+        "authors": [],
+        "doi": "10.1093/bib/bbag676",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractPerturbation response models (PRMs) predict transcriptional responses to genetic or chemical perturbations, yet often fail to outperform simple baselines under standard reconstruction metrics. Here, we show that reconstruction accuracy does not reflect downstream utility. Using single-cell perturbation datasets, we demonstrate that drug response predictors trained on PRM-generated post-treatment profiles outperform models trained on baseline or pre-treatment profiles. In particular, CPA-predicted profiles preserve within-cell-line transcriptional variation associated with drug sensitivity, despite modest reconstruction performance. These findings reveal a disconnect between reconstruction-based evaluation and biological relevance, and establish downstream drug response prediction as a complementary framework for assessing perturbation response models."
+      }
+    ]
+  }
+}
