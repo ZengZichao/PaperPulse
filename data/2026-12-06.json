@@ -1,158 +1,9 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:56:41.341345+00:00",
+  "generated_at": "2026-12-06T22:39:56.336680+00:00",
   "total_journals": 7,
-  "total_articles": 27,
+  "total_articles": 28,
   "journals": {
-    "Nature Communications": [
-      {
-        "title": "Cooperative organocatalysis in polymer science",
-        "link": "https://www.nature.com/articles/s41467-026-80351-9",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Xinghong Zhang",
-          "Chengjian Zhang"
-        ],
-        "doi": "10.1038/s41467-026-80351-9",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80351-9Cooperative organocatalysis uses two or more catalytic sites synergistically to achieve enhanced catalytic efficiency and selectivity. Here, the authors review its use in polymer synthesis, such as in hydrogen-bonding systems and borane-based Lewis pairs, providing an overview of their development, design principles and future directions."
-      },
-      {
-        "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
-        "link": "https://www.nature.com/articles/s41467-026-79781-2",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Honghua Zhang",
-          "Shen Sheng",
-          "Preston Shi Yang Long",
-          "Mingxin Wan",
-          "Zi Xuan Khoo",
-          "Anquan Li",
-          "Hong Ngan Duong",
-          "Shuyun Zhang",
-          "Lei Zhang",
-          "Chong Tian"
-        ],
-        "doi": "10.1038/s41467-026-79781-2",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79781-2Artificial molecular pumps can bias molecular motion but their application to mechanical stereochemistry remains underdeveloped. Here the authors integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate and diversify mechanically planar chiral rotaxanes."
-      },
-      {
-        "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
-        "link": "https://www.nature.com/articles/s41467-026-80030-9",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Sarah Paradis",
-          "Lisa Bröder",
-          "Nicolas Gruber",
-          "Timothy I. Eglinton"
-        ],
-        "doi": "10.1038/s41467-026-80030-9",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80030-9This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon."
-      },
-      {
-        "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
-        "link": "https://www.nature.com/articles/s41467-026-80436-5",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Satoshi Kuroki",
-          "Sébastien Royer"
-        ],
-        "doi": "10.1038/s41467-026-80436-5",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80436-5This study shows that grid cells in mice can switch from representing environmental landmarks to tracking distance toward a goal, and provides evidence for a theta interference mechanism underlying their spatial coding."
-      },
-      {
-        "title": "Statistical significance of protein structure alignments",
-        "link": "https://www.nature.com/articles/s41467-026-79924-5",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Robert C. Edgar",
-          "Harutyun Sahakyan"
-        ],
-        "doi": "10.1038/s41467-026-79924-5",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79924-5DALI, TM-align and Foldseek severely overestimate protein structure alignment significance, solved in Reseek via empirically fitted p-values."
-      },
-      {
-        "title": "Nonequilibrium polarization in triboelectric materials",
-        "link": "https://www.nature.com/articles/s41467-026-79877-9",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Bochao Xie",
-          "Yingying Ma",
-          "Hanyu Chen",
-          "Xia Cao"
-        ],
-        "doi": "10.1038/s41467-026-79877-9",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79877-9By tuning lattice, defect, and interfacial polarization, a framework of matching triboelectric layers to transient electromechanical fields could enable controllable polarization bandwidth, durable charge retention, and predictable performance."
-      },
-      {
-        "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
-        "link": "https://www.nature.com/articles/s41467-026-80128-0",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Seungwon Sun",
-          "Sangho So",
-          "Dohyun Moon",
-          "Mu-Hyun Baik",
-          "Jaeheung Cho"
-        ],
-        "doi": "10.1038/s41467-026-80128-0",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80128-0The interplay between nitric oxide and iron centers in metalloenzymes is central to many biological functions. Here, the authors present structural evidence for the stepwise elongation of the Fe−NO bond in a crystalline nonheme iron nitrosyl complex, captured through photocrystallography under visible light."
-      },
-      {
-        "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
-        "link": "https://www.nature.com/articles/s41467-026-80347-5",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Tianqi Yue",
-          "Lei Wu",
-          "Loong Yi Lee",
-          "Guanqi Liang",
-          "Hermes Bloomfield-Gadêlha",
-          "Jonathan Rossiter"
-        ],
-        "doi": "10.1038/s41467-026-80347-5",
-        "journal": "Nature Communications",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80347-5The human shoulder combines exceptional mobility and stability, but the role of suction within the joint remains unclear. Here, the authors show that lubricated suction enables stable, low-friction robotic joints with broad motion and reconfigurable designs."
-      }
-    ],
     "Scientific Data": [
       {
         "title": "The RISCHiA-Re regional-scale inventory of shallow-water landslides along the Campania coast (Southern Italy, Tyrrhenian Sea)",
@@ -321,6 +172,80 @@
         "abstract": "Scientific Data, Published online: 06 December 2026; doi:10.1038/s41597-026-09029-7Haplotype-resolved genome assembly of the orchid symbiotic fungus Coprinellus sp. DJL-31"
       }
     ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Propagating wave-driven intraseasonal variation of Siberian wildfires amplified by strong wind",
+        "link": "https://www.nature.com/articles/s43247-026-04179-3",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Qinyao Zhou",
+          "Jing Yang",
+          "Yuxian Pan",
+          "Tao Zhu"
+        ],
+        "doi": "10.1038/s43247-026-04179-3",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 06 December 2026; doi:10.1038/s43247-026-04179-3Mid–high-latitude intra-seasonal propagating waves drive intra-seasonal variability of Eastern Siberian wildfires, with extreme fire events tending to occur under the 16–46-day wildfire mode due to longer persistence of strong winds, as revealed by analysis based on reanalysis and fire spot observations."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques",
+        "link": "https://www.nature.com/articles/s42003-026-11468-2",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Green Kim",
+          "Taehwan Oh",
+          "YoungMin Woo",
+          "Bon-Sang Koo",
+          "Seung Ho Baek",
+          "Eun-Ha Hwang",
+          "Yujin Kim",
+          "Dong Yeon Kim",
+          "You Jung An",
+          "June-Young Koh",
+          "Choong-Min Ryu",
+          "Victor Nizet",
+          "Jung Joo Hong"
+        ],
+        "doi": "10.1038/s42003-026-11468-2",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11468-2iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques"
+      },
+      {
+        "title": "ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley",
+        "link": "https://www.nature.com/articles/s42003-026-11411-5",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Kayla McCarthy",
+          "Hannah Pook",
+          "Ethan J. Redmond",
+          "James Ronald",
+          "Joseph Keir",
+          "Zihao Zhu",
+          "Marcel Quint",
+          "Phillip A. Davis",
+          "Sue E. Hartley",
+          "Seth J. Davis",
+          "Daphne Ezer"
+        ],
+        "doi": "10.1038/s42003-026-11411-5",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11411-5ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley"
+      }
+    ],
     "Science Bulletin": [
       {
         "title": "Ultra-stable and ultra-efficient quantum dot color conversion pixels enabled by ligand locking for full-color Micro-LEDs.",
@@ -358,47 +283,153 @@
         "abstract": null
       }
     ],
-    "Microbiological Research": [
+    "Nature Communications": [
       {
-        "title": "Biofilm formation in Shigella spp.: Molecular regulation, host-environment adaptation, and control strategies.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142787/",
-        "pub_date": null,
+        "title": "Cooperative organocatalysis in polymer science",
+        "link": "https://www.nature.com/articles/s41467-026-80351-9",
+        "pub_date": "2026-12-06",
         "authors": [
-          "Faleye OS",
-          "Faleye OO",
-          "Lee J"
+          "Xinghong Zhang",
+          "Chengjian Zhang"
         ],
-        "doi": "10.1016/j.micres.2026.128866",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43142787",
+        "doi": "10.1038/s41467-026-80351-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Review",
-        "abstract": "Shigella spp. remain important causes of bacillary dysentery and foodborne or waterborne diarrheal disease, with control increasingly complicated by multidrug-resistant and extensively drug-resistant lineages. Shigella pathogenesis has traditionally been explained through epithelial invasion, intracellular survival, type III secretion, and inflammation. However, this invasion-centered model does not fully explain survival during gastrointestinal transit or persistence in food-associated environments. Biofilm formation is emerging as a condition-dependent adaptive state, although its role in natural persistence and transmission remains incompletely defined. In Shigella flexneri, bile salts and glucose promote IcsA-dependent aggregation and biofilm formation, while pH, extracellular polysaccharides-eDNA interactions, and c-di-GMP signaling influence biofilm organization and virulence-associated traits. In Shigella sonnei, bile-responsive EvgS/EvgA-cAMP-CRP-YdeH signaling and UbiC-4-hydroxybenzoic acid-AaeR regulation link environmental sensing with biofilm development in the models examined, while comparable mechanisms in Shigella dysenteriae and Shigella boydii remain insufficiently characterized. Extracellular polymeric substance (EPS) composition influenced antibiotic tolerance in S. flexneri without a consistent causal relationship between biofilms and genetically mediated antimicrobial resistance. Furthermore, natural compounds, bacteriophages, and selected combination treatments inhibit biofilm development and can disrupt established biofilms, although efficacy varies with biofilm stages and experimental conditions. Reliance on biomass staining and simplified models limits conclusions about viable sessile-cell eradication, commercial sanitation, and host-associated biofilms. Therefore, species-specific mechanistic studies, realistic food-contact, polymicrobial, and host models are needed to establish the contribution of biofilms to Shigella persistence, transmission and control."
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80351-9Cooperative organocatalysis uses two or more catalytic sites synergistically to achieve enhanced catalytic efficiency and selectivity. Here, the authors review its use in polymer synthesis, such as in hydrogen-bonding systems and borane-based Lewis pairs, providing an overview of their development, design principles and future directions."
       },
       {
-        "title": "Cryopreservation preserves the structure, functionality, and fermentation capacity of fermented table-olive microbiomes.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142788/",
-        "pub_date": null,
+        "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+        "link": "https://www.nature.com/articles/s41467-026-79781-2",
+        "pub_date": "2026-12-06",
         "authors": [
-          "Ferrara M",
-          "De Simone N",
-          "Corvino A",
-          "Gialluisi K",
-          "Petruzzino G",
-          "Biasioli F",
-          "Moretti A",
-          "De Vero L",
-          "Capozzi V",
-          "Perrone G"
+          "Honghua Zhang",
+          "Shen Sheng",
+          "Preston Shi Yang Long",
+          "Mingxin Wan",
+          "Zi Xuan Khoo",
+          "Anquan Li",
+          "Hong Ngan Duong",
+          "Shuyun Zhang",
+          "Lei Zhang",
+          "Chong Tian"
         ],
-        "doi": "10.1016/j.micres.2026.128856",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43142788",
+        "doi": "10.1038/s41467-026-79781-2",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Long-term preservation is necessary to unlock food microbiomes as biological resources relevant for scientific research and bio-based applications. Cryopreservation for the maintenance of food microbial communities has rarely been validated through direct reuse in food fermentation. This study investigated the preservation and technological recovery of naturally assembled microbiomes associated with natural-style/Greek-style and Sevillian-style/Spanish-style processing of cultivar Bella di Cerignola table olives from the 'La Bella della Daunia PDO' production context. Microbial consortia were stored at -80 °C for 1, 6 and 12 months using 15% glycerol or 15% dimethyl sulfoxide. Culture-dependent enumeration, community-level physiological profiling and RNA-based bacterial and fungal metabarcoding, and Biolog EcoPlate™ assessment evaluated preservation of these food microbiomes. After 12 months, both cryoprotectants maintained high microbial survival, with limited reductions in bacterial counts and substantial stability of yeast populations. The two processing-associated microbiomes retained their distinct dominant and core bacterial and fungal communities, although storage time and cryoprotectant caused taxon-specific shifts in relative abundance. Carbon-source utilisation, utilisation patterns, and functional-diversity indices were also largely maintained. Following sequential propagation, the recovered consortia reached approximately 7 log CFU/mL, acidified the growth media and remained functional under 5% NaCl. All microbiomes degraded 80-88% of the supplied oleuropein, with concomitant formation of hydroxytyrosol. To assess functionality directly in the food matrix, natural-style microbiomes preserved for 12 months were used to inoculate a new six-month olive fermentation. Inoculation increased recoverable microbial populations and reduced the final pH to 3.63-3.68, compared with 4.68 in the uninoculated control. Volatilomic analysis differentiated inoculated from spontaneous fermentations and associated microbiome reuse with distinct patterns of organic acids, ester-related signals and sulfur-containing compounds. Glycerol- and DMSO-preserved consortia produced broadly comparable fermentation and volatile profiles, although DMSO supported higher final counts on several culture media. These findings extend microbiome cryopreservation to a new table-olive cultivar, contrasting processing-derived communities with those routinely accessible at -80 °C. To our knowledge, they provide the first integrated demonstration, under the tested conditions, that a long-term cryopreserved table-olive microbiome can be recovered and directly reused as a stored whole-community inoculum in a new fermentation."
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79781-2Artificial molecular pumps can bias molecular motion but their application to mechanical stereochemistry remains underdeveloped. Here the authors integrate stereochemical control with a stepwise transamidation-driven molecular pump to generate and diversify mechanically planar chiral rotaxanes."
+      },
+      {
+        "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+        "link": "https://www.nature.com/articles/s41467-026-80030-9",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Sarah Paradis",
+          "Lisa Bröder",
+          "Nicolas Gruber",
+          "Timothy I. Eglinton"
+        ],
+        "doi": "10.1038/s41467-026-80030-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80030-9This data-driven study identifies global patterns of organic carbon content in continental margin sediments. Cold, low-oxygen and permafrost-fed margins hold more organic carbon, while warm, oxygen-rich and broad margins hold less organic carbon."
+      },
+      {
+        "title": "Grid cells encode distance along goal-directed trajectories during path integration in cue-rich environments",
+        "link": "https://www.nature.com/articles/s41467-026-80436-5",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Satoshi Kuroki",
+          "Sébastien Royer"
+        ],
+        "doi": "10.1038/s41467-026-80436-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80436-5This study shows that grid cells in mice can switch from representing environmental landmarks to tracking distance toward a goal, and provides evidence for a theta interference mechanism underlying their spatial coding."
+      },
+      {
+        "title": "Statistical significance of protein structure alignments",
+        "link": "https://www.nature.com/articles/s41467-026-79924-5",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Robert C. Edgar",
+          "Harutyun Sahakyan"
+        ],
+        "doi": "10.1038/s41467-026-79924-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79924-5DALI, TM-align and Foldseek severely overestimate protein structure alignment significance, solved in Reseek via empirically fitted p-values."
+      },
+      {
+        "title": "Nonequilibrium polarization in triboelectric materials",
+        "link": "https://www.nature.com/articles/s41467-026-79877-9",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Bochao Xie",
+          "Yingying Ma",
+          "Hanyu Chen",
+          "Xia Cao"
+        ],
+        "doi": "10.1038/s41467-026-79877-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-79877-9By tuning lattice, defect, and interfacial polarization, a framework of matching triboelectric layers to transient electromechanical fields could enable controllable polarization bandwidth, durable charge retention, and predictable performance."
+      },
+      {
+        "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+        "link": "https://www.nature.com/articles/s41467-026-80128-0",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Seungwon Sun",
+          "Sangho So",
+          "Dohyun Moon",
+          "Mu-Hyun Baik",
+          "Jaeheung Cho"
+        ],
+        "doi": "10.1038/s41467-026-80128-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80128-0The interplay between nitric oxide and iron centers in metalloenzymes is central to many biological functions. Here, the authors present structural evidence for the stepwise elongation of the Fe−NO bond in a crystalline nonheme iron nitrosyl complex, captured through photocrystallography under visible light."
+      },
+      {
+        "title": "Super-lubricated suction for stable and flexible joints inspired by human shoulder",
+        "link": "https://www.nature.com/articles/s41467-026-80347-5",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Tianqi Yue",
+          "Lei Wu",
+          "Loong Yi Lee",
+          "Guanqi Liang",
+          "Hermes Bloomfield-Gadêlha",
+          "Jonathan Rossiter"
+        ],
+        "doi": "10.1038/s41467-026-80347-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80347-5The human shoulder combines exceptional mobility and stability, but the role of suction within the joint remains unclear. Here, the authors show that lubricated suction enables stable, low-friction robotic joints with broad motion and reconfigurable designs."
       }
     ],
     "Water Research": [
@@ -529,53 +560,47 @@
         "abstract": "Nanofiltration-based wastewater reclamation offers a sustainable alternative for addressing water environment contamination and freshwater resource shortage. However, it generally suffers from membrane biofouling, which results in reduced wastewater reclamation performance in terms of membrane permeability and pollutant removal. In this work, it is demonstrated that intermittent electric field effect of Ti@SnSb electroresponsive spacer meshes optimized the microbial activity, reduced the accumulation of metabolites, and developed porous water flow passages within membrane fouling, which thus elevated the membrane permeability by 24.8%, along with a remarkable enhancement of up to 18.8% in pollutant removal and a stable sulfamethoxazole removal of 86.1% for more efficient wastewater reclamation. The porosity and reversibility of secondary cake layers directly resulted from the reduced adsorption capacity of foulants with Lewis acid sites on membrane surface with Lewis base sites, enhanced acid-base repulsion between foulants and primary fouling layers, and pronounced motility of Hartmannella protozoa characterized by blunt lobopodia. The secondary metabolic pathways of functional microorganisms for the degradation of sulfamethoxazole molecule backbones were also stimulated by intermittent electrical stimulation. It is expected that the in situ intermittent electric field effect of electroresponsive spacers opens up a new route to design a feasible nanofiltration hybrid system for effective wastewater reclamation with minimal extra energy consumption (0.24 kWh/m3) and carbon footprint (0.23 kg CO2e/m3)."
       }
     ],
-    "Communications Earth & Environment": [
+    "Microbiological Research": [
       {
-        "title": "Propagating wave-driven intraseasonal variation of Siberian wildfires amplified by strong wind",
-        "link": "https://www.nature.com/articles/s43247-026-04179-3",
-        "pub_date": "2026-12-06",
+        "title": "Biofilm formation in Shigella spp.: Molecular regulation, host-environment adaptation, and control strategies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142787/",
+        "pub_date": null,
         "authors": [
-          "Qinyao Zhou",
-          "Jing Yang",
-          "Yuxian Pan",
-          "Tao Zhu"
+          "Faleye OS",
+          "Faleye OO",
+          "Lee J"
         ],
-        "doi": "10.1038/s43247-026-04179-3",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
+        "doi": "10.1016/j.micres.2026.128866",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43142787",
         "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 06 December 2026; doi:10.1038/s43247-026-04179-3Mid–high-latitude intra-seasonal propagating waves drive intra-seasonal variability of Eastern Siberian wildfires, with extreme fire events tending to occur under the 16–46-day wildfire mode due to longer persistence of strong winds, as revealed by analysis based on reanalysis and fire spot observations."
-      }
-    ],
-    "Communications Biology": [
+        "article_type": "Review",
+        "abstract": "Shigella spp. remain important causes of bacillary dysentery and foodborne or waterborne diarrheal disease, with control increasingly complicated by multidrug-resistant and extensively drug-resistant lineages. Shigella pathogenesis has traditionally been explained through epithelial invasion, intracellular survival, type III secretion, and inflammation. However, this invasion-centered model does not fully explain survival during gastrointestinal transit or persistence in food-associated environments. Biofilm formation is emerging as a condition-dependent adaptive state, although its role in natural persistence and transmission remains incompletely defined. In Shigella flexneri, bile salts and glucose promote IcsA-dependent aggregation and biofilm formation, while pH, extracellular polysaccharides-eDNA interactions, and c-di-GMP signaling influence biofilm organization and virulence-associated traits. In Shigella sonnei, bile-responsive EvgS/EvgA-cAMP-CRP-YdeH signaling and UbiC-4-hydroxybenzoic acid-AaeR regulation link environmental sensing with biofilm development in the models examined, while comparable mechanisms in Shigella dysenteriae and Shigella boydii remain insufficiently characterized. Extracellular polymeric substance (EPS) composition influenced antibiotic tolerance in S. flexneri without a consistent causal relationship between biofilms and genetically mediated antimicrobial resistance. Furthermore, natural compounds, bacteriophages, and selected combination treatments inhibit biofilm development and can disrupt established biofilms, although efficacy varies with biofilm stages and experimental conditions. Reliance on biomass staining and simplified models limits conclusions about viable sessile-cell eradication, commercial sanitation, and host-associated biofilms. Therefore, species-specific mechanistic studies, realistic food-contact, polymicrobial, and host models are needed to establish the contribution of biofilms to Shigella persistence, transmission and control."
+      },
       {
-        "title": "iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques",
-        "link": "https://www.nature.com/articles/s42003-026-11468-2",
-        "pub_date": "2026-12-06",
+        "title": "Cryopreservation preserves the structure, functionality, and fermentation capacity of fermented table-olive microbiomes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142788/",
+        "pub_date": null,
         "authors": [
-          "Green Kim",
-          "Taehwan Oh",
-          "YoungMin Woo",
-          "Bon-Sang Koo",
-          "Seung Ho Baek",
-          "Eun-Ha Hwang",
-          "Yujin Kim",
-          "Dong Yeon Kim",
-          "You Jung An",
-          "June-Young Koh",
-          "Choong-Min Ryu",
-          "Victor Nizet",
-          "Jung Joo Hong"
+          "Ferrara M",
+          "De Simone N",
+          "Corvino A",
+          "Gialluisi K",
+          "Petruzzino G",
+          "Biasioli F",
+          "Moretti A",
+          "De Vero L",
+          "Capozzi V",
+          "Perrone G"
         ],
-        "doi": "10.1038/s42003-026-11468-2",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
+        "doi": "10.1016/j.micres.2026.128856",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43142788",
         "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11468-2iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques"
+        "article_type": "Journal Article",
+        "abstract": "Long-term preservation is necessary to unlock food microbiomes as biological resources relevant for scientific research and bio-based applications. Cryopreservation for the maintenance of food microbial communities has rarely been validated through direct reuse in food fermentation. This study investigated the preservation and technological recovery of naturally assembled microbiomes associated with natural-style/Greek-style and Sevillian-style/Spanish-style processing of cultivar Bella di Cerignola table olives from the 'La Bella della Daunia PDO' production context. Microbial consortia were stored at -80 °C for 1, 6 and 12 months using 15% glycerol or 15% dimethyl sulfoxide. Culture-dependent enumeration, community-level physiological profiling and RNA-based bacterial and fungal metabarcoding, and Biolog EcoPlate™ assessment evaluated preservation of these food microbiomes. After 12 months, both cryoprotectants maintained high microbial survival, with limited reductions in bacterial counts and substantial stability of yeast populations. The two processing-associated microbiomes retained their distinct dominant and core bacterial and fungal communities, although storage time and cryoprotectant caused taxon-specific shifts in relative abundance. Carbon-source utilisation, utilisation patterns, and functional-diversity indices were also largely maintained. Following sequential propagation, the recovered consortia reached approximately 7 log CFU/mL, acidified the growth media and remained functional under 5% NaCl. All microbiomes degraded 80-88% of the supplied oleuropein, with concomitant formation of hydroxytyrosol. To assess functionality directly in the food matrix, natural-style microbiomes preserved for 12 months were used to inoculate a new six-month olive fermentation. Inoculation increased recoverable microbial populations and reduced the final pH to 3.63-3.68, compared with 4.68 in the uninoculated control. Volatilomic analysis differentiated inoculated from spontaneous fermentations and associated microbiome reuse with distinct patterns of organic acids, ester-related signals and sulfur-containing compounds. Glycerol- and DMSO-preserved consortia produced broadly comparable fermentation and volatile profiles, although DMSO supported higher final counts on several culture media. These findings extend microbiome cryopreservation to a new table-olive cultivar, contrasting processing-derived communities with those routinely accessible at -80 °C. To our knowledge, they provide the first integrated demonstration, under the tested conditions, that a long-term cryopreserved table-olive microbiome can be recovered and directly reused as a stored whole-community inoculum in a new fermentation."
       }
     ]
   }
