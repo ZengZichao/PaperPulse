@@ -1,0 +1,1468 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:46:32.488685+00:00",
+  "total_journals": 20,
+  "total_articles": 71,
+  "journals": {
+    "Briefings in Bioinformatics": [
+      {
+        "title": "Beyond benchmark accuracy: machine-learning turnover-number predictors require system-level validation",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag660/9191552?rss=1",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1093/bib/bbag660",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractEnzyme turnover numbers (kcat) are essential for kinetic models and enzyme-constrained genome-scale metabolic model (ecGEMs), but measured values are sparse and therefore increasingly estimated using machine learning (ML). Although ML predictors are commonly evaluated by global regression metrics, their practical utility depends on how errors propagate through downstream models. We benchmarked six current kcat predictors on a curated BRENDA-derived dataset and five on EnzyExtract, and quantified sequence-level similarity between each benchmark and the available training sets. We then used the predicted kcat values to parameterize ecGEMs of Saccharomyces cerevisiae and evaluated growth predictions across 19 conditions. We find that benchmark accuracy is moderate on the BRENDA-derived dataset and drops sharply to at most $R^{2} \\le{0.20}$ on EnzyExtract. Exact training-sequence matches likewise declined strongly, although sequence overlap alone did not explain the different magnitudes of performance loss. Benchmark ranking also failed to predict downstream performance: none of the tool-specific ecGEMs consistently reproduced the observed variation in growth. In glucose minimal medium, the weakest benchmark performer produced the most accurate growth prediction, whereas higher-ranked predictors showed larger deviations. We traced this mismatch to localized errors at high-leverage constraints, where underpredicted mitochondrial ADP/ATP carrier turnover restricted adenine nucleotide exchange and imposed an apparent limitation on cytosolic ATP supply. Relaxing the carrier constraint shifted predicted growth toward the experimental reference. Thus, ML-derived kcat values can alter both quantitative predictions and the phenotype inferred by a mechanistic model supporting application-driven validation in the downstream systems they are intended to inform."
+      },
+      {
+        "title": "MMSMv: a molecular property prediction model based on motif-molecular dual-graph synergy and multi-view feature fusion",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag675/9191544?rss=1",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1093/bib/bbag675",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractEffective molecular feature representation and the extraction of high-quality molecular features for accurately predicting molecular properties are crucial in many fields, such as computational drug and material discovery. Although molecular feature representation methods based on molecular fingerprints, SMILES sequences, molecular graphs, and molecular images have been applied to molecular property prediction in recent years, each has certain limitations. Moreover, single-view molecular feature representation methods have the drawback of incomplete and insufficient information representation. To address these issues, we propose a motif-molecular dual-graph synergy representation method to effectively capture global and local key substructure features (such as functional groups) within molecular graphs, thereby addressing the issue that certain key substructures are often overlooked or inadequately considered in molecular graph feature learning. Furthermore, we treat five different molecular representations as five different views of the molecule and propose a multi-view molecular feature representation learning framework called MMSMv for predicting molecular properties to address the problem of incomplete and insufficient information representation in traditional molecular feature representation methods, thereby improving molecular property prediction. Extensive experiments were conducted to evaluate MMSMv against state-of-the-art models on 17 benchmark datasets. The experimental results demonstrate that MMSMv achieves state-of-the-art performance on 13 benchmark datasets, validating its rationale and effectiveness in molecular property prediction."
+      }
+    ],
+    "npj Biofilms & Microbiomes": [
+      {
+        "title": "Bifidobacterium depletion: core gut microbiome signatures of primary paediatric intussusception across Mastadenovirus detection strata",
+        "link": "https://www.nature.com/articles/s41522-026-01209-y",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Min Yang",
+          "Jiaman Zhao",
+          "Luhan Wang",
+          "Xianfeng Rao",
+          "Anqi Huang",
+          "Peijian Zhang",
+          "Yujun Guo",
+          "Shengbo Sun",
+          "Zhaohua Zhong",
+          "Xianjun Rao",
+          "Shouxing Duan",
+          "Qingbo Cui"
+        ],
+        "doi": "10.1038/s41522-026-01209-y",
+        "journal": "npj Biofilms & Microbiomes",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biofilms and Microbiomes, Published online: 07 December 2026; doi:10.1038/s41522-026-01209-yBifidobacterium depletion: core gut microbiome signatures of primary paediatric intussusception across Mastadenovirus detection strata"
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Data‐Driven Design of MXenes for Energy Storage: From Structure Engineering to AI‐Guided Discovery",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79101?af=R",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Digambar S. Sawant, Sampada V. Chavan, Heena S. Mulla, Chetankumar D. Chavare, Shriniwas B. Kulkarni, Deepak P. Dubal, Gaurav M. Lohar"
+        ],
+        "doi": "10.1002/advs.79101",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Nature Genetics": [
+      {
+        "title": "Rare variant analyses identify coronary artery disease susceptibility genes and suggest HEATR5A and IFIH1 as therapeutic targets",
+        "link": "https://www.nature.com/articles/s41588-026-02840-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Anna Helgadottir",
+          "Vinicius Tragante",
+          "Gardar Sveinbjornsson",
+          "Erna Ivarsdottir",
+          "Solveig Gretarsdottir",
+          "Gudmar Thorleifsson",
+          "Valgerdur Steinthorsdottir",
+          "Audunn S. Snaebjarnarson",
+          "Rosa B. Thorolfsdottir",
+          "Hildur M. Aegisdottir",
+          "Ingileif Jonsdottir",
+          "Saedis Saevarsdottir",
+          "Thorunn Olafsdottir",
+          "Brynjar O. Jensson",
+          "Lilja Stefansdottir",
+          "Asmundur Oddsson",
+          "Hannes Helgason",
+          "Astros Skuladottir",
+          "Gyda Bjornsdottir",
+          "Unnur Styrkarsdottir",
+          "Asgeir Sigurdsson",
+          "Valentin Y. Walker",
+          "Eirikur Steingrimsson",
+          "Hannes Eggertsson",
+          "Bjarni V. Halldorsson",
+          "Jona Saemundsdottir",
+          "Olafur Th. Magnusson",
+          "Gisli Masson",
+          "Jonas Ghouse",
+          "Johan Skov Bundgaard",
+          "Joseph Dowsett",
+          "Christina Mikkelsen",
+          "Henrik Ullum",
+          "Mette Skou Bentsen",
+          "Erik Sørensen",
+          "Søren Brunak",
+          "Christian Erikstrup",
+          "Liam James Elgaard Quinn",
+          "Christian Erikstrup",
+          "Daniel Fannar Gudbjartsson",
+          "Emil L. Sigurdsson",
+          "Bjorn L. Thorarinsson",
+          "Isleifur Olafsson",
+          "Runolfur Palsson",
+          "Rafn Benediktsson",
+          "Stacey Knight",
+          "Kirk Knowlton",
+          "Lincoln Nadauld",
+          "Ole Birger Vesterager Pedersen",
+          "Sisse Rye Ostrowski",
+          "Henning Bundgaard",
+          "David O. Arnar",
+          "Unnur Thorsteinsdottir",
+          "Patrick Sulem",
+          "Daniel Fannar Gudbjartsson",
+          "Hilma Holm",
+          "Kari Stefansson"
+        ],
+        "doi": "10.1038/s41588-026-02840-3",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 07 December 2026; doi:10.1038/s41588-026-02840-3Rare variant analyses revealed new associations with coronary artery disease, including three susceptibility genes identified through an excess burden of predicted loss-of-function variants and six genes containing rare missense variants individually associated with disease risk."
+      }
+    ],
+    "Nature Methods": [
+      {
+        "title": "AI agents for biology",
+        "link": "https://www.nature.com/articles/s41592-026-03418-x",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Samuel Alber",
+          "James Zou"
+        ],
+        "doi": "10.1038/s41592-026-03418-x",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03418-xAI agents use large language models and scientific tools to help biologists conduct computational analysis, perform literature reviews and discover new biological insights."
+      },
+      {
+        "title": "How to cope with teasing for being too nerdy",
+        "link": "https://www.nature.com/articles/s41592-026-03324-2",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Vivien Marx"
+        ],
+        "doi": "10.1038/s41592-026-03324-2",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03324-2Suggestions and tips from Brain Bee winners in high school and college."
+      },
+      {
+        "title": "Deep learning charts the excitation–inhibition balance of the brain throughout the lifespan",
+        "link": "https://www.nature.com/articles/s41592-026-03294-5",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1038/s41592-026-03294-5",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03294-5A deep neural network accelerates the parameter estimation of biophysical models of brain circuits by 50–100-fold, which makes individual-level fitting practical at population scale. Applied to 12,005 people who ranged in age from 4.5 to 98.4 years, the approach reveals how the cortical excitation–inhibition balance changes across the human lifespan."
+      },
+      {
+        "title": "ToolUniverse: an open platform for democratizing AI scientists",
+        "link": "https://www.nature.com/articles/s41592-026-03412-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Shanghua Gao",
+          "Richard Zhu",
+          "Pengwei Sui",
+          "Zhenglun Kong",
+          "Sufian Aldogom",
+          "Yepeng Huang",
+          "Ayush Noori",
+          "Reza Munaf Abdulrasul Velji Shamji",
+          "Krishna Parvataneni",
+          "Theodoros Tsiligkaridis",
+          "Marinka Zitnik"
+        ],
+        "doi": "10.1038/s41592-026-03412-3",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03412-3ToolUniverse: an open platform for democratizing AI scientists"
+      },
+      {
+        "title": "De novo design of RNA and nucleoprotein complexes",
+        "link": "https://www.nature.com/articles/s41592-026-03340-2",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Andrew Favor",
+          "Riley Quijano",
+          "Elizaveta Chernova",
+          "Andrew Kubaney",
+          "Connor Weidle",
+          "Morgan A. Esler",
+          "Lilian McHugh",
+          "Ann Carr",
+          "Yang Hsia",
+          "David Juergens",
+          "Kenneth D. Carr",
+          "Paul T. Kim",
+          "Yuliya Politanska",
+          "Enisha Sehgal",
+          "Paul S. Kwon",
+          "Robert J. Pecoraro",
+          "Cameron Glasscock",
+          "Andrew J. Borst",
+          "Frank DiMaio",
+          "Barry L. Stoddard",
+          "David Baker"
+        ],
+        "doi": "10.1038/s41592-026-03340-2",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03340-2RFDpoly extends de novo design from proteins to nucleic acids, enabling the design of new RNA folds and nucleoprotein complexes within a unified generative framework."
+      },
+      {
+        "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
+        "link": "https://www.nature.com/articles/s41592-026-03386-2",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Maojun You",
+          "Runze Xie",
+          "Mingpu Shi",
+          "Hui Chen",
+          "Yuanzhong Tu",
+          "Yanan Gao",
+          "Ping Gao",
+          "Xin Guan",
+          "Xiangyang Zeng",
+          "Songsong Yuan",
+          "Wenhua Li",
+          "Geoffrey J. Markowitz",
+          "Yisong Wan",
+          "Fu-Sheng Wang",
+          "Fuping Zhang",
+          "Jizhong Lou",
+          "Pengyuan Yang"
+        ],
+        "doi": "10.1038/s41592-026-03386-2",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03386-2TAI-seq simultaneously profiles the transcriptome, accessible chromatin and full-length immune repertoire, providing insights into how peripheral T cell clonal enrichment is regulated."
+      },
+      {
+        "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN",
+        "link": "https://www.nature.com/articles/s41592-026-03313-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Andrew Kubaney",
+          "Andrew Favor",
+          "Raktim Mitra",
+          "Lilian McHugh",
+          "Robert J. Pecoraro",
+          "Justas Dauparas",
+          "Cameron Glasscock",
+          "David Baker"
+        ],
+        "doi": "10.1038/s41592-026-03313-5",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03313-5NA-MPNN is a deep learning model that designs nucleic acid sequences compatible with target three-dimensional structures and predicts protein–DNA binding specificity."
+      },
+      {
+        "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing",
+        "link": "https://www.nature.com/articles/s41592-026-03365-7",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Chuan-Hui Wang",
+          "Chong Teng",
+          "Junwei Lucas Bao",
+          "Huiqing Zhou"
+        ],
+        "doi": "10.1038/s41592-026-03365-7",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 07 December 2026; doi:10.1038/s41592-026-03365-7This article presents a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. An m6A eraser (FTO-818) evolved using this platform shows a 13-fold enhancement in catalytic efficiency compared with the wild-type FTO."
+      }
+    ],
+    "Nature": [
+      {
+        "title": "Versatile antibody defangs two types of snake-venom toxins",
+        "link": "https://www.nature.com/articles/d41586-026-03901-7",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1038/d41586-026-03901-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7Immune molecule protects mice against lethal compounds made by some species of cobra and mamba."
+      },
+      {
+        "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+        "link": "https://www.nature.com/articles/d41586-026-04002-1",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Andrew Robinson"
+        ],
+        "doi": "10.1038/d41586-026-04002-1",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-04002-1Andrew Robinson reviews five of the best science picks."
+      },
+      {
+        "title": "Cracked — researchers solve the paradox of egg shells",
+        "link": "https://www.nature.com/articles/d41586-026-03990-4",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1038/d41586-026-03990-4",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03990-4Strong but breakable bird eggs give up their secrets."
+      },
+      {
+        "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+        "link": "https://www.nature.com/articles/s41586-026-11515-2",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Ke Wang",
+          "Junping Fan",
+          "Huiwen Chen",
+          "Bo Huang",
+          "Cheng Chi",
+          "Rui Yan",
+          "Di Wu",
+          "Feng Zhou",
+          "Wenhua Zhang",
+          "Juquan Jiang",
+          "Xiaoguang Lei",
+          "Daohua Jiang"
+        ],
+        "doi": "10.1038/s41586-026-11515-2",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11515-2Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ"
+      },
+      {
+        "title": "Will vibe-coded software help your research?",
+        "link": "https://www.nature.com/articles/d41586-026-03814-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Dhruv Shenai"
+        ],
+        "doi": "10.1038/d41586-026-03814-5",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools."
+      },
+      {
+        "title": "Beyond big pharma: these innovative routes can transform drug development",
+        "link": "https://www.nature.com/articles/d41586-026-03960-w",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Suerie Moon"
+        ],
+        "doi": "10.1038/d41586-026-03960-w",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03960-wAlternative models provide more reliable ways to develop medicines so that they are available around the world."
+      },
+      {
+        "title": "How secret work by female programmers laid the foundations for computing",
+        "link": "https://www.nature.com/articles/d41586-026-03963-7",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Jean J. Ryoo"
+        ],
+        "doi": "10.1038/d41586-026-03963-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03963-7Stories of women at the US National Security Agency raise questions about who controls technology today."
+      },
+      {
+        "title": "Cancer vaccines: how to achieve access for all",
+        "link": "https://www.nature.com/articles/d41586-026-03966-4",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Vinod P. Balachandran",
+          "Erin Patterson",
+          "Selwyn M. Vickers"
+        ],
+        "doi": "10.1038/d41586-026-03966-4",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03966-4Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit."
+      },
+      {
+        "title": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+        "link": "https://www.nature.com/articles/d41586-026-03964-6",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": "10.1038/d41586-026-03964-6",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03964-6Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column."
+      },
+      {
+        "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+        "link": "https://www.nature.com/articles/d41586-026-03764-y",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Sima Barmania"
+        ],
+        "doi": "10.1038/d41586-026-03764-y",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03764-yAnnette Sohn explains how being open to opportunities led her to switch from a focus in paediatrics."
+      },
+      {
+        "title": "Five joys and four frustrations of a life in science",
+        "link": "https://www.nature.com/articles/d41586-026-03967-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Linda Nordling"
+        ],
+        "doi": "10.1038/d41586-026-03967-3",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03967-3From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes their work days better — or worse."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Nickel-catalyzed enantioselective C(sp3)-C(sp3) cross-coupling of styrenyl aziridines with unactivated olefins",
+        "link": "https://www.nature.com/articles/s41467-026-79897-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Yunqi Liu",
+          "Yehan Hong",
+          "Yang Gao"
+        ],
+        "doi": "10.1038/s41467-026-79897-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79897-5Enantioconvergent C(sp3)–C(sp3) coupling offers efficient access to chiral amines, but aziridine ring-opening with unactivated olefins remains challenging. Here, the authors report a practical Ni-catalyzed asymmetric coupling that converts racemic styrenyl aziridines into diverse phenethylamines with high enantioselectivity and broad functional-group tolerance."
+      },
+      {
+        "title": "Continuous input drives motor cortical dynamics during reaching",
+        "link": "https://www.nature.com/articles/s41467-026-79438-0",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Hongwei Mao",
+          "Brady A. Hasse",
+          "Andrew B. Schwartz"
+        ],
+        "doi": "10.1038/s41467-026-79438-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79438-0Here, the authors show that during reaching, sequential state transitions in motor cortical activity can be explained using directionally-tuned behavior-modulated input to data-constrained network models."
+      },
+      {
+        "title": "In situ optical monitoring reveals non-self-limiting growth of polyamide films governing nanofiltration performance",
+        "link": "https://www.nature.com/articles/s41467-026-80355-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Juntao Xing",
+          "Senlin Shao",
+          "Baolong Mi",
+          "Xiangfang Liu",
+          "Jiajia Lu",
+          "Shenghua Zhou",
+          "Fangshu Qu",
+          "Chuyang Y. Tang"
+        ],
+        "doi": "10.1038/s41467-026-80355-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80355-5Designing polyamide nanofiltration membranes is vital for water purification, though it is challenging to achieve in situ monitoring of polymer formation. Here the authors design a non-invasive probe by measuring optical absorbance to track interfacial polymerization."
+      },
+      {
+        "title": "Polymorphic topological retrocycloaddition enables controllable solid-state self-healing",
+        "link": "https://www.nature.com/articles/s41467-026-80339-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Wenyan Yang",
+          "Jieqiong Xu",
+          "Shengyong Deng",
+          "Peifa Wei"
+        ],
+        "doi": "10.1038/s41467-026-80339-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80339-5Controllable reversible and irreversible self-healing in a single crystalline system remains a major challenge. Here the authors report a single-molecule crystalline system that enables dual-mode self-healing through polymorph-dependent photoreactivity and a bond cleavage mechanism’"
+      },
+      {
+        "title": "β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality",
+        "link": "https://www.nature.com/articles/s41467-026-79851-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Juan Cui",
+          "Ximan Kong",
+          "Liang Tang",
+          "Xiaoyu Yu",
+          "Yuejiao Yu",
+          "Chengwei Liang",
+          "Xue Zhao",
+          "Cheng Fei",
+          "Yanhui Jing",
+          "Jian Sun",
+          "Wenfu Chen"
+        ],
+        "doi": "10.1038/s41467-026-79851-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-79851-5Rice storage stability and eating quality are often negatively correlated. Here, the authors describe the cloning of SEQ6, a β-ketoacyl-CoA synthase-encoding gene, and show that it simultaneously improves both storage stability and eating quality in rice."
+      },
+      {
+        "title": "Structural basis of translation in transcription-translation coupling",
+        "link": "https://www.nature.com/articles/s41467-026-80040-7",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Jing Zhang",
+          "Guoliang Lu",
+          "Wei Zhou",
+          "Vadim Molodtsov",
+          "Ziyun Cheng",
+          "Yu Zhang",
+          "Ruoxuan Li",
+          "Zhaoxuan Jiang",
+          "Mingxia Yang",
+          "Li Li",
+          "Huihui Shao",
+          "Wei Lin",
+          "Xiaogen Zhou",
+          "Richard H. Ebright",
+          "Jinzhong Lin",
+          "Chengyuan Wang"
+        ],
+        "doi": "10.1038/s41467-026-80040-7",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80040-7Bacteria couple transcription and translation for efficient protein expression. Here, the authors report cryo-EM structures of transcription-translation complexes at each translation stage, revealing how loosely coupled, tightly coupled, and collided states interconvert and accommodate ribosome movements."
+      },
+      {
+        "title": "Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants",
+        "link": "https://www.nature.com/articles/s41467-026-80290-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Yue Huang",
+          "Yuxiang Zhao",
+          "Xuemei Mao",
+          "Tong Zhang"
+        ],
+        "doi": "10.1038/s41467-026-80290-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80290-5Microeukaryotes are disproportionately important in wastewater treatment plants. This study constructs a global eukaryotic gene catalogue for activated sludge and reveals their diversity, environmental drivers, biogeography, and community assembly."
+      },
+      {
+        "title": "Assembly and conformational dynamics of insect odorant receptors",
+        "link": "https://www.nature.com/articles/s41467-026-80064-z",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Yining Jiang",
+          "Jiawei Zhao",
+          "Zhaokun Wang",
+          "Roshinie Persaud",
+          "Josefina del Mármol",
+          "Simon Scheuring"
+        ],
+        "doi": "10.1038/s41467-026-80064-z",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 07 December 2026; doi:10.1038/s41467-026-80064-zInsect odorant receptors were thought to form rigid, tetrameric channels. Here, authors use high-speed atomic force microscopy to reveal they are dynamic, exchanging subunits between oligomers and switching between square and ‘pinched’ conformations."
+      }
+    ],
+    "Genome Biology and Evolution": [
+      {
+        "title": "Proliferation of transposable elements on caenophidian snake sex chromosomes and potential impacts on genome dysregulation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145963/",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Alderman MG",
+          "Farleigh K",
+          "Perry BW",
+          "Schield DR"
+        ],
+        "doi": "10.1093/gbe/evag301",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43145963",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sex-limited chromosomes accumulate repetitive regions in the absence of recombination because of the reduced capacity for purifying selection to purge transposable elements (TEs) with potentially harmful effects on the heterogametic sex. We take advantage of female genome assemblies to study the proliferation and expression of TEs across caenophidian snakes sharing ancestral ZW sex chromosomes and to understand the influence these may have on genome instability. We find that, against a highly repetitive genomic background (∼50% repeats), the W chromosome is strongly enriched for TEs, with patterns of W-linked TE divergence illustrating bursts of activity at key stages of caenophidian evolution. Despite the W chromosome harboring a disproportionate amount of genomic repeat content, we do not find evidence for a female-bias in copy number of putatively active elements, which is similar between the Z and W chromosomes. However, patterns of TE expression do suggest a potentially negative effect of the W chromosome and align with predictions under a 'heterochromatin sink' model of genome dysregulation, wherein the W chromosome sequesters finite components of the TE silencing machinery. We also observe levels of Z-linked TE expression greater than expected in females, raising the possibility that the presence of the W chromosome has a disproportionate impact on dysregulation of the Z chromosome. Our results suggest that the female-limited chromosomes of snakes have important genome regulatory effects beyond sex determination and gene dosage, with potential impacts on sex-specific survival and reproduction and the evolution of genetic incompatibilities between populations."
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Climate expands cultivation frontiers and socioeconomic factors shape crop redistribution in Northeast China",
+        "link": "https://www.nature.com/articles/s43247-026-04270-9",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Qiyuan Hu",
+          "Xiang Gao",
+          "Yishan Li",
+          "Lai Gan",
+          "Mengyao Li",
+          "Tianbao Zhang",
+          "Shenglong Xie",
+          "Haoran Zhao",
+          "Josep Peñuelas",
+          "Jordi Sardans",
+          "Olli Varis",
+          "Alexey Voinov",
+          "Yang Xie",
+          "Fei Lun"
+        ],
+        "doi": "10.1038/s43247-026-04270-9",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 07 December 2026; doi:10.1038/s43247-026-04270-9Climate expands cultivation frontiers and socioeconomic factors shape crop redistribution in Northeast China"
+      }
+    ],
+    "Nature Geoscience": [
+      {
+        "title": "Nitrogen and iron redox coupling altered iron formation composition in a cooling Precambrian ocean",
+        "link": "https://www.nature.com/articles/s41561-026-02146-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Liuqin Huang",
+          "Yanlong Dong",
+          "Li Ma",
+          "Linxin Li",
+          "Nicole X. Nie",
+          "Geng Wu",
+          "Hongchen Jiang",
+          "Hailiang Dong"
+        ],
+        "doi": "10.1038/s41561-026-02146-3",
+        "journal": "Nature Geoscience",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Geoscience, Published online: 07 December 2026; doi:10.1038/s41561-026-02146-3As the Precambrian ocean cooled, redox coupling of iron and nitrogen may have enabled a switch from high-temperature magnetite-rich banded iron formation to a haematite-dominated mineralogy at low temperature, according to a hot spring analogue study."
+      }
+    ],
+    "Nature Climate Change": [
+      {
+        "title": "Heat perceptions embodied in social media",
+        "link": "https://www.nature.com/articles/s41558-026-02788-6",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Fangzheng Lyu"
+        ],
+        "doi": "10.1038/s41558-026-02788-6",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 07 December 2026; doi:10.1038/s41558-026-02788-6Heat exposure is commonly measured using physical indicators, but its effects are also felt through daily disruption and emotional responses. Now two studies offer in-depth perspectives towards the emotional dimension of heat exposure by analysing social media posts."
+      },
+      {
+        "title": "Soil life in climate crediting",
+        "link": "https://www.nature.com/articles/s41558-026-02826-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Michael Schloter",
+          "Carsten W. Mueller",
+          "Stefanie Schulz",
+          "Richard D. Bardgett"
+        ],
+        "doi": "10.1038/s41558-026-02826-3",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 07 December 2026; doi:10.1038/s41558-026-02826-3Soil-carbon targets risk rewarding a measurable stock while neglecting the biodiversity and biological activity that sustain soil functions and resilience. Crediting should therefore link verified climate benefits to safeguards for the living soil."
+      },
+      {
+        "title": "Attention–emotion signatures of urban heat perception",
+        "link": "https://www.nature.com/articles/s41558-026-02799-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Meizi You",
+          "Tianren Yang",
+          "Jianxiang Huang",
+          "Waishan Qiu",
+          "Zhengyu Yang",
+          "ChengHe Guan",
+          "Yuming Guo",
+          "John S. Ji"
+        ],
+        "doi": "10.1038/s41558-026-02799-3",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 07 December 2026; doi:10.1038/s41558-026-02799-3Urban heat perceptions lack nuanced insight into emotional responses and contextual framing. This study develops an attention–emotion framework applied to social media data in four countries, showing that attention–emotion pairings exhibit both stable signatures and context-sensitive variations."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Lattice Oxygen and Cu2+ Site-Boosted Internal SCR over Mesoporous LaCuxMn1-xO3 Overcome the Intrinsic Trade-Off between Activity and N2 Selectivity in n-Butylamine Oxidation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145952/",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Ma M",
+          "Yang T",
+          "Gao H",
+          "Feng X",
+          "Chen Y",
+          "Xiang J",
+          "Wong RJ",
+          "Liu Q",
+          "Li L",
+          "He C"
+        ],
+        "doi": "10.1021/acs.est.6c09433",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43145952",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Overcoming the intrinsic trade-off between superior N2 selectivity and activity in the catalytic oxidation of nitrogen-containing volatile organic compounds (NVOCs), as well as enabling their efficient and stable purification, is a long-standing challenge. Herein, we effectively addressed these issues by engineering mesoporous LaCuxMn1-xO3 perovskite catalysts with oxygen vacancy concentrations precisely tuned by Cu doping content. The results demonstrate that LaCu0.4Mn0.6O3, with the highest lattice oxygen species (Olatt) content, exhibits 100% CO2 yield at 300 °C and superior N2 selectivity of up to 93.9% at 350 °C in n-butylamine oxidation, remarkably outperforming LaMnO3 with an N2 selectivity of 85.5%. Olatt facilitates C-C bond cleavage and deep oxidation of undesirable byproducts, such as acetate and aldehydes, to CO2. For the transformation of N-containing species, at temperatures below 250 °C, Olatt promotes NO2 formation and thereby accelerates the internal fast selective catalytic reduction reaction (fast SCR); at high temperatures above 250 °C, Cu-doped content governs the internal SCR (i-SCR) efficiency, endowing LaCu0.4Mn0.6O3 with the ability to suppress N-containing toxic byproducts such as NH3 and NOx within a wide temperature window. This work elucidates the microscopic cooperative mechanism of the Olatt and Cu sites in regulating the transformation of N species to N2, offering a vital basis for the rational design of advanced catalysts for efficient NVOCs purification."
+      },
+      {
+        "title": "Transforming Human Settlements for Environment, Sustainability, Health, Climate Resilience, and Equity in the 21st Century: A Social-Ecological-Infrastructural-Urban Systems Science.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145806/",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Ramaswami A"
+        ],
+        "doi": "10.1021/acs.est.6c10317",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43145806",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The world's sustainable development goals include advancing resource sustainability within planetary boundaries, human health, greenhouse gas (GHG) mitigation, climate resilience, and social equity. A new interdisciplinary social-ecological-infrastructural-urban system (SEIUS) science has emerged that views human settlements and associated physical provisioning systems as a singular action arena that can simultaneously advance these multiple goals. The key provision systems that supply energy, mobility, water, food, shelter (built materials), and waste management services are dominant drivers of natural resource use, large-scale environmental degradation, and multipollutant emissions in the Anthropocene, while also being vulnerable to climate disruption impacting people and the economy at the local scale. Hence, simultaneously transforming these key physical provision systems serving human settlements offers a systemic approach to achieve pollution mitigation, resource sustainability, health, climate resilience, and social equity. This perspective seeks to (1) define the core ideas underlying the interdisciplinary SEIUS science of transforming human settlements and physical provisioning systems toward multiple societal goals; (2) identify key methodological developments of this subfield, integrating environmental science and engineering, industrial ecology, and sustainability science; and (3) explore emerging frontier research topics and associated theories/hypotheses that can mature this field from framework to science in the coming decade."
+      },
+      {
+        "title": "The North-South Divide in Drivers of Renewable Energy Embodied in Global Trade.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145800/",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Cheng Y",
+          "Yang Y"
+        ],
+        "doi": "10.1021/acs.est.6c04388",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43145800",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Energy transition has increased renewable energy inputs in traded goods, while expanding trade scale has driven up total embodied renewable energy (ERE). However, whether this growth stems from energy transition (energy structure effect) or trade expansion (scale effect) remains unclear, a distinction essential for understanding the decoupling of trade from environmental impacts post-Paris. Here, we analyze ERE flows and drivers across 145 countries from 1997 to 2022. Results show that ERE trade exhibits an eastward shift, with major exporters shifting from Western economies to emerging Asian markets. Energy structure (explaining 59.2% of growth) has overtaken trade volume (37.8%) as the dominant driver of global ERE growth post-Paris. Crucially, our analysis unveils a previously undocumented North-south divergence in these drivers. For most regions, ERE export growth to the Global North is now driven by energy structure, whereas that to the Global South typically remains scale-driven. These findings highlight systemic progress in energy transition but warn that such mechanistic disparities may exacerbate global inequalities."
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "Parallel Genomic Divergence Across a Deep Phylogenetic Divide in Sympatric Oak Species Pairs",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70692?af=R",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Desanka Lazić, Andrew L. Hipp, Katharina B. Budde, Hieu Cao, John E. Carlson, Oliver Gailing"
+        ],
+        "doi": "10.1111/mec.70692",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      },
+      {
+        "title": "Shared Resources and Divergent Microbiomes: Ecological Differentiation in a Recent Radiation of Extremophile Cichlids",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70686?af=R",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Michael R. M. Lawson, Antonia G. P. Ford, Gavin J. Horsburgh, Paul J. Parsons, Asilatu H. Shechonge, Julia J. Day, Kanchon K. Dasmahapatra"
+        ],
+        "doi": "10.1111/mec.70686",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      },
+      {
+        "title": "Pleistocene Codivergence and Drainage‐Mediated Lineage Boundaries in a Florida Snake Species Complex (Colubridae: Tantilla)",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70700?af=R",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Benjamin W. Genter, Coleman M. Sheehy III, Edward A. Myers"
+        ],
+        "doi": "10.1111/mec.70700",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      },
+      {
+        "title": "microRNA Expression During Early Development in the Coral Acropora digitifera",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70689?af=R",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Mila Grinblat, Arie Fridrich, Ira Cooke, Yehu Moran, Roger Huerlimann, Ramona Brunner, Natalia Andrade‐Rodriguez, Aurelie Moya, Yossi Loya, Nobuo Ueda, Eldon E. Ball, David J. Miller"
+        ],
+        "doi": "10.1111/mec.70689",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      }
+    ],
+    "Nature Ecology & Evolution": [
+      {
+        "title": "Similar trophic levels in dinosaur and modern ecosystems",
+        "link": "https://www.nature.com/articles/s41559-026-03248-2",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Mason A. Scher",
+          "Jennifer N. Leichliter",
+          "Thomas Tütken",
+          "Henry C. Fricke",
+          "Tina Lüdecke",
+          "Tyler R. Lyson",
+          "John A. Higgins",
+          "Gerald H. Haug",
+          "Daniel M. Sigman",
+          "Alfredo Martínez-García"
+        ],
+        "doi": "10.1038/s41559-026-03248-2",
+        "journal": "Nature Ecology & Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Ecology & Evolution, Published online: 07 December 2026; doi:10.1038/s41559-026-03248-2Here the authors use nitrogen isotopes from dental enamel to reconstruct the diet and trophic ecology of dinosaurs from the Late Cretaceous and Late Jurassic. The resulting trophic structure closely resembles those seen in modern and Pliocene mammalian communities."
+      }
+    ],
+    "Nature Water": [
+      {
+        "title": "Pricing is not a solution for agricultural water sustainability",
+        "link": "https://www.nature.com/articles/s44221-026-00761-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Paolo D’Odorico",
+          "Jampel Dell’Angelo",
+          "R. Quentin Grafton",
+          "Davide D. Chiarelli",
+          "Benji Reade Malagueño",
+          "Maria Cristina Rulli"
+        ],
+        "doi": "10.1038/s44221-026-00761-3",
+        "journal": "Nature Water",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Water, Published online: 07 December 2026; doi:10.1038/s44221-026-00761-3Water pricing to solve water challenges is often portrayed as a silver bullet. Yet effective solutions to water insecurity require governance frameworks that account for the environmental, economic and societal dimensions of water systems."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "Vitamin K and leucine ameliorate lysosomal dysfunction and neuronal defects caused by SBF1 mutations",
+        "link": "https://www.nature.com/articles/s42003-026-11452-w",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Chiung-Ya Chen",
+          "Yi-Chun Shih",
+          "Ching-Yen Tsai",
+          "Yi-Ping Hsueh"
+        ],
+        "doi": "10.1038/s42003-026-11452-w",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11452-wVitamin K and leucine ameliorate lysosomal dysfunction and neuronal defects caused by SBF1 mutations"
+      },
+      {
+        "title": "Multitarget antiviral therapy extends the treatment window and preserves durable protection in lethal influenza A infection",
+        "link": "https://www.nature.com/articles/s42003-026-11467-3",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Rosemary Roberts",
+          "Steven Smith",
+          "Hannah Bryant",
+          "Leigh Ann Wiggins",
+          "A. Michele Schuler",
+          "Marie E. Migaud",
+          "Robert A. Barrington",
+          "Mike T. Lin",
+          "Jin H. Kim"
+        ],
+        "doi": "10.1038/s42003-026-11467-3",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11467-3Multitarget antiviral therapy extends the treatment window and preserves durable protection in lethal influenza A infection"
+      },
+      {
+        "title": "Rbm24 deficiency impairs follicular development and fertility by attenuating Smad2 signaling",
+        "link": "https://www.nature.com/articles/s42003-026-10981-8",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Jing Liu",
+          "Xiaoxia Wang",
+          "Keyue Li",
+          "Shanshan Wang",
+          "Wenhao Sun",
+          "Xiaocong Chen",
+          "Shuangbo Kong",
+          "Kexin Yu",
+          "Yuqing Liu",
+          "Yuqing Li",
+          "Huawei Zhang",
+          "Jiangong Lu",
+          "Yuxiu Liu",
+          "Daqian Sun",
+          "Ying Yang",
+          "Juan Li",
+          "Xiuqin Xu"
+        ],
+        "doi": "10.1038/s42003-026-10981-8",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-10981-8Using knockout mouse models, this study elucidates that RBM24 sustains follicular development and mouse fertility by enhancing Smad2 mRNA stability. It highlights the crucial role of post-transcriptional regulation in folliculogenesis."
+      },
+      {
+        "title": "Ensemble-conditioned inverse folding enables scalable and diverse protein binder design",
+        "link": "https://www.nature.com/articles/s42003-026-10807-7",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Andrejs Tučs",
+          "Liyao Wang",
+          "Takanori Uzawa",
+          "Koji Tsuda"
+        ],
+        "doi": "10.1038/s42003-026-10807-7",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-10807-7Wang et al. present FlexMPNN, an ensemble-conditioned inverse folding framework for protein binder design using efficiently generated backbone conformational ensembles. FlexMPNN increases sequence diversity while maintaining experimentally validated binding performance and substantially reduces the computational cost compared with MD-based ensemble generation."
+      },
+      {
+        "title": "Rotation angle dependent Na+ binding and release in the VO motor revealed by molecular dynamics",
+        "link": "https://www.nature.com/articles/s42003-026-11442-y",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Satoshi Yasuda",
+          "Masao Inoue",
+          "Kano Suzuki",
+          "Mitsunori Ikeguchi",
+          "Takeshi Murata"
+        ],
+        "doi": "10.1038/s42003-026-11442-y",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11442-yRotation angle dependent Na+ binding and release in the VO motor revealed by molecular dynamics"
+      },
+      {
+        "title": "The conjunction of ribosomal protein L27A and cGAS leading to SCD1 mediated ferroptosis in meningioma",
+        "link": "https://www.nature.com/articles/s42003-026-11393-4",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Jinlian Liang",
+          "Boya Huang",
+          "Cheng Wei",
+          "Yuan-Wei Zhang",
+          "Xiaogen Tang",
+          "Kai Cheng",
+          "Yizhen Tian",
+          "Tingting Lei",
+          "Dongwei Fu",
+          "Guobing Chen",
+          "Chao Ke",
+          "Oscar Junhong Luo",
+          "Hongyi Zhang"
+        ],
+        "doi": "10.1038/s42003-026-11393-4",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11393-4Ribosomal protein PL27A induces ferroptosis in meningioma via suppression of stearoyl-CoA desaturase 1 (SCD1), a key enzyme in lipid metabolism. These findings nominate the RPL27ASCD1 axis as a druggable target for meningioma therapy"
+      },
+      {
+        "title": "Ecological and evolutionary drivers of 2.3.4.4b H5Nx highly pathogenic avian influenza spread in Europe",
+        "link": "https://www.nature.com/articles/s42003-026-11389-0",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Sachin Subedi",
+          "MHM Mubassir",
+          "Tanin Rajamand",
+          "Mohamed Bakheet",
+          "Ludy Registre Carmola",
+          "Leke Lyu",
+          "Oluwatosin Babasola",
+          "Sihua Peng",
+          "Yangfan Liu",
+          "Carsten Kirkeby",
+          "Justin Bahl"
+        ],
+        "doi": "10.1038/s42003-026-11389-0",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11389-0Ecological and evolutionary drivers of 2.3.4.4b H5Nx highly pathogenic avian influenza spread in Europe"
+      },
+      {
+        "title": "Altered motor performance via incongruent beta-band sensorimotor rhythm feedback in a double-blind randomized sham-controlled study",
+        "link": "https://www.nature.com/articles/s42003-026-11335-0",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Tatsuro Fujimaki",
+          "Seitaro Iwama",
+          "Mitsuaki Takemi",
+          "Junichi Ushiba"
+        ],
+        "doi": "10.1038/s42003-026-11335-0",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 07 December 2026; doi:10.1038/s42003-026-11335-0We compare veritable and yoked-sham neurofeedback in a double-blind randomized controlled study of motor cortical plasticity and performance. Veritable neurofeedback enhances short-term self-regulation of beta activity, while corticospinal excitability changes are non-specific and incongruent feedback may adversely affect motor performance."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Host physiological permissiveness governs cyanobacteria-enhanced plasmid-mediated transfer of antibiotic resistance gene.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43144617/",
+        "pub_date": null,
+        "authors": [
+          "Xu J",
+          "Song C",
+          "Lin S",
+          "Zhang S"
+        ],
+        "doi": "10.1016/j.watres.2026.127498",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43144617",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Cyanobacterial blooms can promote the dissemination of antibiotic resistance genes (ARGs) through plasmid-mediated conjugation, yet the mechanisms underlying host-dependent differences in this process remain poorly understood. Here, we investigated how the bloom-forming cyanobacterium Microcystis aeruginosa, including intact cells, lysates, released nutrients, toxins, and other associated components, influences plasmid-mediated ARG transfer in freshwater microbial communities, and how bacterial physiological responses relate to host-dependent transfer outcomes. In both indigenous freshwater microbial communities and a defined RP4-based conjugation system, M. aeruginosa enhanced plasmid transfer, with a markedly greater increase in Escherichia coli (up to 8.7-fold) than in Pseudomonas putida (≤1.3-fold). At the extracellular level, cyanobacterial exposure increased extracellular polymeric substances, reduced bacterial surface electrostatic repulsion, and promoted microbial aggregation, creating favorable conditions for donor-recipient contact. However, these contact-facilitating effects alone could not explain the pronounced differences in transfer responses between the two hosts. At the intracellular level, E. coli exhibited pronounced oxidative stress, SOS response activation, energy status remodulation, and cell-envelope perturbation, whereas P. putida largely maintained physiological homeostasis. Consistent with these contrasting physiological responses, the RP4 conjugative machinery showed differential activation, with enhanced expression of regulatory genes and activation of mating-pair formation and DNA transfer in E. coli, but limited activation in P. putida. These findings suggest that cyanobacteria facilitate plasmid-mediated ARG transfer through the combined effects of enhanced bacterial contact and host-dependent physiological permissiveness, with the latter closely associated with differences in conjugative transfer frequency."
+      },
+      {
+        "title": "Soil radioactivity and bedrock lithology enable spatial screening of groundwater radon hazard: a national-scale machine-learning assessment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43144619/",
+        "pub_date": null,
+        "authors": [
+          "Lee D",
+          "Cho S",
+          "Lee G",
+          "Mahlknecht J",
+          "Kaown D",
+          "Yim HJ",
+          "Kim M",
+          "Kim H",
+          "Lee KK"
+        ],
+        "doi": "10.1016/j.watres.2026.127449",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43144619",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Naturally occurring radioactive materials (NORM), namely ²³⁸U, ²³²Th, ⁴⁰K and their decay products ²²⁶Ra and ²²²Rn, can contribute to drinking-water radiological exposure in groundwater systems from granitoid aquifers. However, national-scale screening of groundwater radionuclide hazards is constrained by limited well-level measurements and spatial dependence among environmental observations. Here, we integrate 3896 soil-activity sites and 5135 groundwater stations across the Republic of Korea, two networks that overlap geographically but are not co-located, to quantify lithology-conditioned soil-groundwater radionuclide associations and develop a spatially validated machine-learning framework for regional screening. Lithology-specific associations were summarized using a Cross-medium Association Index (CAI), while random-forest, gradient-boosted tree, and source-term-constrained neural-network models were evaluated using 0.5° spatial block cross-validation. Soil radioactivity and bedrock lithology provided useful information for regional screening of groundwater ²²²Rn exceedance, with an AUC of 0.70, supporting prioritization of locations for direct monitoring. In contrast, uranium and gross-α exceedances showed weak predictive performance, indicating that direct groundwater measurements remain essential for these endpoints. Random cross-validation substantially inflated apparent predictive performance relative to spatial block validation, with R² overestimated by 0.10-0.43 depending on the target and model. The CAI varied substantially among lithological classes, but its magnitude decreased by about 30 % when analyses were restricted to nearest measured soil-groundwater pairs, highlighting the scale dependence of cross-medium spatial associations. A neural network incorporating an empirically calibrated source-term upper bound did not outperform unconstrained tree-based models, and the bound was almost never active. The resulting framework supports lithology-aware, spatially honest prioritization of groundwater radon monitoring where direct radionuclide measurements are limited, while emphasizing that regional screening cannot replace well-level groundwater monitoring."
+      },
+      {
+        "title": "Plant traits and exposure conditions drive the responses of freshwater aquatic plants to micro- and nanoplastics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43144618/",
+        "pub_date": null,
+        "authors": [
+          "Pan X",
+          "Lin L",
+          "Wang Q",
+          "Yu Y",
+          "Zhu D",
+          "Yang Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127463",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43144618",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Micro- and nanoplastics (MNPs) are increasingly recognized as contaminants of freshwater ecosystems, yet their effects on aquatic plants remain difficult to generalize because responses vary among plant traits, particle properties, and exposure conditions. Here, we synthesized 2,439 effect sizes from 78 studies representing 430 unique exposure conditions using multilevel meta-analysis to quantify MNP effects across five functional domains and identify the major factors underlying response variability. Overall, MNP exposure reduced plant growth and photosynthetic performance by 7.5% and 6.0%, respectively, while increasing oxidative damage by 28.8% and antioxidant responses by 16.3%; osmotic regulation showed no consistent response. Effects varied substantially among plant life forms, with biomass reductions most evident in floating plants and photosynthetic impairment more pronounced in submerged plants. In contrast, no statistically significant differences were detected between micro- and nanoplastics or among major polymers, whereas particle shape more clearly differentiated root responses. Increasing MNP concentration was consistently associated with reduced biomass, shoot length, chlorophyll, and soluble protein and increased MDA and H2O2. Shapley relative importance analysis further revealed that plant life form was important for growth responses, while exposure concentration dominated photosynthetic and antioxidant responses and exposure duration dominated oxidative damage. Together, these findings highlight the importance of plant traits and exposure conditions in assessing MNP phytotoxicity in freshwater aquatic plants, emphasizing the need for life-form-specific and environmentally realistic exposure assessments."
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "China Annual Marine Aquaculture Facility Dataset from 2019 to 2025",
+        "link": "https://www.nature.com/articles/s41597-026-08767-y",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Fangxiong Wang",
+          "Tianjiao Zhang",
+          "Yingzi Hou",
+          "Haomiao Yu",
+          "Xinyue Hu",
+          "Yichen Lv"
+        ],
+        "doi": "10.1038/s41597-026-08767-y",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-08767-yChina Annual Marine Aquaculture Facility Dataset from 2019 to 2025"
+      },
+      {
+        "title": "An updated chromosome-level genome assembly for the medicinal fern, Cibotium barometz",
+        "link": "https://www.nature.com/articles/s41597-026-09027-9",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Guole Qin",
+          "Daizu Xie",
+          "Yezhen Su",
+          "Huiying Lan",
+          "Delong Guan",
+          "Jing Song"
+        ],
+        "doi": "10.1038/s41597-026-09027-9",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-09027-9An updated chromosome-level genome assembly for the medicinal fern, Cibotium barometz"
+      },
+      {
+        "title": "A longitudinal dataset of intramuscular electromyography from regenerative peripheral nerve interfaces and residual muscles of people with upper limb loss",
+        "link": "https://www.nature.com/articles/s41597-026-08680-4",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Chinwendụ Nwokeabia",
+          "Olivia Lee",
+          "Dylan Wallace",
+          "Alex Vaskov",
+          "Philip Vu",
+          "Alicia Davis",
+          "Brian Kelly",
+          "Paul Cederna",
+          "Cynthia Chestek",
+          "Deanna H. Gates"
+        ],
+        "doi": "10.1038/s41597-026-08680-4",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-08680-4A longitudinal dataset of intramuscular electromyography from regenerative peripheral nerve interfaces and residual muscles of people with upper limb loss"
+      },
+      {
+        "title": "Chromosome-level genome assembly of the freshwater microalgal pathogen Paraphysoderma sedebokerense",
+        "link": "https://www.nature.com/articles/s41597-026-09056-4",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Yi Ding",
+          "Shiyuan Zhao",
+          "Wenjie Tian"
+        ],
+        "doi": "10.1038/s41597-026-09056-4",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-09056-4Chromosome-level genome assembly of the freshwater microalgal pathogen Paraphysoderma sedebokerense"
+      },
+      {
+        "title": "Nuclear genome sequencing of the Cypriot Blunt-nosed Viper, Macrovipera lebetinus lebetinus, from archived museum samples",
+        "link": "https://www.nature.com/articles/s41597-026-09028-8",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Stephan Siegert",
+          "Joel Fonseca Nogueira",
+          "Daniel Jestrzemski",
+          "Mike Reich",
+          "Bertram Brenig"
+        ],
+        "doi": "10.1038/s41597-026-09028-8",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-09028-8Nuclear genome sequencing of the Cypriot Blunt-nosed Viper, Macrovipera lebetinus lebetinus, from archived museum samples"
+      },
+      {
+        "title": "A spatial dataset of China’s power transmission network for 2015, 2020, and 2025",
+        "link": "https://www.nature.com/articles/s41597-026-09046-6",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Jingying Fu",
+          "Weiwei Liu",
+          "Yitong Yin",
+          "Gang Lin"
+        ],
+        "doi": "10.1038/s41597-026-09046-6",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-09046-6A spatial dataset of China’s power transmission network for 2015, 2020, and 2025"
+      },
+      {
+        "title": "East Asian offshore wind turbine dataset",
+        "link": "https://www.nature.com/articles/s41597-026-08879-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Fangxiong Wang",
+          "Xinyue Hu",
+          "Yingzi Hou",
+          "Binyuan Xi",
+          "Shuai Zhang",
+          "Tianjiao Zhang",
+          "Xuchen Yang"
+        ],
+        "doi": "10.1038/s41597-026-08879-5",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-08879-5East Asian offshore wind turbine dataset"
+      },
+      {
+        "title": "A near telomere-to-telomere genome assembly of a male minipig (Sus scrofa Guanzhuanghua pig)",
+        "link": "https://www.nature.com/articles/s41597-026-08980-9",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Yuwei Ren",
+          "Ruiyi Lin",
+          "Xuyang Lu",
+          "Yuan Li",
+          "Zhe Chao"
+        ],
+        "doi": "10.1038/s41597-026-08980-9",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 07 December 2026; doi:10.1038/s41597-026-08980-9A near telomere-to-telomere genome assembly of a male minipig (Sus scrofa Guanzhuanghua pig)"
+      }
+    ],
+    "Biogeosciences": [
+      {
+        "title": "Contrasting effects of river and erosion-derived inputs on Arctic Ocean acidification",
+        "link": "https://doi.org/10.5194/bg-23-8803-2026",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Contrasting effects of river and erosion-derived inputs on Arctic Ocean acidification Helene A. L. Hollitzer, Laurent Bopp, and Jens Terhaar Biogeosciences, 23, 8803–8825, https://doi.org/10.5194/bg-23-8803-2026, 2026 The Arctic Ocean receives substantial carbon and nutrients from land, but their effects on acidification remain poorly quantified. Using an ocean biogeochemical model, we show that river and coastal-erosion inputs affect the intensity, vertical structure, and seasonal cycle of Arctic Ocean acidification. Riverine alkalinity mitigates acidification, while erosion-derived organic carbon intensifies it. Nutrients from both sources ease acidification at the surface but intensify it at depth."
+      },
+      {
+        "title": "Old organic matter in temperate forest soils is nitrogen-rich",
+        "link": "https://doi.org/10.5194/bg-23-8833-2026",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Old organic matter in temperate forest soils is nitrogen-rich Marie Spohn, Carina Josefsson Ortiz, and Carlos A. Sierra Biogeosciences, 23, 8833–8843, https://doi.org/10.5194/bg-23-8833-2026, 2026 We found that old soil organic matter (SOM) fractions in temperate forests are very nitrogen-rich, and a larger proportion of the total organic nitrogen than of the total organic carbon was found in the old and the intermediately old SOM fractions. This study has important implications for understanding element cycling and plant nutrition since it shows that nitrogen-rich SOM persists for a long period in temperate forest soils."
+      },
+      {
+        "title": "Technical note: Cavity ring-down spectroscopy is a precise and accurate method for measuring 15N-NO3− in soil extracts from 15N tracer experiments",
+        "link": "https://doi.org/10.5194/bg-23-8827-2026",
+        "pub_date": "2026-12-07",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Technical note: Cavity ring-down spectroscopy is a precise and accurate method for measuring 15N-NO3− in soil extracts from 15N tracer experiments Wasi Hashmi, Maija E. Marushchak, Paula Martínez-Risco Martínez, Jenie Gil, and Lukas Kohl Biogeosciences, 23, 8827–8831, https://doi.org/10.5194/bg-23-8827-2026, 2026 Tracking how nitrogen moves through soil is vital for environmental science, but traditional testing equipment is very expensive. We tested a newer, cheaper laser technology to see if it could accurately measure high levels of tracked/labelled nitrogen in soil. By comparing over two hundred samples against the expensive standard method, we proved that the cheaper laser tool is just as precise and accurate. This provides researchers worldwide with a reliable, affordable way to study soil."
+      }
+    ],
+    "Nature Reviews Earth & Environment": [
+      {
+        "title": "Impacts of climate change on urban trees and forests",
+        "link": "https://www.nature.com/articles/s43017-026-00857-0",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Xue Feng",
+          "Xiating Chen",
+          "Alicia F. Coleman",
+          "Sally Donovan",
+          "Sarah E. Hobbie",
+          "Diana Karwan",
+          "Adrienne Keller",
+          "Vinicius Marcilio-Silva",
+          "Rebecca H. Walker",
+          "Jean V. Wilkening"
+        ],
+        "doi": "10.1038/s43017-026-00857-0",
+        "journal": "Nature Reviews Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Reviews Earth & Environment, Published online: 07 December 2026; doi:10.1038/s43017-026-00857-0Urban forests can provide wide-ranging environmental benefits to support climate adaptation. This Review examines the mechanisms underlying climate change impacts on urban forests, modifiers of urban forest functioning and ecosystem services, and adaptation strategies that improve resilience to climate change."
+      },
+      {
+        "title": "Emerging perspectives on microbially derived organic matter in soil carbon persistence",
+        "link": "https://www.nature.com/articles/s43017-026-00852-5",
+        "pub_date": "2026-12-07",
+        "authors": [
+          "Chao Liang",
+          "Joshua P. Schimel",
+          "Xiaoyue Wang",
+          "Rainer G. Jörgensen",
+          "Baorong Wang",
+          "Keqing Xiao",
+          "Xiaolong Liang",
+          "Xuefeng Zhu",
+          "Shaoshan An",
+          "Laurel Lynch",
+          "Anja Miltner"
+        ],
+        "doi": "10.1038/s43017-026-00852-5",
+        "journal": "Nature Reviews Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Reviews Earth & Environment, Published online: 07 December 2026; doi:10.1038/s43017-026-00852-5The persistence of soil organic carbon is central to its long-term sequestration and contribution to climate mitigation. This Perspective presents an updated soil microbial carbon pump framework that integrates trophic and viral interactions, extracellular carbon pathways, autotrophic carbon fixation, and mineral stabilization mechanisms to better characterize soil organic carbon persistence under global change."
+      }
+    ]
+  }
+}

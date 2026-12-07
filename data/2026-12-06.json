@@ -1,9 +1,940 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T22:39:56.336680+00:00",
-  "total_journals": 7,
-  "total_articles": 28,
+  "generated_at": "2026-12-07T14:46:32.489826+00:00",
+  "total_journals": 13,
+  "total_articles": 74,
   "journals": {
+    "Global Change Biology": [
+      {
+        "title": "Recalcitrant Litter Inputs Enhance Soil Carbon Loss by Altering Microbial Attributes During Woody Encroachment in Subtropical Forests",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71228?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Qiumei Teng, Qianqian Zhang, Aiyu Zheng, Xinli Chen, Yu Luo, Xiuyun Wang, Scott X. Chang, Yongchun Li"
+        ],
+        "doi": "10.1111/gcb.71228",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      },
+      {
+        "title": "Distributional Shifts Change the Biodiversity–Ecosystem Stability Relationship Under Climate Change",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71211?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yuki Kanamori, Shota Nishijima, Ryo Misawa, Takashi Seto, Yoji Narimatsu"
+        ],
+        "doi": "10.1111/gcb.71211",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      },
+      {
+        "title": "Field‐Based Hyperspectral Measurements Capture a Biocrust Successional Regression in a Long‐Term Climate Change Experiment",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71207?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Fujiang Ji, Sasha C. Reed, Miguel L. Villarreal, Cara Lauria, William A. Rutherford, Min Chen, Armin Howell, William K. Smith"
+        ],
+        "doi": "10.1111/gcb.71207",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Propagating wave-driven intraseasonal variation of Siberian wildfires amplified by strong wind",
+        "link": "https://www.nature.com/articles/s43247-026-04179-3",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Qinyao Zhou",
+          "Jing Yang",
+          "Yuxian Pan",
+          "Tao Zhu"
+        ],
+        "doi": "10.1038/s43247-026-04179-3",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 06 December 2026; doi:10.1038/s43247-026-04179-3Mid–high-latitude intra-seasonal propagating waves drive intra-seasonal variability of Eastern Siberian wildfires, with extreme fire events tending to occur under the 16–46-day wildfire mode due to longer persistence of strong winds, as revealed by analysis based on reanalysis and fire spot observations."
+      }
+    ],
+    "Journal of Ecology": [
+      {
+        "title": "Diel variation in the interlinked patterns of coupled antagonistic–mutualistic networks is associated with limited perturbation spread",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70520?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Sebastián Montoya‐Bustamante, Vincent Grognuz, Colin Fontaine, Eva Knop"
+        ],
+        "doi": "10.1111/1365-2745.70520",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      }
+    ],
+    "EMBO Reports": [
+      {
+        "title": "Co-option of a degenerate polysaccharide transporter replaces a core component of the type-VI secretion system in Alphaproteobacteria.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145107/",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Sung LK",
+          "Lin JS",
+          "Wang YC",
+          "Wu CF",
+          "Hsu HW",
+          "Chang JH",
+          "Kuo CH",
+          "Lai EM"
+        ],
+        "doi": "10.1038/s44319-026-01024-8",
+        "journal": "EMBO Reports",
+        "source": "pubmed",
+        "pmid": "43145107",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Complex molecular machines are often thought to be evolutionarily constrained by their essential components. The type-VI secretion system (T6SS) is a widespread bacterial nanomachine that mediates interbacterial antagonism. Although its core architecture is broadly conserved, some T6SS lineages lack the canonical outer membrane protein TssJ. Here, using the TssJ-lacking T6SS of Agrobacterium as a model, we show that this loss has been compensated for by the co-option of a degenerate outer membrane polysaccharide transporter, TssX. TssX is required for T6SS apparatus assembly but is dispensable for exopolysaccharide transport, indicating a functional shift. Comparative genomic analyses of 32,414 complete proteobacterial genomes reveal that tssX and tssJ are mutually exclusive and that tssX defines a distinct T6SS subtype in Alphaproteobacteria. Phylogenetic and synteny analyses further suggest repeated losses of tssJ, accompanied by lineage-specific incorporation of tssX. Our results uncover a previously unrecognized T6SS component and demonstrate how conserved bacterial nanomachines can diversify through the evolutionary co-option of components with different origins and previous functions while retaining their overall functionality."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Ultra-stable and ultra-efficient quantum dot color conversion pixels enabled by ligand locking for full-color Micro-LEDs.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43143453/",
+        "pub_date": null,
+        "authors": [
+          "Long R",
+          "Deng X",
+          "Zhang D",
+          "Zhang T",
+          "Zhou Q",
+          "Wang Z",
+          "Qian W",
+          "Liu X",
+          "Guo S",
+          "Zou S",
+          "Wang Z",
+          "Tang Z",
+          "Hu X",
+          "Liu Y",
+          "Xia Y",
+          "Wen Y",
+          "Zhang D",
+          "Zhu X",
+          "Shen H",
+          "Zhang J",
+          "Tang J"
+        ],
+        "doi": "10.1016/j.scib.2026.11.021",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43143453",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "Quaternary Glaciations as Potential Drivers of Homoploid Hybrid Speciation: Genomic Evidence From a Diploid Woody Genus",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70693?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Sufang Chen, Yanshuang Huang, Wei Guo, Jiehao Jin, Jiaxuan Huang, Kaikai Meng, Kangshan Mao, Ziwen He, Linfeng Li, Chao Qu, Haiyan Li, Wenbo Liao, Wanyi Zhao, Yongpeng Ma, Qiang Fan"
+        ],
+        "doi": "10.1111/mec.70693",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      },
+      {
+        "title": "Loss of Genetic Diversity Following Population Collapse From Overfishing in a Marine Fish",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70696?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yu‐Long Li, Zhe Xu, Shuozeng Dou, Shaoxiong Ding, Malin L. Pinsky, Jin‐Xian Liu"
+        ],
+        "doi": "10.1111/mec.70696",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Extracellular proton-coupled electron transfer links bioenergetic reorganization and metabolic complementarity to efficient nitrogen removal in continuous-flow aerobic granules.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142785/",
+        "pub_date": null,
+        "authors": [
+          "Yang B",
+          "Zhang B",
+          "Lens PNL",
+          "Shi W"
+        ],
+        "doi": "10.1016/j.watres.2026.127490",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142785",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Efficient biological nitrogen removal relies on the coordination of electron transfer and microbial energy metabolism, yet how extracellular electron-proton coupling contributes to this coordination remains poorly understood. Here, we investigated extracellular proton-coupled electron transfer (PCET) and its bioenergetic implications during the development of aerobic granular sludge (AGS) in a novel continuous-flow anaerobic/oxic reactor. Granulation was accompanied by a shift toward shortcut nitrification-denitrification, with an average nitrogen removal efficiency of 92.4% during granule maturation. This functional transition coincided with an increase in the apparent hydrogen/deuterium kinetic isotope effect of electron transfer from 1.17 in flocculent sludge to 5.27 in mature AGS, suggesting enhanced involvement of proton-coupled processes. Spectroscopic evidence further linked this increased isotope sensitivity to changes in the chemical environments of proton-responsive functional groups, especially amide-containing groups, within extracellular polymeric substances. At the cellular level, the reorganization of extracellular electron-proton coupling was accompanied by a 68.9% decrease in the NADH/NAD+ ratio, while the isotope sensitivity of adenosine triphosphate levels and nitrogen-transforming enzyme activities supported a potential extracellular-intracellular bioenergetic linkage. At the community level, genome-resolved metatranscriptomic analyses revealed functional specialization among dominant populations, whose complementary energy-conserving strategies and nitrogen-transforming capacities may favor the integration of reducing-equivalent supply and respiratory electron utilization. Collectively, these findings suggest that shortcut nitrogen removal emerges from the metabolic integration of functionally differentiated populations within a proton-sensitive redox network. This study provides a PCET-centered bioenergetic framework for understanding the microbial function in spatially structured communities and informs the optimization of biological nitrogen removal processes."
+      },
+      {
+        "title": "A magnetically recoverable soy-protein-based coagulant for PFAS capture and rapid floc recovery from water.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142786/",
+        "pub_date": null,
+        "authors": [
+          "He H",
+          "Zhao Y",
+          "Yang P",
+          "Liu C",
+          "Peng S",
+          "Zhou H",
+          "Li L",
+          "Ai J",
+          "Xiong J",
+          "Zhang W"
+        ],
+        "doi": "10.1016/j.watres.2026.127482",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142786",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Soy protein is a renewable and chemically programmable platform for water treatment, but its compact globular structure forms small, low-density flocs that are difficult to separate. Here, we introduced quaternary ammonium groups and C12 alkyl chains onto soy protein isolate (C12-QSPI), then covalently coupled amino-functionalized Fe3O4 to produce a magnetically recoverable coagulant (M-C12-QSPI). In tap water containing 10 mg L-1 humic acid and 2 μg L-1 of each per- and polyfluoroalkyl substance (PFAS), M-C12-QSPI achieved 95.8-100% removal of four long-chain PFAS at a dosage of 60 mg L-1, together with 47.5% dissolved organic carbon removal. Short-chain PFAS removal was more sensitive to solution pH, ranging from 60.4 to 82.5% at pH 7 to 92.1-95.3% at pH 3. At an environmentally relevant concentration of approximately 0.2 μg L-1 per compound, removal efficiencies remained at 85.9-100% for long-chain PFAS and 38.8-58.8% for short-chain PFAS. Spectroscopic analyses supported complementary interactions between quaternary-ammonium groups and PFAS headgroups and between C12 alkyl chains and fluorinated tails. Magnetic separation achieved 82.9% turbidity removal within 2 min, compared with only 33.8% for non-magnetic C12-QSPI. Long-chain PFAS removal remained high across the tested pH and ionic-strength ranges and in river water and secondary effluent, whereas short-chain PFAS remained more susceptible to these conditions. Nevertheless, long-chain PFAS removal declined from 96.8 to 100% in the first cycle to 85.5-93.6% after five consecutive coagulation-washing cycles involving magnetic recovery and redispersion. This work establishes a magnetically recoverable, bio-based coagulant that integrates molecular PFAS capture with rapid solid-liquid separation."
+      },
+      {
+        "title": "Divergent molecular functions of microplastic-derived DOM regulate microbial Fe(III) reduction and arsenic mobilization in subsurface environments.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142784/",
+        "pub_date": null,
+        "authors": [
+          "Ou Y",
+          "Chi J",
+          "Yin H",
+          "Zhou X",
+          "Liu K",
+          "Zhang J",
+          "Fang L",
+          "Li F"
+        ],
+        "doi": "10.1016/j.watres.2026.127487",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142784",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastic-derived dissolved organic matter (MP-DOM) can exert contrasting effects on Fe biogeochemical cycling and contaminant mobility in anoxic subsurface environments, yet the molecular basis for these divergent functions remains poorly resolved. Here, we investigated the effects of MP-DOM obtained under defined UV-aging conditions on microbial ferrihydrite (Fh) reduction and associated As(III) mobilization. Contrasting MP-DOM compositions induced opposite but closely coupled responses in Fe(II) production and As(III) release through two competing pathways: electron shuttling that accelerated electron transfer to Fh and mineral-surface blocking that hindered mineral-microbe interfacial electron transfer. FT-ICR-MS combined with random forest classification identified molecular weight (MW), O/C, and double-bond equivalence (DBE) as key descriptors for distinguishing the aqueous retention class, whereas O/C, N/C, and MW helped distinguish adsorption-associated formulas. Higher MW and DBE contributed positively to retention-class predictions, while higher N/C and MW contributed positively to adsorption-class predictions. These findings suggest that the balance between redox properties and mineral affinity may govern the contrasting effects of MP-DOM on Fh reduction and As(III) mobilization in anoxic subsurface environment such as groundwater, wetlands and rice paddies."
+      },
+      {
+        "title": "Backwashing impacts the breakthrough behavior of granular activated carbon filters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142783/",
+        "pub_date": null,
+        "authors": [
+          "Aumeier BM",
+          "Jans P",
+          "Hillebrandt D",
+          "Schmölder J",
+          "von Lieres E",
+          "Wintgens T"
+        ],
+        "doi": "10.1016/j.watres.2026.127431",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142783",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "In this study, we investigated the effects of backwashing on granular activated carbon (GAC) filters in advanced wastewater treatment, focusing on how this operational process influences the breakthrough behavior of both bulk and trace organic compounds. We employed a combination of pilot-scale long-term investigation with an advanced computational model in the open-source simulator CADET to analyze the impact of individual and recurring backwashes. We demonstrated for the first time that an individual backwash causes a measurable disturbance of the mass transfer zone (MTZ) of bulk organics. This disturbance was however, not long-lasting and the MTZ returned to its original shape after approximately one month. Hence, backwashing did not result in a complete intermixing of the GAC. On the contrary, the breakthrough of bulk organics was influenced by biomass drag-out limiting biodegradation of organics as shown by oxygen consumption and specific UV absorbance. This change in bioactivity, rather than intermixing, was the dominant factor affecting bulk organic removal. Most importantly, we demonstrated that recurring backwashing negatively affected the breakthrough of trace organic compounds (TOrCs). At least two TOrCs, i.e. benzotriazoleand metoprolol, showed significantly accelerated breakthrough under frequent backwashing (every 8 days) as compared to both, less frequent backwashing and no backwashing. Based on a correlation analysis, we concluded that molecular weight was the driving molecular property: Smaller compounds responded more pronouncedly, likely due to faster diffusivity and competitive displacement. Consequently, we recommend minimizing backwashing frequency to delay the breakthrough of small TOrCs in GAC filters."
+      },
+      {
+        "title": "Phosphorus-programmed Fe-Mo ensembles in hierarchical ZSM-5 for fluorine-balanced destruction of fleroxacin by peroxymonosulfate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142782/",
+        "pub_date": null,
+        "authors": [
+          "Li J",
+          "Yang Y",
+          "Zhang J",
+          "Yao P",
+          "Huang Y",
+          "Dai A"
+        ],
+        "doi": "10.1016/j.watres.2026.127475",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142782",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fluoroquinolone antibiotics can be difficult to destroy in water because disappearance of the parent compound does not necessarily indicate C-F bond cleavage or mineralization of the carbon skeleton. Here, a hierarchical MFI zeolite containing a phosphorus-programmed Fe-O-P-O-Mo microenvironment (P-FeMo/hZSM-5) was developed to activate peroxymonosulfate (PMS) for fleroxacin (FLE) oxidation. The hierarchical pore network was introduced while retaining the MFI framework. In the intact suspension, FLE conversion reached 97.3 ± 0.6% after 60 min, and fluorine mass closure was 90-110% based on complementary ion chromatography, combustion ion chromatography, and ¹⁹F NMR analyses. Time-resolved fluoride and total organic carbon profiles revealed a defluorination-first/mineralization-later sequence, showing that parent-compound disappearance alone overestimates destructive treatment. Quenching, EPR, PMSO-probe oxidation, electrochemical measurements, operando spectroscopy, density-functional theory calculations, and 18O-labeling experiments collectively supported a predominantly surface-confined electron-transfer/high-valent metal-oxo pathway, with secondary contributions from radical and singlet-oxygen routes. After correction for the PMS-only background, hot-filtration and dissolved-ion reconstruction controls indicated that dissolved-phase species accounted for only 3.5-4.9% of the FLE conversion and 1.4-1.9% of defluorination measured in the intact system. Catalytic activity and defluorination were retained across the tested pH range and water matrices, while the inhibitory effects measured in the complementary bioassays decreased as fluoride release and mineralization progressed. Fixed-bed operation sustained treatment for 120 h (approximately 1.15 × 103 bed volumes), with low Fe, Mo, and P release and limited structural change. These findings link phosphorus-programmed Fe-Mo coordination with zeolite transport control and fluorine-balanced PMS oxidation, while emphasizing that conversion, defluorination, and mineralization must be assessed separately."
+      },
+      {
+        "title": "Electroresponsive spacers under intermittent electrification strategy in situ mitigate nanofiltration membrane biofouling: Electric-field-mediated mechanisms integrating bio-chemical perspectives.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43142780/",
+        "pub_date": null,
+        "authors": [
+          "Lin D",
+          "Zhao H",
+          "Yang R",
+          "Wu Y",
+          "Xu D",
+          "Yang J",
+          "Wang Z",
+          "Du X"
+        ],
+        "doi": "10.1016/j.watres.2026.127474",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43142780",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nanofiltration-based wastewater reclamation offers a sustainable alternative for addressing water environment contamination and freshwater resource shortage. However, it generally suffers from membrane biofouling, which results in reduced wastewater reclamation performance in terms of membrane permeability and pollutant removal. In this work, it is demonstrated that intermittent electric field effect of Ti@SnSb electroresponsive spacer meshes optimized the microbial activity, reduced the accumulation of metabolites, and developed porous water flow passages within membrane fouling, which thus elevated the membrane permeability by 24.8%, along with a remarkable enhancement of up to 18.8% in pollutant removal and a stable sulfamethoxazole removal of 86.1% for more efficient wastewater reclamation. The porosity and reversibility of secondary cake layers directly resulted from the reduced adsorption capacity of foulants with Lewis acid sites on membrane surface with Lewis base sites, enhanced acid-base repulsion between foulants and primary fouling layers, and pronounced motility of Hartmannella protozoa characterized by blunt lobopodia. The secondary metabolic pathways of functional microorganisms for the degradation of sulfamethoxazole molecule backbones were also stimulated by intermittent electrical stimulation. It is expected that the in situ intermittent electric field effect of electroresponsive spacers opens up a new route to design a feasible nanofiltration hybrid system for effective wastewater reclamation with minimal extra energy consumption (0.24 kWh/m3) and carbon footprint (0.23 kg CO2e/m3)."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Self‐Evolved Li–Ag Alloy Interphase Engineering via Pre‐implanting Silver Ions on Polyimide Skeleton Enables Ultrastable Dendrite‐Free Quasi‐Solid‐State Lithium Metal Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79036?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Zhaoyi Wang, Hanrui Xu, Jiangwei Zhang, Shuai Yuan, Shengli Qi, Bingxue Liu, Guofeng Tian, Dezhen Wu"
+        ],
+        "doi": "10.1002/advs.79036",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Two‐Step Self‐Folding Origami for Sequential Shape Transformation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79001?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Xiao Chen, Junyi Han, Nagi Nakamura, Eiji Iwase, Shuhei Miyashita"
+        ],
+        "doi": "10.1002/advs.79001",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Synergizing Acupuncture‐Drug Combination Strategy for Alzheimer's Disease Treatment",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79085?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Xian Chen, Hong‐Fei Xue, Yu‐Chen Pan, Long‐Teng Ma, Chao Zhang, Ai‐Feng Liu, Dong‐Sheng Guo"
+        ],
+        "doi": "10.1002/advs.79085",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "UBE2T Promotes Immune Evasion in MYC‐Driven Osteosarcoma by Suppressing IFN‐γ Responsiveness Through the RBBP6–NFE2–IFNGR1 Axis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79133?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Meng‐Pan Li, Zhao‐Hui Li, Yi‐Ning Tao, Tong‐Tong Liu, Jiang‐Peng Wu, Tao Zhang, Zhuo‐Ying Wang, Wei Sun, Ying‐Qi Hua, Ya‐Fei Jiang, Dong‐Qing Zuo, Hong‐Sheng Wang, Jia‐Kang Shen, Wen‐Cai Liu, Hao‐Ran Mu, Jing Han, Chong‐Ren Wang, Zong‐Yi Wang, Zheng‐Dong Cai, Jin He, Ling‐Feng Yu, Meng‐Xiong Sun, Xiao‐Jun Ma"
+        ],
+        "doi": "10.1002/advs.79133",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Nanotherapeutics‐Integrated Bioelectronic Strategies for Overcoming Tumor Radioresistance",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79042?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yanli Qin, Linpeng Jiang, Kewei Jin, Minqi Wen, Xiaoling Li, Wei Huang, Tianfeng Chen"
+        ],
+        "doi": "10.1002/advs.79042",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Mycobacterial Modulation of Macrophage Function During Infection",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78871?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Chloé Deflandre, Eva Todorovska, Laurent Kremer, Wassim Daher"
+        ],
+        "doi": "10.1002/advs.78871",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "PalmaClust: A Graph‐Fusion Framework Leveraging the Palma Ratio for Robust Ultra‐Rare Cell Type Detection in scRNA‐seq Data",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79167?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Xingzhi Niu, Jieqiong Wang, Shibiao Wan"
+        ],
+        "doi": "10.1002/advs.79167",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "MAP17 Promotes Colorectal Metastasis via a PDZD2‐AKAP2‐PKA Axis that Phosphorylates ACSL4 to Drive Fatty Acid Oxidation and NRF2 Activation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79009?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Shihui Chen, Yunrui Zhang, Zheng Zhang, Zengpeng Dong, Youchi Wan, Mingchao Mu, Xiaopeng Li, Chenye Zhao, Hang Yuan, Gang Chen, Shibo Hu, Yarui Li, Yumei Luo, Xuejun Sun, Wei Wang, Junhui Yu"
+        ],
+        "doi": "10.1002/advs.79009",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Titanium Oxynitride Interlayers for Aluminium Metallization of Thin Polycrystalline Silicon Passivated Contacts",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78980?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Di Yan, Jesus Ibarra Michel, Yida Pan, Sieu Pheng Phang, Rabin Basnet, Zhongshu Yang, Kean Chern Fong, Yuchao Zhang, Li Wang, Brett Hallam, Peter C. Sherrell, Billy J. Murdoch, Jie Mao, Zhao Wang, Jie Yang, Xinyu Zhang, Daniel Macdonald, Peiting Zheng, James Bullock"
+        ],
+        "doi": "10.1002/advs.78980",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Tracking Ferroelectric Polarization During Epitaxial Integration of BaTiO3 Thin Films on Silicon Templates",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78820?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Ipek Efe, Bixin Yan, Alfredo Blázquez Martínez, Ibukun Olaniyan, Tizian Scharsach, Marta D. Rossell, Catherine Dubourdieu, Manfred Fiebig, Morgan Trassin"
+        ],
+        "doi": "10.1002/advs.78820",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Exploring Exogenous Antigen‐Mediated Immunotherapy: A Different Approach to Cancer Immune Treatment",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79090?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Javier Martínez‐Latorre, Vicente Candela‐Noguera, Paula M Soriano‐Teruel, Karlamercy de la C. Sánchez‐Llerena, Alba García‐Fernández, Ramón Martínez‐Máñez"
+        ],
+        "doi": "10.1002/advs.79090",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Bioinspired Selenium‐Enriched Melanins Orchestrate ROS Scavenging and Macrophage Reprogramming for Accelerating Wound Healing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79038?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yiping Fan, Ruotong Deng, Xu Shen, Nan Hu, Jian Wang, Jiaying Li, Jin Liu, Lin Shen, Rongchen Xu, Wei Cao, Hongbo Li"
+        ],
+        "doi": "10.1002/advs.79038",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Two MDD Subtypes at Opposite Poles of a Hierarchy‐Flexibility Spectrum: A Normative Modeling Study of Brain Irreversibility",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78984?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Liming Fan, Simeng An, Youjun Li, Jie Li, Ying Li, Nan Yao, Daqing Guo, Dezhong Yao, Ming Zhang, Gustavo Deco, Zi‐Gang Huang"
+        ],
+        "doi": "10.1002/advs.78984",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Spatiotemporal Control of Bioelectronic Engineered Heart Tissues Toward Host Synchronization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78831?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Richard Wang, Kai Xie, Hyemin Kim, Lino Prados‐Martin, Junyoung Kim, Jonathan Yeow, Noora Almarri, Yu Kiu Victor Chan, Rujie Sun, Sebastien J. P. Callens, Ekaterina Pchelintseva, Daniel Hachim, Liliana Brito, Shengzhe Li, Danya Agha‐Jaffar, Rasheda A. Chowdhury, Sian E. Harding, Nicholas S. Peters, Molly M. Stevens"
+        ],
+        "doi": "10.1002/advs.78831",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Wave‐Modulated Shell Lattice Metamaterials with Decoupled Multifunctionality for Independent Property Tuning",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79170?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Rui Li, Junjie Deng, Zhenhao Liao, Zongxin Hu, Tianxiao Niu, Haitao Ye, Liqiang Wang, Winston Wai Shing Ma, Hui Liu, Lei Yang, Junhao Ding, Xu Song"
+        ],
+        "doi": "10.1002/advs.79170",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Zwitterionic Cellulose Hydrogel Electrolytes for Coupled Zn2+ Transport and Solvation Regulation in Durable Flexible Zinc Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79159?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yanjun Pang, Xin Yang, Ziquan Wang, Zheng Zhang, Sheng Chen, Ting Xu, Zhanhui Yuan, Feng Xu, Chuanling Si, Xueming Zhang"
+        ],
+        "doi": "10.1002/advs.79159",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Selective Inhibition of 17β‐HSD1 via Peptide‐Targeted Dephosphorylation in Ovarian Follicles and Breast Cancer Models",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79100?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Feng Yang, Haoyi Feng, Shanshan Chen, Xuanjun Liu, Tong Yu, Yizhao Li, Hao Wu, Shenming Zeng, Xuelei Han, Jie Lian, Kejun Wang, Xinjian Li"
+        ],
+        "doi": "10.1002/advs.79100",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Photoresponsive Dual‐Network Hydrogel Bioadhesive Enables Sutureless Gastric Perforation Repair and Emergency Hemostasis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79142?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Dongjie Zhang, Yiheng Ju, Qunli Guan, Lei Liu, Yihui Cheng, Huijie Wang, Teng Liu, Zhouxi Yu, Yang Zhang, Xuewei Li, Yun Lu, Jiyong Liu, Hui Tian"
+        ],
+        "doi": "10.1002/advs.79142",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Beyond Mechanotransduction: Electromechanical Tissue States as an Organizing Principle of Living Tissues",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79117?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Mina Khalaj, Christian Baumgartner"
+        ],
+        "doi": "10.1002/advs.79117",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Perspective",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "4D‐Printed Octopus‐Inspired Microneedle Patch With Spatially Programmed Shape‐Memory Responses for Robust Tissue Adhesion and Active Withdrawal",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79158?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Giyeong Nam, Jiangwei Zhu, Somy Yoon, Daehoon Han"
+        ],
+        "doi": "10.1002/advs.79158",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Aging‐Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79166?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Jie Zeng, Haonan Ye, Zhangda Xiong, Yuqi Wen, Xinyu Tu, Bin Liao, Siyi Zhao, Baowen Fan, Zhicheng Hu, Feng Xiao, Zhihua Chen, Tao Kuang, Jingxuan Zhong, Yuanfeng Li, Wangzhen Guan, Lieliang Zhang, WeiJun Wu, Hua Guo, Zhe Zhang, Hong Zhu"
+        ],
+        "doi": "10.1002/advs.79166",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Advances in Application and Technique of the Next‐Generation Cancer Organoids",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79162?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yangyang Guo, Tong Wu, Pancheng Chen, Yanlei Ma"
+        ],
+        "doi": "10.1002/advs.79162",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Simplified Electric Field Control of Magnetism Through Γ$\\Gamma$‐Point Couplings",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79016?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Cameron Scott, Urmimala Dey, Nicholas Bristowe"
+        ],
+        "doi": "10.1002/advs.79016",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "R‐spondin 3 Orchestrates Oligodendrocyte Lineage Progression Through an LGR4–FGFR3 Receptor Complex to Drive White Matter Development and Repair",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79123?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Jiacheng Lin, Piaopiao Xiong, Jiawei Huang, Huan Zhang, Dongke Xu, Kin Pong U, Ziying Wang, Zeyuan Ji, Lai Ling Tsang, Jinghui Guo, Patrick Ming‐Kuen Tang, Shuiping Tu, Tobias D. Merson, Xiaohua Jiang"
+        ],
+        "doi": "10.1002/advs.79123",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Stochastic Memristor Array with Level‐Shifting Interpolation ADC Architecture for Hardware Random Noise Generator in Advanced Intelligence Systems",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79165?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Ui Do Ji, Jaeyoon Lee, Inho Jang, Hyeongjun Kim, Namju Kim, Min‐Jae Seo, Byung Chul Jang"
+        ],
+        "doi": "10.1002/advs.79165",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Multidimensional Electrophysiological Framework Reveals Nonlinear Population‐Level Trajectories of Functional Maturation in hiPSC‐Derived Dopaminergic Neurons",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79087?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Yongkang Wu, Yingmei Fu, Xuanhua Li, Yan Tan, Jiaxin Qi, Fanglin Wang, Yigang Dong, Yixia Gan, Jiajie Xi, Wenke Guo, Yan Cui, Qizhi He, Ruibo Yu, Jianqiang Huang, Xiang Li, Chun Luo, Ti‐Fei Yuan, Yi Dong"
+        ],
+        "doi": "10.1002/advs.79087",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Microfluidic Cooling for Chip‐Scale Thermal Management in High‐Power‐Density Electronics: Structural, Material, and Integration Strategies",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79161?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Jingtong Hua, Song Yu, Hua Hong, Wenhao Hui, Chris Toumazou, Pui‐in Mak, Ka‐Meng Lei, Haizhou Lu, Mohammad Khaja Nazeeruddin, Quan Li, Litao Sun, Zhen Zhu"
+        ],
+        "doi": "10.1002/advs.79161",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ultra‐Low Driving Voltage in Blue Phosphorescent Organic Light‐Emitting Diodes Enabled by 10H‐phenoxaborin‐Cored Host Materials",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79194?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Dayeon Lee, Jangho Moon, Dong Ryun Lee, Han Jin Ahn, Jun Yun Kim, Ji‐Ho Baek, Jun Yeob Lee"
+        ],
+        "doi": "10.1002/advs.79194",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Precise Spinning of Cells by a Closed‐Loop Holographic Acoustic Vortex Emitter (HAVE)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79155?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Hao Quan, Xinjia Li, Wei Zhou, Xiufang Liu, Wei Yue, Weirui Lei, Fei Li, Lili Niu, Long Meng, Hairong Zheng"
+        ],
+        "doi": "10.1002/advs.79155",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Filamin C Drives Cancer Stemness and Gemcitabine Resistance via the YAP–TEAD3–MFGE8 Axis in Pancreatic Cancer",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79169?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Faming Wang, Xingxia Yang, Chenxin Yan, Tao Sun, Yunyao Wei, Ying Mei, Wanqing Tu, Yulian Wu, Niannian Cui, Xu Sun, Pengtao Song, Qiang Yan"
+        ],
+        "doi": "10.1002/advs.79169",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Tracing Dissolved Iridium in Proton Exchange Membrane Water Electrolysis Using Operando Hard‐X‐Ray Fluorescence",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79157?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Nico C. Röttcher, Lukas Löttert, Michael Buchhorn, Martha Y. Stando, Yi‐Hsuan Wu, Andreas Körner, Simon Thiele, Karl J. J. Mayrhofer, Andreas Hutzler, Serhiy Cherevko, Dominik Dworschak, Jakub Drnec, Anna T. S. Freiberg"
+        ],
+        "doi": "10.1002/advs.79157",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Vortex‐Focused Ultrasound‐Induced Vortical Flow Drives Endothelial Mechanotransduction and Promotes Angiogenesis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79196?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Chien‐Hsun Lin, Ching‐Hsiang Fan"
+        ],
+        "doi": "10.1002/advs.79196",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Conductive Voronoi‐Patterned Mechanoluminescent Skin for Three‐Dimensional Reconstructed Deformation Map with Intelligent Multimodal Sensing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79177?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Suman Timilsina, Ji‐Yong Yun, Min‐Young Cho, Kee‐Sun Sohn, Ji Sik Kim"
+        ],
+        "doi": "10.1002/advs.79177",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Wireless Activation of Retinal Ganglion Cells Ex Vivo With Magnetoelectric Nanoparticles",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79176?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Hadi Mokhtari Dowlatabad, Vitaly Pustovalov, Omid Sharafi, Steven T. Walston, Valentin Gantenbein, Semih Sevim, Max Shotbolt, Hao Ye, Elric Zhang, Kimberly K. Gokoffski, Michael S. Bienkowski, Sakhrat Khizroev, Mark S. Humayun, Salvador Pané, Gianluca Lazzi"
+        ],
+        "doi": "10.1002/advs.79176",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Electrochemical Synthesis of Bis(difluoromethylated) Allenes Enabled by a Heterobifunctional Difluoromethylating Reagent",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79182?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Seonyoung Kim, Minseok Kang, Hoimin Jung, Hyunwoo Kim"
+        ],
+        "doi": "10.1002/advs.79182",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Enhanced Pt d‐Electron Delocalization Induced by Moderate Chemical Disorder Empowers High‐Entropy Pt(FeCoNiCu)3 Intermetallic with Superior ORR Performance",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79172?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Jun Cheng, Min Chen, Weiyue Zhao, Lei Shi, Qi Sun, Keliang Wang, Zheng Chen, Hongyan Pan"
+        ],
+        "doi": "10.1002/advs.79172",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Solution Plasma‐Assisted Interlayer Engineering via Polymer Side‐Chain for Enhanced Electromagnetic Attenuation in MoS2",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79207?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Shengtao Gao, Jiaming Wen, Yuanchun Zhang, Shengchong Hui, Tao Zhang, Hongjing Wu"
+        ],
+        "doi": "10.1002/advs.79207",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Intraframework Energy Transfer Directs X‐Ray Excitation for Enhanced Radiotherapy–Radiodynamic Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78999?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Jinhong Li, Rundi Song, Chaoyu Wang, Langston Tillman, Daqian Bian, Wenbin Lin"
+        ],
+        "doi": "10.1002/advs.78999",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques",
+        "link": "https://www.nature.com/articles/s42003-026-11468-2",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Green Kim",
+          "Taehwan Oh",
+          "YoungMin Woo",
+          "Bon-Sang Koo",
+          "Seung Ho Baek",
+          "Eun-Ha Hwang",
+          "Yujin Kim",
+          "Dong Yeon Kim",
+          "You Jung An",
+          "June-Young Koh",
+          "Choong-Min Ryu",
+          "Victor Nizet",
+          "Jung Joo Hong"
+        ],
+        "doi": "10.1038/s42003-026-11468-2",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11468-2iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques"
+      },
+      {
+        "title": "ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley",
+        "link": "https://www.nature.com/articles/s42003-026-11411-5",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Kayla McCarthy",
+          "Hannah Pook",
+          "Ethan J. Redmond",
+          "James Ronald",
+          "Joseph Keir",
+          "Zihao Zhu",
+          "Marcel Quint",
+          "Phillip A. Davis",
+          "Sue E. Hartley",
+          "Seth J. Davis",
+          "Daphne Ezer"
+        ],
+        "doi": "10.1038/s42003-026-11411-5",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11411-5ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley"
+      }
+    ],
     "Scientific Data": [
       {
         "title": "The RISCHiA-Re regional-scale inventory of shallow-water landslides along the Campania coast (Southern Italy, Tyrrhenian Sea)",
@@ -172,117 +1103,6 @@
         "abstract": "Scientific Data, Published online: 06 December 2026; doi:10.1038/s41597-026-09029-7Haplotype-resolved genome assembly of the orchid symbiotic fungus Coprinellus sp. DJL-31"
       }
     ],
-    "Communications Earth & Environment": [
-      {
-        "title": "Propagating wave-driven intraseasonal variation of Siberian wildfires amplified by strong wind",
-        "link": "https://www.nature.com/articles/s43247-026-04179-3",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Qinyao Zhou",
-          "Jing Yang",
-          "Yuxian Pan",
-          "Tao Zhu"
-        ],
-        "doi": "10.1038/s43247-026-04179-3",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 06 December 2026; doi:10.1038/s43247-026-04179-3Mid–high-latitude intra-seasonal propagating waves drive intra-seasonal variability of Eastern Siberian wildfires, with extreme fire events tending to occur under the 16–46-day wildfire mode due to longer persistence of strong winds, as revealed by analysis based on reanalysis and fire spot observations."
-      }
-    ],
-    "Communications Biology": [
-      {
-        "title": "iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques",
-        "link": "https://www.nature.com/articles/s42003-026-11468-2",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Green Kim",
-          "Taehwan Oh",
-          "YoungMin Woo",
-          "Bon-Sang Koo",
-          "Seung Ho Baek",
-          "Eun-Ha Hwang",
-          "Yujin Kim",
-          "Dong Yeon Kim",
-          "You Jung An",
-          "June-Young Koh",
-          "Choong-Min Ryu",
-          "Victor Nizet",
-          "Jung Joo Hong"
-        ],
-        "doi": "10.1038/s42003-026-11468-2",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11468-2iBALT-linked adaptive immune signatures accompany rapid viral control in SARS-CoV-2-reinfected macaques"
-      },
-      {
-        "title": "ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley",
-        "link": "https://www.nature.com/articles/s42003-026-11411-5",
-        "pub_date": "2026-12-06",
-        "authors": [
-          "Kayla McCarthy",
-          "Hannah Pook",
-          "Ethan J. Redmond",
-          "James Ronald",
-          "Joseph Keir",
-          "Zihao Zhu",
-          "Marcel Quint",
-          "Phillip A. Davis",
-          "Sue E. Hartley",
-          "Seth J. Davis",
-          "Daphne Ezer"
-        ],
-        "doi": "10.1038/s42003-026-11411-5",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 06 December 2026; doi:10.1038/s42003-026-11411-5ELF3 controls trait heterogeneity by tuning the rate of maturation in Arabidopsis and barley"
-      }
-    ],
-    "Science Bulletin": [
-      {
-        "title": "Ultra-stable and ultra-efficient quantum dot color conversion pixels enabled by ligand locking for full-color Micro-LEDs.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43143453/",
-        "pub_date": null,
-        "authors": [
-          "Long R",
-          "Deng X",
-          "Zhang D",
-          "Zhang T",
-          "Zhou Q",
-          "Wang Z",
-          "Qian W",
-          "Liu X",
-          "Guo S",
-          "Zou S",
-          "Wang Z",
-          "Tang Z",
-          "Hu X",
-          "Liu Y",
-          "Xia Y",
-          "Wen Y",
-          "Zhang D",
-          "Zhu X",
-          "Shen H",
-          "Zhang J",
-          "Tang J"
-        ],
-        "doi": "10.1016/j.scib.2026.11.021",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43143453",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
-      }
-    ],
     "Nature Communications": [
       {
         "title": "Cooperative organocatalysis in polymer science",
@@ -432,134 +1252,6 @@
         "abstract": "Nature Communications, Published online: 06 December 2026; doi:10.1038/s41467-026-80347-5The human shoulder combines exceptional mobility and stability, but the role of suction within the joint remains unclear. Here, the authors show that lubricated suction enables stable, low-friction robotic joints with broad motion and reconfigurable designs."
       }
     ],
-    "Water Research": [
-      {
-        "title": "Extracellular proton-coupled electron transfer links bioenergetic reorganization and metabolic complementarity to efficient nitrogen removal in continuous-flow aerobic granules.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142785/",
-        "pub_date": null,
-        "authors": [
-          "Yang B",
-          "Zhang B",
-          "Lens PNL",
-          "Shi W"
-        ],
-        "doi": "10.1016/j.watres.2026.127490",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142785",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Efficient biological nitrogen removal relies on the coordination of electron transfer and microbial energy metabolism, yet how extracellular electron-proton coupling contributes to this coordination remains poorly understood. Here, we investigated extracellular proton-coupled electron transfer (PCET) and its bioenergetic implications during the development of aerobic granular sludge (AGS) in a novel continuous-flow anaerobic/oxic reactor. Granulation was accompanied by a shift toward shortcut nitrification-denitrification, with an average nitrogen removal efficiency of 92.4% during granule maturation. This functional transition coincided with an increase in the apparent hydrogen/deuterium kinetic isotope effect of electron transfer from 1.17 in flocculent sludge to 5.27 in mature AGS, suggesting enhanced involvement of proton-coupled processes. Spectroscopic evidence further linked this increased isotope sensitivity to changes in the chemical environments of proton-responsive functional groups, especially amide-containing groups, within extracellular polymeric substances. At the cellular level, the reorganization of extracellular electron-proton coupling was accompanied by a 68.9% decrease in the NADH/NAD+ ratio, while the isotope sensitivity of adenosine triphosphate levels and nitrogen-transforming enzyme activities supported a potential extracellular-intracellular bioenergetic linkage. At the community level, genome-resolved metatranscriptomic analyses revealed functional specialization among dominant populations, whose complementary energy-conserving strategies and nitrogen-transforming capacities may favor the integration of reducing-equivalent supply and respiratory electron utilization. Collectively, these findings suggest that shortcut nitrogen removal emerges from the metabolic integration of functionally differentiated populations within a proton-sensitive redox network. This study provides a PCET-centered bioenergetic framework for understanding the microbial function in spatially structured communities and informs the optimization of biological nitrogen removal processes."
-      },
-      {
-        "title": "A magnetically recoverable soy-protein-based coagulant for PFAS capture and rapid floc recovery from water.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142786/",
-        "pub_date": null,
-        "authors": [
-          "He H",
-          "Zhao Y",
-          "Yang P",
-          "Liu C",
-          "Peng S",
-          "Zhou H",
-          "Li L",
-          "Ai J",
-          "Xiong J",
-          "Zhang W"
-        ],
-        "doi": "10.1016/j.watres.2026.127482",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142786",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Soy protein is a renewable and chemically programmable platform for water treatment, but its compact globular structure forms small, low-density flocs that are difficult to separate. Here, we introduced quaternary ammonium groups and C12 alkyl chains onto soy protein isolate (C12-QSPI), then covalently coupled amino-functionalized Fe3O4 to produce a magnetically recoverable coagulant (M-C12-QSPI). In tap water containing 10 mg L-1 humic acid and 2 μg L-1 of each per- and polyfluoroalkyl substance (PFAS), M-C12-QSPI achieved 95.8-100% removal of four long-chain PFAS at a dosage of 60 mg L-1, together with 47.5% dissolved organic carbon removal. Short-chain PFAS removal was more sensitive to solution pH, ranging from 60.4 to 82.5% at pH 7 to 92.1-95.3% at pH 3. At an environmentally relevant concentration of approximately 0.2 μg L-1 per compound, removal efficiencies remained at 85.9-100% for long-chain PFAS and 38.8-58.8% for short-chain PFAS. Spectroscopic analyses supported complementary interactions between quaternary-ammonium groups and PFAS headgroups and between C12 alkyl chains and fluorinated tails. Magnetic separation achieved 82.9% turbidity removal within 2 min, compared with only 33.8% for non-magnetic C12-QSPI. Long-chain PFAS removal remained high across the tested pH and ionic-strength ranges and in river water and secondary effluent, whereas short-chain PFAS remained more susceptible to these conditions. Nevertheless, long-chain PFAS removal declined from 96.8 to 100% in the first cycle to 85.5-93.6% after five consecutive coagulation-washing cycles involving magnetic recovery and redispersion. This work establishes a magnetically recoverable, bio-based coagulant that integrates molecular PFAS capture with rapid solid-liquid separation."
-      },
-      {
-        "title": "Divergent molecular functions of microplastic-derived DOM regulate microbial Fe(III) reduction and arsenic mobilization in subsurface environments.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142784/",
-        "pub_date": null,
-        "authors": [
-          "Ou Y",
-          "Chi J",
-          "Yin H",
-          "Zhou X",
-          "Liu K",
-          "Zhang J",
-          "Fang L",
-          "Li F"
-        ],
-        "doi": "10.1016/j.watres.2026.127487",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142784",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Microplastic-derived dissolved organic matter (MP-DOM) can exert contrasting effects on Fe biogeochemical cycling and contaminant mobility in anoxic subsurface environments, yet the molecular basis for these divergent functions remains poorly resolved. Here, we investigated the effects of MP-DOM obtained under defined UV-aging conditions on microbial ferrihydrite (Fh) reduction and associated As(III) mobilization. Contrasting MP-DOM compositions induced opposite but closely coupled responses in Fe(II) production and As(III) release through two competing pathways: electron shuttling that accelerated electron transfer to Fh and mineral-surface blocking that hindered mineral-microbe interfacial electron transfer. FT-ICR-MS combined with random forest classification identified molecular weight (MW), O/C, and double-bond equivalence (DBE) as key descriptors for distinguishing the aqueous retention class, whereas O/C, N/C, and MW helped distinguish adsorption-associated formulas. Higher MW and DBE contributed positively to retention-class predictions, while higher N/C and MW contributed positively to adsorption-class predictions. These findings suggest that the balance between redox properties and mineral affinity may govern the contrasting effects of MP-DOM on Fh reduction and As(III) mobilization in anoxic subsurface environment such as groundwater, wetlands and rice paddies."
-      },
-      {
-        "title": "Backwashing impacts the breakthrough behavior of granular activated carbon filters.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142783/",
-        "pub_date": null,
-        "authors": [
-          "Aumeier BM",
-          "Jans P",
-          "Hillebrandt D",
-          "Schmölder J",
-          "von Lieres E",
-          "Wintgens T"
-        ],
-        "doi": "10.1016/j.watres.2026.127431",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142783",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "In this study, we investigated the effects of backwashing on granular activated carbon (GAC) filters in advanced wastewater treatment, focusing on how this operational process influences the breakthrough behavior of both bulk and trace organic compounds. We employed a combination of pilot-scale long-term investigation with an advanced computational model in the open-source simulator CADET to analyze the impact of individual and recurring backwashes. We demonstrated for the first time that an individual backwash causes a measurable disturbance of the mass transfer zone (MTZ) of bulk organics. This disturbance was however, not long-lasting and the MTZ returned to its original shape after approximately one month. Hence, backwashing did not result in a complete intermixing of the GAC. On the contrary, the breakthrough of bulk organics was influenced by biomass drag-out limiting biodegradation of organics as shown by oxygen consumption and specific UV absorbance. This change in bioactivity, rather than intermixing, was the dominant factor affecting bulk organic removal. Most importantly, we demonstrated that recurring backwashing negatively affected the breakthrough of trace organic compounds (TOrCs). At least two TOrCs, i.e. benzotriazoleand metoprolol, showed significantly accelerated breakthrough under frequent backwashing (every 8 days) as compared to both, less frequent backwashing and no backwashing. Based on a correlation analysis, we concluded that molecular weight was the driving molecular property: Smaller compounds responded more pronouncedly, likely due to faster diffusivity and competitive displacement. Consequently, we recommend minimizing backwashing frequency to delay the breakthrough of small TOrCs in GAC filters."
-      },
-      {
-        "title": "Phosphorus-programmed Fe-Mo ensembles in hierarchical ZSM-5 for fluorine-balanced destruction of fleroxacin by peroxymonosulfate.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142782/",
-        "pub_date": null,
-        "authors": [
-          "Li J",
-          "Yang Y",
-          "Zhang J",
-          "Yao P",
-          "Huang Y",
-          "Dai A"
-        ],
-        "doi": "10.1016/j.watres.2026.127475",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142782",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Fluoroquinolone antibiotics can be difficult to destroy in water because disappearance of the parent compound does not necessarily indicate C-F bond cleavage or mineralization of the carbon skeleton. Here, a hierarchical MFI zeolite containing a phosphorus-programmed Fe-O-P-O-Mo microenvironment (P-FeMo/hZSM-5) was developed to activate peroxymonosulfate (PMS) for fleroxacin (FLE) oxidation. The hierarchical pore network was introduced while retaining the MFI framework. In the intact suspension, FLE conversion reached 97.3 ± 0.6% after 60 min, and fluorine mass closure was 90-110% based on complementary ion chromatography, combustion ion chromatography, and ¹⁹F NMR analyses. Time-resolved fluoride and total organic carbon profiles revealed a defluorination-first/mineralization-later sequence, showing that parent-compound disappearance alone overestimates destructive treatment. Quenching, EPR, PMSO-probe oxidation, electrochemical measurements, operando spectroscopy, density-functional theory calculations, and 18O-labeling experiments collectively supported a predominantly surface-confined electron-transfer/high-valent metal-oxo pathway, with secondary contributions from radical and singlet-oxygen routes. After correction for the PMS-only background, hot-filtration and dissolved-ion reconstruction controls indicated that dissolved-phase species accounted for only 3.5-4.9% of the FLE conversion and 1.4-1.9% of defluorination measured in the intact system. Catalytic activity and defluorination were retained across the tested pH range and water matrices, while the inhibitory effects measured in the complementary bioassays decreased as fluoride release and mineralization progressed. Fixed-bed operation sustained treatment for 120 h (approximately 1.15 × 103 bed volumes), with low Fe, Mo, and P release and limited structural change. These findings link phosphorus-programmed Fe-Mo coordination with zeolite transport control and fluorine-balanced PMS oxidation, while emphasizing that conversion, defluorination, and mineralization must be assessed separately."
-      },
-      {
-        "title": "Electroresponsive spacers under intermittent electrification strategy in situ mitigate nanofiltration membrane biofouling: Electric-field-mediated mechanisms integrating bio-chemical perspectives.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43142780/",
-        "pub_date": null,
-        "authors": [
-          "Lin D",
-          "Zhao H",
-          "Yang R",
-          "Wu Y",
-          "Xu D",
-          "Yang J",
-          "Wang Z",
-          "Du X"
-        ],
-        "doi": "10.1016/j.watres.2026.127474",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43142780",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Nanofiltration-based wastewater reclamation offers a sustainable alternative for addressing water environment contamination and freshwater resource shortage. However, it generally suffers from membrane biofouling, which results in reduced wastewater reclamation performance in terms of membrane permeability and pollutant removal. In this work, it is demonstrated that intermittent electric field effect of Ti@SnSb electroresponsive spacer meshes optimized the microbial activity, reduced the accumulation of metabolites, and developed porous water flow passages within membrane fouling, which thus elevated the membrane permeability by 24.8%, along with a remarkable enhancement of up to 18.8% in pollutant removal and a stable sulfamethoxazole removal of 86.1% for more efficient wastewater reclamation. The porosity and reversibility of secondary cake layers directly resulted from the reduced adsorption capacity of foulants with Lewis acid sites on membrane surface with Lewis base sites, enhanced acid-base repulsion between foulants and primary fouling layers, and pronounced motility of Hartmannella protozoa characterized by blunt lobopodia. The secondary metabolic pathways of functional microorganisms for the degradation of sulfamethoxazole molecule backbones were also stimulated by intermittent electrical stimulation. It is expected that the in situ intermittent electric field effect of electroresponsive spacers opens up a new route to design a feasible nanofiltration hybrid system for effective wastewater reclamation with minimal extra energy consumption (0.24 kWh/m3) and carbon footprint (0.23 kg CO2e/m3)."
-      }
-    ],
     "Microbiological Research": [
       {
         "title": "Biofilm formation in Shigella spp.: Molecular regulation, host-environment adaptation, and control strategies.",
@@ -601,6 +1293,23 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Long-term preservation is necessary to unlock food microbiomes as biological resources relevant for scientific research and bio-based applications. Cryopreservation for the maintenance of food microbial communities has rarely been validated through direct reuse in food fermentation. This study investigated the preservation and technological recovery of naturally assembled microbiomes associated with natural-style/Greek-style and Sevillian-style/Spanish-style processing of cultivar Bella di Cerignola table olives from the 'La Bella della Daunia PDO' production context. Microbial consortia were stored at -80 °C for 1, 6 and 12 months using 15% glycerol or 15% dimethyl sulfoxide. Culture-dependent enumeration, community-level physiological profiling and RNA-based bacterial and fungal metabarcoding, and Biolog EcoPlate™ assessment evaluated preservation of these food microbiomes. After 12 months, both cryoprotectants maintained high microbial survival, with limited reductions in bacterial counts and substantial stability of yeast populations. The two processing-associated microbiomes retained their distinct dominant and core bacterial and fungal communities, although storage time and cryoprotectant caused taxon-specific shifts in relative abundance. Carbon-source utilisation, utilisation patterns, and functional-diversity indices were also largely maintained. Following sequential propagation, the recovered consortia reached approximately 7 log CFU/mL, acidified the growth media and remained functional under 5% NaCl. All microbiomes degraded 80-88% of the supplied oleuropein, with concomitant formation of hydroxytyrosol. To assess functionality directly in the food matrix, natural-style microbiomes preserved for 12 months were used to inoculate a new six-month olive fermentation. Inoculation increased recoverable microbial populations and reduced the final pH to 3.63-3.68, compared with 4.68 in the uninoculated control. Volatilomic analysis differentiated inoculated from spontaneous fermentations and associated microbiome reuse with distinct patterns of organic acids, ester-related signals and sulfur-containing compounds. Glycerol- and DMSO-preserved consortia produced broadly comparable fermentation and volatile profiles, although DMSO supported higher final counts on several culture media. These findings extend microbiome cryopreservation to a new table-olive cultivar, contrasting processing-derived communities with those routinely accessible at -80 °C. To our knowledge, they provide the first integrated demonstration, under the tested conditions, that a long-term cryopreserved table-olive microbiome can be recovered and directly reused as a stored whole-community inoculum in a new fermentation."
+      }
+    ],
+    "Molecular Ecology Resources": [
+      {
+        "title": "KLinterSel: Assessing Spatial Concordance Among Selective Sweep Detection Methods, With an Application to the Common Cockle (Cerastoderma edule)",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.70246?af=R",
+        "pub_date": "2026-12-06",
+        "authors": [
+          "Antonio Carvajal‐Rodríguez, Sara Rocha, Marina Pampín, Paulino Martínez, Armando Caballero"
+        ],
+        "doi": "10.1111/1755-0998.70246",
+        "journal": "Molecular Ecology Resources",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Article",
+        "abstract": "Molecular Ecology Resources, Volume 27, Issue 1, January 2027."
       }
     ]
   }
