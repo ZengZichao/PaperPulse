@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T04:51:28.239527+00:00",
+  "total_journals": 4,
+  "total_articles": 15,
+  "journals": {
+    "Nature Communications": [
+      {
+        "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
+        "link": "https://www.nature.com/articles/s41467-026-79840-8",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Jing Xia",
+          "L. David Sibley"
+        ],
+        "doi": "10.1038/s41467-026-79840-8",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79840-8Single-cell RNA-Seq studies reveal that semi-dormant Toxoplasma gondii bradyzoites reactivate through a sequential developmental pathway that is driven by multiple regulatory factors."
+      },
+      {
+        "title": "The origin of electro-bending deformation in piezoceramics via defect dipole engineering",
+        "link": "https://www.nature.com/articles/s41467-026-80493-w",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Jiamin Lin",
+          "Junze Jin",
+          "Mengxiang Liu",
+          "Bing Liu",
+          "Sa Ma",
+          "Xiangwei Guo",
+          "Tulai Sun",
+          "Jialiang Liao",
+          "Juan Li",
+          "Jie Chen",
+          "Delin Wu",
+          "Hongyuan Wang",
+          "Hengda Zhang",
+          "Zijian Hong",
+          "Xingyan Yu",
+          "Yongjun Wu",
+          "Yuhui Huang"
+        ],
+        "doi": "10.1038/s41467-026-80493-w",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80493-wAging alters the electromechanical response of piezoceramics, but how defects drive the transition from longitudinal to bending deformation remains unclear. Here, the authors show that aging-induced defect polarization reconstruction makes bending account for 98.7% of strains exceeding 1.4% in potassium sodium niobate ceramics."
+      },
+      {
+        "title": "A mesoscale phase in water-in-salt electrolytes",
+        "link": "https://www.nature.com/articles/s41467-026-79811-z",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Xingyi Lyu",
+          "Dewen Hou",
+          "Lucas Trojanowski",
+          "Yuan Zhang",
+          "Xinyi Liu",
+          "Xiaobing Zuo",
+          "Soenke Seifert",
+          "Byeongdu Lee",
+          "Jan Ilavsky",
+          "Lilin He",
+          "Y Z",
+          "Yuzi Liu",
+          "Tao Li"
+        ],
+        "doi": "10.1038/s41467-026-79811-z",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79811-zAuthors show that highly concentrated aqueous electrolytes form mesoscale aggregates approaching 100 nm, providing insights into structural organization and ion transport in concentrated electrolytes."
+      },
+      {
+        "title": "High-temperature humidity sensing enabled by phosphide-sulfide interfacial coupling",
+        "link": "https://www.nature.com/articles/s41467-026-79998-1",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Yu Liu",
+          "Zhiyong Liu",
+          "Guoshun Wang",
+          "Chuanyu Guo",
+          "Huimin Zhang",
+          "Yijing Fan",
+          "Xianfa Zhang",
+          "Xiaoli Cheng",
+          "Lihua Huo",
+          "Yingming Xu",
+          "Minghui Yang"
+        ],
+        "doi": "10.1038/s41467-026-79998-1",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79998-1The phosphorus-sulfur electronically modulated Ni2P-NiS composite enables stable humidity sensing at temperatures up to 200 oC via interfacial electron transfer and optimized water adsorption, and exhibits outstanding performance in practical industrial scenarios"
+      },
+      {
+        "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+        "link": "https://www.nature.com/articles/s41467-026-79787-w",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Yang Liu",
+          "Cheng Li",
+          "Zhen Wan",
+          "Tiantian Ma",
+          "Wei Zhou",
+          "Shangchun Fan"
+        ],
+        "doi": "10.1038/s41467-026-79787-w",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-79787-wA fiber-optic Fabry–Perot probe in situ reveals humidity-driven nonlinear modulation of graphene reflectivity. Wetting experiments and finite element simulations reveal that this effect arises from Mie scattering governed by droplet diameter."
+      },
+      {
+        "title": "Molecular basis of enfumafungin inhibition and resistance in Candida glabrata β−1,3-Glucan synthase FKS1",
+        "link": "https://www.nature.com/articles/s41467-026-80190-8",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Ping Yang",
+          "Chu Qi",
+          "Shuchang Du",
+          "Xinlin Hu",
+          "Zhengkang Hua",
+          "Yizheng Yang",
+          "Di Zhang",
+          "Yan Ke",
+          "Mingjie Zhang",
+          "Xiaotian Liu",
+          "Tao Chen",
+          "Min Zhang",
+          "Hongjun Yu"
+        ],
+        "doi": "10.1038/s41467-026-80190-8",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80190-8Enfumafungin is a new antifungal scaffold targeting FKS1. Here, the authors trap multiple states of pathogenic C. glabrata FKS1, revealing the molecular basis of enfumafungin inhibition and resistance via a binding mode different from echinocandins."
+      },
+      {
+        "title": "General dehydrogenative amination strategy for the synthesis of meta-substituted anilines via DABCO N-oxy radical",
+        "link": "https://www.nature.com/articles/s41467-026-80165-9",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Qiaoliang Xu",
+          "Yaohang Cheng",
+          "Zhao Liu",
+          "Chenwei Liang",
+          "Guanghui An",
+          "Guangming Li",
+          "Xiao-Song Xue",
+          "Yi Wang"
+        ],
+        "doi": "10.1038/s41467-026-80165-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 08 December 2026; doi:10.1038/s41467-026-80165-9Meta-functionalization of anilines remains a significant challenge in organic synthesis. Here, the authors report an oxygen-driven oxidative C–H amination strategy that enables access to diverse meta-carbonyl anilines, with applications in late-stage drug functionalization, twin-drug synthesis and fluorescent probe development."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Next-generation antimicrobial peptides against drug-resistant bacteria: Molecular mechanisms, AI-assisted design and biomaterials-enabled translation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148435/",
+        "pub_date": null,
+        "authors": [
+          "Zhang B",
+          "Shao T",
+          "Cong Y",
+          "Deng T",
+          "Xia T",
+          "Chen C",
+          "Zhang W"
+        ],
+        "doi": "10.1016/j.micres.2026.128869",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43148435",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Antimicrobial resistance (AMR) continues to compromise the clinical efficacy of conventional antibiotics, creating an urgent need for alternative and complementary anti-infective strategies. As evolutionarily conserved effectors of innate immunity, antimicrobial peptides (AMPs) have attracted considerable interest because of their broad-spectrum antimicrobial activity, rapid bactericidal action, multimodal mechanisms, and relatively low propensity to induce resistance. However, the clinical translation of natural AMPs remains constrained by cytotoxicity, limited stability, unfavorable pharmacokinetic profiles, and inefficient and poorly scalable discovery and optimization workflows. Next-generation antimicrobial peptides (NG-AMPs) are therefore being developed to overcome these limitations by improving antimicrobial potency, selectivity, stability, and translational feasibility. This review summarizes the molecular basis of bacterial antibiotic resistance and the structural classes and mechanisms of action of NG-AMPs. We then discuss recent advances in artificial intelligence, deep learning, and molecular dynamics-assisted peptide design, with emphasis on how computational approaches are reshaping peptide discovery and optimization. In parallel, we discuss the increasingly significant role of biomaterial platforms, including self-assembling peptide materials, infection-responsive carriers, implant coatings, hydrogels, and microneedle-based systems, in enhancing local peptide retention, biofilm penetration, and microenvironment-responsive antibacterial activity. Finally, we critically examine key barriers that continue to hinder clinical translation, including insufficient in vivo stability, biosafety concerns, high production costs, unfavorable pharmacokinetics, and the potential emergence of adaptive resistance. By integrating molecular design with materials-enabled delivery, these emerging strategies provide a framework for addressing key barriers that currently limit the preclinical development and translation of NG-AMPs against drug-resistant infections."
+      },
+      {
+        "title": "MscS and MscL link particulate stress to Hfq spatial reorganization in Escherichia coli.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148436/",
+        "pub_date": null,
+        "authors": [
+          "Cui Y",
+          "Zhang C"
+        ],
+        "doi": "10.1016/j.micres.2026.128865",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43148436",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Particulate materials perturb bacterial envelopes, but how these disturbances influence intracellular ribonucleic acid (RNA) organization is unclear. We combined time-resolved imaging, biophysical measurements, genetics, and public-transcriptome reanalysis in Escherichia coli. Copper oxide nanoparticles induced early changes in cell volume, surface mechanics, and membrane order before substantial Hfq focal accumulation. Silver, zinc oxide, titanium dioxide nanoparticles, and graphene oxide elicited distinct Hfq responses, whereas focal assembly remained strongly attenuated in ΔmscSL cells across the tested particle panel. Loss of mscS and mscL also impaired late cell-volume recovery, and complementation restored the copper oxide-induced focal phenotype. Across 10 independent particle-exposure studies comprising 14 contrasts, study-level hfq and proVWX responses were positively associated (Spearman's ρ = 0.89, two-sided exact P = 0.001), whereas no corresponding association was detected in 11 conventional hyperosmotic or salinity studies analyzed in the same way. Our findings link membrane mechanosensing to the spatial reorganization of Hfq and, in public transcriptomes, reveal a particle-context co-response between hfq and proVWX expression, offering a new perspective on how bacteria integrate material-induced physical stresses into physiological adaptation."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Fine-grained visual inference of microbial aggregates enables accurate activity prediction and intelligent control of environmental biotechnology.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148237/",
+        "pub_date": null,
+        "authors": [
+          "Yu Y",
+          "Xu D",
+          "Jiang Y",
+          "Chen W",
+          "Jin R",
+          "Wang Y",
+          "Wang H",
+          "Kang D",
+          "Cui S",
+          "Hu B",
+          "Zheng P",
+          "Guo J",
+          "Zhang M"
+        ],
+        "doi": "10.1016/j.watres.2026.127499",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43148237",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Anaerobic ammonium oxidation (anammox) represents a promising biotechnology for sustainable wastewater treatment, yet its deployment remains constrained by a lack of reliable techniques for real-time process control. Emerging deep learning technologies provide a powerful means for accurate monitoring of microbial activity, paving the way towards intelligent bioprocess control. Herein, we developed a biologically informed machine vision framework, termed single-granule-attention convolutional network (SgacNet), which learns functional representations from individual granules and integrates them to predict the activity of microbial aggregates. The tailored model achieved macro accuracy of 0.97 for activity-state recognition on test set, and the activity estimated from predicted state probabilities strongly agreed with experimental measurements (Pearson r > 0.9). Robust predictive performance of SgacNet was further demonstrated across diverse laboratory and full-scale samples, with mean absolute percentage error (MAPE) = 9.1%. Mechanistic analyses revealed that SgacNet selectively attends to functionally relevant aggregates, capturing discriminative features under pronounced heterogeneity for reliable activity inference. The assigned attention weights are positively correlated with single-granule activity, indicating biologically consistent feature attribution. This study introduces a vision-enabled paradigm for intelligent monitoring and control of bioprocess for wastewater treatment, establishing a foundation for next-generation and self-optimizing treatment systems."
+      },
+      {
+        "title": "Linking emerging contaminants to industrial sources: a pooled wastewater monitoring framework for source characterisation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148236/",
+        "pub_date": null,
+        "authors": [
+          "Keane CA",
+          "Verhagen R",
+          "Mueller JF",
+          "O'Brien JW",
+          "Tscharke BJ",
+          "Li J"
+        ],
+        "doi": "10.1016/j.watres.2026.127488",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43148236",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Industrial wastewater monitoring is a key aspect of wastewater management that aims to identify contaminants entering wastewater treatment systems and support targeted source control strategies. However, characterising contaminants across large numbers of industrial facilities is often constrained by analytical costs, sample processing requirements, and data management challenges. This study presents a transferable framework for industrial wastewater monitoring that integrates industry-based sample grouping, pooled sample analysis, and quantitative validation of pooling performance. A pilot study was undertaken using wastewater samples collected from 132 industrial facilities representing 52 industry categories. Facilities were grouped into 25 industry-based pools and analysed for contaminants of emerging concern, including 28 pharmaceuticals, 33 pesticides, and 25 per- and polyfluoroalkyl substances (PFAS). Pooling performance was assessed by comparing measured pooled concentrations with concentrations predicted from constituent individual sites and by evaluating within-pool chemical consistency. Strong agreement was observed between expected and measured pooled concentrations (R2 = 0.989), with a mean recovery of 85% and mean bias of -15%. Detection-based validation demonstrated a low false-positive rate (<1%) and a false-negative rate of 10%, indicating that most chemical information was retained following pooling. Assessment of within-pool variability showed that industry-based classifications generally grouped facilities with comparable wastewater characteristics, although site-specific activities, domestic wastewater infiltration, and temporal variability occasionally reduced chemical consistency. Comparison of equal-volume and theoretical flow-weighted rankings indicated that the primary industry patterns were generally robust to weighting approach. Overall, the results demonstrate that industry-based pooling can substantially reduce analytical burden while retaining most concentration and detection information, providing a practical framework for industrial contaminant screening, prioritisation, and wastewater characterisation."
+      },
+      {
+        "title": "From scenario-specific optimality to cross-scenario stability: climate-adaptive planning of grey-green interconnected infrastructure across heterogeneous urban catchments.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148240/",
+        "pub_date": null,
+        "authors": [
+          "Sun C",
+          "Zhang Y",
+          "Zou B",
+          "Jia W",
+          "Tao T",
+          "Zhang H",
+          "Xin K",
+          "Wu Z"
+        ],
+        "doi": "10.1016/j.watres.2026.127483",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43148240",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Spatial heterogeneity in urban flood risk and uncertainty in future climate conditions complicate the targeted planning of hybrid nature-based and engineered stormwater systems, including grey-green Interconnected Infrastructure (GGII). This study develops a flood-risk-informed, multi-scenario optimization framework to examine how local risk characteristics and changing rainfall conditions shape cost-sustainability trade-offs and GGII configurations. A composite flood-risk assessment was conducted across 91 sub-districts in central Wuhan, after which one representative catchment from each high-, medium-, and low-risk class was selected for SWMM modeling. GGII configurations were optimized under historical and SSP-based future rainfall conditions by coupling NSGA-II with life-cycle cost (LCC) and system-sustainability objectives. Results show that the three selected catchments exhibited distinct cost-sustainability trade-offs. These differences reflect the combined characteristics of the selected catchments rather than the independent effects of flood-risk class. The high-risk catchment nevertheless showed greater dependence on grey infrastructure (GREI). With the annual O&M rate for GREI set at 10%, GREI accounted for 80.4% of LCC under the future SSP-12.6 scenario, compared with 78.3% and 68.1% in the medium- and low-risk catchments, respectively. Future rainfall shifted Pareto fronts toward higher investment and narrower feasible ranges. More importantly, cross-scenario evaluation revealed a distinction between scenario-specific optimality and stability: scenario-matched schemes tended to achieve higher peak performance, whereas future-oriented schemes generally maintained higher minimum performance and smaller cross-scenario variation. These findings suggest a hierarchical planning strategy in which flood-risk information guides investment priority, local hydraulic characteristics determine infrastructure configuration, and cross-scenario stability informs the selection of long-lived climate-adaptation measures."
+      },
+      {
+        "title": "Discrepancies in phytoplankton functional group assessment between full-length 18S rRNA and V4-region sequencing in Chinese coastal waters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148239/",
+        "pub_date": null,
+        "authors": [
+          "Shen P",
+          "Liao Q",
+          "Xia C",
+          "Liang F",
+          "Zhu L",
+          "Fu R",
+          "Li H"
+        ],
+        "doi": "10.1016/j.watres.2026.127485",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43148239",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The choice of 18S rRNA gene amplification region critically affects phytoplankton community characterization and ecosystem function assessment, yet comparative studies on functional-group resolution and environmental response in Chinese coastal waters remain limited. Here, we analyzed seawater samples from the Bohai Sea, Yellow Sea, and East China Sea using V4-region and full-length 18S rRNA amplicon sequencing to evaluate their performance in species detection, functional-group identification, and environmental interpretation. V4-region sequencing identified 364 species across 225 genera, representing 74.42% and 78.43% increases over full-length sequencing (204 species, 129 genera). V4-region exhibited significantly higher efficiency for Bacillariophyta (carbon-sink group) and Chlorophyta (primary-production group), yielding a more balanced multi-phylum community structure. In contrast, full-length 18S rRNA sequencing showed greater sensitivity for Dinophyta (ecological-risk group) but overestimated its relative abundance to 75.89%, skewing the community toward single-group dominance. Redundancy analysis indicated that V4-derived functional composition strongly correlated with nutrient variables, especially silicate and nitrite (model explanation: 90.66%), whereas full-length data were primarily driven by temperature, with no significant independent contribution from key nutrients. We therefore recommend V4-region sequencing as the preferred marker for large-scale ecological baseline surveys and carbon-sink assessments, while full-length sequencing remains valuable for harmful algal bloom tracing and species-level taxonomy. This study clarifies the applicability boundaries of distinct 18S rRNA amplicons for phytoplankton functional ecology and provides methodological guidance for standardized eDNA monitoring in the Bohai, Yellow, and East China Seas."
+      },
+      {
+        "title": "Water physiochemistry and tap-water lead concentrations: A 25-year study of lead control in a drinking water distribution system.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43148238/",
+        "pub_date": null,
+        "authors": [
+          "Brammer J",
+          "Anil G",
+          "Chouler J",
+          "Slavin E",
+          "Hofman J",
+          "Wenk J"
+        ],
+        "doi": "10.1016/j.watres.2026.127486",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43148238",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "This study presents an analysis of lead release (plumbosolvency) control in a drinking water distribution system using data of approximately 60,000 tap water samples collected over 25 years from the wider Bristol area in South-West England. The dataset encompasses diverse water chemistries and orthophosphate dosing regimens across multiple treatment works, offering a valuable opportunity to assess plumbosolvency under long-term real operational conditions rarely captured in laboratory or modelling studies. Statistical analyses, including Analysis of Means (ANOM) and regression modelling, were employed to evaluate the influence of key water physiochemical parameters including pH, alkalinity, orthophosphate concentration, and temperature on lead concentrations at customer taps. While the R2 of the regression analysis was low, indicative of large variance in plumbosolvency arising from the variables, the results provided observational trends in lead release as water physiochemistry changed. Results demonstrate that higher levels of orthophosphate dosing were the primary factor associated with reducing lead release, with observation data suggesting it played a significant role in moderating the effects of alkalinity, and temperature through formation of protective phosphate-based scales. Two-way interaction analyses revealed distinct plumbosolvency control regimes: under low orthophosphate conditions, lead release is strongly influenced by alkalinity, and temperature, whereas high orthophosphate dosing attenuates these sensitivities. These findings highlight the importance of considering interactive water chemistry effects for optimising orthophosphate dosing strategies in legacy lead plumbing systems under real network conditions."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Atomic-Scale Insights into the Selenite Incorporation Mechanism at the Calcite-Water Interface.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43149255/",
+        "pub_date": "2026-12-08",
+        "authors": [
+          "Luigs M",
+          "Heberling F",
+          "Bechstein R",
+          "Kühnle A"
+        ],
+        "doi": "10.1021/acs.est.6c10843",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43149255",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sequestration through incorporation into minerals represents a significant sorption mechanism for pollutants, such as selenium. In this context, calcite, an abundant mineral in the Earth's crust, is interesting as a possible sorption material. Due to the structural similarity, selenite (SeO32-) is known to replace carbonate (CO32-) in the calcite crystal. Regarding the molecular-level incorporation mechanism, however, different scenarios can be envisioned. Besides incorporation during growth, a possible incorporation mechanism is ion exchange, i.e., a carbonate group exposed at the surface is exchanged by a selenite group. Here, we present atomically resolved atomic force microscopy images collected at the interface of calcite and solutions with different selenite concentrations. Our data reveal distinct differences in the surface structure of terraces grown in the presence of selenite compared to those grown without it. In the presence of selenite during growth, the newly grown terraces exhibit more defects and a less periodic structure. In contrast to these findings during growth, no change could be observed for surfaces exposed to selenite-rich solutions in the absence of growth. Our results thus confirm incorporation of selenite during growth, while the incorporation through ion exchange appears to be either absent or a mechanism, which is too slow to be observed. For the prediction of the environmental fate of selenium, detailed knowledge of the ion sequestration processes is of central importance."
+      }
+    ]
+  }
+}
