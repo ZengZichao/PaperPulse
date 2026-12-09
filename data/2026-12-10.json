@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-09T17:41:41.104048+00:00",
+  "total_journals": 4,
+  "total_articles": 11,
+  "journals": {
+    "Science Bulletin": [
+      {
+        "title": "Discovery of a resistance-overcoming platinum complex through patient-derived tumor organoid screening.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43154862/",
+        "pub_date": null,
+        "authors": [
+          "Song D",
+          "Zhao Z",
+          "Li J",
+          "Zhong X",
+          "Wang X",
+          "Yang R",
+          "Guo Z",
+          "Zhang S"
+        ],
+        "doi": "10.1016/j.scib.2026.11.035",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43154862",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Although platinum (Pt)-based drugs are widely used, their efficacy is often limited by drug resistance. Therefore, new Pt agents capable of overcoming this barrier are needed. Conventional preclinical models, including cell lines and xenografts, fail to capture patient-specific tumor biology and thus poorly predict clinical outcomes, impeding rational drug discovery. To bridge this gap, we generated cisplatin-resistant patient-derived bladder cancer organoids to screen an in-house Pt compound library and identified a mechanistically unique and previously underexplored Pt(IV) complex, PIV004. It had markedly higher cytotoxicity than cisplatin across a broad panel of tumor cell lines, including both cisplatin-sensitive and -resistant lines. Mechanistic studies revealed that PIV004 entered tumor cells through an energy-dependent active transport pathway, induced extensive DNA damage, and inhibited aldose reductase, which reprogrammed glucose and lipid metabolism to trigger apoptosis and ferroptosis. In vivo, PIV004 effectively suppressed the growth of cisplatin-resistant xenografts with minimal toxicity. Together, these findings establish organoid-guided screening as a powerful means of discovering metal-based anticancer agents and advancing these candidates toward clinical translation."
+      }
+    ],
+    "Lancet Microbe": [
+      {
+        "title": "The fungal exposome as a framework for precision antifungal medicine.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43154174/",
+        "pub_date": null,
+        "authors": [
+          "Rocha MC",
+          "Shlezinger N",
+          "Gangneux JP",
+          "Papon N"
+        ],
+        "doi": "10.1016/j.lanmic.2026.101578",
+        "journal": "Lancet Microbe",
+        "source": "pubmed",
+        "pmid": "43154174",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Antifungal treatment failure is attributed to pathogen resistance; however, resistance is only one reason for poor outcomes in fungal infection cases. Therapy takes place within a biological context influenced by the infecting fungus, the host immune state, the tissue microenvironment, and exposures acting on both the patient and the pathogen before treatment. Although species identification, susceptibility testing, and resistance detection remain essential, they do not capture immune dysfunction, tissue constraints, microbiome disruption, or environmental selection. We define the fungal exposome as the measurable exposure history that influences fungal encounter, colonisation, pathogen selection, and therapeutic response, including environmental antifungal pressure, previous antimicrobial exposure, health care-associated selection, and climate-associated ecological change. Agricultural fungicide selection of azole-resistant Aspergillus fumigatus illustrates the clinical relevance of this layer. Incorporating the fungal exposome reframes treatment failure as a context-matching problem, with implications for stratification, biomarker development, One Health surveillance, and trial design. Pathogen-directed tests should be interpreted within the context that determines durable disease control."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Northward expansion of Vibrio vulnificus into temperate estuaries is facilitated by eutrophication.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153991/",
+        "pub_date": null,
+        "authors": [
+          "Gobler CJ",
+          "Drinkwater R",
+          "Wang M",
+          "Goleski JA"
+        ],
+        "doi": "10.1016/j.watres.2026.127500",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43153991",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Vibrio vulnificus is among the most lethal waterborne pathogens and has expanded poleward with warming, yet controls on its abundance in newly affected temperate estuaries remain unclear. Here, V. vulnificus was quantified by digital PCR at 41 sites across New York, USA, from 2023 through 2025, a period spanning the first regional V. vulnificus-caused fatalities, and in 22 incubation experiments. The pathogen was detected in 70% of samples, approaching 10⁵ gene copies per 100 mL in shallow, poorly flushed, lower salinity systems. Temperature and salinity together explained only 14% of the variance and a mixed effects model showed that temperature dictated variation through time within water bodies while salinity distinguished water bodies as a tracer of hydrodynamic exchange, not as a physiological driver. Organic matter from phytoplankton and/or wastewater increased densities >100-fold within 24 h in nearly all experiments, and dose-dependently, whereas higher temperature and lower salinity did so in 20% and 0% of experiments. Raw and sand-filtered wastewater delivered nearly identical nitrogen but differed more than ten-fold in organic carbon, with the carbon-rich form more consistently promoting growth, identifying organic carbon as a proximate driver. Nutrient load reductions that limit algal blooms would also mitigate V. vulnificus populations."
+      },
+      {
+        "title": "Isolating the contributions of multiple nutrient sources to eutrophication in the Changjiang River Estuary and its adjacent waters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153990/",
+        "pub_date": null,
+        "authors": [
+          "Zheng F",
+          "Wang Y",
+          "Wang B",
+          "Wang J",
+          "Jiao J",
+          "Lyu H",
+          "Wu H",
+          "Zhu J"
+        ],
+        "doi": "10.1016/j.watres.2026.127497",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43153990",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The Changjiang River Estuary and its adjacent coastal waters are influenced by multiple nutrient sources, including the Changjiang River discharge, local terrestrial inputs, and oceanic intrusions, resulting in complex nutrient distributions and persistent eutrophication. However, how these sources contribute to the distributions of different nutrients and affect potential eutrophication remains insufficiently quantified. Here, we applied a high-resolution three-dimensional hydrodynamic-biogeochemical coupled model, combined with passive tracer tracking and source-removal sensitivity experiments, to quantify the contributions of major nutrient sources and their ecological effects. The results from tracer experiments demonstrated that the Changjiang River was the dominant source of dissolved inorganic nitrogen (DIN), contributing approximately 60% in the core river plume region (in dynamic statistical regions enclosed by 26, 28 or 31 isohalines), whereas oceanic intrusions from the Taiwan Strait and Kuroshio branch were the primary source of phosphate, accounting for approximately 50% across the offshore expansion of the river plume (enclosed by 31 isohalines). Other local terrestrial inputs also contributed to persistent eutrophication hotspots in regions with strong nutrient retention, particularly Hangzhou Bay. Notably, source-removal experiments revealed substantial differences in the ecological effects of different nutrient sources: removing nutrient inputs from the Changjiang River mainstream reduced the potential eutrophication area by approximately 80%, whereas removing oceanic nutrient inputs reduced it by only approximately 6%. These contrasting responses demonstrate that the relative contributions of nutrient sources to nutrient distributions do not necessarily correspond to their impacts on potential eutrophication, highlighting the importance of nutrient stoichiometry in determining ecological responses. By integrating nutrient source attribution with eutrophication assessment, this study provides a more comprehensive understanding of nutrient dynamics and their ecological consequences, offering scientific support for targeted nutrient management in the Changjiang River Estuary and adjacent coastal waters."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Construction of a high-efficiency Hydrogenophaga-Pseudomonas denitrifying consortium: Biotin-driven synergistic denitrification performance under low carbon-to-nitrogen conditions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153900/",
+        "pub_date": null,
+        "authors": [
+          "Zhang M",
+          "Chik SY",
+          "Chen M",
+          "Li Y",
+          "Yao Q",
+          "Zhu H"
+        ],
+        "doi": "10.1016/j.micres.2026.128872",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153900",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Denitrifying consortia offer a sustainable approach for nitrogen (N) removal from aquaculture wastewater with low carbon-to-nitrogen (C/N) ratios. However, their application is hindered by the scarcity of high-performance consortia and limited understanding of interspecies synergies. Here, we constructed a denitrifying consortium comprising Hydrogenophaga bisanensis JM15B35c1 (HB) and Pseudomonas geniculata DN02703 (PG). The HB-PG consortium achieved complete nitrate (NO3--N) removal without detectable nitrite (NO2--N) accumulation at a C/N ratio of 3, outperforming several conventional denitrifying consortia. Genomic, functional, and transcriptomic analyses revealed a clear division of labor: HB served as the primary denitrifier with a near-complete repertoire of denitrification genes, while PG provided essential metabolic support. Co-culture upregulated the key N removal genes n arG, nirS, norB, nasA, and nirB in HB. Notably, genes involved in biotin synthesis (bioB, bioD, and bioH) were significantly upregulated in PG during co-culture. Exogenous biotin supplementation enhanced HB denitrification, particularly upregulated genes associated with NO2--N reduction and promoted NO2--N reduction. Furthermore, genetic evidence from a deletion mutant and complemented strain demonstrated that biotin is a key metabolite mediating the synergistic interaction between HB and PG. This study elucidates a novel biotin-driven synergistic denitrification mechanism and provides a rational framework for designing efficient denitrifying consortia for removal of N from low-C/N aquaculture wastewater."
+      },
+      {
+        "title": "ExoU-mediated lytic injury is accompanied by cytoskeletal disruption and context-dependent inflammatory responses during Pseudomonas aeruginosa infection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153897/",
+        "pub_date": null,
+        "authors": [
+          "Wu T",
+          "Cao D",
+          "Lu B"
+        ],
+        "doi": "10.1016/j.micres.2026.128871",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153897",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "ExoU, a phospholipase effector of the Pseudomonas aeruginosa type III secretion system, causes extensive host-cell injury. However, the inflammatory and cytoskeletal responses accompanying ExoU-mediated lysis and the involvement of host chaperone-associated processes remain incompletely understood. In this study, we compared the wild-type (WT) clinical isolate BSI_S5 (ST463/O4) with its isogenic ∆exoU mutant in THP-1-derived macrophages and a murine bloodstream infection model. In macrophages, WT infection induced plasma membrane permeabilization and extensive cell lysis, accompanied by F-actin disorganization. Deletion of exoU attenuated cytotoxicity, whereas genetic complementation restored the phenotype. Compared with ∆exoU infection, WT infection increased extracellular IL-1β and IL-12p70 in macrophage cultures but was associated with lower pulmonary IL-1β and IL-6 concentrations in mice at 22 h post-infection (hpi). Although caspase processing and GSDMD cleavage accompanied cellular injury, the tested caspase inhibitors did not substantially restore viability, and substantial lysis persisted in GSDMD-deficient THP-1 cells. Transcriptomic analyses identified changes in gene networks associated with Rho GTPase regulation, cytoskeletal organization, and protein homeostasis, while GST pull-down coupled with mass spectrometry identified HSP90-family proteins among candidate ExoU-associated host factors. Pretreatment with the HSP90 inhibitors geldanamycin or 17-AAG attenuated cytotoxicity in 10% fetal bovine serum (FBS), with substantially no protection in 1% FBS. Following either pretreatment, extracellular IL-1β levels remained higher after WT infection than after ∆exoU infection following either pretreatment. Together, these findings characterize the inflammatory and cytoskeletal responses accompanying ExoU-mediated injury and highlight the influence of experimental context on cellular susceptibility and pharmacological protection."
+      },
+      {
+        "title": "Transcription factor regulatory schemes in Pseudomonas aeruginosa and Pseudomonas syringae.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153896/",
+        "pub_date": null,
+        "authors": [
+          "Yue S",
+          "Jiadai H",
+          "Yifan T",
+          "Fang C",
+          "Xin D"
+        ],
+        "doi": "10.1016/j.micres.2026.128867",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153896",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Transcription factors (TFs) serve as master regulators of bacterial virulence and metabolic adaptation, orchestrating the expression of genes essential for pathogenicity and survival. This review synthesizes recent advances in transcriptional regulatory mechanisms in two representative Pseudomonas species, namely the human opportunistic pathogen P. aeruginosa and plant pathogen P. syringae. P. aeruginosa PAO1 harbors approximately 373 putative TFs distributed across 29 families, whereas P. syringae pv. phaseolicola (Psph) 1448A encodes 301 TFs spanning 31 families, with the LysR, TetR, GntR, and AraC/XylS constituting the predominant regulatory protein families in both species. High-throughput technologies, including HT-SELEX, ChIP-seq, and DAP-seq, have enabled comprehensive characterization of TF-DNA binding landscapes and genome-wide regulatory networks, establishing curated databases that elucidate the molecular mechanisms governing virulence-related and metabolic gene expression. By systematically interrogating TF recognition modes, DNA binding specificity, impact factors, and TF-TF interaction modes, we delineate how Pseudomonas TFs achieve target-site selectivity to facilitate rapid environmental adaptation and phenotypic plasticity."
+      },
+      {
+        "title": "A Limosilactobacillus reuteri-derived tripeptide kills bacteria and suppresses virulence via membrane disruption and QseC signaling attenuation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153895/",
+        "pub_date": null,
+        "authors": [
+          "Lu Q",
+          "Wang D",
+          "Jing H",
+          "Wang H",
+          "Li N",
+          "Wang B",
+          "Yu L",
+          "Feng Y",
+          "Mo L",
+          "Zhou K",
+          "Yue M",
+          "Li Y"
+        ],
+        "doi": "10.1016/j.micres.2026.128868",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153895",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The escalating crisis of antimicrobial resistance (AMR) necessitates innovative antimicrobial strategies beyond conventional antibiotics. Although the beneficial effects of probiotics are well recognized, the specific molecular effectors responsible for their systemic protective functions remain largely unexplored. Here, we screened the piglet gut microbiota and identified Limosilactobacillus reuteri P190 as a strain with potent, broad-spectrum activity against diverse bacterial pathogens and robust protection against lethal systemic Salmonella infection in vivo. Mechanistic investigations identified a novel tripeptide, Ser-Lys-Leu (SKL), as a key bioactive component within a complex antimicrobial secretome. SKL exerts a unique dual mode of action: it rapidly disrupts bacterial membrane integrity at inhibitory concentrations, while simultaneously suppressing virulence by attenuating QseC-dependent quorum sensing even at sub-inhibitory concentrations. Notably, through tandem-repeat engineering, we developed a highly potent variant, (SKL)4, which dramatically enhances direct antimicrobial efficacy while retaining low hemolysis and cytotoxicity. Both SKL and (SKL)4 retain protective activity against lethal systemic Salmonella infection in cyclophosphamide-treated immunocompromised mice. Furthermore, topical applications of these peptides markedly reduced methicillin-resistant Staphylococcus aureus wound burden and accelerated healing, with efficacy comparable to that of mupirocin. Collectively, our findings identify SKL as a promising probiotic-derived lead antimicrobial scaffold with dual membrane-disrupting and anti-virulence capabilities, offering a compelling strategy to combat multidrug-resistant pathogens."
+      },
+      {
+        "title": "From pathogen to protector: Alternaria alternata cell-free filtrates prime tomato immunity and suppress root-knot nematode infection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153899/",
+        "pub_date": null,
+        "authors": [
+          "Muñoz FJ",
+          "Poveda J",
+          "Sánchez-López ÁM",
+          "Rodríguez VM",
+          "Millán AF",
+          "Farran I",
+          "Larraya L",
+          "Baroja-Fernandez E",
+          "Bahaji A"
+        ],
+        "doi": "10.1016/j.micres.2026.128864",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153899",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Root-knot nematodes (RKNs), particularly Meloidogyne incognita, are among the most destructive soil-borne pests affecting tomato production worldwide, highlighting the urgent need for sustainable alternatives to synthetic nematicides. Here, we investigated the potential of cell-free filtrates (CFFs) derived from the phytopathogenic fungus Alternaria alternata as novel biostimulant-bioprotectant agents against M. incognita. In vitro assays revealed that CFFs obtained from cultures grown for 3, 7, 14 or 28 days significantly reduced juvenile viability and egg hatching. However, only the 7-day-old CFF applied at 25% concentration effectively suppressed root gall formation in tomato plants, reducing infection by approximately 45%. Greenhouse experiments demonstrated that CFF-treated plants maintained photosynthetic performance, chlorophyll content and electron transport rates under nematode pressure, while exhibiting enhanced root biomass, improved tolerance to infection, and partially compensate the yield reduction observed under nematodes infection. Hormonal analyses showed that CFF treatment increased salicylic acid (SA) accumulation in non-infected plants, whereas jasmonic acid (JA) levels were strongly enhanced following nematode challenge, a hormonal pattern consistent with defense priming and induced resistance responses. Proteomic profiling further revealed enrichment of proteins associated with responses to biotic stimuli, chitin binding, hydrolase activity, and carbohydrate metabolism. Untargeted metabolomics identified several candidate bioactive compounds, including tenuazonic acid, gluconic acid, erythorbic acid, citrate/isocitrate and a perylenequinone uniquely associated with the most effective filtrate. Collectively, these findings demonstrate that A. alternata-CFFs combine direct nematicidal activity with immune priming, representing a promising next-generation strategy for sustainable management of root-knot nematodes in tomato production systems."
+      },
+      {
+        "title": "Gut microbiota-mediated biosynthesis of 12-ketolithocholic acid alleviates ulcerative colitis through FXR-dependent ILC3 reprogramming during herbal intervention.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153901/",
+        "pub_date": null,
+        "authors": [
+          "Zhang C",
+          "Liu H",
+          "Wang R",
+          "Li Y",
+          "Ha Z",
+          "Li T",
+          "Peng G",
+          "Li N"
+        ],
+        "doi": "10.1016/j.micres.2026.128836",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153901",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ulcerative colitis (UC) is a chronic inflammatory disorder characterized by dysregulated intestinal immunity and gut microbiota dysbiosis. Microbiota-derived secondary bile acids (SBAs) have emerged as important mediators of host-microbiota interactions. We previously identified SBA metabolite 12-ketolithocholic acid (12-KLCA) as a potential anti-inflammatory mediator in UC; however, its immunological mechanisms and strategies to enhance microbial-derived 12-KLCA production remain unclear. In this study, we demonstrate that Gegen Qinlian Decoction (GQD), a classical traditional Chinese medicine formula for UC, alleviates dextran sulfate sodium (DSS)-induced colitis by promoting the microbial biosynthesis of 12-KLCA. Integrated metagenomic and targeted metabolomic analyses revealed that GQD increased intestinal 12-KLCA levels, enriched bacteria with 12-KLCA-producing capacity, such as Bacteroides uniformis. Antibiotic-induced microbiota disruption markedly attenuated the protective effects of GQD on intestinal inflammation, barrier dysfunction, and ILC3 responses, whereas cohousing-mediated microbiota transfer partially restored these effects. Species-specific anaerobic culture experiments further demonstrated that GQD enhanced the growth and bile acid biotransformation capacity of B. uniformis, a candidate 12-KLCA-producing bacterium, thereby promoting 12-KLCA production in vitro. Functionally, 12-KLCA suppressed farnesoid X receptor (FXR) signaling in colonic group 3 innate lymphoid cells (ILC3s), accompanied by increased IL-22 and reduced IL-17A production. Selective pharmacological activation of FXR or antibody neutralization of IL-22 markedly attenuated the beneficial effects of GQD and 12-KLCA. Collectively, our findings identify GQD as a microbiota-targeting intervention that promotes the production of the immunoregulatory metabolite 12-KLCA and support the involvement of a 12-KLCA-FXR-ILC3 regulatory axis in its protective effects against experimental colitis."
+      },
+      {
+        "title": "Fungal endophytes enhance drought and flood resilience in Valeriana jatamansi in association with photosynthetic performance, redox homeostasis and iridoid biosynthesis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43153898/",
+        "pub_date": null,
+        "authors": [
+          "Thakur A",
+          "Kumar A",
+          "Kumar D",
+          "Pandey SS"
+        ],
+        "doi": "10.1016/j.micres.2026.128858",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43153898",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Climate change-induced drought and flooding severely affect plant growth and specialized metabolism in medicinal plants. However, the role of endophytes in enhancing stress tolerance and modulating iridoid biosynthesis in Valeriana jatamansi remains poorly understood. This study investigated the potential of selected fungal endophytes to enhance host plant resilience to drought and flooding through coordinated regulation of morphophysiological, biochemical and molecular responses. Endophyte-free plants inoculated with selected fungal isolates were subjected to drought or flooding stress. Endophyte inoculation significantly improved plant biomass, relative water content (RWC), photosynthetic pigments, chlorophyll fluorescence, performance index (PI), gas exchange and starch accumulation under both stresses. Below-ground dry weight increased up to 6.63- and 2.58-fold, RWC by 1.27- and 1.29-fold, PI by 2.69- and 1.74-fold, and net photosynthetic rate by 2.93- and 2.35-fold during drought recovery and flooding, respectively. Inoculated plants also exhibited reduced hydrogen peroxide and malondialdehyde accumulation, accompanied by enhanced catalase, peroxidase and superoxide dismutase activities, indicating improved redox homeostasis. Furthermore, endophytes enhanced valepotriate accumulation, particularly during drought recovery, with below-ground acevaltrate, didrovaltrate and valtrate increasing up to 13.76-, 13.52- and 3.90-fold, respectively, compared with non-inoculated controls. Under flooding, corresponding increases of 1.87-, 1.55- and 2.16-fold were observed. These changes were associated with upregulation of key iridoid biosynthetic genes (GES, G10H, IS, 7DLGT and SLS). Penicillium and Paraphoma isolates performed particularly well under drought, whereas Fusarium, Penicillium and Colletotrichum isolates were more effective under flooding. Overall, fungal endophytes offer promising bio-inoculant strategies for improving climate-stress resilience and medicinal quality of V. jatamansi."
+      }
+    ]
+  }
+}
