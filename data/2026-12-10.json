@@ -1,51 +1,121 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-09T17:41:41.104048+00:00",
-  "total_journals": 4,
-  "total_articles": 11,
+  "generated_at": "2026-12-10T19:18:35.235547+00:00",
+  "total_journals": 34,
+  "total_articles": 100,
   "journals": {
-    "Science Bulletin": [
+    "Communications Biology": [
       {
-        "title": "Discovery of a resistance-overcoming platinum complex through patient-derived tumor organoid screening.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43154862/",
-        "pub_date": null,
+        "title": "Stress-induced metabolic remodeling of adipose and brain tissue revealed by positron emission tomography",
+        "link": "https://www.nature.com/articles/s42003-026-11486-0",
+        "pub_date": "2026-12-10",
         "authors": [
-          "Song D",
-          "Zhao Z",
-          "Li J",
-          "Zhong X",
-          "Wang X",
-          "Yang R",
-          "Guo Z",
-          "Zhang S"
+          "Maximilian Krisch",
+          "Öykü Özer",
+          "Jayne Louise Wilson",
+          "Sabine Macho-Maschler",
+          "Paul Ettel",
+          "Hanka Vrban",
+          "Alexander Grentner",
+          "Barbara Katharina Geist",
+          "Clara T. S. Mertel",
+          "Usevalad Ustsinau",
+          "Oana C. Kulterer",
+          "Joachim Friske",
+          "Thomas Wanek",
+          "Claudia Kuntner",
+          "Thomas H. Helbich",
+          "Stefan Grünert",
+          "Rupert Palme",
+          "Florian W. Kiefer",
+          "Thomas Weichhart",
+          "Cécile Philippe",
+          "Marcus Hacker",
+          "Chrysoula Vraka"
         ],
-        "doi": "10.1016/j.scib.2026.11.035",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43154862",
+        "doi": "10.1038/s42003-026-11486-0",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Although platinum (Pt)-based drugs are widely used, their efficacy is often limited by drug resistance. Therefore, new Pt agents capable of overcoming this barrier are needed. Conventional preclinical models, including cell lines and xenografts, fail to capture patient-specific tumor biology and thus poorly predict clinical outcomes, impeding rational drug discovery. To bridge this gap, we generated cisplatin-resistant patient-derived bladder cancer organoids to screen an in-house Pt compound library and identified a mechanistically unique and previously underexplored Pt(IV) complex, PIV004. It had markedly higher cytotoxicity than cisplatin across a broad panel of tumor cell lines, including both cisplatin-sensitive and -resistant lines. Mechanistic studies revealed that PIV004 entered tumor cells through an energy-dependent active transport pathway, induced extensive DNA damage, and inhibited aldose reductase, which reprogrammed glucose and lipid metabolism to trigger apoptosis and ferroptosis. In vivo, PIV004 effectively suppressed the growth of cisplatin-resistant xenografts with minimal toxicity. Together, these findings establish organoid-guided screening as a powerful means of discovering metal-based anticancer agents and advancing these candidates toward clinical translation."
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 10 December 2026; doi:10.1038/s42003-026-11486-0Stress-induced metabolic remodeling of adipose and brain tissue revealed by positron emission tomography"
+      },
+      {
+        "title": "Uncovering stress-tolerant transcription factors via targeted sRNA inhibition profiling in a methane-utilizing chassis",
+        "link": "https://www.nature.com/articles/s42003-026-11511-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Xiaohan Huang",
+          "Shuqi Guo",
+          "Xin Yan",
+          "Qiang Fei"
+        ],
+        "doi": "10.1038/s42003-026-11511-2",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 10 December 2026; doi:10.1038/s42003-026-11511-2Uncovering stress-tolerant transcription factors via targeted sRNA inhibition profiling in a methane-utilizing chassis"
+      },
+      {
+        "title": "Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD",
+        "link": "https://www.nature.com/articles/s42003-026-11333-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Cheng Ma",
+          "Ramin Banan Sadeghian",
+          "Kazuya Fujimoto",
+          "Toshikazu Araoka",
+          "Ryuji Yokokawa"
+        ],
+        "doi": "10.1038/s42003-026-11333-2",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 10 December 2026; doi:10.1038/s42003-026-11333-2Patient iPSC-derived proximal tubule-on-a-chip model captures flow-responsive epithelial phenotypes associated with ADPKD"
       }
     ],
-    "Lancet Microbe": [
+    "Communications Earth & Environment": [
       {
-        "title": "The fungal exposome as a framework for precision antifungal medicine.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43154174/",
-        "pub_date": null,
+        "title": "Author Correction: Melting of fluorine-rich biotite as a mechanism for generating lithium-rich granites",
+        "link": "https://www.nature.com/articles/s43247-026-04128-0",
+        "pub_date": "2026-12-10",
         "authors": [
-          "Rocha MC",
-          "Shlezinger N",
-          "Gangneux JP",
-          "Papon N"
+          "Matthew C. Morris",
+          "Owen M. Weller",
+          "Caroline R. Soderman",
+          "Marie Edmonds",
+          "Charles D. Beard",
+          "Christopher M. Yeomans"
         ],
-        "doi": "10.1016/j.lanmic.2026.101578",
-        "journal": "Lancet Microbe",
-        "source": "pubmed",
-        "pmid": "43154174",
+        "doi": "10.1038/s43247-026-04128-0",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Review",
-        "abstract": "Antifungal treatment failure is attributed to pathogen resistance; however, resistance is only one reason for poor outcomes in fungal infection cases. Therapy takes place within a biological context influenced by the infecting fungus, the host immune state, the tissue microenvironment, and exposures acting on both the patient and the pathogen before treatment. Although species identification, susceptibility testing, and resistance detection remain essential, they do not capture immune dysfunction, tissue constraints, microbiome disruption, or environmental selection. We define the fungal exposome as the measurable exposure history that influences fungal encounter, colonisation, pathogen selection, and therapeutic response, including environmental antifungal pressure, previous antimicrobial exposure, health care-associated selection, and climate-associated ecological change. Agricultural fungicide selection of azole-resistant Aspergillus fumigatus illustrates the clinical relevance of this layer. Incorporating the fungal exposome reframes treatment failure as a context-matching problem, with implications for stratification, biomarker development, One Health surveillance, and trial design. Pathogen-directed tests should be interpreted within the context that determines durable disease control."
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 10 December 2026; doi:10.1038/s43247-026-04128-0Author Correction: Melting of fluorine-rich biotite as a mechanism for generating lithium-rich granites"
+      }
+    ],
+    "Nature Reviews Microbiology": [
+      {
+        "title": "Wolbachia: a lasting buzzkill for dengue",
+        "link": "https://www.nature.com/articles/s41579-026-01406-8",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Andrea Du Toit"
+        ],
+        "doi": "10.1038/s41579-026-01406-8",
+        "journal": "Nature Reviews Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Reviews Microbiology, Published online: 10 December 2026; doi:10.1038/s41579-026-01406-8This study suggests that the city-wide deployment of Wolbachia-infected Aedes aegypti mosquitoes can lead to a long-term reduction in dengue incidence and transmission, although limited local transmission persists."
       }
     ],
     "Water Research": [
@@ -88,6 +158,1260 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "The Changjiang River Estuary and its adjacent coastal waters are influenced by multiple nutrient sources, including the Changjiang River discharge, local terrestrial inputs, and oceanic intrusions, resulting in complex nutrient distributions and persistent eutrophication. However, how these sources contribute to the distributions of different nutrients and affect potential eutrophication remains insufficiently quantified. Here, we applied a high-resolution three-dimensional hydrodynamic-biogeochemical coupled model, combined with passive tracer tracking and source-removal sensitivity experiments, to quantify the contributions of major nutrient sources and their ecological effects. The results from tracer experiments demonstrated that the Changjiang River was the dominant source of dissolved inorganic nitrogen (DIN), contributing approximately 60% in the core river plume region (in dynamic statistical regions enclosed by 26, 28 or 31 isohalines), whereas oceanic intrusions from the Taiwan Strait and Kuroshio branch were the primary source of phosphate, accounting for approximately 50% across the offshore expansion of the river plume (enclosed by 31 isohalines). Other local terrestrial inputs also contributed to persistent eutrophication hotspots in regions with strong nutrient retention, particularly Hangzhou Bay. Notably, source-removal experiments revealed substantial differences in the ecological effects of different nutrient sources: removing nutrient inputs from the Changjiang River mainstream reduced the potential eutrophication area by approximately 80%, whereas removing oceanic nutrient inputs reduced it by only approximately 6%. These contrasting responses demonstrate that the relative contributions of nutrient sources to nutrient distributions do not necessarily correspond to their impacts on potential eutrophication, highlighting the importance of nutrient stoichiometry in determining ecological responses. By integrating nutrient source attribution with eutrophication assessment, this study provides a more comprehensive understanding of nutrient dynamics and their ecological consequences, offering scientific support for targeted nutrient management in the Changjiang River Estuary and adjacent coastal waters."
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "A gonadal proteomic resource across adult reproductive stages in the yellow mealworm Tenebrio molitor",
+        "link": "https://www.nature.com/articles/s41597-026-09074-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Qiaohong Wei",
+          "Rong Hu",
+          "Yanlin Du",
+          "Shuhui Zhang",
+          "Weipeng Kang",
+          "Jiangli Wu",
+          "Shufa Xu",
+          "Hansuo Liu",
+          "Bin Han"
+        ],
+        "doi": "10.1038/s41597-026-09074-2",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-09074-2A gonadal proteomic resource across adult reproductive stages in the yellow mealworm Tenebrio molitor"
+      },
+      {
+        "title": "Linked source-record timestamps from inpatient electronic health records in central China",
+        "link": "https://www.nature.com/articles/s41597-026-09072-4",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Kang Chen",
+          "Chong Liu",
+          "Zhiyi Yuan",
+          "Maling Yu",
+          "Lu Yang",
+          "Yi Yu",
+          "Sijia Hong",
+          "Xiangyun Lv",
+          "Lingying Wang"
+        ],
+        "doi": "10.1038/s41597-026-09072-4",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-09072-4Linked source-record timestamps from inpatient electronic health records in central China"
+      },
+      {
+        "title": "Housing-Dimensional Visual Inspection Image Dataset towards Aging Residential Buildings in Chinese Urban Physical Examinations",
+        "link": "https://www.nature.com/articles/s41597-026-09049-3",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Qichao Ban",
+          "Man Zhang",
+          "Tianyi Chen",
+          "Wenbin He",
+          "Helei Ren",
+          "Shuya Zhang",
+          "Yuhong Zhao",
+          "Jinming Jiang",
+          "Puyue Gong",
+          "Kun Zhao"
+        ],
+        "doi": "10.1038/s41597-026-09049-3",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-09049-3Housing-Dimensional Visual Inspection Image Dataset towards Aging Residential Buildings in Chinese Urban Physical Examinations"
+      },
+      {
+        "title": "Chromosome-level genome assembly of female Acrossocheilus parallens",
+        "link": "https://www.nature.com/articles/s41597-026-09007-z",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Shan Jiang",
+          "Yixin Yuan",
+          "Yanqiu Jiang",
+          "Jiale Li",
+          "Jing Guo",
+          "Daiping Jiang",
+          "Qingxiang Zeng",
+          "Fugui Li",
+          "Jianfeng Ren"
+        ],
+        "doi": "10.1038/s41597-026-09007-z",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-09007-zChromosome-level genome assembly of female Acrossocheilus parallens"
+      },
+      {
+        "title": "Chromosome-level genome assembly and annotation of Primula sinensis (Primulaceae) with distylous and homostylous floral morphs",
+        "link": "https://www.nature.com/articles/s41597-026-08891-9",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Hua-Ying Sun",
+          "Zhi-Hua Zeng",
+          "Jin Wang",
+          "Yuan-Mi Wu",
+          "Xin Wang",
+          "Jiu-Lin Gu",
+          "Lu Lu",
+          "Zhi-Kun Wu",
+          "Wei Zhou"
+        ],
+        "doi": "10.1038/s41597-026-08891-9",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-08891-9Chromosome-level genome assembly and annotation of Primula sinensis (Primulaceae) with distylous and homostylous floral morphs"
+      },
+      {
+        "title": "A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models",
+        "link": "https://www.nature.com/articles/s41597-026-08838-0",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Li Jiang",
+          "Huining Li",
+          "MingCai Chen",
+          "Jiyang Tan",
+          "Kailin Jiang",
+          "Jinhe Bi",
+          "Zheyu Zhang",
+          "Weijun Qin",
+          "Qian Li",
+          "Lizhen Cui",
+          "Yuntao Du"
+        ],
+        "doi": "10.1038/s41597-026-08838-0",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 10 December 2026; doi:10.1038/s41597-026-08838-0A multidisciplinary Multimodal Generation and Reasoning Benchmark Dataset for Text2image Models"
+      }
+    ],
+    "Global Change Biology": [
+      {
+        "title": "Beyond Carbon: Surface Albedo Effects and Natural Climate Solutions",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71226?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Rémi Cardinael, Lesley W. Atwood, Eric Ceschia, Philippe Ciais, Edouard L. Davin, Souleymane Diop, Lorenzo Genesio, Pia Gottschalk, Mohammad Ibrahim Khalil, Katja Klumpp, Laurent Li, Emanuele Lugato, Bruce Osborne, Jean‐Louis Roujean, Sonia I. Seneviratne, Petra Sieber, Sebastiaan Luyssaert"
+        ],
+        "doi": "10.1111/gcb.71226",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Perspective",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      },
+      {
+        "title": "Diffuse Light Promotes Photosynthetic Light Acclimation Across Global Ecosystems",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71238?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Xuan Gui, Xiangzhong Luo, Liyao Yu, Chris Huntingford, Jiangong Liu, Mingshan Deng, Lunche Wang"
+        ],
+        "doi": "10.1111/gcb.71238",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      }
+    ],
+    "Lancet Microbe": [
+      {
+        "title": "The fungal exposome as a framework for precision antifungal medicine.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43154174/",
+        "pub_date": null,
+        "authors": [
+          "Rocha MC",
+          "Shlezinger N",
+          "Gangneux JP",
+          "Papon N"
+        ],
+        "doi": "10.1016/j.lanmic.2026.101578",
+        "journal": "Lancet Microbe",
+        "source": "pubmed",
+        "pmid": "43154174",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Antifungal treatment failure is attributed to pathogen resistance; however, resistance is only one reason for poor outcomes in fungal infection cases. Therapy takes place within a biological context influenced by the infecting fungus, the host immune state, the tissue microenvironment, and exposures acting on both the patient and the pathogen before treatment. Although species identification, susceptibility testing, and resistance detection remain essential, they do not capture immune dysfunction, tissue constraints, microbiome disruption, or environmental selection. We define the fungal exposome as the measurable exposure history that influences fungal encounter, colonisation, pathogen selection, and therapeutic response, including environmental antifungal pressure, previous antimicrobial exposure, health care-associated selection, and climate-associated ecological change. Agricultural fungicide selection of azole-resistant Aspergillus fumigatus illustrates the clinical relevance of this layer. Incorporating the fungal exposome reframes treatment failure as a context-matching problem, with implications for stratification, biomarker development, One Health surveillance, and trial design. Pathogen-directed tests should be interpreted within the context that determines durable disease control."
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "When Thermal Variability Shapes the Genome: Diversity of Transposable Elements in Polychaetes",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70688?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Laure Lamothe, Stéphane Hourdez, Thierry Robert, Éric Bonnivard"
+        ],
+        "doi": "10.1111/mec.70688",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      },
+      {
+        "title": "Characterizing Mitochondrial Copy Number Variation and PCR Amplification Bias as Sources of Quantitative Constraints in DNA Metabarcoding",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70698?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Lisa Wolany, Kevin Klinkenborg, Florian Leese, Dominik Buchner"
+        ],
+        "doi": "10.1111/mec.70698",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 23, December 2026."
+      }
+    ],
+    "Nature Food": [
+      {
+        "title": "A multidecadal analysis reveals growing competition among food and non-food uses",
+        "link": "https://www.nature.com/articles/s43016-026-01470-6",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Fernando Coello",
+          "Jordi Sardans",
+          "Josep Peñuelas"
+        ],
+        "doi": "10.1038/s43016-026-01470-6",
+        "journal": "Nature Food",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Food, Published online: 10 December 2026; doi:10.1038/s43016-026-01470-6Inorganic nitrogen, phosphorus and potassium (NPK) fertilizers have driven major yield gains since the mid-twentieth century. This study shows that a growing share of global fertilizer use is directed towards feed and non-food uses, increasing competition for fertilizer resources worldwide."
+      }
+    ],
+    "Journal of Virology": [
+      {
+        "title": "PG545 suppresses HSV-1 infection and corneal neovascularization associated with ERK1/2 and JAK2/STAT3 signaling.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164623/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Akinsiku S",
+          "Patil CD",
+          "Shen X",
+          "Ferro V",
+          "Shukla D"
+        ],
+        "doi": "10.1128/jvi.01672-26",
+        "journal": "Journal of Virology",
+        "source": "pubmed",
+        "pmid": "43164623",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Herpes simplex virus type 1 (HSV-1) infection can cause herpetic stromal keratitis (HSK), a vision-threatening disease characterized by inflammation, corneal damage, and pathological neovascularization. PG545 (pixatimod) is a heparan sulfate mimetic and heparanase inhibitor with antiviral and anti-angiogenic properties. Here, we investigated the therapeutic activity of PG545 against HSV-1-induced corneal disease. In mice, PG545 reduced blepharitis, corneal opacity, epithelial damage, and acute viral burden. In vitro, PG545 exhibited potent antiviral activity, directly reduced HSV-1 infectivity, and inhibited viral attachment and post-attachment entry. PG545 also markedly reduced HSV-1-induced corneal neovascularization, accompanied by decreased expression of inflammatory and angiogenic mediators, including VEGFA, MMP2, MMP9, IL-6, and IL-17. Consistent with these effects, PG545 suppressed ERK1/2 and JAK2/STAT3 activation in infected corneas. In human corneal epithelial cells, PG545 reduced ERK1/2 and STAT3 phosphorylation together with HIF-1α and VEGFA expression, including following post-infection treatment. Collectively, these findings demonstrate that PG545 acts at multiple stages of HSV-1-induced corneal pathogenesis by combining direct antiviral activity with host-directed modulation of inflammatory and angiogenic signaling, supporting its role as a therapeutic candidate for HSK.IMPORTANCEWe show that PG545 acts not only by limiting viral infection but also by suppressing pro-angiogenic signaling associated with corneal neovascularization (CNV). These findings support the therapeutic potential of PG545 for limiting herpetic stromal keratitis-associated corneal neovascularization and vision loss."
+      },
+      {
+        "title": "The papain-like protease 2 contributes to the virulence of feline infectious peritonitis virus.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164622/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Wu B",
+          "Shen Z",
+          "Fang L",
+          "Wang D",
+          "Jiao Z",
+          "Liu Z",
+          "Hu X",
+          "Gao J",
+          "Shi J",
+          "Zhang Y",
+          "Tan Y",
+          "Li M",
+          "Peng G"
+        ],
+        "doi": "10.1128/jvi.00565-26",
+        "journal": "Journal of Virology",
+        "source": "pubmed",
+        "pmid": "43164622",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Feline infectious peritonitis poses a threat to the lives of cats, with a mortality approaching 100%. Consequently, the development of safe and effective vaccines against feline infectious peritonitis virus (FIPV) is important. Coronaviruses encode a papain-like protease (PLP) that is essential for replicase polyprotein processing and also exhibits deubiquitinating (DUB) and deISGylating activities, which have been implicated in viral replication, innate immune evasion, and virulence. Here, we characterized the enzymatic activities of FIPV PLP2 and found that it exhibits potent DUB activity with a strong preference for ubiquitin (Ub) over ISG15. Structure-guided mutagenesis identified candidate residues that interact with the Ub core region. Among these, the A136R substitution markedly impaired DUB activity and reduced deISGylating activity while retaining approximately 69% of wild-type protease activity. Additionally, we engineered a recombinant FIPV strain containing the A136R substitution, designated dnsp3. Compared with the parental QS-79 strain, dnsp3 elicited a significantly enhanced innate immune response in Fcwf-4 cells, characterized by the marked upregulation of interferons, downstream interferon-stimulated genes, and pro-inflammatory cytokines and chemokines. Interestingly, the dnsp3 replicated robustly in vitro, but its pathogenicity in adult cats was significantly reduced, as the survival rate increased by 66.7%. Furthermore, an oral prime-boost immunization with dnsp3 at 105.0 TCID50 and 104.5 TCID50 doses induced robust humoral responses and provided 100% and 33.3% protection against homologous lethal challenge, respectively. This study indicates that FIPV PLP2 serves as an important virulence determinant, making it a prospective target for the development of live attenuated vaccines. [IMPORTANCE] Feline infectious peritonitis is a fatal disease of cats. Given the extreme pathogenicity of feline infectious peritonitis virus (FIPV) and the absence of safe and effective commercial vaccines, the development of vaccines that provide universal and long-lasting protection is of paramount importance. This study confirms that the FIPV PLP2 domain possesses robust deubiquitinating (DUB) activity and displays a strong preference for ubiquitin (Ub) over ISG15. Structure-guided mutagenesis identified PLP2 candidate residues that interact with the Ub core region, and the A136R substitution substantially impaired DUB and deISGylating activities while retaining partial protease activity. Introduction of this mutation into the viral genome generated the recombinant FIPV strain dnsp3. This mutant exhibits markedly attenuated pathogenicity in adult cats while inducing a potent neutralizing antibody response, with high doses conferring absolute protection against a lethal challenge with the wild-type strain. Our findings validate that the PLP2 domain serves as an effective and rational target for the development of live attenuated vaccines for FIPV."
+      }
+    ],
+    "mBio": [
+      {
+        "title": "Comparative genomics of Alternaria isolates suggests roles of Starships and secondary metabolites in fungal adaptation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164842/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Gao J",
+          "Auxier B",
+          "Schmey T",
+          "Einspanier S",
+          "Schreckenberger B",
+          "Stam R",
+          "Fischer R"
+        ],
+        "doi": "10.1128/mbio.01714-26",
+        "journal": "mBio",
+        "source": "pubmed",
+        "pmid": "43164842",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fungi like the black mold Alternaria alternata are versatile decomposers and pathogens, yet the genomic basis of their phenotypic plasticity remains elusive. We sequenced the genomes of four global A. alternata strains and compared them to two reference genomes to identify drivers of adaptation. Virulence assays on tomato revealed that pathogenicity is independent of the isolation source; notably, while one strain isolated from tomato was more aggressive than a strain isolated from peanuts, the latter was more aggressive than a second strain isolated from tomato. Among secondary metabolites, alternariol production correlated with virulence, while tenuazonic acid (TeA) levels varied significantly. In one strain, a point mutation in the tas1 gene, required for tenuazonic acid biosynthesis, resulted in a non-functional protein and hence determined a specific chemotype. Complementation of the strain with a functional tas1 gene restored TeA production but did not increase virulence. Genomic analysis showed high synteny and no habitat-specific clustering. However, diversity in Starship transposable elements was evident, including a functional fluoride transporter that enhances fluoride tolerance and likely resistance to monoterpenes. These findings demonstrate that A. alternata's adaptability and virulence are driven by complex multi-trait adaptations rather than simple genetic markers or origin.IMPORTANCEAlternaria alternata is a ubiquitous fungus that poses a significant threat as both a crop pathogen and an indoor contaminant. Our study reveals that its remarkable phenotypic plasticity and virulence are not dictated by its environment of origin. By identifying the role of Starship transposable elements and metabolic drivers like alternariol, we provide new insights into the genomic mechanisms underlying fungal adaptation. Specifically, the discovery of a functional fluoride transporter in one Starship demonstrates how mobile genetic elements can confer tolerance to chemical stressors. We also characterized a point mutation in a gene encoding an enzyme for tenuazonic acid production and show that this mutation contributes to the specific chemotype of the strain. These findings shift the focus from simple genetic markers toward a multi-trait model of evolution."
+      },
+      {
+        "title": "Chemotaxis and selective interactions of Trichomonas vaginalis with the vaginal bacteria.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164611/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Blasco Pedreros M",
+          "Prat A",
+          "Irigoyen MF",
+          "Simoes-Barbosa A",
+          "Riestra AM",
+          "de Miguel N"
+        ],
+        "doi": "10.1128/mbio.02412-26",
+        "journal": "mBio",
+        "source": "pubmed",
+        "pmid": "43164611",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Trichomonas vaginalis is an extracellular parasite that inhabits the human genital tract, yet little is known about how it senses and responds to the complex vaginal microbial ecosystem. Here, we show that T. vaginalis exhibits chemotactic behavior on semisolid surfaces, forming multicellular assemblies that coordinate collective migration. Parasite colonies display both positive and negative chemotactic responses, indicating the ability to detect and react to diffusible signals. Different parasite strains display marked mutual avoidance between neighboring colonies, highlighting specific recognition mechanisms. Furthermore, we show that T. vaginalis is strongly attracted to acidic environments, revealing a niche-adapted pH taxis. This response is accompanied by transcriptional changes and increased parasite motility. Given that vaginal bacteria critically shape local pH, we examined parasite responses to representative members of the vaginal microbiota. T. vaginalis exhibited preferential chemotactic migration toward Lactobacillus gasseri, a hallmark species of eubiotic community state types (CSTs), over Gardnerella vaginalis, which is associated with dysbiotic CST-IV communities, while showing no detectable attraction to Escherichia coli. Additionally, when the parasite is co-cultured with the equal number of L. gasseri and G. vaginalis, T. vaginalis exhibits a clear preferential binding to L. gasseri, as demonstrated by flow cytometry and fluorescent microscopy. We show that co-culture of T. vaginalis with either L. gasseri or G. vaginalis results in enhanced parasite growth only in the presence of L. gasseri. Collectively, these findings reveal pH taxis, bacterium-directed migration, and preferential association with Lactobacillus as previously underappreciated behavioral traits of T. vaginalis. [IMPORTANCE] This study helps us better understand how the parasite Trichomonas vaginalis senses and moves within its environment. We show that these parasites can detect signals around them and coordinate their movement, forming groups that migrate together. This behavior may be important for how the parasite spreads, survives, and interacts with other microbes in the human vagina. By uncovering these mechanisms, our work provides new insight into parasite biology and how the parasite interacts with the vaginal microbiome."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Age-stratified and environment-linked respiratory pathogen dynamics in Xiamen, China, 2013-2025.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164509/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Xia L",
+          "Li R",
+          "Yang B",
+          "Li G",
+          "Zhang D",
+          "Fang X",
+          "Lu J",
+          "Li X",
+          "Lian J"
+        ],
+        "doi": "10.1128/spectrum.01425-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164509",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Acute respiratory infection epidemiology has been reshaped by diagnostic advances, COVID-19-related interventions, and environmental variability, but long-term data from subtropical regions remain limited. We retrospectively analyzed respiratory-pathogen laboratory testing events from outpatients and hospitalized patients at the First Affiliated Hospital of Xiamen University. The observed data covered Phase I (2013-2018; serum IgM indirect immunofluorescence) and Phase II (2019-2025; multiplex reverse-transcription PCR on respiratory specimens). Exact duplicate rows were removed, unreported targets were treated as not tested, and positivity used target-specific tested denominators. Age-stratified positivity, co-detection, exploratory monthly environmental correlations, and temporally held-out Random Forest evaluation were assessed. The corrected analysis included 16,993 Phase I and 69,784 Phase II laboratory testing events. In Phase II, the three highest pathogen-specific positivity estimates were HRV 14.78% (9,687/65,561), MP 11.85% (7,813/65,909), and FluA 11.76% (7,633/64,933). Among MP month cells with at least 20 tests, the highest corrected rate was 41.20% in October 2023. Corrected age parsing reassigned 13,404 events across prespecified age boundaries. In Phase II, 6,823 of 69,782 eligible events had at least two detected targets (9.78%). Co-detection was highest in children aged 4-12 years. FDR-adjusted environmental correlations were heterogeneous across pathogens, age groups, periods, and environmental variables and were treated as exploratory ecological associations. In the retrospective 2025 holdout comparison, RF had lower point-estimate RMSE than the best prespecified temporal baseline for 2/9 pathogens (Mycoplasma pneumoniae and HMPV). Respiratory pathogen positivity among tested hospital attendees in Xiamen varied across diagnostic phases, pandemic-related periods, and age groups. The findings support continued age-stratified and pathogen-specific surveillance while emphasizing cautious interpretation of environmental correlations and retrospective predictive modeling.IMPORTANCELong-term respiratory-pathogen surveillance is difficult to interpret when diagnostic methods, testing panels, and tested populations change over time. Using hospital testing data from Xiamen spanning 2013-2025, we reconstructed diagnostic-phase changes, applied target-specific tested denominators, and examined age-stratified positivity, co-detection, exploratory environmental correlations, and temporally held-out Random Forest models. The data showed pathogen-specific and asynchronous temporal patterns, including a marked rise in Mycoplasma pneumoniae positivity in late 2023, particularly among school-aged children and adolescents. Environmental associations were heterogeneous and ecological, and Random Forest models did not consistently outperform simple temporal baselines. These findings highlight the value of age-stratified, pathogen-specific surveillance together with transparent accounting for diagnostic coverage and appropriate temporal benchmarks."
+      },
+      {
+        "title": "Metagenomic profiling reveals distinct oropharyngeal dysbiosis and altered functional potential in interstitial lung disease with superimposed infection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164466/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Zhang M",
+          "Wang Z",
+          "Jie J",
+          "Bai X",
+          "Guan Q",
+          "Song L",
+          "Yan B",
+          "Hua S",
+          "Li D"
+        ],
+        "doi": "10.1128/spectrum.02902-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164466",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] The upper respiratory microbiome in interstitial lung disease (ILD) remains poorly characterized, particularly in the context of superimposed infection. This study aimed to delineate the oropharyngeal microbial and functional signatures across different ILD subgroups. We performed metagenomic sequencing on oropharyngeal swabs collected from 85 patients stratified into three cohorts: ILD-only (n = 42), ILD with superimposed infection (n = 21), and infection-related ILD (n = 22, defined as interstitial changes entirely attributable to infection). Intergroup comparisons of microbial composition, predicted metabolic pathways, and virulence-associated gene abundance were conducted to assess taxonomic and functional differences. Despite displaying the most severe systemic inflammation, the infection-related ILD group retained a core commensal profile largely similar to the ILD-only group. In contrast, the ILD with infection group exhibited a distinct oropharyngeal microbiome pattern compared to ILD-only patients, characterized by lower relative abundance of several commensal taxa, including Neisseria mucosa and Neisseria subflava. Functionally, compared with the ILD-only group, the ILD with infection group exhibited lower abundance of 14 predicted microbial metabolic pathways, including those involved in amino acid, coenzyme/nucleoside, and fatty acid biosynthesis. Furthermore, this group exhibited significantly lower abundance of virulence factor genes compared with the ILD-only group. In conclusion, this study characterizes an oropharyngeal microbiome profile specific to ILD patients with superimposed infection, and these findings warrant validation in future longitudinal studies. [IMPORTANCE] Interstitial lung disease (ILD) is a chronic condition in which acute infections can substantially worsen outcomes, yet the oropharyngeal microbiome in the context of superimposed infection remains poorly understood. We compared patients with ILD alone, ILD with superimposed infection, and infection-related ILD without pre-existing ILD using metagenomic sequencing of oropharyngeal swabs. The infection-related ILD group had the highest systemic inflammation but a core commensal profile largely similar to that of ILD-only patients, whereas the ILD with infection group showed a distinct oropharyngeal microbiome pattern. These observations suggest that the oropharyngeal microbiome differences in this setting are not explained by acute infection or systemic inflammation alone. Overall, this study characterizes an oropharyngeal microbiome profile specific to ILD patients with superimposed infection, and these findings warrant validation in future longitudinal studies."
+      },
+      {
+        "title": "Cross-genotype and cross-species natural transformation in Vibrio vulnificus induced by chitin degradation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164464/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Miyoshi S-i",
+          "Sunouchi H",
+          "Kusumaru M",
+          "Sugino M",
+          "Kamiura S",
+          "Muzembo BA",
+          "Imamura D"
+        ],
+        "doi": "10.1128/spectrum.02827-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164464",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Vibrio vulnificus can cause severe systemic infections in both humans and eels. Although it comprises genotypes 1 and 2, genotype 1 is more virulent and responsible for most human infections. We found that in strain CECT5198 (genotype 2), an approximately 24-kb genomic region containing the vvp/vvpE metalloprotease gene is replaced by the corresponding genotype 1 sequence. Activation of the chitin degradation pathway induces natural transformation in Vibrio cholerae and Vibrio parahaemolyticus. Among the V. vulnificus strains examined, genotype 2 strain ASH150 showed the sufficient chitin-degrading capacity. When cultured on chitin with genomic DNA from an antibiotic-resistant genotype, one mutant, ASH150, showed a 1,000-fold increase in transformation frequency compared to that observed with isogenic DNA. Chitin-dependent transformation also enabled the uptake of V. parahaemolyticus DNA fragments ranging from 2.8 to 21.7 kb. In V. cholerae, chitin induces tfoX, which encodes the master regulator of natural competence. Likewise, chitin stimulates tfoX expression in V. vulnificus strain ASH150. Collectively, these findings indicate that V. vulnificus undergoes chitin-induced natural transformation on chitinous substrates, such as crustacean exoskeletons, facilitating horizontal gene transfer and the formation of chimeric chromosomes. [IMPORTANCE] In a V. vulnificus genotype 2 strain, an ~24-kb DNA fragment was replaced with the corresponding sequence from genotype 1. Using ASH150, a genotype 2 strain with the sufficient chitin-degrading capacity, we investigated whether activation of the chitin utilization pathway promotes natural transformation to replace DNA fragments. In the presence of donor genomic DNA, chitin exposure increased the frequency of intergenotype transformation by three orders of magnitude compared to that observed with isogenic DNA. Furthermore, V. parahaemolyticus DNA fragments ranging from 2.8 to 21.7 kb were successfully integrated into the ASH150 genome. Strain ASH150 also expressed tfoX encoding the DNA transformation master regulator protein upon chitin exposure. These findings suggest that V. vulnificus, a ubiquitous marine bacterium, acquires exogenous DNA through chitin-induced natural transformation on the chitinous exoskeletons of marine invertebrates. This mechanism likely contributes to environmental adaptation, genomic diversification, and virulence evolution in this human and eel pathogen."
+      },
+      {
+        "title": "Selective inhibition of respiratory complex I reveals a bioenergetic vulnerability in Francisella.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164463/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Khalid N",
+          "Van Horn CM",
+          "Li D",
+          "Ostrov DA",
+          "Eshraghi A"
+        ],
+        "doi": "10.1128/spectrum.02879-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164463",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Francisella tularensis is a highly infectious gram-negative bacterial pathogen that causes tularemia, a re-emerging zoonosis of public health concern. Here, we establish respiratory complex I as a selective vulnerability in Francisella and define the mechanism underlying the species-specific antibacterial activity of the pyrazole compound tolfenpyrad. Using Francisella novicida as a surrogate model, we demonstrated that tolfenpyrad selectively inhibits growth with no measurable effect on Escherichia coli or Pseudomonas aeruginosa. Tolfenpyrad rapidly suppressed oxygen consumption, depleted ATP, collapsed proton motive force, and induced reactive oxygen species, indicating disruption of bacterial metabolism. Biochemical, genetic, and structural analyses converged on respiratory complex I as the primary target of inhibition. Tolfenpyrad selectively inhibited NADH-dependent respiration and membrane-associated NADH oxidation while leaving succinate-dependent respiration unaffected. Deletion of the alternative NADH dehydrogenase (ndh) did not alter tolfenpyrad sensitivity, and structural docking identified a putative binding pocket within the membrane subunit NuoM. These findings establish respiratory complex I as a species-specific vulnerability in Francisella and identify respiratory metabolism as a promising target for antimicrobial intervention.IMPORTANCEFrancisella tularensis causes tularemia, a severe zoonotic disease that remains a public health concern and could become increasingly difficult to treat if antibiotic resistance emerges. Identifying vulnerabilities unique to this pathogen is therefore an important goal. We demonstrate that Francisella depends on a respiratory enzyme complex that can be selectively inhibited by the small molecule tolfenpyrad. Inhibiting this pathway disrupts energy production, collapses the membrane potential required for cellular function, and triggers oxidative stress, ultimately preventing bacterial growth. Importantly, these effects are specific to Francisella and are not observed in other gram-negative bacteria tested. Our findings uncover a previously unrecognized weakness in Francisella physiology and provide proof that species-specific features of bacterial respiration can be exploited for antimicrobial discovery. This work establishes respiratory metabolism as a promising avenue for the development of future therapies against tularemia."
+      },
+      {
+        "title": "Type 1 and type 3 fimbriae are dispensable for hypervirulent Klebsiella pneumoniae liver colonization.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164451/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Liu JD",
+          "Tong HM",
+          "Friedman HR",
+          "Tabashsum Z",
+          "Angeles-Solano M",
+          "Lifschin ZJ",
+          "Salisbury SM",
+          "Walker KA",
+          "Rowe SE"
+        ],
+        "doi": "10.1128/spectrum.02948-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164451",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Hypervirulent Klebsiella pneumoniae (hvKp) causes invasive infections, including pyogenic liver abscesses that are difficult to eradicate with antibiotics. Although several hvKp virulence factors contribute to liver abscess pathogenesis, the role of fimbrial adhesins in liver colonization remains unclear. Type 1 (T1F) and type 3 (T3F) fimbriae mediate adhesion and biofilm formation and are established virulence factors in urinary tract and catheter-associated infections, respectively. However, their importance is highly niche dependent, and whether they contribute to liver colonization during disseminated infection is unknown. Here, we examined the role of T1F and T3F using an established murine disseminating wound model of hvKp infection. Mutants lacking T1F, T3F, or both showed no defect in liver colonization compared with the wild-type strain. Because diabetes is a major risk factor for hvKp liver abscesses and hyperglycemia has been reported to reduce hypermucoviscosity, thus potentially increasing fimbrial exposure, we therefore tested whether fimbriae are important under diabetic conditions. Although glucose reduced hypermucoviscosity in vitro, the double fimbrial mutant remained fully competent for liver colonization in diabetic mice. Together, these findings demonstrate that T1F and T3F are dispensable for hvKp liver colonization in both normoglycemic and diabetic mice. [IMPORTANCE] Hypervirulent Klebsiella pneumoniae isolates can cause severe community-acquired invasive infections, including pyogenic (pus-filled) liver abscesses (PLA). The global incidence of PLA is rapidly rising, underscoring the need to better understand mechanisms that drive K. pneumoniae pathogenesis in the liver. Despite this growing clinical burden, the bacterial virulence factors required for liver colonization and abscess formation remain poorly defined. In this study, we demonstrate that type 1 and type 3 fimbriae are dispensable for liver colonization. These findings further refine our understanding of K. pneumoniae pathogenesis. By narrowing the field of virulence factors involved in liver infection, this work provides a critical foundation for identifying mechanisms that drive invasive disease and eventually inform the development of targeted therapeutic strategies."
+      },
+      {
+        "title": "Temporal and spatial characterization of HIV/SIV infection at the anorectal mucosa using a rhesus macaque rectal challenge model.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164449/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Corbin L",
+          "Thomas Y",
+          "Maric D",
+          "Greco N",
+          "Lorenzo-Redondo R",
+          "McRaven MD",
+          "Allen E",
+          "Veazey RS",
+          "Carias AM",
+          "Hope TJ"
+        ],
+        "doi": "10.1128/spectrum.02678-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43164449",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Early events during anorectal HIV/SIV transmission remain incompletely defined, especially how productive infection emerges across anatomically distinct anal and rectal tissues during the first days after exposure. Previous reporter-virus studies identified early susceptible cells after mucosal challenge, but replication-incompetent systems could not evaluate the expansion of wild-type virus-infected foci or changes in infected-cell phenotype during productive infection. To address this, 12 rhesus macaques were rectally challenged with a mixed inoculum containing a non-replicating luciferase reporter virus and wild-type SIVmac239, and tissues were collected 48-96 h post-challenge. Luciferase signal was used to identify tissue regions containing potential infection foci, which were examined microscopically for SIV Env- and Gag-positive cells. Productive infection was detected in both anal and rectal tissues as early as 48 h post-challenge. Infected cells included Th17 T cells, non-Th17 T cells, immature dendritic cells, and CD3-CCR6- cells not resolved by the original phenotyping panel. While infected-cell types did not differ significantly when anal and rectal tissues were analyzed together, tissue-specific analyses revealed distinct temporal patterns, with significant increases in Th17 T cells and CD3-CCR6- cells in anal tissues and non-Th17 T cells in rectal tissues. Additional myeloid-marker analysis showed that a subset of SIV Env+ infected cells expressed CD64, CD11c, or both markers, indicating that part of the previously unresolved CD3-CCR6- population includes myeloid-associated cells. Together, these data extend prior reporter-virus studies by identifying tissue-specific temporal patterns of productive SIV infection in luciferase-guided anorectal tissue regions and defining dynamic infected-cell phenotypes during early transmission. [IMPORTANCE] Men who have sex with men are at the highest risk of acquiring HIV via receptive anal intercourse. Understanding what sites are permissive to the virus, and what the early cellular targets are, is critical for the development of effective prevention strategies to control HIV acquisition amid receptive anal intercourse. Our work sheds light on the early HIV/SIV transmission events at the rectal mucosa by identifying the infected cells and highlights the distinct roles that different tissues play in virus acquisition and control."
+      }
+    ],
+    "npj Biofilms & Microbiomes": [
+      {
+        "title": "Cerium ameliorates hyperglycemia in diabetic mice through modulation of gut microbiota and bile acid metabolism",
+        "link": "https://www.nature.com/articles/s41522-026-01224-z",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Zhihan Li",
+          "Liang Song",
+          "Changqin Liu",
+          "Xiaolian Xiao",
+          "Yijiacheng Li",
+          "Shuan Liu",
+          "Guangrui Zhang",
+          "Ye Lin",
+          "Yuxin Li",
+          "Zhiqiang Li",
+          "Ziran Wang",
+          "Xiawei Fu",
+          "Jiehui Li",
+          "Yulong Yin",
+          "Yun Zhang",
+          "Fangrong Zhang"
+        ],
+        "doi": "10.1038/s41522-026-01224-z",
+        "journal": "npj Biofilms & Microbiomes",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biofilms and Microbiomes, Published online: 10 December 2026; doi:10.1038/s41522-026-01224-zCerium ameliorates hyperglycemia in diabetic mice through modulation of gut microbiota and bile acid metabolism"
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Discovery of a resistance-overcoming platinum complex through patient-derived tumor organoid screening.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43154862/",
+        "pub_date": null,
+        "authors": [
+          "Song D",
+          "Zhao Z",
+          "Li J",
+          "Zhong X",
+          "Wang X",
+          "Yang R",
+          "Guo Z",
+          "Zhang S"
+        ],
+        "doi": "10.1016/j.scib.2026.11.035",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43154862",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Although platinum (Pt)-based drugs are widely used, their efficacy is often limited by drug resistance. Therefore, new Pt agents capable of overcoming this barrier are needed. Conventional preclinical models, including cell lines and xenografts, fail to capture patient-specific tumor biology and thus poorly predict clinical outcomes, impeding rational drug discovery. To bridge this gap, we generated cisplatin-resistant patient-derived bladder cancer organoids to screen an in-house Pt compound library and identified a mechanistically unique and previously underexplored Pt(IV) complex, PIV004. It had markedly higher cytotoxicity than cisplatin across a broad panel of tumor cell lines, including both cisplatin-sensitive and -resistant lines. Mechanistic studies revealed that PIV004 entered tumor cells through an energy-dependent active transport pathway, induced extensive DNA damage, and inhibited aldose reductase, which reprogrammed glucose and lipid metabolism to trigger apoptosis and ferroptosis. In vivo, PIV004 effectively suppressed the growth of cisplatin-resistant xenografts with minimal toxicity. Together, these findings establish organoid-guided screening as a powerful means of discovering metal-based anticancer agents and advancing these candidates toward clinical translation."
+      }
+    ],
+    "Nature Genetics": [
+      {
+        "title": "Genetic loss of plasma cell identity correlates with myeloma resistance to anti-BCMA immunotherapy",
+        "link": "https://www.nature.com/articles/s41588-026-02845-y",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1038/s41588-026-02845-y",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02845-yWe performed genomic and single-cell profiling of samples from patients with multiple myeloma who had been treated with immunotherapies that target B cell maturation antigen (BCMA). The data showed that resistance to treatment is often associated with loss of plasma identity in tumor cells rather than with direct target mutations."
+      },
+      {
+        "title": "Ancestry bias in variant effect predictors",
+        "link": "https://www.nature.com/articles/s41588-026-02873-8",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ankit K. Pathak",
+          "Nikita Bora",
+          "Mihaly Badonyi",
+          "Benjamin J. Livesey",
+          "Joanne Ngeow",
+          "Joseph A. Marsh"
+        ],
+        "doi": "10.1038/s41588-026-02873-8",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02873-8This study finds that many missense variant effect predictors used in clinical genetics show ancestry bias. Those not trained on human clinical variants perform much more consistently across ancestry groups."
+      },
+      {
+        "title": "Dynamic optimization of extrachromosomal DNA copy number promotes tumor growth",
+        "link": "https://www.nature.com/articles/s41588-026-02879-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Aditi Gnanasekar",
+          "Shu Zhang",
+          "Ellis J. Curtis",
+          "Jun Tang",
+          "Melissa A. Yao",
+          "Vishnu Shankar",
+          "Ivy Tsz-Lo Wong",
+          "Xiaowei Yan",
+          "Zhibo Zhang",
+          "Rui Li",
+          "Lu Yang",
+          "Yanbo Wang",
+          "Qinghao Yu",
+          "Katharina Pardon",
+          "Anton G. Henssen",
+          "Roeland Nusse",
+          "Andrea Ventura",
+          "Benjamin Werner",
+          "Howard Y. Chang",
+          "Paul S. Mischel"
+        ],
+        "doi": "10.1038/s41588-026-02879-2",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02879-2Uneven inheritance of extrachromosomal DNA, unlike stable chromosomal amplification, rapidly generates cancer cell heterogeneity and enables shifts toward optimal copy numbers that promote adaptation to treatment and tumor growth in vivo."
+      },
+      {
+        "title": "Genome-wide analyses identify 147 loci associated with obstructive sleep apnea",
+        "link": "https://www.nature.com/articles/s41588-026-02881-8",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Luis M. García-Marín",
+          "Zuriel Ceja",
+          "Santiago Díaz-Torres",
+          "Abishna Parasuraman",
+          "Jia Wen Xu",
+          "Victor Flores-Ocampo",
+          "Asma M. Aman",
+          "Bade Uckac",
+          "Mateo Maya-Martínez",
+          "Xueyan Huang",
+          "Camilla Pasquali",
+          "Aura Aguilar-Roldán",
+          "Fangyuan Cao",
+          "Natalia S. Ogonowski",
+          "Dan J. Siskind",
+          "Penelope A. Lind",
+          "Ian B. Hickie",
+          "Enda M. Byrne",
+          "Sarah E. Medland",
+          "Nicholas G. Martin",
+          "Stuart MacGregor",
+          "Xianjun Dong",
+          "Sarah J. Lewis",
+          "Mathias Seviiri",
+          "Jiao Wang",
+          "Miguel E. Rentería"
+        ],
+        "doi": "10.1038/s41588-026-02881-8",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 10 December 2026; doi:10.1038/s41588-026-02881-8Genome-wide analyses in populations of European ancestry identify 147 independent loci associated with obstructive sleep apnea and implicate pathways related to synaptic function and corticothalamic feedback loops."
+      }
+    ],
+    "npj Clean Water": [
+      {
+        "title": "Achieving carbon sequestration via electrolysis of domestic sewage",
+        "link": "https://www.nature.com/articles/s41545-026-00654-8",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Haozhen Liu",
+          "Kedong Yin"
+        ],
+        "doi": "10.1038/s41545-026-00654-8",
+        "journal": "npj Clean Water",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Clean Water, Published online: 10 December 2026; doi:10.1038/s41545-026-00654-8Achieving carbon sequestration via electrolysis of domestic sewage"
+      },
+      {
+        "title": "Influences of sanitation-derived biogas capture in low-and middle-income countries: a systematic review and systems analysis",
+        "link": "https://www.nature.com/articles/s41545-026-00656-6",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Jack E. Dalton",
+          "Doug I. Stewart",
+          "Matthew H. Jackson-Koufie",
+          "Laura A. F. Fetherson",
+          "Stephen Kirk",
+          "Nopa Dwi Maulidiany",
+          "Miller Alonso Camargo-Valero",
+          "Barbara E. Evans"
+        ],
+        "doi": "10.1038/s41545-026-00656-6",
+        "journal": "npj Clean Water",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Clean Water, Published online: 10 December 2026; doi:10.1038/s41545-026-00656-6Influences of sanitation-derived biogas capture in low-and middle-income countries: a systematic review and systems analysis"
+      },
+      {
+        "title": "Influence of inorganic particle incorporation on biofilm mechanical stability",
+        "link": "https://www.nature.com/articles/s41545-026-00659-3",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Shifa Mohamed Razzaq Shaikh",
+          "Khaled A. Mahmoud",
+          "Peter Desmond"
+        ],
+        "doi": "10.1038/s41545-026-00659-3",
+        "journal": "npj Clean Water",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Clean Water, Published online: 10 December 2026; doi:10.1038/s41545-026-00659-3Influence of inorganic particle incorporation on biofilm mechanical stability"
+      }
+    ],
+    "Nature Methods": [
+      {
+        "title": "Linking macroscale neuroimaging to microscale cellular atlases",
+        "link": "https://www.nature.com/articles/s41592-026-03347-9",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1038/s41592-026-03347-9",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 10 December 2026; doi:10.1038/s41592-026-03347-9We developed ZOOM, a statistical framework that matches macroscale brain phenotypes with cellular gene expression programs through the integration of spatial permutation and single-cell scoring. ZOOM decodes macroscale brain phenotypes to single-cell resolution and controls for spatial-autocorrelation-driven false discoveries."
+      },
+      {
+        "title": "Toward plant single-cell metabolomics atlases",
+        "link": "https://www.nature.com/articles/s41592-026-03405-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Christopher R. Anderton",
+          "Shijuan Yan",
+          "Asaph Aharoni",
+          "Amir Ahkami",
+          "Mustafa Bulut",
+          "Jazz Dickinson",
+          "Sibongile Mafu",
+          "Gaurav Moghe",
+          "Toshihiro Obata",
+          "Aleksandra Skirycz",
+          "Nanna Bjarnholt",
+          "Alisdair R. Fernie"
+        ],
+        "doi": "10.1038/s41592-026-03405-2",
+        "journal": "Nature Methods",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Methods, Published online: 10 December 2026; doi:10.1038/s41592-026-03405-2This Perspective surveys tools for single-cell metabolomics, proposes quality checks that such experiments should incorporate and outlines directions for future development in the field."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Systemic IgG directs neutrophil pruning of beneficial gut bacteria in inflammatory bowel disease",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00475-0?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Alice Lo, Jacob Gifford, Elena Ivleva, Natalie Gooder, Dylan Shiramizu, Christine Shimahara, Shadi Parvinroo, Jessica Dos Santos, Peter Norris, Ace Esplago, Daosheng Wang, Jingwen Li, Mia Ringholz, Jolcey Santana, Zeke Lundquist, David Casero, Carol Landers, Jared Magee, Ryan Ungaro, Renee Laird, Jonathan Braun, Mark Riddle, Dermot McGovern, Paul Kubes, Gislaine Martins, Chad Porter, Michael Wannemuehler, Jean-Frederic Colombel, Ivan Vujkovic-Cvijin"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Why health-associated gut bacteria are depleted in inflammatory bowel disease (IBD) remains unclear. Lo et al. find elevated IgG against depleted taxa, detectable years before IBD diagnosis. In mice, systemic IgG directs neutrophil-mediated depletion of targeted commensals, linking systemic immunity to altered gut microbiota composition and disease."
+      }
+    ],
+    "eLife": [
+      {
+        "title": "d-Serine suppresses one-carbon metabolism by competing with mitochondrial l-serine transport",
+        "link": "https://elifesciences.org/articles/108562",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Hiroshi Homma",
+          "Jumpei Sasabe",
+          "Kenichiro Adachi",
+          "Kenji Yasuoka",
+          "Kohsuke Kanekura",
+          "Mariko Fukumura",
+          "Masahiro Sugimoto",
+          "Masahiro Toda",
+          "Masataka Suzuki",
+          "Masato Yasui",
+          "Pattama Wiriyasermkul",
+          "Ryota Tamura",
+          "Sakiko Taniguchi",
+          "Shushi Nagamori",
+          "Takanori Kanai",
+          "Tetsuya Miyamoto",
+          "Yoshinori Hirano",
+          "Yumi Aizawa"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Biochemistry and Chemical Biology",
+        "abstract": "l-Serine serves as a central metabolic node that integrates glycolytic flux, lipid metabolism, and one-carbon metabolism. In the mature mammalian central nervous system, l-serine is actively stereo-converted to d-serine, which functions as a neurotransmitter. However, the role of d-serine in cellular metabolism remains unclear. Here, we show that d-serine competes with mitochondrial l-serine transport, thereby suppressing one-carbon metabolism. Metabolomic analysis revealed that d-serine reduces intracellular glycine and formate levels, indicating inhibition of the initial step of the one-carbon pathway. Molecular dynamics simulations and enzymatic assays revealed that d-serine has low affinity for serine hydroxymethyltransferase 2 (Shmt2), which catalyzes the first step in mitochondrial one-carbon metabolism, and does not directly inhibit its activity. Instead, membrane transport assays demonstrated that d-serine competes with mitochondrial l-serine transport, depleting the substrate of Shmt2. Functionally, under l-serine poor conditions in vitro and ex vivo, d-serine inhibited the proliferation of immature and undifferentiated neural cells, including glioblastoma stem cells, which depend highly on one-carbon metabolism. Notably, endogenous d-serine levels were low during early neurodevelopment, but increased with maturation, coinciding with a shift in the transcriptional profiles of serine metabolic enzymes at the cellular level. Given that l-serine supports neurodevelopment and d-serine modulates neurotransmission, this developmental shift in serine enantiomer metabolism appears to align with the functional transitions of the maturing nervous system. Thus, our findings reveal that serine chirality can influence mitochondrial substrate availability and one-carbon flux, offering previously unappreciated insight into the stereoselective regulation of cellular metabolism."
+      }
+    ],
+    "mSystems": [
+      {
+        "title": "Profiling the intratumoral microbiome in murine pancreatic ductal adenocarcinoma: a longitudinal assessment of contamination sources and decontamination strategies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164647/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Dang L",
+          "Eskelson L",
+          "Hamm J",
+          "Wollborn T",
+          "Dresbach A",
+          "Blumberg J",
+          "Wegner U",
+          "Beißbarth T",
+          "Ellenrieder V",
+          "Neesse A",
+          "Ammer-Herrmenau C"
+        ],
+        "doi": "10.1128/msystems.01098-26",
+        "journal": "mSystems",
+        "source": "pubmed",
+        "pmid": "43164647",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Pancreatic ductal adenocarcinoma (PDAC) harbors a distinct intratumoral microbiome. Yet rigorous characterization of its composition is hampered by pervasive environmental and procedural contamination. Sources of contamination have not been thoroughly explored, and the methods of decontamination have not been sufficiently evaluated. We systematically collected 337 negative control (NCT) samples comprising paraffin from formalin-fixed paraffin-embedded (FFPE) samples, lysis buffer, and sterile water over a period of 4 years, processed by different laboratory personnel (LP). All samples were sequenced using full-length 16S rRNA gene sequencing with Oxford Nanopore Technologies. We evaluated four decontamination methods (restrictive filtering, decontam, statistical correction of reagent-derived bias [SCRuB], and the Nejman et al.-derived [Nj] pipeline) against fresh-frozen (FF) tumor samples from LSL-KrasG12D/+;LSL-Trp53R172H/+;Pdx-1-Cre (KPC) mice, using the above-mentioned contamination assessment to calculate a composite score. Further, we validated those methods via technical replicates. Microbial profiles of NCT samples were significantly determined by control type, LP, year, calendar quarter, and sequencing depth, reflecting complex batch effects. The most abundant contaminants spanned well-characterized environmental taxa and human commensals. The LP processing samples left a significant microbial trace, highly contributing to the batch effect. Decontamination appraisal demonstrated that the Nj method outperformed alternatives in both composite score and inter-replicate concordance. Application of Nj to fresh-frozen PDAC samples substantially reduced contaminant burden while preserving putative tumor-associated signals in FF but not FFPE samples. Our results support the adoption of the Nj decontamination approach for future microbiome studies with full-length 16S rRNA gene sequencing in fresh-frozen murine tumor samples. [IMPORTANCE] Tumors are increasingly recognized to harbor their own bacterial communities. For pancreatic ductal adenocarcinoma (PDAC)-one of the deadliest cancers-it has previously been shown that the intratumoral microbiome influences cancer proliferation and treatment response. But tumor tissue contains very little bacterial DNA, so trace contamination from reagents, lab surfaces, and the people processing samples can easily be mistaken for real biological signal. Using one of the largest longitudinal collections of negative control samples, together with tumor samples from a mouse model of pancreatic cancer, we show that the person handling a sample can introduce more bacterial noise than the sample's environment, and we identify a decontamination strategy that reliably distinguishes genuine tumor-associated bacteria from background contamination in fresh-frozen tissue, but not in formalin-preserved tissue with full-length 16S rRNA gene sequencing. This provides practical guidance for researchers designing low-biomass microbiome studies."
+      },
+      {
+        "title": "StrainVis: interactive visual strain-level analysis of microbiome data.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164637/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Paz I",
+          "Ley RE",
+          "Enav H"
+        ],
+        "doi": "10.1128/msystems.01371-26",
+        "journal": "mSystems",
+        "source": "pubmed",
+        "pmid": "43164637",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Microbiomes contain multiple conspecific strains whose genomic differences arise from both single nucleotide variants (SNVs) and structural variation (insertions, deletions, recombination). Recently, computational tools for assessing strain-level differences based either on average nucleotide identity (ANI) or on the average pairwise synteny (APSS) of strains became available. These tools are sensitive, correspondingly, to either SNVs or to structural variation. However, strain-level analyses remain technically challenging and fragmented across approaches, and combining these complementary signals typically requires substantial bioinformatic expertise. Here we present StrainVis, a web-based analysis and visualization platform that integrates outputs from both ANI- and APSS-based strain tracking tools to enable a unified, interactive exploration of within-species diversity. StrainVis allows users to perform per- and multi-species comparisons, incorporate metadata and gene annotations, and generate statistical summaries and publication-ready figures without programming. By lowering technical barriers and enabling joint interpretation of SNV and structural variation, StrainVis makes advanced strain-level microbiome analyses accessible to a broader community and facilitates discovery of evolutionary patterns that would be missed by single-method approaches alone. [IMPORTANCE] Microbial species include multiple coexisting strains, often with a large degree of genomic and phenotypic diversity. Currently, characterization of within-species diversity remains a significant bottleneck in the study of microbiomes, as analytical frameworks are mostly based on a single measure of genomic diversity-either point mutations or structural genomic variation. Integrating these disparate genomic signals is technically demanding, often requiring specialized bioinformatic expertise to implement effectively. StrainVis addresses these challenges by providing a unified, web-based platform that integrates complementary strain-tracking metrics, the average nucleotide identity (ANI), and average pairwise synteny (APSS) and enables the user to perform an interactive advanced analysis. By lowering the technical barriers to high-resolution genomic analysis, StrainVis enables a broader community of researchers to perform interactive strain-resolved analyses of microbiome data, shedding light on the ecology, evolution, and community structure of microbial communities."
+      },
+      {
+        "title": "Metagenomic discovery of neutral lipid metabolism pathways in the Arctic Ocean microbiomes suggests a potential new role in survival and oceanic carbon cycling.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164634/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Grevesse T",
+          "McLatchie S",
+          "Onana VE",
+          "Walsh DA"
+        ],
+        "doi": "10.1128/msystems.01003-26",
+        "journal": "mSystems",
+        "source": "pubmed",
+        "pmid": "43164634",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The Arctic Ocean microbiomes experience extreme seasonal fluctuations in light, nutrient availability, and organic carbon supply. In this environment, neutral lipid storage may represent a key survival strategy by fueling the cell during the winter famine cycles or by mitigating oxidative damage from cold exposure. Here, we investigated the diversity, distribution, and ecological role of neutral lipid metabolism in the Arctic Ocean microbiomes using metagenome-resolved analyses and global ocean comparisons. Arctic Ocean photic-zone microbiomes were strongly enriched in triacylglycerol (TAG) biosynthesis genes relative to other oceans, primarily due to picoeukaryotic phytoplankton, including the ecologically dominant Micromonas and Bathycoccus. In contrast, prokaryotic communities exhibited diverse TAG-degrading taxa and fatty acid transport systems, supporting a previously unrecognized lipotrophic bacterial guild exploiting phytoplankton-derived lipids as carbon and energy sources. Genome-resolved analyses further revealed distinct bacterial lipid-storage strategies: TAG-producing taxa preferentially encoded fatty acid uptake and carbohydrate utilization pathways, whereas polyhydroxyalkanoate-producing taxa were associated with aromatic compound degradation, linking terrestrial organic matter to lipid storage. Our results expand the known diversity of marine microbes capable of neutral lipid metabolism and identify microbial lipid cycling as a previously overlooked component of the Arctic Ocean carbon cycle. We propose that neutral lipid storage and turnover support microbial survival through the polar night while enhancing carbon transfer within Arctic Ocean microbial food webs under ongoing climate change.IMPORTANCEThis study provides the first systematic investigation of the capacity of Arctic Ocean microbiomes to produce and consume neutral lipids (NLs). We discovered that the ecologically dominant phytoplankton genera Micromonas and Bathycoccus have the capacity to store triacylglycerols, a trait that may contribute to their success in surviving the Arctic Ocean's extreme seasonal fluctuations in light, nutrients, and organic carbon availability. We also identified a previously unrecognized group of bacteria that likely recycles these lipids, revealing a new pathway for carbon and energy transfer through Arctic Ocean microbial food webs. In addition, we greatly expand the known diversity of bacterial groups capable of neutral lipid production and uncover a new link between terrestrial organic matter degradation and lipid storage. Together, these findings reveal an overlooked component of Arctic Ocean carbon cycling that may become increasingly important with the ongoing climate change in the Arctic Ocean."
+      },
+      {
+        "title": "Benchmarking short-read ITS2 and long-read full-length ITS sequencing reveals pipeline-dependent biases in indoor fungal community profiling.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164633/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Dong M",
+          "Blackwood D",
+          "Lott M",
+          "Castro SP",
+          "Gallard-Góngora J",
+          "Clerkin TJ",
+          "Hemric H",
+          "Nash J",
+          "Kim YJ",
+          "Arnold JW",
+          "David LA",
+          "Vilgalys RJ",
+          "Fodor AA",
+          "Noble RT"
+        ],
+        "doi": "10.1128/msystems.00593-26",
+        "journal": "mSystems",
+        "source": "pubmed",
+        "pmid": "43164633",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Short-read amplicon sequencing is widely used for fungal surveys but can limit taxonomic resolution. Long-read sequencing recovers the full internal transcribed spacer (ITS) region and may improve ecological and taxonomic inference. Here, we conducted a paired comparison of Illumina ITS2 and PacBio HiFi full-length ITS sequencing using identical DNA extracts from built-environment air and surface samples (n = 68) collected from homes, a dormitory, and laboratories. Both data sets were classified using the same algorithm and reference database. We performed paired analyses, in silico ITS2 trimming of long-read sequences, and cross-platform amplicon sequence variant (ASV) mapping. Full-length ITS provided higher taxonomic resolution, assigning a greater fraction of ASVs at the family (98% vs. 87%) and species (42% vs. 32%) levels than ITS2 (paired Wilcoxon q  =  0.002). Shannon diversity was similar between pipelines, whereas richness metrics were consistently higher for full-length ITS. Beta-diversity analyses revealed broadly comparable community-level patterns, although full-length ITS showed stronger sample-type- and location-associated structure (permutational multivariate analysis of variance [PERMANOVA] R² ≥ 0.06, P  =  0.0001). In silico ITS2 trimming reduced these differences, indicating that amplicon length is a major contributor to enhanced taxonomic resolution and ecological inference. Cross-platform mapping showed extensive one-to-many relationships between ITS2 and full-length ITS ASVs, consistent with increased sequence resolution in long-read data. Together, these results show that ITS2 provides robust community-level profiling, whereas full-length ITS improves richness estimates and taxonomic resolution. Taxon-specific differences in detection suggest that primer targeting, in addition to amplicon length, contributes to divergence between pipelines. This paired comparison provides practical guidance for selecting fungal amplicon sequencing strategies in built-environment mycobiome (MoBE) studies.IMPORTANCEFungal communities in built environments influence indoor air quality and human exposure, yet their characterization depends strongly on sequencing strategy. This study provides a controlled, paired comparison of short-read ITS2 and long-read full-length ITS sequencing, showing that differences in amplicon length substantially contribute to variation in taxonomic resolution and ecological inference. While both approaches yield comparable community-level patterns, full-length ITS improves richness estimates, species-level assignment, and environmental discrimination by resolving sequence variation collapsed in ITS2 surveys. By integrating paired diversity analyses, in silico ITS2 trimming, and cross-platform ASV mapping, this work enables direct evaluation of the effects of amplicon length and primer targeting on fungal community profiling. Importantly, improved species-level resolution may provide more informative taxonomic context for fungi with known pathogenic, allergenic, or toxigenic potential, while DNA-based detection alone does not establish viability, functional activity, or health risk."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Correction to “Electrohydraulic Folding Ring Actuators for Radially Contracting Applications”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77697?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1002/advs.77697",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Genome Biology and Evolution": [
+      {
+        "title": "Horizontal gene transfer fuels metabolic innovation in the grass Zuloagaea bulbosa.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43160782/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Pereira L",
+          "Bailes EJ",
+          "Bourne NG",
+          "Collins CF",
+          "Mian S",
+          "Leitch IJ",
+          "Lichman BR",
+          "Dunning LT"
+        ],
+        "doi": "10.1093/gbe/evag294",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43160782",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Horizontal gene transfer (HGT) allows the movement of DNA across broad evolutionary distances without sexual reproduction. In grasses, HGT is widespread and although a few horizontally transferred genes are adaptive, most are purged over time. Within the adaptive ones, biosynthetic genes encoding enzymes that act together in the same pathway and physically co-localise in clusters have been reported multiple times. The aims of this study are to test whether HGT is bidirectional in a pair of grass species, maize and Zuloagaea bulbosa, and if horizontally transferred genes are found more often than expected by chance in biosynthetic genes organised in clusters. To achieve this, we generated a phased reference genome for Z. bulbosa. Then we identified 47 candidate horizontally transferred genes, of which 40% were from Andropogoneae, including two likely to be of maize origin. Since transfers from Z. bulbosa to maize were previously described, our results show that HGT is bidirectional, although the balance might not be even. After predicting all biosynthetic gene clusters (BGC) in the Z. bulbosa genome, we found that horizontally transferred genes are enriched in biosynthetic genes organised in clusters. This correlation between HGT and gene clustering is likely to be a consequence of selection due to the immediate adaptive benefit a whole pathway can provide. Two of the horizontally transferred genes from Andropogoneae belong to the benzoxazinoid BGC, which previously underwent an ancestral transfer from Panicoideae into Pooideae. The dynamism of BGC, including recurrent HGT events, contributes to the extraordinary metabolic diversity present in plants."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+        "link": "https://www.nature.com/articles/s41467-026-79835-5",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ling Long",
+          "Qiyue Wang",
+          "Qianli Yang",
+          "Le Chang"
+        ],
+        "doi": "10.1038/s41467-026-79835-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79835-5The study reveals how the brain predicts physical events by simulating object dynamics, combining real-time tracking with early prediction to efficiently allocate cognitive resources."
+      },
+      {
+        "title": "Listening to disorder: acoustic physical unclonable functions for audio-enabled secure authentication",
+        "link": "https://www.nature.com/articles/s41467-026-80173-9",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ying-Hao Fu",
+          "Zi-Ting Wang",
+          "Xin-Yu Cheng",
+          "Tao Wang",
+          "Yu Wang",
+          "Yan-Qing Lu"
+        ],
+        "doi": "10.1038/s41467-026-80173-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80173-9Sound remains an unestablished viable physical layer for hardware security. Here, the authors develop an acoustic physical unclonable function that leverages stochastic sound-matter interactions to generate high-entropy, hardware-bound signatures."
+      },
+      {
+        "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
+        "link": "https://www.nature.com/articles/s41467-026-79927-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Dan Dascenco",
+          "Gabriele Marcassa",
+          "Anastasia Mallopoulou",
+          "Jeroen Vandensteen",
+          "Lars Lefever",
+          "Elke Leysen",
+          "Malou Reverendo",
+          "Ine Vlaeminck",
+          "Blanca Lorente-Echeverría",
+          "Artemis Koumoundourou",
+          "Danie Daaboul",
+          "Joris Vandenbempt",
+          "Sara Calafate",
+          "Bart Ghesquière",
+          "Keimpe Wierda",
+          "Pedro Magalhães",
+          "Joris de Wit"
+        ],
+        "doi": "10.1038/s41467-026-79927-2",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-79927-2Dascenco et al. develop a method to map proteins at nerve cell connections, revealing distinct molecular profiles of inputs to hippocampal neurons and early changes in synaptic protein composition in a mouse model of Alzheimer’s disease."
+      },
+      {
+        "title": "Structure and active site configuration of the hovlinc ribozyme",
+        "link": "https://www.nature.com/articles/s41467-026-80050-5",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Allison N. Brink",
+          "Michael Disare",
+          "David P. Gonia",
+          "Anna Lewicka",
+          "James R. Fuller",
+          "Nan-Sheng Li",
+          "Nataliia Voloshchuk",
+          "Shuichi Hoshika",
+          "Steven A. Benner",
+          "Joseph A. Piccirilli"
+        ],
+        "doi": "10.1038/s41467-026-80050-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80050-5The hovlinc ribozyme is a recently discovered motif with self-cleavage activity located in a human vlincRNA. Here, the authors obtain structures for the inactive and active forms of the ribozyme and perform mutational assays to determine a catalytically relevant active site configuration."
+      },
+      {
+        "title": "Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry",
+        "link": "https://www.nature.com/articles/s41467-026-80262-9",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Zehua Li",
+          "S. Hessam M. Mehr"
+        ],
+        "doi": "10.1038/s41467-026-80262-9",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80262-9The study of molecular self-assembly is complicated by the inability to interrogate intermediates in their native state, poor observability due to insoluble products, and reaction conditions incompatible with real-time monitoring. Here the authors present a programmable platform combining aerosol chemistry with online mass spectrometry that radically simplifies the observation of molecular self-assembly."
+      },
+      {
+        "title": "Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis",
+        "link": "https://www.nature.com/articles/s41467-026-80107-5",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Xiao-Hang Xu",
+          "Xiao-Hong Yi",
+          "Fei Wang",
+          "Yu-Lin Li",
+          "Wei-Jian Yu",
+          "Xuchun Qiu",
+          "Jian-Feng Wang",
+          "Peng Wang",
+          "Hongliang Huang",
+          "Chong-Chen Wang"
+        ],
+        "doi": "10.1038/s41467-026-80107-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80107-5Flexible 2D Co-MOF (BUC-99), through interlayer stretchability and angstrom-scale confinement, facilitates dual-site peroxymonosulfate adsorption and O–O bond elongation, thereby promoting singlet oxygen generation for boosted antibiotic degradation."
+      },
+      {
+        "title": "Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili",
+        "link": "https://www.nature.com/articles/s41467-026-80225-0",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ravi R. Sonani",
+          "Victoria Sevillia",
+          "Tomohiro Mochizuki",
+          "Mart Krupovic",
+          "Virginija Cvirkaite-Krupovic",
+          "Edward H. Egelman"
+        ],
+        "doi": "10.1038/s41467-026-80225-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80225-0Researchers discovered that an archaeon living in extreme environments builds type IV surface filaments by stochastic assembly of two different proteins, creating an irregular surface while preserving the underlying core structure."
+      },
+      {
+        "title": "Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries",
+        "link": "https://www.nature.com/articles/s41467-026-80312-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Hongyu Zhang",
+          "Chaoqun Li",
+          "Shunlong Ju",
+          "Cairui Liu",
+          "Wenbin Wang",
+          "Panyu Gao",
+          "Yingtong Lv",
+          "Tengfei Zhang",
+          "Guanglin Xia",
+          "Xuebin Yu"
+        ],
+        "doi": "10.1038/s41467-026-80312-2",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 10 December 2026; doi:10.1038/s41467-026-80312-2Compositional constraints hinder Li transport in binary Li-rich alloy hosts. Here, the authors use heteroatom substitution to enhance the density and connectivity of lithiophilic sites, promoting two-Li cooperative migration in scalable electrodes for high-rate, high-energy lithium metal batteries."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01406-6?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Zhihao Xu, Ting Hong, Zhenglin Yang, Zhengze Lu, Lin Tan, Dirk H. Siepe, Jun Yao, Yang Zhao, David Huo, Qidong Li, Mingchuang Sun, Shengrong Wu, Hyemin Lee, Xi Zhao, Sadhna Aggarwal, Yuelong Yan, Chao Mao, Xiong Chen, Mingjian James You, Liangqi Sun, Guang Lei, Li Zhuang, Eyal Gottlieb, Dadi Jiang, Li Ma, Albert C. Koong, Apar Pataer, Jack A. Roth, Steven H. Lin, Marian Kalocsay, Yi Lu, Boyi Gan"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Xu et al. uncover a functional link between catecholamine metabolism and cuproptosis. Catechol-containing metabolites, including L-DOPA and dopamine, increase intracellular Cu+ levels and enhance cellular susceptibility to cuproptosis, whereas disruption of catecholamine biosynthesis through tyrosine hydroxylase loss confers cuproptosis resistance. Exploiting this catecholamine-cuproptosis axis with FDA-approved L-DOPA or β-blockers sensitizes radioresistant tumors to radiotherapy."
+      },
+      {
+        "title": "Learning patient similarity from tumor genomics for precision oncology",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01399-1?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Maha Shady, Brendan Reardon, Sharon Jiang, Erica Pimenta, Tess O’Meara, Jihye Park, Kenneth L. Kehl, Haitham A. Elmarakeby, Shamil R. Sunyaev, Eliezer M. Van Allen"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "A deep learning framework derives patient similarity from complex clinicogenomic profiles, connecting patient groups and individualized neighborhoods to actionable therapeutic features, thereby augmenting clinical decision-making processes, particularly in biomarker-negative and cancer of unknown primary settings."
+      }
+    ],
+    "Cell Genomics": [
+      {
+        "title": "Single-cell analysis of Barrett’s esophagus and carcinoma reveals cell types conferring risk via genetic predisposition",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00349-6?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Marten C. Wenzel, Pouria Dasmeh, Patrick S. Plum, Ann-Sophie Giel, Sascha Hoppe, Marek Franitza, Christoph Jonas, René Thieme, Yue Zhao, Dominik Heider, Claire Palles, Rebecca Claire Fitzgerald, Christiane J. Bruns, Reinhard Buettner, Alexander Quaas, Ines Gockel, Carlo Maj, Seung-Hun Chon, Johannes Schumacher, Axel M. Hillmer"
+        ],
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "(Cell Genomics 5, 100980; October 8, 2025)"
+      },
+      {
+        "title": "MirMachine 2: A scalable, evolutionarily informed pipeline for microRNA annotation and comparative genomics across thousands of animal genomes",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00318-6?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Vanessa M. Paynter, Sinan U. Umu, Jack A.S. Tierney, Francesca Floriana Tricomi, Leanne Haggerty, Bastian Fromm"
+        ],
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "MirMachine 2 offers a fast, accessible tool to automatically annotate conserved microRNAs directly from genomes. It now includes built-in confidence ratings of predictions and a decision tree workflow that provides guidance on distinguishing true losses and outliers."
+      },
+      {
+        "title": "Admixture mapping identifies complex trait associations with African and Native American local ancestry in the All of Us Research Program",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00313-7?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Wilfredo G. Gonzalez Rivera, Youwen Liu, Tara Mirmira, Nichole Ma, Jihoon Kim, Matteo D’Antonio, Umber Dube, Kelly A. Frazer, Melissa Gymrek"
+        ],
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Gonzalez Rivera et al. leverage All of Us to perform a large-scale admixture mapping study. They identify 98 associations with African or Native American local ancestry across 29 traits and compare results in pooled vs. predicted ancestry cohorts. Overall, this study advances understanding of medically relevant biomarkers in admixed populations."
+      },
+      {
+        "title": "Defining principles governing the fitness landscape of alanine codon compression in yeast",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00312-5?rss=yes",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Yuerong Wang, Ju Zheng, Weichao Ding, Yun Wang, Zhaohua Hou, Jiale Yu, Huiming Zhang, Lan Guo, Jianxing Shang, Xingyu Liu, Zhenzhen Liang, Tao Lin, Xian Fu, Yue Shen"
+        ],
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Wang et al. systematically evaluate four fixed alanine codon-recoding rules across 34 essential Saccharomyces cerevisiae yeast genes, revealing that large-scale synonymous recoding is shaped by both overall codon composition and local sequence context. Their findings provide practical design principles for developing robust synthetic yeast genomes."
+      }
+    ],
+    "Applied and Environmental Microbiology": [
+      {
+        "title": "Identification and characterization of the surface layer protein AvsA in outer membrane vesicles, antibiotic resistance, biofilm formation, cell-surface hydrophobicity, and in vivo host colonization in Aeromonas veronii.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164627/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Vieira Da Silva C",
+          "Arsenault D",
+          "Kramer-Earley R",
+          "Robinson VL",
+          "Milligan-McClellan K",
+          "Graf J"
+        ],
+        "doi": "10.1128/aem.01823-26",
+        "journal": "Applied and Environmental Microbiology",
+        "source": "pubmed",
+        "pmid": "43164627",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The surface layer proteins (SLPs) play roles in how bacteria interact with each other and their environments, particularly in mediating antibiotic resistance and facilitating host colonization. In this study, we identified and characterized the surface layer protein (SLP) AvsA (Aeromonas veronii surface protein A) in the outer membrane vesicles of Aeromonas veronii Hv21, a strain isolated from the medicinal leech Hirudo verbana. Furthermore, we investigated how AvsA influenced antibiotic susceptibility, affected biofilm formation, and contributed to host colonization, providing insight into antibiotic resistance and two crucial factors contributing to the persistence of the bacteria in its host. Our findings suggest that AvsA facilitates biofilm development, contributes to cell-surface hydrophobicity and antibiotic tolerance, and is important for successful colonization within the leech digestive tract. These data demonstrate that AvsA performs important roles in a wide range of critical phenotypes. This work provides insights into the functional significance of SLPs in A. veronii and highlights AvsA as a potential target for modulating bacterial colonization and resilience against antibiotics.IMPORTANCESurface layer proteins (SLPs) are widespread among bacteria and archaea, yet remain poorly studied, with limited understanding of their structural diversity, functional roles, and contributions to host interactions. Here, we identify and characterize a surface layer protein (SLP), AvsA, associated with outer membrane vesicles (OMVs) in Aeromonas veronii Hv21 (Hv21). Bioinformatic, phylogenetic, and mass spectrometry analyses suggest that A. veronii ORF M001_06550 encodes a surface layer protein (SLP) with high similarity to a characterized A. hydrophila SLP, supporting its designation as A. veronii surface protein A (AvsA). AvsA forms a layer on bacterial cells and OMVs. Functionally, AvsA enhances biofilm formation, contributes to cell-surface hydrophobicity and antibiotic tolerance, and is important for colonization in a symbiotic host, the medicinal leech. These findings highlight a novel role of SLPs in bacterial physiology and host interactions. Given the widespread presence of AvsA homologs across multiple bacterial classes, our study provides insights into conserved bacterial mechanisms that may be relevant for both pathogenic and beneficial host-microbe interactions."
+      },
+      {
+        "title": "Integrated metabolic engineering of Yarrowia lipolytica for de novo production of neoxanthin.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164626/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Phung NV",
+          "Wang X",
+          "Fan Y",
+          "Jiang E",
+          "Wang H",
+          "Liu L",
+          "Wang S",
+          "Li F"
+        ],
+        "doi": "10.1128/aem.01833-26",
+        "journal": "Applied and Environmental Microbiology",
+        "source": "pubmed",
+        "pmid": "43164626",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Neoxanthin is a valuable antioxidant and anti-inflammatory xanthophyll, yet its heterologous production in microbes has been hindered by low titers and limited scalability. Here, we report a multi-level strategy for de novo neoxanthin biosynthesis in the oleaginous yeast Yarrowia lipolytica. First, to overcome the identified substrate-enzyme separation, we targeted a β-carotene hydroxylase and zeaxanthin epoxidase fusion to the endoplasmic reticulum. This strategy, combined with fed-batch fermentation, enhanced substrate channeling and enabled the successful biosynthesis of neoxanthin in a 3 L bioreactor, achieving a titer of 8.92 mg/L. Second, shake-flask screening revealed that supplementation with 20 mg/L salicylic acid further boosted carbon flux toward xanthophylls, increasing neoxanthin titer by 43.3% (0.53 mg/L vs. 0.37 mg/L) over the untreated control. Notably, this phytohormone also suppressed hyphal formation, a key morphological constraint during fermentation. Finally, integrating these approaches with high-cell-density fermentation achieved a peak neoxanthin content of 0.56 mg/gDCW and a titer of 117.1 mg/L, representing 34.6% and 18.5% improvements in content and titer over the SA-free control, respectively. This work establishes the first de novo biosynthesis of neoxanthin in Y. lipolytica and demonstrates that concerted engineering of compartmentalization, metabolic regulation, and bioprocess control is an effective strategy for multi-enzyme pathways. [IMPORTANCE] The valuable antioxidant neoxanthin is naturally produced only in plants and algae, and producing it in microbes has been challenging. This study establishes the first de novo microbial platform for neoxanthin using the engineered yeast Yarrowia lipolytica. To overcome a key bottleneck of substrate-enzyme separation, we designed an enzyme fusion targeted to the endoplasmic reticulum, thereby improving metabolic efficiency. Furthermore, we discovered that the plant hormone salicylic acid not only boosts neoxanthin biosynthesis but also suppresses undesirable yeast hyphal growth, a major constraint in fermentation. Integrating these strategies enabled high neoxanthin production. This work provides a scalable route to neoxanthin and a reference for microbial production of other complex natural products."
+      },
+      {
+        "title": "Spread of virus from an experimentally contaminated American home restroom throughout the household.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164624/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Boone SA",
+          "Abney SE",
+          "Childress ND",
+          "Wilson AM",
+          "Nims RW",
+          "Ijaz MK",
+          "Xu FY",
+          "Gerba CP"
+        ],
+        "doi": "10.1128/aem.00823-26",
+        "journal": "Applied and Environmental Microbiology",
+        "source": "pubmed",
+        "pmid": "43164624",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Fomites are believed to play an important role in the transmission of viruses in the built environment. The goal of this study was to assess the transfer of tracer viruses from the home restroom to other locations within the household. Coliphages MS2 and ΦX174 were applied to three restroom surfaces (rug or floor, vanity countertop surrounding the sink, and exit doorknob) in two household restrooms, one in Arizona, and one in Louisiana. After 24 h, various hard and soft surfaces in other rooms (bedroom, kitchen, and great room) were tested for the viruses. Tracer viruses were detected on 100% of the evaluated surfaces in the bedroom and great room and on 89% of kitchen surfaces studied. Results indicated widespread dispersion of the viruses from the restroom to other locations in the household. The results of this study demonstrate that viral contamination of surfaces in the household restroom can result in contamination of soft and hard fomites throughout the household, likely via multiple touchings of surfaces or through reaerosolization (resuspension) from activities of individuals within the household. Risk of norovirus and adenovirus infection from touching household surfaces is high compared to some acceptable benchmarks (i.e., >10-6), even with surface virus burdens as low as 1 PFU/cm2. Surface-specific cleaning that includes disinfectant and air sanitation in restrooms, and appropriate sanitation of both hard and soft surfaces throughout the home should be considered to reduce the risk of infection by both enteric and respiratory viruses. [IMPORTANCE] Viruses that cause respiratory and gastrointestinal infections can spread widely inside homes, yet the role of everyday surfaces in this process is not fully understood. This study shows that viruses deposited on common restroom surfaces can quickly spread throughout a household, contaminating many other frequently touched objects such as furniture, living/kitchen surfaces, and bedroom items. Virus movement is thought to occur through direct handling of contaminated surfaces, and walking and reaerosolization (resuspension) of viruses from previously contaminated surfaces during routine activities and air movement contribute to spread. These findings highlight that household restrooms can serve as starting points for viral (e.g., norovirus) contamination and that low levels of virus on surfaces may still pose infection risks. The study emphasizes the importance of effective cleaning and disinfection practices, including attention to both hard and soft surfaces throughout the home, to help reduce the risk of acquiring viral infections in everyday living environments."
       }
     ],
     "Microbiological Research": [
@@ -235,6 +1559,593 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Climate change-induced drought and flooding severely affect plant growth and specialized metabolism in medicinal plants. However, the role of endophytes in enhancing stress tolerance and modulating iridoid biosynthesis in Valeriana jatamansi remains poorly understood. This study investigated the potential of selected fungal endophytes to enhance host plant resilience to drought and flooding through coordinated regulation of morphophysiological, biochemical and molecular responses. Endophyte-free plants inoculated with selected fungal isolates were subjected to drought or flooding stress. Endophyte inoculation significantly improved plant biomass, relative water content (RWC), photosynthetic pigments, chlorophyll fluorescence, performance index (PI), gas exchange and starch accumulation under both stresses. Below-ground dry weight increased up to 6.63- and 2.58-fold, RWC by 1.27- and 1.29-fold, PI by 2.69- and 1.74-fold, and net photosynthetic rate by 2.93- and 2.35-fold during drought recovery and flooding, respectively. Inoculated plants also exhibited reduced hydrogen peroxide and malondialdehyde accumulation, accompanied by enhanced catalase, peroxidase and superoxide dismutase activities, indicating improved redox homeostasis. Furthermore, endophytes enhanced valepotriate accumulation, particularly during drought recovery, with below-ground acevaltrate, didrovaltrate and valtrate increasing up to 13.76-, 13.52- and 3.90-fold, respectively, compared with non-inoculated controls. Under flooding, corresponding increases of 1.87-, 1.55- and 2.16-fold were observed. These changes were associated with upregulation of key iridoid biosynthetic genes (GES, G10H, IS, 7DLGT and SLS). Penicillium and Paraphoma isolates performed particularly well under drought, whereas Fusarium, Penicillium and Colletotrichum isolates were more effective under flooding. Overall, fungal endophytes offer promising bio-inoculant strategies for improving climate-stress resilience and medicinal quality of V. jatamansi."
+      }
+    ],
+    "Briefings in Bioinformatics": [
+      {
+        "title": "Pathogenicity scores and deep learning for somatic variants of uncertain significance interpretation in molecular tumour boards",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag681/9212297?rss=1",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1093/bib/bbag681",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractMolecular tumour boards increasingly encounter somatic variants of uncertain significance (VUSs) for which computational scores, oncogenicity calls, and treatment implications do not line up. That mismatch can slow trial referral and make it hard to justify a decision from the same evidence table. This narrative review asks how classical, ensemble, and deep-learning predictors can support and not replace the board review of somatic missense VUSs. We keep four questions separate: germline significance, somatic oncogenicity, clinical actionability, and management. A six-step template is illustrated with Kelch-like ECH-associated protein in advanced non-small cell lung cancer as a public teaching example, not as a clinically validated reclassification. Deep-learning models, including AlphaMissense, are positioned as prioritization aids rather than direct classifiers of oncogenicity or treatment response. Clinical value, in this framing, is whether documented evidence changes trial referral, surveillance, or a somatic tier rather than whether a predictor provides marginal improvements in benchmark area under the receiver operating characteristic curve."
+      },
+      {
+        "title": "Evaluating batch correction methods for cross-platform integration of microarray and bulk RNA-seq data",
+        "link": "https://academic.oup.com/bib/article/doi/10.1093/bib/bbag677/9212289?rss=1",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1093/bib/bbag677",
+        "journal": "Briefings in Bioinformatics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "AbstractFor complex human diseases, integrated analysis of gene expression across studies is needed to improve statistical power and develop robust risk-prediction models. However, harmonizing microarray and RNA-seq data remains challenging due to platform-related technical differences and other batch effects. We evaluated 13 batch-effect correction methods for integrating microarray and bulk RNA-seq data, classified from least to most data processing as unsupervised subject-wise, unsupervised gene-wise, and supervised methods. Performance was assessed in terms of distribution alignment, clustering, outcome prediction, and differential expression (DE) analysis using four paired real microarray–RNA-seq datasets and simulation studies. Supervised methods achieved strong alignment and clustering but introduced information leakage and inflated Type I error, making them unsuitable for unbiased discovery. For DE analysis, the performance of unsupervised methods varied with case–control sample-size imbalance. Unsupervised gene-wise methods generally maintained appropriate Type I error control and achieved higher power than subject-wise methods, which were conservative under balanced designs and lost Type I error control under severe imbalance. Meta-analysis combining study-specific $P$-values also controlled Type I error well and provided competitive power. For outcome prediction, gene-wise and subject-wise methods performed comparably, with ComBat performing best overall. Quantile normalization (QN) offers a practical advantage for prospective prediction because new samples can be normalized without re-normalizing existing samples or refitting the model. Overall, our results support unsupervised gene-wise methods, particularly XPN, limma, and RNABC, for DE and clustering, and ComBat and limma for prediction, with QN as a practical option for prospective prediction."
+      }
+    ],
+    "Nature Reviews Methods Primers": [
+      {
+        "title": "Genome-wide detection of DNA double-stranded breaks",
+        "link": "https://www.nature.com/articles/s43586-026-00557-5",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1038/s43586-026-00557-5",
+        "journal": "Nature Reviews Methods Primers",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Reviews Methods Primers, Published online: 10 December 2026; doi:10.1038/s43586-026-00557-5This PrimeView highlights the mechanisms of the methods used for direct and indirect detection of double-stranded DNA breaks."
+      }
+    ],
+    "Biogeosciences": [
+      {
+        "title": "Exploring iron processes in the California Current System through a regional dataset of dissolved iron and organic ligands measurements",
+        "link": "https://doi.org/10.5194/bg-23-8961-2026",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Exploring iron processes in the California Current System through a regional dataset of dissolved iron and organic ligands measurements Anh Pham, Alexis Floback, Natalya Evans, Claire Till, Ralph Till, James Moffett, Katherine Barbeau, and Daniele Bianchi Biogeosciences, 23, 8961–8979, https://doi.org/10.5194/bg-23-8961-2026, 2026 Iron is an essential nutrient for ocean life, but the processes controlling its distribution along the United States West Coast are not well understood. We combined measurements collected over nearly four decades to identify the main factors shaping iron concentrations. Our results show that rivers, ocean circulation, biological activity, and chemical processes all play important roles. This work provides a foundation for improving ocean and climate models and guiding future observations."
+      },
+      {
+        "title": "CMIP6 biogeochemical models under-represent the deep chlorophyll maximum and diverge in how they express it: a regime-based BGC-Argo evaluation in the North Pacific",
+        "link": "https://doi.org/10.5194/bg-23-8981-2026",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "CMIP6 biogeochemical models under-represent the deep chlorophyll maximum and diverge in how they express it: a regime-based BGC-Argo evaluation in the North Pacific Taketo Hashioka and Maki N. Aita Biogeosciences, 23, 8981–9001, https://doi.org/10.5194/bg-23-8981-2026, 2026 Climate models are widely evaluated against chlorophyll seen by satellites at the ocean surface. We compared the subsurface chlorophyll peak measured by autonomous floats in the North Pacific with that in nine climate models. The models tend to place the peak too shallow and make it too weak, most strongly where the observed peak is deep, and differ widely in how they represent it. Agreement at the surface does not ensure agreement beneath it, so such evaluations can miss these differences."
+      }
+    ],
+    "mSphere": [
+      {
+        "title": "Regulation of polyphosphate homeostasis in S. cerevisiae by the Sky1 protein kinase.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164643/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Denoncourt A",
+          "McKeague S",
+          "Gabbarizadeh S",
+          "Downey M"
+        ],
+        "doi": "10.1128/msphere.00723-26",
+        "journal": "mSphere",
+        "source": "pubmed",
+        "pmid": "43164643",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Eukaryotic cells store inorganic phosphate in the form of long chains called polyphosphates (polyP) that can reach many hundreds of residues in length. In the budding yeast Saccharomyces cerevisiae, polyP is synthesized by the VTC complex using ATP as a substrate and sequestered at high concentrations in the vacuole. Here, polyP chain length and turnover are regulated by the polyphosphatase enzymes Ppn1 and Ppn2. In the vacuole lumen, polyP plays a critical role in phosphate and ion homeostasis. Beyond the vacuole, minor populations of polyP are thought to impact various cellular functions, including in the nucleus, in part by binding to target proteins. We speculated that polyP metabolism must be tightly coupled to mechanisms of homeostatic control operating elsewhere in the cell. In this work, we report that cells lacking Sky1, a serine-arginine repeat protein kinase, have very low levels of polyP, an effect that is exacerbated by alkaline stress. Under these conditions, sky1∆ mutants also display increased expression of a subset of genes from the PHO regulon. Genetic analysis suggests that both phenotypes are linked to an increase in potassium influx via the Trk1 potassium transporter. Loss of Npl3, a known target of Sky1, partially rescues the phosphate homeostasis defects in sky1∆ mutants, although this occurs independently of a well characterized Sky1 phosphorylation site on Npl3. Finally, the loss of polyP in sky1∆ mutants depends on the Ppn1 and Ppn2 polyphosphatases and the Pep4 protease located in the vacuole. Altogether, our work provides novel insights into how polyP homeostasis in the vacuole is coordinated with events occurring throughout the cell.IMPORTANCEIn diverse types of cells, inorganic phosphate can be assembled into long chains called polyphosphates. In addition to acting as a phosphate reserve, these polyP chains, which can reach hundreds of residues in length, engage in important functions throughout the cell. How cells coordinate polyP synthesis and turnover in step with events occurring elsewhere in the cell remains poorly understood. Under standard laboratory conditions, cells of the budding yeast S. cerevisiae accumulate high levels of polyP in their vacuoles. For this reason, yeast has emerged as a premiere model for understanding fundamental aspects of polyP biology. In this work, we leverage a screen for new genes that impinge on polyP metabolism to identify the conserved Sky1 protein kinase as required for normal polyP accumulation. We characterize Sky1 as a central player in a complex network at the center of ion homeostasis at the plasma membrane, gene expression in the nucleus, and polyP turnover in the vacuole. Altogether, our work serves as a foundation on which we can better understand how polyP metabolism is coordinated in space and time within the cell."
+      }
+    ],
+    "Nature": [
+      {
+        "title": "The maggot makes the Malbec",
+        "link": "https://www.nature.com/articles/d41586-026-03991-3",
+        "pub_date": "2026-12-10",
+        "authors": [],
+        "doi": "10.1038/d41586-026-03991-3",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show."
+      },
+      {
+        "title": "How to spot a sham scientific society — and protect your reputation",
+        "link": "https://www.nature.com/articles/d41586-026-03758-w",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Max Kozlov"
+        ],
+        "doi": "10.1038/d41586-026-03758-w",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-wAs artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled."
+      },
+      {
+        "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
+        "link": "https://www.nature.com/articles/d41586-026-04034-7",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Jia Li"
+        ],
+        "doi": "10.1038/d41586-026-04034-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them."
+      },
+      {
+        "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+        "link": "https://www.nature.com/articles/d41586-026-04041-8",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Gemma Conroy"
+        ],
+        "doi": "10.1038/d41586-026-04041-8",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing."
+      },
+      {
+        "title": "What’s a Nobel prize really worth?",
+        "link": "https://www.nature.com/articles/d41586-026-03850-1",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Elliot Yates"
+        ],
+        "doi": "10.1038/d41586-026-03850-1",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems."
+      },
+      {
+        "title": "Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz",
+        "link": "https://www.nature.com/articles/d41586-026-03855-w",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Mary Abraham"
+        ],
+        "doi": "10.1038/d41586-026-03855-w",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-wTest your knowledge of astronomical disguises, champion robots, knitting conundrums and more!"
+      },
+      {
+        "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+        "link": "https://www.nature.com/articles/d41586-026-04063-2",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Elizabeth Gibney"
+        ],
+        "doi": "10.1038/d41586-026-04063-2",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create."
+      },
+      {
+        "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+        "link": "https://www.nature.com/articles/s41586-026-11471-x",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Stephane Ferretti",
+          "Jacques Hamon",
+          "Ruben de Kanter",
+          "Clemens Scheufler",
+          "Rita Andraos-Rey",
+          "Stephanie Barbe",
+          "Elisabeth Bechter",
+          "Jutta Blank",
+          "Vincent Bordas",
+          "Ernesta Dammassa",
+          "Andrea Decker",
+          "Noemi Di Nanni",
+          "Marion Dourdoigne",
+          "Elena Gavioli",
+          "Marc Hattenberger",
+          "Alisa Heuser",
+          "Christelle Hemmerlin",
+          "Jürgen Hinrichs",
+          "Grainne Kerr",
+          "Laurent Laborde",
+          "Isabel Jaco",
+          "Eloísa Jiménez Núñez",
+          "Hans-Joerg Martus",
+          "Cornelia Quadt",
+          "Markus Reschke",
+          "Vincent Romanet",
+          "Fanny Schaeffer",
+          "Joseph Schoepfer",
+          "Maxime Schrapp",
+          "Ross Strang",
+          "Hans Voshol",
+          "Markus Wartmann",
+          "Sarah Welly",
+          "Frédéric Zécri",
+          "Francesco Hofmann",
+          "Henrik Möbitz",
+          "Marta Cortés-Cros"
+        ],
+        "doi": "10.1038/s41586-026-11471-x",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-xAuthor Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers"
+      },
+      {
+        "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+        "link": "https://www.nature.com/articles/d41586-026-04030-x",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ewen Callaway"
+        ],
+        "doi": "10.1038/d41586-026-04030-x",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-xBacteria growing continuously in specialized vessels have become remarkably fast at cell replication."
+      },
+      {
+        "title": "New AlphaFold model maps hidden chemical signals in cells",
+        "link": "https://www.nature.com/articles/d41586-026-04042-7",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ewen Callaway"
+        ],
+        "doi": "10.1038/d41586-026-04042-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell."
+      },
+      {
+        "title": "Author Correction: Food systems transformation would reshape global agriculture",
+        "link": "https://www.nature.com/articles/s41586-026-11529-w",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Matthew Gibson",
+          "Marina Sundiang",
+          "Daniel Mason-D’Croz",
+          "Thais Diniz Oliveira",
+          "Felicitas Beier",
+          "Lauren Benavidez",
+          "Astrid Bos",
+          "Maksym Chepeliev",
+          "Jonathan Doelman",
+          "Shahnila Dunston",
+          "Shinichiro Fujimori",
+          "Tomoko Hasegawa",
+          "Petr Havlik",
+          "Jordan Hristov",
+          "Jonas Jägermeyr",
+          "Marta Kozicka",
+          "Marijke Kuiper",
+          "Ipsita Kumar",
+          "Page Kyle",
+          "Thijs de Lange",
+          "Benjamin Leon Bodirsky",
+          "Hermann Lotze-Campen",
+          "Hermen Luchtenbelt",
+          "David Meng-Chuen Chen",
+          "Abhijeet Mishra",
+          "Christoph Müller",
+          "Gerald Nelson",
+          "Amanda Palazzo",
+          "Ignacio Perez Dominguez",
+          "Alexander Popp",
+          "Ronald Sands",
+          "Marco Springmann",
+          "Elke Stehfest",
+          "Timothy B. Sulser",
+          "Kiyoshi Takahashi",
+          "Gianmaria Tassinari",
+          "Ferike Thom",
+          "Philip Thornton",
+          "Kazuaki Tsuchiya",
+          "Willem-Jan van Zeist",
+          "Hans van Meijl",
+          "Dominique van der Mensbrugghe",
+          "Detlef Van Vuuren",
+          "Hannah H. E. van Zanten",
+          "Isabelle Weindl",
+          "Keith Wiebe",
+          "Xin Zhao",
+          "Mario Herrero"
+        ],
+        "doi": "10.1038/s41586-026-11529-w",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-wAuthor Correction: Food systems transformation would reshape global agriculture"
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "We Regulate the PFAS We Find, Not Necessarily the PFAS That Were Released.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164737/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Müller V",
+          "Feldmann J"
+        ],
+        "doi": "10.1021/acs.est.6c13404",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43164737",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Photo-Oxidants from Excited Biomass Burning Emitted Particles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164382/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Lei R",
+          "Ge X",
+          "Sha Y",
+          "Luo S",
+          "Yang C",
+          "Jiang W",
+          "Zhang Y",
+          "Li H",
+          "Wu Y",
+          "Wang J",
+          "Wang M",
+          "Huang DD",
+          "Li YJ"
+        ],
+        "doi": "10.1021/acs.est.6c07788",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43164382",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aqueous photo-oxidants are crucial for atmospheric secondary organic aerosol (SOA) formation, yet their production from biomass burning (BB) remains underexplored. Here, we collected PM10 from smoldering pine wood, apple wood, and wheat straw and quantified photo-oxidants upon illumination. Normalized steady-state concentrations of hydroxyl radical ([•OH]ss) at 300 nm light are determined to be (1.91-7.55) × 10-15 mol mg-C-1, 2 orders of magnitude higher than those of (0.24-1.41) × 10-17 mol mg-C-1 at 350 nm. Under 350 nm, concentration of the singlet molecular oxygen ([1O2]ss) is the highest, ranging in (2.43-5.34) × 10-14 mol mg-C-1. Concentrations of the organic triplet excited state ([3C*]ss) depend upon the probes: (0.41-1.38) × 10-15 mol mg-C-1 using (phenylthiol)acetic acid (PTA) and (1.26-9.96) × 10-15 mol mg-C-1 using syringol (SYR). We find •OH production is dominated by nitrite photolysis, with peroxide photolysis contributing greatly in pine and apple wood; for wheat straw, •OH comes mainly from photosensitizers. N- and S-containing organics are major photosensitizer sources, driving 3C* generation and subsequent 1O2 formation. Modeling of ten BB-emitted precursors based on these results shows that 3C* dominates aqueous-phase BB processing, driving SOA formation at higher rates and yields than •OH and 1O2."
+      },
+      {
+        "title": "Unveiling Distinct Mechanism of Noble Metal in Residual Cl-Coordinated Hf-Cl Sites Activation for Chlorinated Byproducts Formation during o-Xylene Oxidation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164193/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Huang J",
+          "Wang H",
+          "Wang Y",
+          "Hu H",
+          "Wei J",
+          "Zhou D",
+          "Liu S",
+          "Xu J",
+          "Liu N",
+          "Bi F",
+          "Zhang X"
+        ],
+        "doi": "10.1021/acs.est.6c16872",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43164193",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Residual halides inherited from catalyst synthesis are commonly treated as spectator impurities, although their contribution to secondary chlorinated pollutants remains unresolved. Here, UiO-66(Hf) was employed as a model catalyst to unveil the reactivity of residual Cl-coordinated Hf-Cl sites during o-xylene oxidation, with Pd and Pt serving as active sites. Pd/UiO-66(Hf) exhibited higher low-temperature catalytic activity (T90 = 220 °C) than Pt/UiO-66(Hf) (T90 = 239 °C), while generating a broader range of o-xylene degradation intermediates, particularly chlorinated byproducts. Characterization and DFT calculations revealed that the introduction of Pd and Pt altered the coordination and electronic environments of residual Hf-Cl sites. Compared with Pt/UiO-66(Hf), Pd/UiO-66(Hf) exhibited a lower Hf-Cl dissociation energy and more favorable O2 adsorption and activation, favoring Hf-Cl dissociation and the formation of reactive oxygen species, respectively, and thereby facilitating chlorine-involved transformations during o-xylene oxidation. Importantly, the lower chlorine-substitution barrier over Pd/UiO-66(Hf) was consistent with its broader chlorinated-product distribution during o-xylene oxidation. This work highlights the importance of residual chloride species as key components influencing reaction pathways within catalytic systems and demonstrates that their coordination states and interfacial regulation play crucial roles in the formation of chlorinated byproducts during VOC oxidation."
+      },
+      {
+        "title": "Partial Encapsulation of Pd Supported on Rutile TiO2 Enables Sulfur-Tolerant CO Oxidation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43164086/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Ding J",
+          "Xiang L",
+          "Luo X",
+          "Huang X",
+          "Wu Z",
+          "Weng X"
+        ],
+        "doi": "10.1021/acs.est.6c11739",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43164086",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Carbon monoxide (CO) oxidation in steel-sintering flue gas is severely hindered by SO2, which induces competitive adsorption and sulfate accumulation on noble-metal catalysts. Herein, a titanium(IV) bis (ammonium lactate) dihydroxide (TiBALD)-derived carbonaceous amorphous overlayer was constructed on a rutile TiO2-supported Pd catalyst, yielding a partially encapsulated catalyst (Pd-Ti/r-TiO2). The resulting catalyst exhibited remarkable sulfur tolerance, sustaining >95% CO conversion for 115 h under simulated flue-gas conditions, whereas the bare Pd/r-TiO2 counterpart deactivated within 18 h. Characterization results revealed that the carbonaceous overlayer partially shielded Pd-related active regions and surface sites prone to sulfur adsorption, thereby suppressing SO2 adsorption and sulfate formation while preserving the accessibility for CO and O2. This work demonstrates a rational partial encapsulation strategy that balances sulfur resistance with catalytic accessibility, offering a promising design pathway toward robust CO oxidation catalysts for industrial applications."
+      },
+      {
+        "title": "Defect-Filled, Nitrogen-Free SACs with M-C3 Configuration Enable Nonradical Pathway Transition in Fenton-Like Catalysis for Water Purification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43162375/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Dong C",
+          "Wang P",
+          "Gong X",
+          "Dong J",
+          "Wang Y",
+          "Jiang S",
+          "Qi Z",
+          "Wang Z",
+          "Shih K",
+          "Lin L",
+          "Li XY"
+        ],
+        "doi": "10.1021/acs.est.6c13452",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43162375",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nonradical AOPs show promise for organic contaminant removal but suffer from limited active-site access and short ROS diffusion distances. To overcome these limitations, this research introduces the single-atom M-C3 configuration (M = Fe, Co, Ni, and Mo) into the skeleton of carbon tubes, acting as a structural modulator and enhancing the catalytic oxidation performance by facilitating a transition from a nonradical mechanism to a hybrid radical/nonradical pathway. The M-C3 configuration modulates the electronic environment of the active sites, as evidenced by d-band center analysis, PMS adsorption energies, and O-O bond elongation. The performance of the novel catalyst for peroxymonosulfate (PMS) activation toward emerging contaminants' oxidation, along with the underlying mechanism, was validated through batch experiments, atom-scale characterization, and density functional theory (DFT) calculations. Moreover, a cascade-catalytic ceramic membrane was developed for flow-through AOP treatment, and life-cycle assessment and techno-economic analysis reveal that Co-CNTs@CM reduces both cost and carbon footprint by 3 orders of magnitude (∼35 USD and ∼16 kg CO2-eq per kg RhB removed) compared to suspended catalytic systems. This research not only advances the fundamental understanding of nonradical AOPs but also offers a scalable, sustainable, and high-performance solution for next-generation water purification systems."
+      },
+      {
+        "title": "Bioinspired Recyclable Textile Sorbents for Oil-Spill Remediation in Extreme Marine Environments.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43162155/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "You C",
+          "Yu P",
+          "Wang H",
+          "Hong W",
+          "Huang Q",
+          "Wang R",
+          "Zhou C",
+          "Liu Z",
+          "Ma Y"
+        ],
+        "doi": "10.1021/acs.est.6c14838",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43162155",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Oil-spill remediation in polar waters is challenging because extreme cold can compromise the performance of existing technologies, and most technologies lack sustainability. Inspired by the phenomenon of polar animal fur being susceptible to oil contamination, we report a recyclable textile sorbent for efficient oil-spill cleanup, even under extreme environments. Commercial textiles are encapsulated with dynamic siloxane-based poly(β-enaminodiamide) networks, generating a core-shell structure that combines capillary-driven oil sorption with a hydrophobic-oleophilic surface. The resulting fabrics exhibit enhanced mechanical strength (20.0-23.5 vs 5.0 MPa), water repellency (water contact angle of 130-145 vs 0°), and 2.4-4.2-fold higher oil sorption capabilities compared to the uncoated counterparts, while showing high oil-water separation efficiency of 98% and oil flux of up to 4760 L m-2 h-1. Importantly, the performances are robust across a wide temperature range of -50 to 50 °C or upon harsh treatments including external collision and exposures to saline solutions, sludge, and even liquid nitrogen. The dynamic β-enaminodiamide linkages allow chemical recycling of the sorbent to recover both the fabrics and the coating materials in high quality. Life cycle assessment reveals that the chemical recycling presents the lowest life-cycle carbon footprint among incineration, landfilling, and mechanical recycling scenarios."
+      },
+      {
+        "title": "Sustainable Systems: A Framework for Accelerating Solutions to Planetary Crises.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43162129/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Keoleian GA",
+          "Woody M",
+          "Checkoway S"
+        ],
+        "doi": "10.1021/acs.est.6c09139",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43162129",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "We coined the term sustainable systems in 1997 to apply systems analysis (e.g., life cycle assessment, costing, and design) for operationalizing sustainability. While there has been progress advancing sustainability goals, planetary crises are intensifying and over half the world's population faces unmet needs. Society has 25 years (one generation, 100 business quarters, six U.S. presidential terms) to achieve net-zero greenhouse gas emissions, yet we continue locking in fossil fuel-based systems. Informed by the Center for Sustainable Systems research and foundational works across fields, we present a contemporary sustainable systems framework. At the foundation are system-based tools and environmental, economic, and social metrics evaluating the sustainability performance of food, water, shelter, mobility, and other systems meeting human needs. Universal stakeholder cooperation across public and private sectors, a business focus on the public good, innovations in governance, broader communication and education offsetting misinformation, and deeper rooting of sustainability values are essential to address inequities and threats facing current and future generations. Core to the framework is a greater role for academia to engage with stakeholders developing technology, design, enterprise, policy, markets, and behavioral drivers of transformational change. We provide insights from multiple cases, highlighting the importance of aligning drivers that reinforce rather than impede solutions."
+      },
+      {
+        "title": "A Large Contribution of New Particle Growth to Urban Air Pollution.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161242/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Xu S",
+          "Cai R",
+          "Wu J",
+          "Li Y",
+          "Li C",
+          "Li Y",
+          "Yang G",
+          "Yin R",
+          "Li X",
+          "Guo J",
+          "Kulmala M",
+          "Worsnop D",
+          "Fu Q",
+          "Huo J",
+          "Yao L",
+          "Jiang J",
+          "Wang L"
+        ],
+        "doi": "10.1021/acs.est.6c07287",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43161242",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Rapid airborne production of atmospheric particles via new particle formation (NPF) and their subsequent growth is a major source of aerosol number concentration, which profoundly impacts the climate. However, whether or not and to what extent the growth of new particles contributes to urban haze formation has been under active debate. Here, we elucidate the mass contribution from growth of new particles in the real atmosphere. We find that NPF can contribute significantly to aerosol mass, especially for events with particle growth beyond 100 nm (6.7% of the observation days), during which NPF can on average explain 19.8% of the PM2.5 mass concentration measured at the end of the events in urban Beijing. While the growth rate (GR) of nanoparticles relative to scavenging loss (GR/CS) is found to govern their mass contribution to air pollution, results from global sites suggest that the number of nanoparticles produced from NPF is the major cause of the significant mass contribution difference between polluted sites (12.6 μg m-3) and clean sites (3.9 μg m-3). We estimate that, with a targeted reduction in the PM2.5 mass concentration (scavenging aerosols) in the future, the overlooked contribution of new particle growth to aerosol mass may even increase as a result of a higher survival probability. Accordingly, the reduction of nanoparticles produced from NPF is a plausible measure for future air quality improvement."
+      },
+      {
+        "title": "Correction to \"Evaluating Individual Infection Risk: The Interplay between Air Mixing Intensities and Occupant Dynamics\".",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161213/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Sobhani H",
+          "Vanama G",
+          "Zhu S",
+          "Lai J",
+          "Coleman KK",
+          "Milton DK",
+          "Srebric J"
+        ],
+        "doi": "10.1021/acs.est.6c18416",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43161213",
+        "translation": null,
+        "article_type": "Published Erratum",
+        "abstract": null
+      },
+      {
+        "title": "Varied and Evolving Chemical Composition Underlying the Reversal in Global PM2.5 Exposure.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43161033/",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Zhang Y",
+          "Li C",
+          "Shen S",
+          "van Donkelaar A",
+          "Singh I",
+          "Shah V",
+          "Luo G",
+          "Zhang D",
+          "Li Y",
+          "Martin RV"
+        ],
+        "doi": "10.1021/acs.est.6c07416",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43161033",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fine particulate matter (PM2.5) exposure is the world's leading environmental health risk factor. Quantitatively understanding long-term PM2.5 compositional evolution helps inform composition-specific epidemiological studies, evaluate prior emission regulations, and guide future policies. Here, we investigate two decades (2003-2023) of PM2.5 compositional evolution, using fine-resolution simulations with the high-performance configuration of GEOS-Chem constrained by satellite-derived PM2.5, to interpret the reversal in global population-weighted exposure around 2015. Sulfate, nitrate, and ammonium dominate this evolution, accounting for 43% (95% confidence interval: 16, 73) of the increase before 2015 and 77% (95% CI: 48, 119) of the decrease after 2015, with the largest contributions from South Asia and East Asia. Strong regional heterogeneity in PM2.5 compositional partitioning is globally compensatory, reflecting competing tendencies. Sulfate exhibits the strongest fractional reduction for 46% of the global population over 2003-2023, reflecting effective PM2.5 control actions in the last two decades. Conversely, nitrate (40%), organic aerosol (19%), and fine dust (11%) exhibit substantive fractional increases in regions under different stages of air-quality management. These results quantify the global PM2.5 compositional evolution, underscore the need for composition-aware air-quality management strategies that consider not only total PM2.5 but also sources of these emerging components, and provide a foundation for future component-specific health assessments."
+      }
+    ],
+    "Geomicrobiology Journal": [
+      {
+        "title": "A Methodological Framework for Half-Reaction-Based Enumeration and Thermodynamic Screening: an Anaerobic Mn(II)-Oxidation Case Study",
+        "link": "https://www.tandfonline.com/doi/full/10.1080/01490451.2026.2762317?af=R",
+        "pub_date": "2026-12-10",
+        "authors": [
+          "Mayumi Seto Yuya Tsukamoto a Department of Environmental and Natural Resource Sciences, Faculty of Agriculture, Tokyo University of Agriculture and Technology, Tokyo, Japanb Department of Earth Science, Tohoku University, Sendai, Miyagi, Japan"
+        ],
+        "doi": "10.1080/01490451.2026.2762317",
+        "journal": "Geomicrobiology Journal",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "."
       }
     ]
   }
