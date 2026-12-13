@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-13T18:52:49.429150+00:00",
+  "total_journals": 2,
+  "total_articles": 6,
+  "journals": {
+    "Water Research": [
+      {
+        "title": "Polyethylene derived DOM enhances dimethyl phthalate oxidation on goethite through interfacial redox reactions in drinking water systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179686/",
+        "pub_date": null,
+        "authors": [
+          "Zhu J",
+          "Jia W",
+          "Li Z",
+          "Song S",
+          "He G",
+          "Lou J",
+          "Dong F"
+        ],
+        "doi": "10.1016/j.watres.2026.127526",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43179686",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aging plastic pipes release dissolved organic matter (DOM) into drinking water distribution systems; however, whether this pipe derived organic matter actively regulates reactions at corrosion-scale interfaces remain unknown. Using dimethyl phthalate (DMP) as a representative plastic-associated contaminant, this study demonstrates that polyethylene derived DOM (PE-DOM) enhances the reactivity of goethite interfaces and promotes DMP transformation under chlorinated conditions. In contrast to the conventional view that DOM suppresses oxidation through oxidant consumption, radical scavenging, and competitive adsorption, low concentration (0.3 mg C/L) PE-DOM enhanced both interfacial DMP enrichment and oxidative transformation, resulting in a 10.2-fold enhancement in DMP transformation compared with that observed when using a goethite/HClO system without PE-DOM. Molecular characterization, spectroscopic analyses, mediated electrochemical measurements, and model compound experiments suggested that redox-active components of PE-DOM facilitate interfacial electron transfer, leading to transient surface Fe(II) formation and subsequent consumption under chlorinated conditions, consistent with the involvement of Fe-mediated interfacial reactions in free chlorine activation and reactive species generation. Meanwhile, PE-DOM modified the surface chemical environment of goethite and promoted DMP adsorption, facilitating its enrichment at the mineral/water interface. Experiments with natural DOM isolates further demonstrated that the DOM mediated enhancement of interfacial reactivity is not unique to plastic derived organic matter. These findings reveal a previously overlooked role of plastic pipe aging in regulating the reactivity of existing iron corrosion scales, providing new insights into micropollutant transformation in drinking water distribution systems."
+      },
+      {
+        "title": "Potentially toxic elements in food webs of China's coastal seas: machine learning reveals governing factors of bioaccumulation and trophodynamics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179687/",
+        "pub_date": null,
+        "authors": [
+          "Liu B",
+          "Yang G",
+          "Ji J",
+          "Liu S",
+          "Yu Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127524",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43179687",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Trophic transfer of potentially toxic elements (PTEs) in marine food webs underpins ecological risk evaluation. Here, we quantified nine PTEs in 1370 marine organisms across four coastal seas in China, and calculated bioaccumulation factors (BAFs) and δ15N-based trophic levels to derive trophic magnification factors (TMFs). Permutational multivariate analysis of variance showed that species identity governed biotic PTE concentrations. Ni, Cr, and Cd were the major elemental governing PTE profile differentiation, and different organisms exhibited highly species-specific elemental fingerprints. Organisms in East China Sea (ECS) had the greatest seawater bioaccumulation of Cd, Pb, Hg, Zn, Cu, Ni, Cr and Li. Sedimentary PTE bioaccumulation displayed geographical heterogeneity, and benthos dominated Ni and Cr uptake from sediments. PTEs exhibited distinct trophodynamic patterns: Li showed marked trophic dilution across all four food webs, while Zn and Hg in the ECS, and Cu and Ni in the Bohai Sea, also displayed this trend. XGBoost analysis revealed distinct environmental controls on PTE bioaccumulation and trophic transfer. BAFs were jointly governed by seawater physicochemical properties and trophic level, with dissolved oxygen, oxidation-reduction potential, and salinity exerting element-specific effects, while trophic level emerged as a dominant predictor for most PTEs. In contrast, TMFs were primarily regulated by annual precipitation, with electrical conductivity showing the strongest influence on Pb and Hg. These findings revealed that regional environmental variables are a key determinant of PTE transfer and ecological risk, and advance our understanding of contaminant fate in marine food webs."
+      },
+      {
+        "title": "Carbon source-driven metabolic rewiring governs nitrous oxide emissions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179685/",
+        "pub_date": null,
+        "authors": [
+          "Xie Y",
+          "Miao Q",
+          "Ni SQ"
+        ],
+        "doi": "10.1016/j.watres.2026.127523",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43179685",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrous oxide (N2O) is a potent greenhouse gas but also has potential for energy recovery, prompting interest in its controlled production during wastewater treatment. Two reactors supplied with acetate (AFR) or propionate (PFR) were operated for 180 days in feast-famine mode using the coupled aerobic-anoxic nitrous decomposition operation (CANDO) process. Reactor chemistry and meta-omics data were used to compare the communities and metabolism. In Stage III, AFR had average maximum and final dissolved N2O concentrations about 120% higher than those in PFR. The stored polymer was mainly poly-β-hydroxybutyrate with acetate and poly-β-hydroxyvalerate with propionate. These storage patterns were accompanied by higher oxidative tricarboxylic acid cycle potential in AFR and higher representation of propionyl-CoA metabolism in PFR. PFR also exhibited a greater potential for nosZ-mediated N2O reduction. These observations suggest that differences in intracellular carbon storage and utilization may be associated with the contrasting N2O accumulation patterns. As a result, acetate was more favorable for N2O accumulation, whereas propionate promoted its further reduction to N2. The results link carbon-source-dependent metabolism with dissolved N2O accumulation in the CANDO process and provide a basis for carbon source selection during N2O recovery."
+      },
+      {
+        "title": "Molecular reorganization of groundwater DOM and microbial succession during prolonged coal-water interaction.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179684/",
+        "pub_date": null,
+        "authors": [
+          "Yang Z",
+          "Wan Z",
+          "Wu Y",
+          "Nie B"
+        ],
+        "doi": "10.1016/j.watres.2026.127525",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43179684",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Coal-mining-induced fracture propagation, goaf water accumulation, and groundwater rebound increase coal-groundwater contact, yet the coal-rank dependence of dissolved organic matter (DOM) reorganization and microbial coupling remains unclear. Here, 210 d microcosms containing long-flame coal (LFC), lean coal (LC), and anthracite (ANT) were characterized using surface spectroscopy, excitation-emission matrix (EEM) fluorescence, Fourier-transform ion cyclotron resonance mass spectrometry (FT-ICR MS), paired mass difference (PMD) analysis, extreme gradient boosting (XGBoost) combined with SHapley Additive exPlanations (SHAP), 16S rRNA sequencing, and DOM-microbial networks. Prolonged exposure largely preserved the CC/CC framework but induced rank-dependent reorganization of peripheral oxygenated functionalities. LFC-DOM showed non-monotonic fluorescence and expansion toward H-rich molecular space, LC-DOM retained the largest persistent formula pool and highest PMD connectivity, whereas ANT-DOM remained optically weak but underwent the greatest proportional formula replacement. Within the ESI-negative-accessible formula pool, the relative proportion of CHO + CHON in ANT-DOM increased from 73% to 90%, while sulfur-containing formulas decreased from 26% to 10%. PMD patterns further differentiated the systems, with stronger CO2- and alkyl-group-related mass differences in LFC and O-related mass differences dominating LC and ANT. Microbial succession broadly co-varied with DOM chemical accessibility, accompanied by broader network participation in LFC, stronger ecological filtering in LC, and greater modularity and specialization in ANT. Overall, coal rank was associated with distinct coupled surface-DOM-microbial regimes through differences in interfacial accessibility, molecular persistence, replacement, and transformation connectivity, suggesting a process-based basis for groundwater-quality assessment in coal-bearing aquifers."
+      },
+      {
+        "title": "Alliance of zero-valent iron and biological reductive dechlorination (Bio-ZVI-RD): A critical review of deciphering interfacial electron flow and cooperative mechanisms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179688/",
+        "pub_date": null,
+        "authors": [
+          "Zhang B",
+          "Song Q",
+          "Cao F",
+          "Huang X",
+          "Geng J",
+          "Liu Q",
+          "Wu Q",
+          "Wang Q",
+          "Li J",
+          "Tang J"
+        ],
+        "doi": "10.1016/j.watres.2026.127510",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43179688",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Chlorinated organic pollutants (COPs) are persistent and toxic, posing severe environmental and health risks. Zero-valent iron (ZVI) and biological reductive dechlorination (Bio-RD) are effective in groundwater COPs remediation, however, each suffer from limitations, including passivation, low electron selectivity, slow kinetics, and stringent conditions. The integrated Bio-ZVI-RD alliance harnesses synergistic abiotic-biotic interactions, emerging as a promising remediation approach. This review systematically synthesizes recent progress of Bio-ZVI-RD alliance, using chlorinated ethenes as representative model substrates within chlorinated aliphatic hydrocarbons (CAHs) and explicitly distinguishing CAHs from chlorinated aromatic pollutants (CAPs), while emphasizing the bidirectional modulation role of ZVI and microorganisms, and focuses on interfacial electron transfer mechanisms-direct contact via cytochromes/pili, indirect shuttling by Fe2+/sulfides and redox mediators, and H2-mediated long-range transfer. We also examine ZVI-driven microbial community succession, forming an ecological network centered on organohalide-respiring bacteria, supported by fermenters, methanogens, sulfate-reducers, and iron-reducers. Meanwhile, modification strategies, such as sulfidation, surfactant stabilization, bimetallic engineering, and carrier loading, enhance the synergistic dechlorination effect of the Bio-ZVI-RD alliance. It also further extends the discussion to CAPs and contextualize laboratory observations against pilot- and field-scale results. Finally, we identify knowledge gaps and outline future directions. This review provides a mechanistic framework for rational design and field application of Bio-ZVI-RD for efficient COPs remediation."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Robustness to higher-order interactions as a key trait for rhizobacterial modulation of pathogen growth.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43179908/",
+        "pub_date": null,
+        "authors": [
+          "Ishizawa H",
+          "Ochiai Y",
+          "Nishioka T",
+          "Takeo M"
+        ],
+        "doi": "10.1016/j.micres.2026.128874",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43179908",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Rhizosphere bacteria modulate plant pathogens through mechanisms such as nutrient competition and antimicrobial metabolite production, but their effects often become unpredictable within complex communities. Higher-order interactions (HOIs), whereby one microbe's effect depends on other community members, may drive this context dependency. This study systematically examined how HOIs shape rhizobacteria-mediated modulation of Ralstonia pseudosolanacearum pathogen growth across all 256 rhizobacterial combinations of an eight-member synthetic community. We found that strains differed not only in their pairwise inhibitory or facilitative effects on the pathogen but also in the robustness of these effects across community contexts. Strains with consistent effects across community contexts typically contributed more strongly to community-level pathogen growth modulation than those with context-dependent effects. Growth assays of R. pseudosolanacearum using spent media from each rhizobacterium suggested that this robustness was linked to interaction mechanisms: strains characterized by nutrient competition-mediated effects tended to be more robust, whereas those characterized by metabolite-mediated effects were more sensitive to HOIs. Metabolome profiling of a strain pair indicated that coexistence-induced changes in metabolite profiles may underlie context-dependent growth modulation. These findings highlight robustness to HOIs as a key trait for predicting rhizobacteria-mediated modulation of pathogen growth and its potential relevance for designing reliable microbiome-based biocontrol strategies."
+      }
+    ]
+  }
+}
