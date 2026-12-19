@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:54:18.608952+00:00",
+  "total_journals": 6,
+  "total_articles": 21,
+  "journals": {
+    "Communications Earth & Environment": [
+      {
+        "title": "Atmospheric stability shapes neural network sensitivity across height and time in near surface wind prediction",
+        "link": "https://www.nature.com/articles/s43247-026-04316-y",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "John Keithley Difuntorum",
+          "Marwan Katurji",
+          "Jiawei Zhang",
+          "Peyman Zawar-Reza"
+        ],
+        "doi": "10.1038/s43247-026-04316-y",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 19 December 2026; doi:10.1038/s43247-026-04316-yNear-surface wind predictions rely most strongly on the lowest sampled predictor level, while spatial and temporal and sensitivities vary with atmospheric stability, as suggested by deep learning and attribution analysis of large-eddy simulations."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Humic constituent-mediated removal of antibiotic and Cr(VI) combined pollution by iron-copper bimetal: Overlooked significance of Cr(V)-driven quinone generation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211485/",
+        "pub_date": null,
+        "authors": [
+          "Li Y",
+          "Zhang Y",
+          "Lei J",
+          "Ren Y",
+          "Xiao J",
+          "Wu D",
+          "Dong H"
+        ],
+        "doi": "10.1016/j.watres.2026.127564",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43211485",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Anthropogenic inputs of engineered iron-bearing materials into aquatic environments potentially perturb natural biogeochemical cycles due to their altered redox capacities. Nevertheless, the effect and underlying mechanisms of ubiquitous humic constituents on iron-bearing materials during combined pollution remediation remain poorly understood. Here, we demonstrate that the reactive phenolic humic constituent (modeled by catechol (CAT)) significantly enhances the redox reactivity of zero-valent iron-copper bimetal (ZVIC), a widely used engineered remediation material, accelerating the abatement of antibiotic (sulfamethoxazole (SMX)) and heavy metal (Cr(VI)) combined pollution. CAT could strongly promote both aqueous and surface-bound Fe(II) regeneration and subsequently dominate the reduction of Cr(VI), while O2•- and H2O2 contribute little. Notably, the co-occurrence of Cr(VI) substantially promotes SMX oxidation. Combined experimental and theoretical analyses reveal that the Cr(V) intermediate acts as a highly efficient redox mediator, facilitating the transformation of CAT into ortho-quinone (o-BQ) rather than the generally recognized •OH. Cr(V)-driven o-BQ generation governs SMX transformation through 1,4-nucleophilic addition, whereas the •OH-mediated oxidative degradation, triggered by Cu(I)-activated O2, plays a minor role. Moreover, the ZVIC/CAT process exhibits promising performance for the simultaneous removal of antibiotic and Cr(VI) combined pollution across diverse water matrices. This work provides novel insights into the overlooked role of Cr(V) in driving quinone generation and the subsequent transformation of coexisting antibiotics, advancing the design of eco-friendly combined pollution remediation strategies with exceptional anti-interference performance."
+      },
+      {
+        "title": "Bioretention couples organic electron shuttling and Fe/S buffering for denitrification and methane suppression under dry-wet cycles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211486/",
+        "pub_date": null,
+        "authors": [
+          "Pan Y",
+          "Cheng Y",
+          "Dong J",
+          "Zhang K",
+          "Zhang G",
+          "Wang W",
+          "Huang Z",
+          "Tan C",
+          "Fang Y",
+          "Li H"
+        ],
+        "doi": "10.1016/j.watres.2026.127561",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43211486",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The denitrification stability of bioretention systems is constrained by the dry-wet alternation caused by rainfall intermittency, while prolonged wetness promotes CH4 emissions through excessive reduction. To address this, we developed a precipitation-controlled irrigation and drainage bioretention system (PCID) that actively regulates inflow and outflow based on redox signals and moisture thresholds. Over 205 days of operation, PCID maintained NO3--N removal efficiencies of 98.2%-99.4% under 2-7 d antecedent dry durations, with consistently low CH4 and N2O emissions. The stable denitrification relied on two electron-supply pathways operating in sequence. During wet periods, carbon release from woodchips and humic acid-mediated electron shuttling supported denitrification. 15N tracing showed that pre-reduced humic acids produced twice the nitrate-derived N2 of the DOC-equivalent control. During dry periods, reduced Fe/S species that had accumulated released their stored electrons to nitrate reduction through oxidative transformation (N2 production under hypoxia was 3.1 times that under oxic conditions), forming a renewable inorganic electron reserve. Microcosm experiments indicated that the medium functionality preserved by antecedent moisture maintenance and the synergy between organic and inorganic components were essential for sustaining these mechanisms. The active hydrological control established hypoxic conditions within 1 h after rainfall, narrowing the window in which O2 competed for electron donors while suppressing excessive reduction. By coupling organic electron shuttling in wet periods with Fe/S buffering in dry periods, PCID jointly sustained nitrogen removal and greenhouse gas mitigation."
+      },
+      {
+        "title": "Towards optimized degradation of long- and short-chain PFAS in water by means of nanopulsed cold atmospheric plasma: gas-liquid DBD versus plasma bubble reactors and the transformation pathways of PFOS and PFPeA.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211483/",
+        "pub_date": null,
+        "authors": [
+          "Papalexopoulou K",
+          "Belay MH",
+          "Robotti E",
+          "Dondero F",
+          "Aggelopoulos CA"
+        ],
+        "doi": "10.1016/j.watres.2026.127560",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43211483",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are persistent, mobile and bioaccumulative pollutants widely detected in water, which conventional treatments remove inefficiently. In this work, two nanopulsed cold atmospheric plasma reactors, a gas-liquid dielectric barrier discharge (DBD) and a DBD plasma bubble reactor, were evaluated for the degradation of a long-chain sulfonate (PFOS) and a short-chain carboxylate (PFPeA) in water, using argon or air as plasma gas and both ultrapure and tap water. Argon plasma was markedly more effective than air, and near-complete PFOS degradation was achieved within 60 min (>99% in the argon plasma bubble reactor and 97.5% in the argon gas-liquid DBD at an initial concentration of 1 mg/L), with degradation enhanced in tap water. Removal remained high over the whole concentration range investigated, although the rate decreased at higher initial loadings. The short-chain PFPeA was more resistant, reaching ∼32% (gas-liquid DBD) and ∼43% (plasma bubble) degradation after 120 min without additives. Fluoride release measurements showed progressive defluorination of PFOS in the argon plasma bubble reactor, reaching ∼87% after 120 min at an initial concentration of 10 mg/L, indicating extensive carbon-fluorine bond cleavage rather than transformation alone. Targeted and non-target analysis identified reactor-specific transformation products. PFOS degradation generated shorter-chain perfluoroalkyl sulfonates and carboxylates, including PFOA in the gas-liquid DBD reactor and trifluoroacetic acid in both configurations, although the ten quantified products together never exceeded 4.9 mol% of the initial PFOS, whereas PFPeA degradation produced PFBA and PFPrA, providing evidence consistent with sulfonate-retaining chain shortening, desulfonation to carboxylates and further degradation beyond the quantified intermediates. Regarding energy efficiency, argon plasma bubbles showed an electrical energy per order of 3.3 kWh/m3 for PFOS degradation, about one order of magnitude lower than typical advanced oxidation processes. Overall, nanopulsed argon plasma bubbles demonstrated high efficiency in PFOS removal, achieving substantial defluorination with low energy requirements. In contrast, PFPeA degradation remained limited under the investigated conditions, although partial removal was achieved without the use of chemical additives."
+      },
+      {
+        "title": "Voltage-dependent transition from stimulation to stress during sulfamethoxazole and nitrogen removal in iron-carbon constructed wetlands.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211487/",
+        "pub_date": null,
+        "authors": [
+          "Qiao J",
+          "Liu J",
+          "He H",
+          "Yang Y",
+          "Wu Y",
+          "Wu H",
+          "Song S",
+          "Chen J",
+          "Xu D",
+          "Bai L",
+          "Yang J",
+          "Liang H"
+        ],
+        "doi": "10.1016/j.watres.2026.127554",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43211487",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sulfamethoxazole (SMX) inhibits nitrogen biotransformation during wastewater treatment, complicating simultaneous detoxification and denitrification. Iron-carbon constructed wetlands (ICCWs) enhance purification but are limited by insufficient electron supply and transfer efficiency. Direct current can promote interfacial electron processes, yet the mechanism of voltage to treatment performance remains unclear. Herein, we compared an ICCW with two direct current-coupled constructed wetlands (ECCWs), revealing a voltage-dependent transition from functional stimulation to ecological stress within the tested voltage range. At 0.3 V, SMX and total nitrogen removal reached 98.47 ± 0.99% and 97.66 ± 0.59%, respectively. Moderate electrical stimulation coordinated nitrification, nitrate assimilation, and complete denitrification, enhancing nitrogen transformation and reducing N2O emissions. It coordinated intracellular energy metabolism with extracellular electron transfer and enriched Fe-S cycling genes and electroactive bacteria (e.g., Ferruginibacter), sustaining efficient co-removal of pollutants. At 0.5 V, however, microbial community heterogeneity and ecological vulnerability increased, nitrification was suppressed, and the potential for dissimilatory nitrate reduction to ammonium intensified, reducing NH4+-N removal. Despite enhanced electron transport system activity, elevated oxidative stress and partial decoupling of electron transfer suppressed energy synthesis and compromised the potential for mediated electron transfer and Fe-S metabolism, resulting in reduced SMX removal with accumulation of a toxic intermediate. These findings provide mechanistic insights into voltage optimization in ECCWs, whereas the system-specific optimal voltage windows warrant further investigation."
+      },
+      {
+        "title": "HAO-centered functional decoupling during ammonia oxidation under sulfamethoxazole stress.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43211484/",
+        "pub_date": null,
+        "authors": [
+          "Zhang H",
+          "Tan L",
+          "Zhou P",
+          "Yin J",
+          "Yang M",
+          "Duan H",
+          "Bai L",
+          "Liang H"
+        ],
+        "doi": "10.1016/j.watres.2026.127537",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43211484",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "For antibiotics susceptible to AMO-mediated cometabolism, nitrification inhibition is often interpreted in terms of competition at AMO. Here, we examined whether sustained SMX exposure constrains nitrification by disrupting HAO-centered coupling between NH2OH oxidation and electron transfer. Co-diffusion biofilm reactors (CoBRs) were operated for 60 d at SMX concentrations of 0, 0.1, 0.5, and 1.0 mg/L. Despite increased AMO content and amo expression, NH4+-N oxidation remained impaired under medium and high SMX exposure. Kinetic tests indicated a loss of NH2OH-oxidation capacity, with 24-h NH2OH removal decreasing to 54.5% and 32.1% at 0.5 and 1.0 mg/L SMX, and apparent HAO activity decreased by 79.2% and 80.7%, respectively. The contrast between increased AMO content and decreased apparent HAO activity suggests that impaired NH2OH oxidation may restrict both intermediate conversion and electron generation. Consistently, in CoBR-HSMX relative to the control, hao and genes related to ubiquinone biosynthesis and terminal respiration were downregulated. Although cytochrome c content and electron transport system activity (ETSA) were 1.80-fold and 37.6% higher, respectively, in CoBR-HSMX than in the control, these community-level responses were not accompanied by recovery of NH4+-N oxidation or ATP content. Exploratory simulations suggested that SMX may alter HAO conformational dynamics, providing a testable structural hypothesis for the loss of HAO-related activity. Together, these results are consistent with HAO-centered functional decoupling as a plausible mechanism contributing to SMX-induced nitrification inhibition."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine",
+        "link": "https://www.nature.com/articles/s42003-026-11581-2",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Hong Wang",
+          "Wenhui Xue",
+          "Hai Li",
+          "Sibo Zhang",
+          "Lingyan Cui",
+          "Yarong Zeng",
+          "Lin Chen",
+          "Zihao Yu",
+          "Hongjing Liu",
+          "Huizheng Zhang",
+          "Yuyun Zhang",
+          "Congming Hong",
+          "Ying Gu",
+          "Shaowei Li",
+          "Tingting Li",
+          "Ningshao Xia"
+        ],
+        "doi": "10.1038/s42003-026-11581-2",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 19 December 2026; doi:10.1038/s42003-026-11581-2Repurposing licensed VLP as a dual-immunogen carrier for combined herpes zoster and hepatitis E vaccine"
+      },
+      {
+        "title": "Novel adenovirus vectored RSV vaccines confer durable mucosal and systemic protection",
+        "link": "https://www.nature.com/articles/s42003-026-11520-1",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Qitao Deng",
+          "Panli Zhang",
+          "Shengxue Luo",
+          "Yating Duan",
+          "Zijian Jiang",
+          "Cong Wang",
+          "Guyu Tan",
+          "Ying Ruan",
+          "Xiaofan Zheng",
+          "Chengyao Li",
+          "Hongwei Li",
+          "Tingting Li"
+        ],
+        "doi": "10.1038/s42003-026-11520-1",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 19 December 2026; doi:10.1038/s42003-026-11520-1Novel adenovirus vectored RSV vaccines confer durable mucosal and systemic protection"
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "An 11,000-Study Open-Access Dataset of Longitudinal Magnetic Resonance Images of Brain Metastases",
+        "link": "https://www.nature.com/articles/s41597-026-08759-y",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Saahil Chadha",
+          "David Weiss",
+          "Anastasia Janas",
+          "Thomas Hager",
+          "Durga V. Sritharan",
+          "Klara Osenberg",
+          "Klara Willms",
+          "Joshua Zhu",
+          "Veronica L. Chiang",
+          "Spyridon Bakas",
+          "Nazanin Maleki",
+          "Sven Schoenherr",
+          "Malte Westerhoff",
+          "Matthew Zawalich",
+          "Melissa Davis",
+          "Ajay Malhotra",
+          "Khaled Bousabarah",
+          "Cornelius Deuschl",
+          "MingDe Lin",
+          "Sanjay Aneja",
+          "Mariam S. Aboian"
+        ],
+        "doi": "10.1038/s41597-026-08759-y",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 19 December 2026; doi:10.1038/s41597-026-08759-yAn 11,000-Study Open-Access Dataset of Longitudinal Magnetic Resonance Images of Brain Metastases"
+      },
+      {
+        "title": "A planetary gearbox dataset for fault diagnosis across multiple operating conditions, fault types, and severity levels",
+        "link": "https://www.nature.com/articles/s41597-026-09117-8",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Jinoh Yoo",
+          "Taehyung Kim",
+          "Jong Moon Ha",
+          "Byeng D. Youn"
+        ],
+        "doi": "10.1038/s41597-026-09117-8",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 19 December 2026; doi:10.1038/s41597-026-09117-8A planetary gearbox dataset for fault diagnosis across multiple operating conditions, fault types, and severity levels"
+      },
+      {
+        "title": "CrossRow: A multimodal, multi-focal forensic imaging and lidar dataset of a simulated indoor crime scene",
+        "link": "https://www.nature.com/articles/s41597-026-09153-4",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Vincenzo Rinaldi",
+          "Dylan Gauld",
+          "Niamh Nic Daeid"
+        ],
+        "doi": "10.1038/s41597-026-09153-4",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 19 December 2026; doi:10.1038/s41597-026-09153-4CrossRow: A multimodal, multi-focal forensic imaging and lidar dataset of a simulated indoor crime scene"
+      },
+      {
+        "title": "Deeply sequenced metagenomes and over 1000 draft genomes from the epipelagic to bathypelagic Northeast Pacific Ocean",
+        "link": "https://www.nature.com/articles/s41597-026-09005-1",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Alexander L. Jaffe",
+          "Rebecca S. R. Salcedo",
+          "Jasmine J. Lewitton",
+          "Anne E. Dekas"
+        ],
+        "doi": "10.1038/s41597-026-09005-1",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 19 December 2026; doi:10.1038/s41597-026-09005-1Deeply sequenced metagenomes and over 1000 draft genomes from the epipelagic to bathypelagic Northeast Pacific Ocean"
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Characterization of trophoblast and villous core monocytes in the human placenta across pregnancy.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43212167/",
+        "pub_date": null,
+        "authors": [
+          "Zhang R",
+          "Li Q",
+          "Yang J",
+          "Liu F",
+          "Zhu H",
+          "Xie X",
+          "Qiu Z",
+          "Yang S",
+          "Sun R",
+          "Yang Y",
+          "Fan M",
+          "Liu Y",
+          "Li R",
+          "Xiao Z",
+          "Wang H"
+        ],
+        "doi": "10.1016/j.scib.2026.11.042",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43212167",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The human placenta is essential for fetal development and maternal health, yet its cellular composition and developmental trajectories across pregnancy remain incompletely characterized. Here, we present a comprehensive single-cell transcriptomic atlas of 167,698 cells from human placental and decidual tissues spanning the first, second, and third trimesters. Notably, we delineate two differentiation routes from proliferative column cytotrophoblasts toward highly invasive extravillous trophoblasts, which is most prominent in the first trimester. We further identify ASCL2 as an important transcriptional regulator of trophoblast differentiation and extravillous trophoblast (EVT) specialization, supported by complementary gain- and loss-of-function experiments. In parallel, we identify a previously unrecognized monocyte-like population within the villous core, marked by PTPRC, CCR2, and S100A9 and distinct from Hofbauer cells. Transcriptomic trajectory analyses support yolk sac (YS)-associated and hematopoietic stem cell (HSC)-associated developmental programs among placental monocytes, with YS-associated programs predominating throughout gestation and a minor HSC-associated contribution predominantly in the second trimester with minimal contribution in the third trimester. We further resolve trimester-dependent changes in Natural Killer (NK) and T cell activity and identify a potential SPP1-integrin α5β1 communication axis between NK/T cells and EVTs during the second and third trimesters, which may be involved in cell adhesion and migration at the maternal-fetal interface. Together, these findings provide an integrated view of cellular and developmental dynamics at the human maternal-fetal interface across pregnancy and establish a resource for studying human placental development and its dysregulation."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+        "link": "https://www.nature.com/articles/s41467-026-81005-6",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Carlos Sanchez-Higueras",
+          "Shaoxun Liu",
+          "Melanie Weilert",
+          "Julia Zeitlinger",
+          "Harmen J. Bussemaker",
+          "James C-G Hombría",
+          "Richard S. Mann",
+          "Matthew C. Gibson"
+        ],
+        "doi": "10.1038/s41467-026-81005-6",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81005-6Here they reveal shared DNA-binding preferences between sea anemone and bilaterian HOX proteins, supporting an ancient molecular framework for animal body-axis patterning."
+      },
+      {
+        "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+        "link": "https://www.nature.com/articles/s41467-026-80998-4",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Minghao Fan",
+          "Conghui Wang",
+          "Zhuoya Fang",
+          "Junjun Pei",
+          "Shenglian Luo",
+          "Kai Yin",
+          "Jinming Luo"
+        ],
+        "doi": "10.1038/s41467-026-80998-4",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80998-4Incorporating a disulfonated stilbene skeleton within cobalt single-atom COFs strengthens the internal electric field, to achieve ultrafast charge transfer and accelerated catalytic kinetics for selective photocatalytic pollutant oxidation."
+      },
+      {
+        "title": "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+        "link": "https://www.nature.com/articles/s41467-026-80223-2",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Ross Dahlke",
+          "Ryan C. Moore",
+          "Jeffrey T. Hancock"
+        ],
+        "doi": "10.1038/s41467-026-80223-2",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-80223-2Web-browsing data from a national sample of Americans show that fewer people visited untrustworthy websites in the 2024 election than in 2020 or 2016, while those who did visited more often. AI-generated sites reached more people but remained rare."
+      },
+      {
+        "title": "Polarizable atomic multipoles for learning long-range electrostatics",
+        "link": "https://www.nature.com/articles/s41467-026-79891-x",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Yoonjae Park",
+          "Dongjin Kim",
+          "Daniel S. King",
+          "Nam H. Đáo",
+          "Roya Savoj",
+          "Sebastien Hamel",
+          "Xiaoyu Wang",
+          "Bingqing Cheng"
+        ],
+        "doi": "10.1038/s41467-026-79891-x",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-79891-xPolarizable atomic multipoles help capture long-range electrostatics in machine learning interatomic potentials. Trained only on energies and forces, the models can predict electrical response and vibrational spectra."
+      },
+      {
+        "title": "Genome-wide dual mapping unveils novel self-cleaving ribozymes in the human genome",
+        "link": "https://www.nature.com/articles/s41467-026-81245-6",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Zhe Zhang",
+          "Jian Zhan",
+          "Yaoqi Zhou"
+        ],
+        "doi": "10.1038/s41467-026-81245-6",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81245-6Self-cleaving ribozymes are rare in the human genome. Here, the authors develop a genome-wide dual-mapping platform and discover four novel human ribozymes, expanding the catalog from 5 to 9 and revealing new RNA regulatory complexity."
+      },
+      {
+        "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+        "link": "https://www.nature.com/articles/s41467-026-81217-w",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Meixia Wang",
+          "Fang He",
+          "Yangbing Li",
+          "Pengfei Liu",
+          "Jun Zhu",
+          "Yao Hong",
+          "Zhou Nie",
+          "Hong-Hui Wang"
+        ],
+        "doi": "10.1038/s41467-026-81217-w",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81217-wWang and colleagues present DARS, a DNA-based switch that gates receptors with programmable activation thresholds. Biomarker-triggered activation enables signalling control in cells and promotes liver repair in mice after injury, offering a modular strategy for receptor agonism."
+      },
+      {
+        "title": "Integrated signal-autonomous costimulation with CD3ζ-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy",
+        "link": "https://www.nature.com/articles/s41467-026-81246-5",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Yongqiang Wu",
+          "Xueshuai Ye",
+          "Yufeng Zhu",
+          "Shengchao Liu",
+          "Jiabao Song",
+          "Yutong Zhang",
+          "Qichen Yuan",
+          "Fei Liu",
+          "Dejing Kong",
+          "Lianmei Zhao"
+        ],
+        "doi": "10.1038/s41467-026-81246-5",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81246-5Tumor infiltrating-lymphocytes (TILs)- based adoptive cell therapy for solid tumors is limited by insufficient costimulatory signals within the tumor microenvironment. The authors here develope an Integrated Signal Autonomous Costimulated TILs (ISACT) strategy, in which CD3ζ is fused with CD28 intracellular domains to drive antigen dependent T-cell activation and durable antitumor efficacy in preclinical mouse tumor models."
+      },
+      {
+        "title": "Scalable nanoengineering of large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton",
+        "link": "https://www.nature.com/articles/s41467-026-81291-0",
+        "pub_date": "2026-12-19",
+        "authors": [
+          "Yuhang Guo",
+          "Yanhui Zhang",
+          "Yingjian Guo",
+          "Peter Müller-Buschbaum",
+          "Stephan V. Roth",
+          "Jianli Wang",
+          "Hong Wu",
+          "Shaoyun Guo"
+        ],
+        "doi": "10.1038/s41467-026-81291-0",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 19 December 2026; doi:10.1038/s41467-026-81291-0A scalable nanoengineering strategy fabricates large-area polyethylene films with uniformly high in-plane thermal conductivity via a homogeneous nanocrystalline skeleton, enabling efficient isotropic heat spreading for flexible thermal management."
+      }
+    ]
+  }
+}
