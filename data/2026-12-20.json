@@ -1,61 +1,30 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T19:50:20.103898+00:00",
-  "total_journals": 12,
-  "total_articles": 45,
+  "generated_at": "2026-12-21T11:34:32.419129+00:00",
+  "total_journals": 19,
+  "total_articles": 99,
   "journals": {
-    "Communications Earth & Environment": [
+    "npj Biodiversity": [
       {
-        "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
-        "link": "https://www.nature.com/articles/s43247-026-04281-6",
+        "title": "Recorder height matters for comparable acoustic biodiversity monitoring in urban forests",
+        "link": "https://www.nature.com/articles/s44185-026-00180-3",
         "pub_date": "2026-12-20",
         "authors": [
-          "Rémi Thiéblemont",
-          "Gonéri Le Cozannet",
-          "Robert J. Nicholls",
-          "Vincent Bascoul",
-          "Jérémy Rohmer",
-          "Elco E. Koks",
-          "Joël De Plaen",
-          "Alexandra Toimil",
-          "Athanasios T. Vafeidis",
-          "Hedda Bonatz",
-          "Vanessa Völz",
-          "Ulysse Pasquier",
-          "Daniel Lincke",
-          "Iñigo J. Losada",
-          "Melisa Menéndez",
-          "Arjen P. Luijendijk"
+          "Yiran Zhang",
+          "Yuchong Long",
+          "Wenwen Zhang",
+          "Ningxiao Sun",
+          "Penghua Zhu",
+          "Yuhong Wang",
+          "Shan Yin"
         ],
-        "doi": "10.1038/s43247-026-04281-6",
-        "journal": "Communications Earth & Environment",
+        "doi": "10.1038/s44185-026-00180-3",
+        "journal": "npj Biodiversity",
         "source": "rss",
         "pmid": null,
         "translation": null,
         "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 20 December 2026; doi:10.1038/s43247-026-04281-6Building exposure to coastal flooding across Europe is projected to double under moderate 0.44 m sea-level rise by 2100, particularly in countries with lower protection standards, according to dynamic flood modeling combined with an object-based infrastructure database."
-      },
-      {
-        "title": "Cold-seep-hydrothermal interactions during the early Cambrian radiation",
-        "link": "https://www.nature.com/articles/s43247-026-04275-4",
-        "pub_date": "2026-12-20",
-        "authors": [
-          "Can Chen",
-          "Guangyou Zhu",
-          "Yan Ye",
-          "Thomas J. Algeo",
-          "Xiangrong Yang",
-          "Fanchen Jia",
-          "Yuhao Zhao",
-          "Wanyan Lan"
-        ],
-        "doi": "10.1038/s43247-026-04275-4",
-        "journal": "Communications Earth & Environment",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Earth & Environment, Published online: 20 December 2026; doi:10.1038/s43247-026-04275-4Interactions between cold seeps and hydrothermal activity boosted microbial productivity and nutrient cycling which helped drive Cambrian animal diversification, according to nickel isotope evidence and pyrite geochemistry from early Cambrian sediments."
+        "abstract": "npj Biodiversity, Published online: 20 December 2026; doi:10.1038/s44185-026-00180-3Passive acoustic monitoring is increasingly used for biodiversity assessment, yet recorder height remains an underexamined source of sampling variation. Three years of synchronized four-layer recordings in two Shanghai urban forests showed that vertical placement influenced sampling efficiency and modestly altered community detection profiles. These findings underscore the importance of controlling and consistently reporting recorder height while matching deployment to monitoring objectives."
       }
     ],
     "Nature Communications": [
@@ -411,219 +380,6 @@
         "abstract": "Nature Communications, Published online: 20 December 2026; doi:10.1038/s41467-026-80697-0Using AI-based protein structure modeling and experiments, researchers uncovered the molecular features that help bat coronaviruses infect mink and identified a single mutation that could enhance their ability to infect human cells."
       }
     ],
-    "Water Research": [
-      {
-        "title": "A novel graph-to-MLP knowledge distillation framework for reliable water pipeline leak detection at the extreme edge.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216565/",
-        "pub_date": null,
-        "authors": [
-          "Lu Y",
-          "Zhang Y",
-          "Wu Y",
-          "Bader S",
-          "Magno M",
-          "Liu S"
-        ],
-        "doi": "10.1016/j.watres.2026.127521",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43216565",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Reliable leak detection in water distribution networks is critical for ensuring water resource security and enabling condition-based maintenance of urban infrastructure. Multi-sensor arrays deployed along water supply pipelines capture the intricate inter-sensor correlations induced by physical pipeline properties. Yet, current multi-sensor monitoring methods treat sensor signals as independent channels, fundamentally limiting their accuracy. Graph neural networks explicitly model topological correlations and substantially improve detection performance. However, their operators are incompatible with the instruction sets of low-cost, low-power microcontrollers, rendering them undeployable on IoT nodes at the extreme edge where real-time in-situ inference is required. To resolve this fundamental tension, this paper proposes Water Pipeline Graph Knowledge Distillation (WPG-KD), a novel framework that distills graph-learned inter-sensor topological knowledge into a lightweight multilayer perceptron student. WPG-KD enables graph-free inference fully compatible with microcontroller-based edge nodes. Specifically, multi-order distillation transfers soft decision boundaries and semantic knowledge via the teacher's logits and hidden representations. Graph structure-aware distillation further performs node-level alignment and graph Laplacian smoothing, internalizing topological structure without any graph input at inference. Adversarial training with teacher-guided supervision further equips the student with intrinsic robustness against sensor noise. Extensive experiments on a public laboratory-scale benchmark dataset demonstrate that WPG-KD significantly outperforms all baselines, achieving a peak accuracy of 0.9849 and a minimum false negative rate of 0.0138. Critically, the distilled student achieves fast inference when deployed on physical STM32 industrial microcontrollers, remains agnostic to the graph convolution operator of the teacher, and exhibits good robustness. These results rely on public laboratory benchmark data with synthetic noise, and we will further study WPG-KD under field conditions in future work. This study showcases exceptional potential for reliable water resource protection in urban water distribution networks."
-      },
-      {
-        "title": "Peatland rewetting reconnects legacy contaminant pools increasing heavy metals exports and concentrations downstream.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216564/",
-        "pub_date": null,
-        "authors": [
-          "Mosquera V",
-          "Laudon H"
-        ],
-        "doi": "10.1016/j.watres.2026.127565",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43216564",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Peatland rewetting is increasingly implemented worldwide to restore ecosystem functions and mitigate climate change, yet its consequences for downstream water-quality and trade-offs remain poorly understood. Here, we assessed whether restoring hydrological connectivity can remobilize atmospherically deposited heavy metals accumulated over decades. Using a peatland-scale before-after-control-impact experiment in northern Sweden, we show that rewetting raised groundwater levels, shifted hydrological flow paths and in one experimental catchment, significantly increased reference-normalized catchment runoff concentrations of lead (Pb), cadmium (Cd) and arsenic (As) with strongest responses during autumn. However, increased exports of Pb, Cd and As during the first two years after rewetting, may be transient, as they returned to pre-rewetting levels in the third year. Furthermore, we found that hydrological reconnection alone is insufficient to predict pollutant mobilization, as we found that after rewetting, DOC mediated transport simultaneously governed the heavy metal mobilization, yet, attenuated. A second rewetted catchment exhibited similar hydrological recovery but no increase in heavy metal concentrations and exports. Our results suggest that pollutant mobilization likely depends on catchment characteristics and other co-varying biogeochemical constraints. Although heavy metal concentrations stayed well within safe limits for human consumption and ecosystem health, our findings reveal a potential previously underrecognized water-quality trade-off of peatland restoration. As peatland rewetting expands across regions with substantial historical atmospheric deposition, accounting for atmospheric deposited pollutant legacies and hydrological connectivity will be essential to maximize benefits while minimizing unintended downstream impacts."
-      },
-      {
-        "title": "Quantifying compound-specific contributions of dissolved tire-derived chemicals to acute marine toxicity.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216563/",
-        "pub_date": null,
-        "authors": [
-          "Onduka T",
-          "Ohara S",
-          "Fujimura T",
-          "Hirashima S",
-          "Kono K",
-          "Takeda K",
-          "Koike K"
-        ],
-        "doi": "10.1016/j.watres.2026.127563",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43216563",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Tire and road wear particles (TRWPs) release complex mixtures of water-soluble additives and transformation products; however, quantitative links between their chemical composition and marine toxicity remain limited. We evaluated leachates from two passenger car tires (Tire A, Tire B) and cryo-milled tire tread (CMTT) using acute toxicity assays with the marine microalga Dunaliella primolecta (72-h growth inhibition) and copepod Tigriopus japonicus (24-h immobilization). Targeted screening (LC-MS/MS) detected tire-derived organic compounds, including 1,3-diphenylguanidine (DPG), N-phenyl-p-benzoquinone imine (NPPQ), 4-hydroxydiphenylamine (4HDPA), dicyclohexylamine (DCHA), and benzothiazole (BT). Whole-leachate toxicity was highest for CMTT in both species, with T. japonicus being approximately 2-6-fold more sensitive than D. primolecta. By integrating single-compound 50% effective concentration (EC50) values with measured concentrations, toxic unit (TU) and contribution rate (CR) analyses identified NPPQ+4HDPA, DPG, and DCHA as predicted contributors under concentration addition; NPPQ+4HDPA was the largest contributor to predicted copepod toxicity. Explained toxicity fractions (ETF) exceeded 100% for algae (Tire B, CMTT), suggesting reduced bioavailability in whole leachates; it was 48%-77% for copepods, suggesting that uncharacterized toxicants may contribute to residual toxicity. Considering currently available occurrence data, the identified chemicals represent priorities for future environmental monitoring and exposure assessment. Our findings provide compound-level evidence linking specific dissolved constituents to marine toxicity and demonstrate the utility of TU, CR, and ETF frameworks for deconvoluting mixture effects, highlighting the need to couple high-resolution analytical techniques with mixture modeling and catchment-to-coast management to refine ecological risk assessments of tire-derived contaminants."
-      },
-      {
-        "title": "Cascaded heterogeneous graph neural network modeling for water quality emulation in the urbanized watershed-estuary system.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216566/",
-        "pub_date": null,
-        "authors": [
-          "Xiao F",
-          "Cao X",
-          "Zhou F",
-          "Xie R",
-          "Ma X",
-          "Qin H"
-        ],
-        "doi": "10.1016/j.watres.2026.127562",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43216566",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Urbanized watershed-estuary systems encompass catchments, drainage networks, rivers, and bays. They receive multiple pollutant loads from surface runoff, stormwater overflows, wastewater treatment plant discharges, and open-sea exchange. Rainfall-tide interactions generate nonlinear and spatiotemporally heterogeneous water quality dynamics, necessitating rapid and accurate forecasts for early warning of regulatory exceedances. However, existing mechanistic estuarine water quality models are computationally inefficient, whereas most artificial intelligence-based water quality models focus on individual components (such as drainage networks, rivers, or bays) and fail to integrate them. Therefore, this study proposes EstuarySTGNN, a cascaded heterogeneous graph neural network that integrates urban catchments, drainage networks, rivers, and bays and combines hybrid gated-adaptive graph convolution for efficient spatiotemporal learning. Using the Shenzhen Coastal area in southeastern China as a case study, EstuarySTGNN was pre-trained on simulation data from the mechanistic model and then fine-tuned on actual water quality measurements. The results indicated that: (1) The EstuarySTGNN model achieved an average coefficient of determination (R2) of 0.99, 0.90, and 0.83 in emulating estuarine water depth, total nitrogen (TN), and total phosphorus (TP), respectively. (2) Compared to mechanistic models, the EstuarySTGNN model achieved a speedup of more than 100-fold and completed 7-day simulations within seconds. (3) Cascaded watershed-estuary modeling, feature layer encoding of heterogeneous nodes, and hybrid graph convolution combining physical topology and gated adaptive adjacency matrices contribute most significantly to improving model accuracy and stability. (4) Fine-tuning based on actual measurements can reduce the mean absolute percentage error of TN and TP predictions at the river mouth from 15.7% and 23.3% to 10.5% and 18.3%, respectively. EstuarySTGNN can rapidly emulate and track pollution processes across urbanized watershed-estuary systems, providing a practical basis for identifying water quality risks and enhancing intelligent management."
-      },
-      {
-        "title": "Direct Ni recovery from Ni(II)-EDTA by coupling decomplexation with oxidative precipitation in a carbonate-regulated O(3)-based system.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216562/",
-        "pub_date": null,
-        "authors": [
-          "Wei K",
-          "Yu P",
-          "Zhang Z",
-          "Liu Y",
-          "Fang J",
-          "Qin H",
-          "Guan X"
-        ],
-        "doi": "10.1016/j.watres.2026.127557",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43216562",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Current treatment strategies for Ni(II)-EDTA wastewater generally require separate oxidative decomplexation and Ni precipitation steps and remain removal-oriented, producing impurity-rich solids that hinder Ni recovery and diminish its resource value. Here, we report an O3/H2O2/Na2CO3 system that couples decomplexation with oxidative precipitation, which directly converts dissolved Ni(II)-EDTA into recoverable Ni-containing solids in one step without introducing extraneous metals. Compared with the O3 and O3/H2O2 systems, the O3/H2O2/Na2CO3 system achieved faster total Ni recovery, reaching nearly complete Ni recovery (99.2%) within 80 min under optimized conditions. The addition of Na2CO3 altered the distribution of reactive oxidizing species (ROS) in the O3/H2O2 system by increasing the relative concentrations of O2•- and 1O2 and generating CO3•-. The identified intermediates and DFT calculations support that CO3•- and HO• promoted C-N bond cleavage and Ni(II)-EDTA decomplexation through two pathways, accompanied by transient Ni(IV) formation. The released Ni was subsequently recovered through oxidative precipitation involving the collective roles of multiple ROS, rather than direct carbonate precipitation. The resulting mixed-valent Ni(II)/Ni(III) solids further promoted the oxidation and precipitation of dissolved Ni. This system decreased the total Ni concentration to below 0.1 mg/L in real electroless Ni-plating wastewater without pretreatment or external precipitants. This study provides a resource-oriented strategy that integrates the treatment of wastewater containing complexed metals with direct metal recovery in a single process."
-      }
-    ],
-    "Communications Biology": [
-      {
-        "title": "Characterization of fetal cortical development using Spectral Analysis of Gyrification (SPANGY)",
-        "link": "https://www.nature.com/articles/s42003-026-11606-w",
-        "pub_date": "2026-12-20",
-        "authors": [
-          "Harvey Dienye",
-          "Angeline Mihailov",
-          "Thomas Sanchez",
-          "Gerard Martí-Juan",
-          "Raquel G. López",
-          "Léo Pomar",
-          "Joanna Sichitiu",
-          "Vincent Dunet",
-          "Mériam Koob",
-          "Elisenda Eixarch",
-          "Aurelie Manchon",
-          "Nadine Girard",
-          "Mathieu Milh",
-          "David Germanaud",
-          "Miguel A. Gonzalez Ballester",
-          "Oscar Camara",
-          "Gemma Piella",
-          "Meritxell Bach Cuadra",
-          "François Rousseau",
-          "Julien Lefèvre",
-          "Olivier Coulon",
-          "Guillaume Auzias"
-        ],
-        "doi": "10.1038/s42003-026-11606-w",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11606-wCharacterization of fetal cortical development using Spectral Analysis of Gyrification (SPANGY)"
-      },
-      {
-        "title": "Dual regulation of CREB expression and phosphorylation mediated by FAT10 promotes hepatocellular carcinoma cell growth",
-        "link": "https://www.nature.com/articles/s42003-026-11526-9",
-        "pub_date": "2026-12-20",
-        "authors": [
-          "Jiajuan Li",
-          "Dongnian Du",
-          "Chen Luo",
-          "Wenming Zhang",
-          "Dandan Zhang",
-          "Lingpeng Liu",
-          "Zehao Chen",
-          "Xuzhe Yu",
-          "Wei Wang",
-          "Miao Ye",
-          "Zijing Li",
-          "Fei Xie",
-          "Qing Wang",
-          "Jin Ge",
-          "Rong Wan",
-          "Jianghua Shao"
-        ],
-        "doi": "10.1038/s42003-026-11526-9",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11526-9Dual regulation of CREB expression and phosphorylation mediated by FAT10 promotes hepatocellular carcinoma cell growth"
-      },
-      {
-        "title": "Mural cell contractility regulates vessel diameter by controlling cell morphology and vessel coverage",
-        "link": "https://www.nature.com/articles/s42003-026-11660-4",
-        "pub_date": "2026-12-20",
-        "authors": [
-          "Mingzhao Hu",
-          "Hedele Zeng",
-          "Ricard Casanovas-Zapata",
-          "Koji Ando",
-          "Yukiko T. Matsunaga",
-          "Li-Kun Phng"
-        ],
-        "doi": "10.1038/s42003-026-11660-4",
-        "journal": "Communications Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11660-4Mural cell contractility regulates vessel diameter by controlling cell morphology and vessel coverage"
-      }
-    ],
-    "Scientific Data": [
-      {
-        "title": "Chromosome-level haplotype-resolved genome assembly and annotation of Schima superba (Theaceae)",
-        "link": "https://www.nature.com/articles/s41597-026-09150-7",
-        "pub_date": "2026-12-20",
-        "authors": [
-          "Xinghao Tang",
-          "Cheng-Yuan Zhou",
-          "Yimin He",
-          "Juan Zhang",
-          "Houhua Fu",
-          "Huihua Fan",
-          "Yongbin Chen",
-          "Xin Qian",
-          "Shipin Chen"
-        ],
-        "doi": "10.1038/s41597-026-09150-7",
-        "journal": "Scientific Data",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Scientific Data, Published online: 20 December 2026; doi:10.1038/s41597-026-09150-7Chromosome-level haplotype-resolved genome assembly and annotation of Schima superba (Theaceae)"
-      }
-    ],
     "Science Bulletin": [
       {
         "title": "Iridium-catalyzed meta-selective C-H borylation of arenes within covalent organic frameworks.",
@@ -835,55 +591,75 @@
         "abstract": "Aqueous redox flow batteries (RFBs) are promising for large-scale energy storage owing to their inherent safety and scalability. Polysulfide-based RFBs are particularly attractive because of their extremely low cost; however, the lack of high-potential and high-energy posolyte hinders their practical development. Here, we report aqueous sulfur-organic redox flow batteries that couple polysulfide negolyte with high-potential organic posolyte, including TEMPO-based, benzoquinone-based, and phenothiazine-based molecules. We designed and synthesized 4-(3-sulfopropionamide)-2,2,6,6-tetramethylpiperidinyl-1-oxy (SPA-TEMPO) to build a 1.28 V SPA-TEMPO/sulfur redox flow battery (SPA-TEMPO/S RFB), which exhibits the highest voltage among sulfur-based RFBs. This 0.5 mol L-1 SPA-TEMPO/S RFB demonstrated a high capacity retention of 99.97% per cycle for over 500 cycles at 20 mA cm-2, delivering a volumetric capacity of 10.75 Ah L-1posolyte. The highest demonstrated volumetric capacity reaches 39.7 Ah L-1posolyte in 1.8 mol L-1 SPA-TEMPO/S RFB, and the estimated chemical cost of the S-TEMPO system is $ 28.0 kW h-1 owing to the low-cost and earth-abundant nature of both sulfur and organic compounds. This work creates a new high-energy-density organic posolyte and broadens the scope of aqueous polysulfide flow batteries for large-scale energy storage applications."
       }
     ],
-    "Microbiological Research": [
+    "Functional Ecology": [
       {
-        "title": "Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216316/",
-        "pub_date": null,
+        "title": "Asymmetric rhizosphere‐ and hyphosphere priming effects enhance native soil carbon retention under nitrogen addition",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70527?af=R",
+        "pub_date": "2026-12-20",
         "authors": [
-          "Zhao Y",
-          "Huang J",
-          "Liu Z",
-          "Martin FM",
-          "Li Y",
-          "Zeng Q",
-          "Wang Q",
-          "Wang Z"
+          "Jingran Ma, Xiaomin Zhu, Benjamin L. Turner, Dengjie Zhou, Na Li, Mengke Wang, Huajun Yin, Ziliang Zhang"
         ],
-        "doi": "10.1016/j.micres.2026.128900",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43216316",
+        "doi": "10.1111/1365-2435.70527",
+        "journal": "Functional Ecology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Soil microbiomes in agricultural systems are shaped by climatic, edaphic, and management factors, yet the contribution of rhizosphere association to microbial community differentiation across large spatial scales remains unclear. Here, we investigated 3916 rhizosphere and bulk-soil samples collected from potato-growing regions across China, spanning diverse environmental and agricultural conditions. Random forest and SHAP analyses identified soil pH as the strongest predictor of Shannon diversity, followed by rhizosphere association. Partial distance-based redundancy analysis showed that rhizosphere association remained significantly associated with microbial community composition after controlling for spatial structure and batch effects (adjusted R² = 1.68%, P = 0.001), although soil pH explained more variation (4.01%). Among individual predictors, potato cultivar (11.13%) and previous crop (7.40%) showed greater explanatory power than rhizosphere status. At the variable-block level, host-associated factors collectively explained 25.36% of adjusted community variation, including a unique contribution of 13.20% relative to the other explanatory blocks. Rhizosphere communities exhibited lower alpha diversity and a greater inferred contribution of variable selection, whereas ecological drift contributed more strongly to bulk-soil communities. Genus-level co-occurrence networks in the rhizosphere showed greater connectivity and structural robustness under simulated node removal. Rhizosphere-enriched genera included Flavobacterium, Pedobacter, Arthrobacter, Pseudomonas, Sphingobium, Mucilaginibacter, and Rhodanobacter. Exploratory functional predictions further indicated differences in pathway representation between compartments. Together, these findings demonstrate that rhizosphere-associated microbial differentiation remains detectable within the broader environmental and agricultural heterogeneity of potato agroecosystems."
+        "article_type": "Research Article",
+        "abstract": "Functional Ecology, EarlyView."
+      }
+    ],
+    "Communications Earth & Environment": [
+      {
+        "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
+        "link": "https://www.nature.com/articles/s43247-026-04281-6",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Rémi Thiéblemont",
+          "Gonéri Le Cozannet",
+          "Robert J. Nicholls",
+          "Vincent Bascoul",
+          "Jérémy Rohmer",
+          "Elco E. Koks",
+          "Joël De Plaen",
+          "Alexandra Toimil",
+          "Athanasios T. Vafeidis",
+          "Hedda Bonatz",
+          "Vanessa Völz",
+          "Ulysse Pasquier",
+          "Daniel Lincke",
+          "Iñigo J. Losada",
+          "Melisa Menéndez",
+          "Arjen P. Luijendijk"
+        ],
+        "doi": "10.1038/s43247-026-04281-6",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 20 December 2026; doi:10.1038/s43247-026-04281-6Building exposure to coastal flooding across Europe is projected to double under moderate 0.44 m sea-level rise by 2100, particularly in countries with lower protection standards, according to dynamic flood modeling combined with an object-based infrastructure database."
       },
       {
-        "title": "Ferrous sulfate eradicates Streptococcus mutans via ferroptosis-like pathway and remodels host metabolism for caries therapy.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43216317/",
-        "pub_date": null,
+        "title": "Cold-seep-hydrothermal interactions during the early Cambrian radiation",
+        "link": "https://www.nature.com/articles/s43247-026-04275-4",
+        "pub_date": "2026-12-20",
         "authors": [
-          "Yao L",
-          "Yuan S",
-          "Li C",
-          "Xiang F",
-          "Peng S",
-          "Wang R",
-          "Xian M",
-          "Zhao Y",
-          "Mo H",
-          "Li H",
-          "Liu Z",
-          "Chen X",
-          "Hu L"
+          "Can Chen",
+          "Guangyou Zhu",
+          "Yan Ye",
+          "Thomas J. Algeo",
+          "Xiangrong Yang",
+          "Fanchen Jia",
+          "Yuhao Zhao",
+          "Wanyan Lan"
         ],
-        "doi": "10.1016/j.micres.2026.128880",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43216317",
+        "doi": "10.1038/s43247-026-04275-4",
+        "journal": "Communications Earth & Environment",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Dental caries remains the most prevalent chronic oral infectious disease, with Streptococcus mutans as its primary etiological agent. Conventional therapies face challenges from drug resistance and microbiome disruption, necessitating the urgent need for alternative anticaries strategies based on novel mechanisms of action. Here we showed that ferrous sulfate (FeSO₄) killed S. mutans with a minimum bactericidal concentration of 1 mM (>99.9% efficacy) via a ferroptosis-like pathway: Fe²⁺ overload drives Fenton chemistry, triggering ROS burst and lipid peroxidation, all of which were effectively reversed by specific pharmacological inhibitors. Quantitative proteomics identified 347 differentially expressed proteins, with 20 ferroptosis-related proteins forming a regulatory network-Smf at the protein abundance level driving iron overload; coordinated decreased abundance of 11 defense/metabolic proteins, suggesting impaired GSH/NADPH metabolism, energy metabolism, and stress responses; and futile compensatory changes. A Carbomer-FeSO₄ hydrogel was engineered with shear-thinning, porous microstructure. This hydrogel inhibited biofilm, promoted stem cell migration, modulated inflammation (TNF-α/IL-6/IL-1β↓, IL-10/TGF-β↑), and in a rat caries model, the composite hydrogel treatment restored weight gain, preserved enamel, reduced dentin bacterial colonization, and alleviated gingivitis. Metabolomics revealed 2 mM hydrogel treatment was significantly associated with a shift in the metabolic profile toward that of the healthy control group (PC1 +PC2 = 65.98%, R² = 0.6, p = 0.001). Collectively, this study is the first to demonstrate that combining FeSO₄-mediated ferroptosis-like killing of S. mutans with metabolic remodeling establishes a multi-tiered anticaries strategy-targeting pathogen ferroptosis, biofilm disruption, immune modulation, and treatment-associated differences in metabolic profiles-offering a mechanistic and formulation foundation for caries management."
+        "article_type": null,
+        "abstract": "Communications Earth & Environment, Published online: 20 December 2026; doi:10.1038/s43247-026-04275-4Interactions between cold seeps and hydrothermal activity boosted microbial productivity and nutrient cycling which helped drive Cambrian animal diversification, according to nickel isotope evidence and pyrite geochemistry from early Cambrian sediments."
       }
     ],
     "Nature Methods": [
@@ -944,6 +720,23 @@
         "abstract": "npj Clean Water, Published online: 20 December 2026; doi:10.1038/s41545-026-00671-7A chemical-biological-health digital twin framework for hospital wastewater"
       }
     ],
+    "Ecology Letters": [
+      {
+        "title": "Environmental Niches in Dual‐Mycorrhizal and Non‐Mycorrhizal Australian Forest Trees",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/ele.70505?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Luke Florence, John W. Morgan, Peter A. Vesk, Jennifer L. Wood, Camille Truong"
+        ],
+        "doi": "10.1111/ele.70505",
+        "journal": "Ecology Letters",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Letter",
+        "abstract": "Ecology Letters, Volume 29, Issue 12, December 2026."
+      }
+    ],
     "Briefings in Bioinformatics": [
       {
         "title": "Label quality and benchmark design undermine TCR–pMHC model assessment for novel epitopes",
@@ -985,27 +778,1091 @@
         "abstract": "AbstractAccurate genome annotation is fundamental to modern biology, yet distinguishing authentic protein-coding sequences from prediction artifacts remains challenging, particularly in complex plant genomes where automated methods are error-prone and manual curation is rarely feasible due to prohibitive time and costs. Here, we present Gene model Assessment using Peptides from Mass Spectrometry (GAP-MS), an automated proteogenomic pipeline that leverages mass spectrometry evidence to assess the protein-level support of predicted gene models. Applied across nine major crop species, GAP-MS consistently improved the prediction precision for four widely used gene prediction tools. In addition to prioritizing peptide-supported models, the pipeline identified hundreds of candidate protein-coding loci in each species that are absent from current standard reference annotations. These peptide-supported loci were further assessed using transcriptional evidence, well-supported functional annotations, and high coding-potential scores. Together, these results demonstrate that direct proteomic evidence can help resolve annotation ambiguities, define high-confidence peptide-supported reference proteomes, and uncover candidate overlooked protein-coding genes, while facilitating the identification of sequences that may require further investigation."
       }
     ],
-    "npj Biodiversity": [
+    "EMBO Reports": [
       {
-        "title": "Recorder height matters for comparable acoustic biodiversity monitoring in urban forests",
-        "link": "https://www.nature.com/articles/s44185-026-00180-3",
+        "title": "Mitophagy-induced cytoplasmic mRNA granules protect cells from apoptosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218646/",
         "pub_date": "2026-12-20",
         "authors": [
-          "Yiran Zhang",
-          "Yuchong Long",
-          "Wenwen Zhang",
-          "Ningxiao Sun",
-          "Penghua Zhu",
-          "Yuhong Wang",
-          "Shan Yin"
+          "Baba T",
+          "Nagahata Y",
+          "Inoue A",
+          "Tsutsumi H",
+          "Ogino M",
+          "Takouda J",
+          "Onoguchi-Mizutani R",
+          "Akimitsu N",
+          "Tanimura S",
+          "Takeda K"
         ],
-        "doi": "10.1038/s44185-026-00180-3",
-        "journal": "npj Biodiversity",
+        "doi": "10.1038/s44319-026-01023-9",
+        "journal": "EMBO Reports",
+        "source": "pubmed",
+        "pmid": "43218646",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mitophagy is generally considered to promote cell survival by removing damaged mitochondria in response to mitochondrial stress, whereas apoptosis occurs during prolonged stress. However, the mechanisms that determine cell survival and cell death under these stress conditions remain poorly understood. Here, we show that cytoplasmic mRNA granules, designated as mitophagy-induced mRNA granules (mitoRGs), are formed transiently and play an important role in cell fate decisions during PINK1/Parkin-dependent mitophagy. Although some components, such as G3BP1, were shared with stress granules (SGs), mitoRGs were distinct from SGs because mitoRG but not SG assembly depends on the mitochondrial protein phosphatase PGAM5. In response to mitochondrial stress, PGAM5 is released into the cytosol from mitochondria and incorporated into mitoRGs. When mitochondrial stress persists, mitoRGs disassemble, PGAM5 is released to the cytosol, corresponding with the induction of apoptosis. Impairment of mitoRG assembly through G3BP1 depletion sensitizes cells to apoptosis during mitophagy-inducing conditions in a PGAM5-dependent manner. These results suggest that mitoRGs regulate cell fate decisions by spatiotemporally controlling PGAM5 and its pro-apoptotic activity during PINK1/Parkin-dependent mitophagy."
+      },
+      {
+        "title": "Remote homology places bacterial and fern insecticidal proteins in a widespread superfamily.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43218645/",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Endo H",
+          "Kazama H"
+        ],
+        "doi": "10.1038/s44319-026-01046-2",
+        "journal": "EMBO Reports",
+        "source": "pubmed",
+        "pmid": "43218645",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Structural similarity alone cannot distinguish common ancestry from convergent evolution when proteins share very low sequence identity. Cry proteins from Bacillus thuringiensis, bacterial Prb proteins, and fern IPD113 proteins are insecticidal proteins that share only ~10% amino acid sequence identity and have previously been classified into distinct protein families. Here, we present evidence supporting their divergence from a common ancestor. Proteins containing Cry-like domain I-II cores are distributed far more broadly across bacteria, eukaryotes, and archaea than previously recognized. Phylogenetic analyses resolve five clades (i.e., Cry, IPD113, Prb, 2D/3D-mixed, and Photobacterium), while domain-level phylogenies reveal incongruent relationships consistent with domain II swapping among clades, with no evidence for exchange involving Prb. Conserved amino acid motifs at corresponding positions and shared secondary structure organization further support common ancestry. Phylogenetic and structural analyses also suggest horizontal transfer of IPD113 genes from bacteria to ferns, potentially via fungal symbionts, as well as recurrent horizontal gene transfer across distantly related lineages. Expanded searches identify diverse putative Cry proteins, including homologs in Pseudomonadota and amoebozoans, with sequence diversity comparable to that of previously identified Cry proteins. Our results place Cry, Prb, and IPD113 within a widespread protein superfamily shaped by horizontal gene transfer and domain diversification."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Engineering High‐Fidelity Base Editors via RNA‐DNA Hybrid Antibody",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79290?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yue Yang, Zihao Fu, Yuxi Chen, Chuanle Wang, Bohong Chen, Yan Huang, Wenbin Ma, Puping Liang, Zhou Songyang"
+        ],
+        "doi": "10.1002/advs.79290",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Optically/Magnetically Controllable Small‐Scale Soft Actuators with Tunable Stiffness for Adaptive Robotic Systems",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79379?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xiyue Cui, Kechen Li, Qijian Liu, Liangzhen Huang, Xinlin Qing, Yuanyuan Yang"
+        ],
+        "doi": "10.1002/advs.79379",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene‐Level Interpretation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79354?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jong Hyun Kim, Sumin Ha, Jiwon Yoon, Sunwoo Yu, Juseung Yun, Minsoo Lee, Jongseong Jang, Janghyeon Lee"
+        ],
+        "doi": "10.1002/advs.79354",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "If We Can't Get Seats at the Table, We'll Bring the Folding Chairs",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78958?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Camila Arango, JP Flores, Gelila Petros, Leo Starbird, Chrystal Starbird"
+        ],
+        "doi": "10.1002/advs.78958",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Perspective",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Balancing Activity and Stability Through Cooperative Ru/W Effects in Low‐Iridium IrRuWOx Anodes for PEM Water Electrolysis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79346?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Hugo L. S. Santos, Shiqi Wang, Mark A. Turner, William Ketola, Mykhailo Chundak, Alexey Maximenko, Mikko Ritala, Sarah J. Haigh, Pedro H. C. Camargo"
+        ],
+        "doi": "10.1002/advs.79346",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Beyond the RISC Rate: A Figure of Merit for MR‐TADF Materials and the Path to High‐Efficiency OLEDs Having Small Efficiency Roll‐Off and Improved Stability",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79045?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Dongyang Chen, Sugarmaa Altankhuyag, Hui Wang, Xun Tang, David B. Cordes, Aidan P. McKay, Chihaya Adachi, Xiao‐Hong Zhang, Eli Zysman‐Colman"
+        ],
+        "doi": "10.1002/advs.79045",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Informational Architecture in the Aging Brain: Tracking ΦID‐Derived Neural Synergy and Redundancy in 34 910 UK Biobank Participants",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79228?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xinran Wu, Songjun Peng, Yuanli Guo, Zhengxu Lian, Senyou Yang, Zeyu Cheng, Benjamin Becker, Barbara J. Sahakian, Tifei Yuan, Jianfeng Feng, Trevor W. Robbins, Andrea I. Luppi, Jie Zhang"
+        ],
+        "doi": "10.1002/advs.79228",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "3D‐Printable Adhesive and Interface‐Healable Hydrogels for Functional Interfaces",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79318?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yannan Li, Kewei Song, Jiaqi Sun, Kayo Hirose, Hirotaka Sato, Shinjiro Umezu"
+        ],
+        "doi": "10.1002/advs.79318",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Study Provenance and Evaluation Sensitivity in Single‐Cell Foundation Model Benchmarks",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79375?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Hao Chi, Shaoqiu Chen, Hua Yang, Youping Deng"
+        ],
+        "doi": "10.1002/advs.79375",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Tissue‐Specific and Haplotype‐Resolved Enhancer Landscape Uncovered by Cross One‐Body All‐Tissues H3K27ac Assays in Pigs",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79348?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Tao Jiang, Jia‐Hong Zhong, Yu‐Yun Xing, Si‐Yi Liu, Qiang Yang, Sha Liu, Na Li, Ming‐Fang Zhou, Jian‐Zhen Huang, Lu‐Sheng Huang"
+        ],
+        "doi": "10.1002/advs.79348",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Co‐Assembled Sorafenib/Rosiglitazone Nanoparticles Enable Dual Targeting of Angiogenesis and Inflammation in Diabetic Retinopathy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79008?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yuxian Jiang, Xiaohong Ma, Ziqing Zhou, Huijuan Wan, Chenchen Zhang, Jia Liu, Yin Zhao, Xufang Sun"
+        ],
+        "doi": "10.1002/advs.79008",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Higher Triplet State‐Involved Organic Sonosensitizers for High‐Accuracy Sonodynamic Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79361?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Huajie Yu, Zhen Hu, Amjad Ali, Levani Skhirtladze, Glib Baryshnikov, Lili Feng, Hongwei Wu"
+        ],
+        "doi": "10.1002/advs.79361",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Interpretable Intrinsic Descriptor‐Driven Discovery of Single‐Atom Catalysts for the Hydrogenation of Oxime to Glycine",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79151?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xiaowen Sun, Baokun Zhang, Junjian Wang, Yujie Shi, Zhe Wang, Jiamin Wang, Kanglei Pang, Wei Wang, Hong Liu, Xiaowen Yu"
+        ],
+        "doi": "10.1002/advs.79151",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Structural and Biochemical Basis of 3′‐Nucleotide Excision by Respiratory Syncytial Virus Polymerase",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79314?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Dongdong Cao, Anna Babashak, Monish Jampala, Haoyang Li, Serena Park, Bo Liang"
+        ],
+        "doi": "10.1002/advs.79314",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Split Intein Reaction to Modulate Dynamics and Functions of Protein Granules",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79152?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jiawei Dong, Lu Liu, Lan Jiang, Om Prakash Narayan, Zane G. Moreland, Jonathan E. Bird, Juan Guan"
+        ],
+        "doi": "10.1002/advs.79152",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Lensless Multimode‐Fiber Microendoscopy Resolves Nuclear Morphology in Vivo in an Orthotopic Lung Tumor Model",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78995?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yirui Zang, Xianrui Zeng, Bingsheng Xu, Fei Yu, Yang Du, Yang Yang"
+        ],
+        "doi": "10.1002/advs.78995",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Balancing Power Harvesting and Data Reception in Inverted Perovskite SLIPT Receivers",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79111?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Himal Muwanwella, Matthew Anderson, Antonio J. Riquelme, Bahattin Bademci, Huiming Luo, Siming Huang, Jonathon Harwell, John Buckeridge, Steven Dunn, Harald Haas, Mojtaba Abdi‐Jalebi, Iman Tavakkolnia, Muhammad Tariq Sajjad"
+        ],
+        "doi": "10.1002/advs.79111",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Soft Snakes in Complex Three‐Dimensional Environments: A Computational Framework for Bio‐Inspired Learning and Navigation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79286?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xiaotian Zhang, Ali Albazroun, Tixian Wang, Songyuan Cui, Prashant G. Mehta, Mattia Gazzola"
+        ],
+        "doi": "10.1002/advs.79286",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "clMagR‑Engineered Iron‑Resilient Mesenchymal Stem Cells Plus rTSMS Promote Locomotion Recovery via Neuroprotection and Repair in Acute Spinal Cord Injury",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79409?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Li‐Juan Zong, Ting Zhou, Qing Ye, Hui Yin, Xiao‐Bing Chen, Yi‐Hang Cai, Na Shen, Dilraba Sattar, Fei Huang, Jian‐Fei Sun, Wen‐Tao Liu, Hong‐Xing Wang"
+        ],
+        "doi": "10.1002/advs.79409",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Astrocytic SRSF10 Protects Against Cerebral Ischemic Injury by Suppressing ABCA1‐Mediated Aberrant Synaptic Engulfment",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79335?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Zixuan Wei, Xingdong Chen, Yawei Mu, Menghan Sun, Jiajing Shi, Junjie Li, Yi Jiang, Hanyang Jiang, Ankangzhi Ma, Cuiqing Zhu, Jingjing Zhao, Xianhua Chen"
+        ],
+        "doi": "10.1002/advs.79335",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Photothermal Superhydrophobic TiN/CuxO Composite Film With a Nanograss Structure for Efficient Anti‐Icing and De‐Icing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79405?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "R. X. Dong, M. M. Xu, Y. B. Hu, M. T. Li, S. H. Wang, L. B. Lu, C. R. Xiong, F. Wen, Q. Y. Deng, H. Jiang"
+        ],
+        "doi": "10.1002/advs.79405",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Biologically Informed Deep Learning Framework Decoding Immune Cell Differentiation for Patient Representation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79060?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xilong Zhao, Jiashuo Wu, Tingyu Shi, Bin Li, Jiajian Xue, Siyuan Li, Liang Cheng, Junwei Han"
+        ],
+        "doi": "10.1002/advs.79060",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Syntaxin17 Promotes Peripartum Cardiomyopathy by Impairing PKM2 Nuclear Translocation to Suppress STAT3",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79431?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Qingpeng Wang, Jiayi Liu, Jie Cai, Zhitao Chen, Yu Zhang, Yun Yang, Dawei Deng, Haomiao Fan, Jun Ren, Jinping Liu, Wenjun Yu"
+        ],
+        "doi": "10.1002/advs.79431",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Enantioselective Synthesis of Atropisomeric 1,3‐Dienes via Ni‐Catalyzed Reductive Coupling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79389?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yu‐Hao Cao, Long‐Fei Zhang, Wen‐Kang Liang, Yu‐Bo Liu, Han‐Yang Mo, Ang Li, Qun‐Song Wang, Wen Bao, Dao‐Yong Zhu, Ye Zhang, Shao‐Hua Wang"
+        ],
+        "doi": "10.1002/advs.79389",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Generative Diffusion Modeling for Phase Recognition and Prediction in Endoscopic Submucosal Dissection",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79377?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xiangning Zhang, Jinnan Chen, Junyu Lu, Yaqi Wang, Kai Jin, Qian Liang, Xinyuan Wang, Tang Cao, Jinneng Wang, Chunjiang Gu, Weili Shi, Pengfei Wang, Haihui Zhang, Xiaolu Lin, Wei Li, Yiming Song, Zeyu Li, Liuyi Yang, Yang Ding, Bing Wang, Huiyu Zhou, Qingwei Zhang, Xiaobo Li, Dahong Qian"
+        ],
+        "doi": "10.1002/advs.79377",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "KIAA1217 Scaffolds and Sustains RhoA–ROCK2 Signaling via Its AIP3α Domain to Drive HSC Activation and Liver Fibrosis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79406?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Anqing Wang, Feiyan He, Zeran Wang, Shuyue Wang, Zhenbo Song, Xiaoguang Yang, Chunlei Yu, Lihua Zheng, Ying Sun, Guannan Wang, Hongyan Ge, Yongli Bao, Denghui Gao, Luguo Sun"
+        ],
+        "doi": "10.1002/advs.79406",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Atlas‐Level Single‐Cell and Spatial Transcriptomics Data Integration via PRIME",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79097?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xinchao Wu, Xuefei Wang, Jieqiong Wang, Shibiao Wan"
+        ],
+        "doi": "10.1002/advs.79097",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Involvement of STEAP3 in Dibutyl Phthalate (DBP)‐Induced Ferroptosis of Mouse Leydig Cells",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79410?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Si Yang, Shiqing Huang, Xinyue Jin, Linlin Xu, Jianhua Yang, Chaoju Hao, Jiaxiang Chen"
+        ],
+        "doi": "10.1002/advs.79410",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Host Helicases DHX9 and DDX3 Promote Carnivore Parvovirus Replication Through Interactions With NS1",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79429?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Chao Liu, Yurong Li, Mengfan Yao, Xuran Wang, Jian Sun, Yongtao Zhao, Qinyue Lu, Anyu Li, Baiwan Shi, Yuening Cheng, Jianke Wang"
+        ],
+        "doi": "10.1002/advs.79429",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Periodontitis‐Associated Circulating Mitochondrial DNA Contributes to Multiorgan Microvascular Dysfunction via Endothelial Pyroptosis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79381?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yuan‐Qing Liu, Pei Cao, Chen‐Hao Yu, Liang Chen, Yi‐Ming Ma, Xin‐Yi Cheng, Yu Cai, Zhi‐Yuan Sun, Jia Liu, Jing‐Wen Li, Xiao‐Ying Zang, Qing‐Xian Luan"
+        ],
+        "doi": "10.1002/advs.79381",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Hypobaric Hypoxia Suppresses Tumor Growth Associated With Tricarboxylic Acid Cycle Remodeling and HIF‐1α Suppression",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79383?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yixing Gao, Xiuju He, Guoji E, Yan Wang, Shirui Huang, Dan Cai, Yumei Deng, Ping Gan, Rui Feng, Qian Liang, Ziyi Tang, Gang Xu, Jian Chen, Hongyu Xue, Qiutong Wang, Huanhuan Liu, Guibo Li, Shuang Zeng, Min Xie, Yuqi Gao, Jiao Gong, Erlong Zhang"
+        ],
+        "doi": "10.1002/advs.79383",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Sodium Alginate/Oxidized Bacterial Cellulose Hydrogel‐Enabled Delivery of ICI‐Responsive IRF8+ ADGRG1+ CD8+ T Cells Enhances Antitumor Immunity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79376?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Lin Gao, Jiazheng Li, Xiuwen Guo, Yaping Xu, Ningning Zhu, Lin Shi, Tao Li, Bin Jin"
+        ],
+        "doi": "10.1002/advs.79376",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Sweat–Activated Yarn Batteries with Electrodeposition–Based Zn Anode Reconstruction for Textile Electronics",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79303?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jun Ju, Xiulei Qi, Lingwei Pei, Duan Li, Xianying Zeng, Wei Wang, Taotao Liang, Yan Qiao, Tonghua Zhang, Zhisong Lu"
+        ],
+        "doi": "10.1002/advs.79303",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "G Protein‐Coupled Estrogen Receptor 1 Upregulates Steroidogenic Acute Regulatory Protein Expression: A Proposed High‐Estradiol Positive Feedback Mechanism in Ovarian Hyperstimulation Syndrome",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202522588?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Beibei Bi, Xiaoyu Han, Siwei Luo, Manman Guo, Yuanyuan Jia, Lanlan Fang, Jung‐Chien Cheng"
+        ],
+        "doi": "10.1002/advs.202522588",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ligand‐Stabilized Copper‐Nitrene Radical in N─S Coupling: One‐Pot Access to Sulfenamides",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79349?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Subhajit Chakraborty, Afsana Pervin, Mayank Mahajan, Santana Chakraborty, Biswadip Dutta, Bhaskar Mondal, Nanda D. Paul"
+        ],
+        "doi": "10.1002/advs.79349",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "HMGA2 Promotes Liver Cancer Progression by Facilitating RBM15‐Mediated m6A‐Dependent SOCS2 mRNA Degradation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79395?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jia Song, Hang Qin, Wang Kang, Yuan Deng, Zhi‐Rui Jin, Xiao‐Wei Fu, Guo‐Qing Fang, Wen Xue, Chun‐Qing Song"
+        ],
+        "doi": "10.1002/advs.79395",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Silk Microfiber‐Based Textile Body‐Area Sensor Network for Wearable Physiological Monitoring",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79281?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Hong Pan, Fei Li, Xinkai Xu, Guorui Chen, Xiao Xiao, Huanyu Zhou, Jing Dai, Fang Wu, Tae‐woo Lee, Yuanjie Su, Jun Chen"
+        ],
+        "doi": "10.1002/advs.79281",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Integrating Articular Cartilage Progenitor Cell–Derived Microtissues With Extracellular Matrix Scaffolds to Engineer Structurally Organised Grafts for Osteochondral Defect Repair",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79330?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Aliaa S. Karam, Gabriela S. Kronemberger, Kaoutar Chattahy, Catarina Correia, Francesco Digeronimo, Giovanni Gonnella, Pieter Brama, Daniel J. Kelly"
+        ],
+        "doi": "10.1002/advs.79330",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Parallel‐Addressed Digital Microfluidics with Sol–Gel Hydrogel for High‐Throughput Split‐Pool Single‐Nucleus Sequencing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79317?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xi Zeng, Qiuyue Chen, Xing Na, Tiantuo Guo, Yufeng Zhang, Shichao Lin, Huimin Zhang, Jin Li, Zhi Zhu, Chaoyong Yang"
+        ],
+        "doi": "10.1002/advs.79317",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Premature Accumulation of Senescent Fibroblasts in Early‐Onset Colorectal Cancer Promotes Progression via METTL1‐Dependent m7G Reprogramming",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79129?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jingrong Weng, Jinxin Lin, Yingguo Gan, Ze Yuan, Ziye Zhang, Yumo Xie, Zixiao Wan, Zhenghua Chen, Junyi Han, Jinlin Cai, Gaopo Xu, Xiaoxia Liu, Xiaolin Wang, Meijin Huang, Yanxin Luo, Huichuan Yu"
+        ],
+        "doi": "10.1002/advs.79129",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Power‐Gated Synaptic Plasticity in MoS 2 2D Memitter",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78632?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Ivan De Carlo, Mateo Rosero‐Realpe, Angelo Angelini, Christian Martella, Gianluca Milano, Carlo Grazianetti, Federico Ferrarese Lupi"
+        ],
+        "doi": "10.1002/advs.78632",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Particle Protein Corona‐Enabled Deep Salivary Proteomics for Nasopharyngeal Carcinoma Diagnosis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79244?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Rongzi Gao, Mengyun Qiang, Chao Jiang, Wenwei Li, Jiahui Gu, Qiuyun Xie, Jiaxin Yang, Yaru Li, Yuling Du, Xiaozhong Chen, Xiaobo Tian, Yuan Liu"
+        ],
+        "doi": "10.1002/advs.79244",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Oligomer From Polylactic Acid Promotes Bladder Cancer Progression via ACLY Lactylation‐Driven Lipid Metabolic Reprogramming",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79270?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xun Liu, Zimeng Xu, Sen Wang, Bocun Yi, Zhihong Zhang, Changwen Zhang"
+        ],
+        "doi": "10.1002/advs.79270",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Accessible Micropores as Nanoscale CO2 Contactors in Polyamine‐Loaded Hierarchical Zeolites for Rapid Direct Air Capture",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79325?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Taeoh Son, Younghwan Park, Minkee Choi"
+        ],
+        "doi": "10.1002/advs.79325",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Intracellular Optical Gene Regulation with Subcellular Precision in User‐Selected Single Living Cells",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79240?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Seolyeong Jeong, Un Yang, Byunghwa Kang, Won‐Gun Koh, Jeonghun Kim, Jung Ho Je, Ewa Pietrasiak, Seung Soo Oh"
+        ],
+        "doi": "10.1002/advs.79240",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Communications Biology": [
+      {
+        "title": "Characterization of fetal cortical development using Spectral Analysis of Gyrification (SPANGY)",
+        "link": "https://www.nature.com/articles/s42003-026-11606-w",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Harvey Dienye",
+          "Angeline Mihailov",
+          "Thomas Sanchez",
+          "Gerard Martí-Juan",
+          "Raquel G. López",
+          "Léo Pomar",
+          "Joanna Sichitiu",
+          "Vincent Dunet",
+          "Mériam Koob",
+          "Elisenda Eixarch",
+          "Aurelie Manchon",
+          "Nadine Girard",
+          "Mathieu Milh",
+          "David Germanaud",
+          "Miguel A. Gonzalez Ballester",
+          "Oscar Camara",
+          "Gemma Piella",
+          "Meritxell Bach Cuadra",
+          "François Rousseau",
+          "Julien Lefèvre",
+          "Olivier Coulon",
+          "Guillaume Auzias"
+        ],
+        "doi": "10.1038/s42003-026-11606-w",
+        "journal": "Communications Biology",
         "source": "rss",
         "pmid": null,
         "translation": null,
         "article_type": null,
-        "abstract": "npj Biodiversity, Published online: 20 December 2026; doi:10.1038/s44185-026-00180-3Passive acoustic monitoring is increasingly used for biodiversity assessment, yet recorder height remains an underexamined source of sampling variation. Three years of synchronized four-layer recordings in two Shanghai urban forests showed that vertical placement influenced sampling efficiency and modestly altered community detection profiles. These findings underscore the importance of controlling and consistently reporting recorder height while matching deployment to monitoring objectives."
+        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11606-wCharacterization of fetal cortical development using Spectral Analysis of Gyrification (SPANGY)"
+      },
+      {
+        "title": "Dual regulation of CREB expression and phosphorylation mediated by FAT10 promotes hepatocellular carcinoma cell growth",
+        "link": "https://www.nature.com/articles/s42003-026-11526-9",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Jiajuan Li",
+          "Dongnian Du",
+          "Chen Luo",
+          "Wenming Zhang",
+          "Dandan Zhang",
+          "Lingpeng Liu",
+          "Zehao Chen",
+          "Xuzhe Yu",
+          "Wei Wang",
+          "Miao Ye",
+          "Zijing Li",
+          "Fei Xie",
+          "Qing Wang",
+          "Jin Ge",
+          "Rong Wan",
+          "Jianghua Shao"
+        ],
+        "doi": "10.1038/s42003-026-11526-9",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11526-9Dual regulation of CREB expression and phosphorylation mediated by FAT10 promotes hepatocellular carcinoma cell growth"
+      },
+      {
+        "title": "Mural cell contractility regulates vessel diameter by controlling cell morphology and vessel coverage",
+        "link": "https://www.nature.com/articles/s42003-026-11660-4",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Mingzhao Hu",
+          "Hedele Zeng",
+          "Ricard Casanovas-Zapata",
+          "Koji Ando",
+          "Yukiko T. Matsunaga",
+          "Li-Kun Phng"
+        ],
+        "doi": "10.1038/s42003-026-11660-4",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11660-4Mural cell contractility regulates vessel diameter by controlling cell morphology and vessel coverage"
+      },
+      {
+        "title": "Multimodal neuroimaging reveals axes linking the gut microbiome and brain in infants",
+        "link": "https://www.nature.com/articles/s42003-026-11554-5",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Tengfei Li",
+          "Yue Yang",
+          "Seo-Ho Cho",
+          "Brittany R. Howell",
+          "Zhengwang Wu",
+          "Weiyan Yin",
+          "Jed T. Elison",
+          "Khoi Minh Huynh",
+          "Sahar Ahmad",
+          "Pew-Thian Yap",
+          "Gang Li",
+          "Li Wang",
+          "Hongtu Zhu",
+          "Weili Lin",
+          "Joe Piven",
+          "John Gilmore",
+          "Dinggang Shen",
+          "Kamil Ugurbil",
+          "Essa Yacoub",
+          "Heather Cody Hazlett",
+          "Jason Wolff",
+          "Martin Styner",
+          "Keith Smith",
+          "Han Zhang"
+        ],
+        "doi": "10.1038/s42003-026-11554-5",
+        "journal": "Communications Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Communications Biology, Published online: 20 December 2026; doi:10.1038/s42003-026-11554-5Multimodal neuroimaging reveals axes linking the gut microbiome and brain in infants"
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "The Relationship Between Environmental DNA Concentration and Salmonid Abundance in a Headwater Stream Varies With Seasonal Demographic Structure and Hydrological Context",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70712?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Toshiaki S. Jo, Shoichiro Yamamoto, Hideyuki Doi"
+        ],
+        "doi": "10.1111/mec.70712",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216316/",
+        "pub_date": null,
+        "authors": [
+          "Zhao Y",
+          "Huang J",
+          "Liu Z",
+          "Martin FM",
+          "Li Y",
+          "Zeng Q",
+          "Wang Q",
+          "Wang Z"
+        ],
+        "doi": "10.1016/j.micres.2026.128900",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43216316",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Soil microbiomes in agricultural systems are shaped by climatic, edaphic, and management factors, yet the contribution of rhizosphere association to microbial community differentiation across large spatial scales remains unclear. Here, we investigated 3916 rhizosphere and bulk-soil samples collected from potato-growing regions across China, spanning diverse environmental and agricultural conditions. Random forest and SHAP analyses identified soil pH as the strongest predictor of Shannon diversity, followed by rhizosphere association. Partial distance-based redundancy analysis showed that rhizosphere association remained significantly associated with microbial community composition after controlling for spatial structure and batch effects (adjusted R² = 1.68%, P = 0.001), although soil pH explained more variation (4.01%). Among individual predictors, potato cultivar (11.13%) and previous crop (7.40%) showed greater explanatory power than rhizosphere status. At the variable-block level, host-associated factors collectively explained 25.36% of adjusted community variation, including a unique contribution of 13.20% relative to the other explanatory blocks. Rhizosphere communities exhibited lower alpha diversity and a greater inferred contribution of variable selection, whereas ecological drift contributed more strongly to bulk-soil communities. Genus-level co-occurrence networks in the rhizosphere showed greater connectivity and structural robustness under simulated node removal. Rhizosphere-enriched genera included Flavobacterium, Pedobacter, Arthrobacter, Pseudomonas, Sphingobium, Mucilaginibacter, and Rhodanobacter. Exploratory functional predictions further indicated differences in pathway representation between compartments. Together, these findings demonstrate that rhizosphere-associated microbial differentiation remains detectable within the broader environmental and agricultural heterogeneity of potato agroecosystems."
+      },
+      {
+        "title": "Ferrous sulfate eradicates Streptococcus mutans via ferroptosis-like pathway and remodels host metabolism for caries therapy.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216317/",
+        "pub_date": null,
+        "authors": [
+          "Yao L",
+          "Yuan S",
+          "Li C",
+          "Xiang F",
+          "Peng S",
+          "Wang R",
+          "Xian M",
+          "Zhao Y",
+          "Mo H",
+          "Li H",
+          "Liu Z",
+          "Chen X",
+          "Hu L"
+        ],
+        "doi": "10.1016/j.micres.2026.128880",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43216317",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Dental caries remains the most prevalent chronic oral infectious disease, with Streptococcus mutans as its primary etiological agent. Conventional therapies face challenges from drug resistance and microbiome disruption, necessitating the urgent need for alternative anticaries strategies based on novel mechanisms of action. Here we showed that ferrous sulfate (FeSO₄) killed S. mutans with a minimum bactericidal concentration of 1 mM (>99.9% efficacy) via a ferroptosis-like pathway: Fe²⁺ overload drives Fenton chemistry, triggering ROS burst and lipid peroxidation, all of which were effectively reversed by specific pharmacological inhibitors. Quantitative proteomics identified 347 differentially expressed proteins, with 20 ferroptosis-related proteins forming a regulatory network-Smf at the protein abundance level driving iron overload; coordinated decreased abundance of 11 defense/metabolic proteins, suggesting impaired GSH/NADPH metabolism, energy metabolism, and stress responses; and futile compensatory changes. A Carbomer-FeSO₄ hydrogel was engineered with shear-thinning, porous microstructure. This hydrogel inhibited biofilm, promoted stem cell migration, modulated inflammation (TNF-α/IL-6/IL-1β↓, IL-10/TGF-β↑), and in a rat caries model, the composite hydrogel treatment restored weight gain, preserved enamel, reduced dentin bacterial colonization, and alleviated gingivitis. Metabolomics revealed 2 mM hydrogel treatment was significantly associated with a shift in the metabolic profile toward that of the healthy control group (PC1 +PC2 = 65.98%, R² = 0.6, p = 0.001). Collectively, this study is the first to demonstrate that combining FeSO₄-mediated ferroptosis-like killing of S. mutans with metabolic remodeling establishes a multi-tiered anticaries strategy-targeting pathogen ferroptosis, biofilm disruption, immune modulation, and treatment-associated differences in metabolic profiles-offering a mechanistic and formulation foundation for caries management."
+      }
+    ],
+    "Environmental Microbiology": [
+      {
+        "title": "Genomic Signatures of Bacteria–Virus Interactions in Southern Ocean Sponge Holobionts",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70518?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Mayanne A. M. Freitas, Isabel C. Cunha‐Ferreira, Eduardo Hajdu, Ricardo H. Krüger, Cristiane C. Thompson, Fabiano Thompson, Cynthia Silveira"
+        ],
+        "doi": "10.1111/1462-2920.70518",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 28, Issue 12, December 2026."
+      },
+      {
+        "title": "Coral Holobionts During Long‐Term Heat Stress and Recovery: Temporal Dynamics of Holobiont Physiology, Symbiotic Algae and Associated Bacteria",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70530?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Yanxiu Li, Hsuan‐Tung Lin, Taiga Uchida, Peizi Tian, Ayami Kanda‐Hojo, Naohisa Wada, Ryota Nakamura, Chuya Shinzato"
+        ],
+        "doi": "10.1111/1462-2920.70530",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 28, Issue 12, December 2026."
+      }
+    ],
+    "Journal of Ecology": [
+      {
+        "title": "Leaf traits filter and are shaped by foliar fungal endophyte communities in tropical tree seedlings",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70524?af=R",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Mareli Sánchez‐Juliá, A. Elizabeth Arnold, Bolivar Aponte Rolón, Nicole Colón Carrión, Sunshine A. Van Bael"
+        ],
+        "doi": "10.1111/1365-2745.70524",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      }
+    ],
+    "Scientific Data": [
+      {
+        "title": "Chromosome-level haplotype-resolved genome assembly and annotation of Schima superba (Theaceae)",
+        "link": "https://www.nature.com/articles/s41597-026-09150-7",
+        "pub_date": "2026-12-20",
+        "authors": [
+          "Xinghao Tang",
+          "Cheng-Yuan Zhou",
+          "Yimin He",
+          "Juan Zhang",
+          "Houhua Fu",
+          "Huihua Fan",
+          "Yongbin Chen",
+          "Xin Qian",
+          "Shipin Chen"
+        ],
+        "doi": "10.1038/s41597-026-09150-7",
+        "journal": "Scientific Data",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Scientific Data, Published online: 20 December 2026; doi:10.1038/s41597-026-09150-7Chromosome-level haplotype-resolved genome assembly and annotation of Schima superba (Theaceae)"
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "A novel graph-to-MLP knowledge distillation framework for reliable water pipeline leak detection at the extreme edge.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216565/",
+        "pub_date": null,
+        "authors": [
+          "Lu Y",
+          "Zhang Y",
+          "Wu Y",
+          "Bader S",
+          "Magno M",
+          "Liu S"
+        ],
+        "doi": "10.1016/j.watres.2026.127521",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43216565",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Reliable leak detection in water distribution networks is critical for ensuring water resource security and enabling condition-based maintenance of urban infrastructure. Multi-sensor arrays deployed along water supply pipelines capture the intricate inter-sensor correlations induced by physical pipeline properties. Yet, current multi-sensor monitoring methods treat sensor signals as independent channels, fundamentally limiting their accuracy. Graph neural networks explicitly model topological correlations and substantially improve detection performance. However, their operators are incompatible with the instruction sets of low-cost, low-power microcontrollers, rendering them undeployable on IoT nodes at the extreme edge where real-time in-situ inference is required. To resolve this fundamental tension, this paper proposes Water Pipeline Graph Knowledge Distillation (WPG-KD), a novel framework that distills graph-learned inter-sensor topological knowledge into a lightweight multilayer perceptron student. WPG-KD enables graph-free inference fully compatible with microcontroller-based edge nodes. Specifically, multi-order distillation transfers soft decision boundaries and semantic knowledge via the teacher's logits and hidden representations. Graph structure-aware distillation further performs node-level alignment and graph Laplacian smoothing, internalizing topological structure without any graph input at inference. Adversarial training with teacher-guided supervision further equips the student with intrinsic robustness against sensor noise. Extensive experiments on a public laboratory-scale benchmark dataset demonstrate that WPG-KD significantly outperforms all baselines, achieving a peak accuracy of 0.9849 and a minimum false negative rate of 0.0138. Critically, the distilled student achieves fast inference when deployed on physical STM32 industrial microcontrollers, remains agnostic to the graph convolution operator of the teacher, and exhibits good robustness. These results rely on public laboratory benchmark data with synthetic noise, and we will further study WPG-KD under field conditions in future work. This study showcases exceptional potential for reliable water resource protection in urban water distribution networks."
+      },
+      {
+        "title": "Peatland rewetting reconnects legacy contaminant pools increasing heavy metals exports and concentrations downstream.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216564/",
+        "pub_date": null,
+        "authors": [
+          "Mosquera V",
+          "Laudon H"
+        ],
+        "doi": "10.1016/j.watres.2026.127565",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43216564",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Peatland rewetting is increasingly implemented worldwide to restore ecosystem functions and mitigate climate change, yet its consequences for downstream water-quality and trade-offs remain poorly understood. Here, we assessed whether restoring hydrological connectivity can remobilize atmospherically deposited heavy metals accumulated over decades. Using a peatland-scale before-after-control-impact experiment in northern Sweden, we show that rewetting raised groundwater levels, shifted hydrological flow paths and in one experimental catchment, significantly increased reference-normalized catchment runoff concentrations of lead (Pb), cadmium (Cd) and arsenic (As) with strongest responses during autumn. However, increased exports of Pb, Cd and As during the first two years after rewetting, may be transient, as they returned to pre-rewetting levels in the third year. Furthermore, we found that hydrological reconnection alone is insufficient to predict pollutant mobilization, as we found that after rewetting, DOC mediated transport simultaneously governed the heavy metal mobilization, yet, attenuated. A second rewetted catchment exhibited similar hydrological recovery but no increase in heavy metal concentrations and exports. Our results suggest that pollutant mobilization likely depends on catchment characteristics and other co-varying biogeochemical constraints. Although heavy metal concentrations stayed well within safe limits for human consumption and ecosystem health, our findings reveal a potential previously underrecognized water-quality trade-off of peatland restoration. As peatland rewetting expands across regions with substantial historical atmospheric deposition, accounting for atmospheric deposited pollutant legacies and hydrological connectivity will be essential to maximize benefits while minimizing unintended downstream impacts."
+      },
+      {
+        "title": "Quantifying compound-specific contributions of dissolved tire-derived chemicals to acute marine toxicity.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216563/",
+        "pub_date": null,
+        "authors": [
+          "Onduka T",
+          "Ohara S",
+          "Fujimura T",
+          "Hirashima S",
+          "Kono K",
+          "Takeda K",
+          "Koike K"
+        ],
+        "doi": "10.1016/j.watres.2026.127563",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43216563",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Tire and road wear particles (TRWPs) release complex mixtures of water-soluble additives and transformation products; however, quantitative links between their chemical composition and marine toxicity remain limited. We evaluated leachates from two passenger car tires (Tire A, Tire B) and cryo-milled tire tread (CMTT) using acute toxicity assays with the marine microalga Dunaliella primolecta (72-h growth inhibition) and copepod Tigriopus japonicus (24-h immobilization). Targeted screening (LC-MS/MS) detected tire-derived organic compounds, including 1,3-diphenylguanidine (DPG), N-phenyl-p-benzoquinone imine (NPPQ), 4-hydroxydiphenylamine (4HDPA), dicyclohexylamine (DCHA), and benzothiazole (BT). Whole-leachate toxicity was highest for CMTT in both species, with T. japonicus being approximately 2-6-fold more sensitive than D. primolecta. By integrating single-compound 50% effective concentration (EC50) values with measured concentrations, toxic unit (TU) and contribution rate (CR) analyses identified NPPQ+4HDPA, DPG, and DCHA as predicted contributors under concentration addition; NPPQ+4HDPA was the largest contributor to predicted copepod toxicity. Explained toxicity fractions (ETF) exceeded 100% for algae (Tire B, CMTT), suggesting reduced bioavailability in whole leachates; it was 48%-77% for copepods, suggesting that uncharacterized toxicants may contribute to residual toxicity. Considering currently available occurrence data, the identified chemicals represent priorities for future environmental monitoring and exposure assessment. Our findings provide compound-level evidence linking specific dissolved constituents to marine toxicity and demonstrate the utility of TU, CR, and ETF frameworks for deconvoluting mixture effects, highlighting the need to couple high-resolution analytical techniques with mixture modeling and catchment-to-coast management to refine ecological risk assessments of tire-derived contaminants."
+      },
+      {
+        "title": "Cascaded heterogeneous graph neural network modeling for water quality emulation in the urbanized watershed-estuary system.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216566/",
+        "pub_date": null,
+        "authors": [
+          "Xiao F",
+          "Cao X",
+          "Zhou F",
+          "Xie R",
+          "Ma X",
+          "Qin H"
+        ],
+        "doi": "10.1016/j.watres.2026.127562",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43216566",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Urbanized watershed-estuary systems encompass catchments, drainage networks, rivers, and bays. They receive multiple pollutant loads from surface runoff, stormwater overflows, wastewater treatment plant discharges, and open-sea exchange. Rainfall-tide interactions generate nonlinear and spatiotemporally heterogeneous water quality dynamics, necessitating rapid and accurate forecasts for early warning of regulatory exceedances. However, existing mechanistic estuarine water quality models are computationally inefficient, whereas most artificial intelligence-based water quality models focus on individual components (such as drainage networks, rivers, or bays) and fail to integrate them. Therefore, this study proposes EstuarySTGNN, a cascaded heterogeneous graph neural network that integrates urban catchments, drainage networks, rivers, and bays and combines hybrid gated-adaptive graph convolution for efficient spatiotemporal learning. Using the Shenzhen Coastal area in southeastern China as a case study, EstuarySTGNN was pre-trained on simulation data from the mechanistic model and then fine-tuned on actual water quality measurements. The results indicated that: (1) The EstuarySTGNN model achieved an average coefficient of determination (R2) of 0.99, 0.90, and 0.83 in emulating estuarine water depth, total nitrogen (TN), and total phosphorus (TP), respectively. (2) Compared to mechanistic models, the EstuarySTGNN model achieved a speedup of more than 100-fold and completed 7-day simulations within seconds. (3) Cascaded watershed-estuary modeling, feature layer encoding of heterogeneous nodes, and hybrid graph convolution combining physical topology and gated adaptive adjacency matrices contribute most significantly to improving model accuracy and stability. (4) Fine-tuning based on actual measurements can reduce the mean absolute percentage error of TN and TP predictions at the river mouth from 15.7% and 23.3% to 10.5% and 18.3%, respectively. EstuarySTGNN can rapidly emulate and track pollution processes across urbanized watershed-estuary systems, providing a practical basis for identifying water quality risks and enhancing intelligent management."
+      },
+      {
+        "title": "Direct Ni recovery from Ni(II)-EDTA by coupling decomplexation with oxidative precipitation in a carbonate-regulated O(3)-based system.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43216562/",
+        "pub_date": null,
+        "authors": [
+          "Wei K",
+          "Yu P",
+          "Zhang Z",
+          "Liu Y",
+          "Fang J",
+          "Qin H",
+          "Guan X"
+        ],
+        "doi": "10.1016/j.watres.2026.127557",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43216562",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Current treatment strategies for Ni(II)-EDTA wastewater generally require separate oxidative decomplexation and Ni precipitation steps and remain removal-oriented, producing impurity-rich solids that hinder Ni recovery and diminish its resource value. Here, we report an O3/H2O2/Na2CO3 system that couples decomplexation with oxidative precipitation, which directly converts dissolved Ni(II)-EDTA into recoverable Ni-containing solids in one step without introducing extraneous metals. Compared with the O3 and O3/H2O2 systems, the O3/H2O2/Na2CO3 system achieved faster total Ni recovery, reaching nearly complete Ni recovery (99.2%) within 80 min under optimized conditions. The addition of Na2CO3 altered the distribution of reactive oxidizing species (ROS) in the O3/H2O2 system by increasing the relative concentrations of O2•- and 1O2 and generating CO3•-. The identified intermediates and DFT calculations support that CO3•- and HO• promoted C-N bond cleavage and Ni(II)-EDTA decomplexation through two pathways, accompanied by transient Ni(IV) formation. The released Ni was subsequently recovered through oxidative precipitation involving the collective roles of multiple ROS, rather than direct carbonate precipitation. The resulting mixed-valent Ni(II)/Ni(III) solids further promoted the oxidation and precipitation of dissolved Ni. This system decreased the total Ni concentration to below 0.1 mg/L in real electroless Ni-plating wastewater without pretreatment or external precipitants. This study provides a resource-oriented strategy that integrates the treatment of wastewater containing complexed metals with direct metal recovery in a single process."
       }
     ],
     "npj Biofilms & Microbiomes": [
