@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:03:05.014515+00:00",
+  "total_journals": 13,
+  "total_articles": 34,
+  "journals": {
+    "Science Bulletin": [
+      {
+        "title": "State-dependent climate feedbacks drive continued warming after net-zero CO(2) emissions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223786/",
+        "pub_date": null,
+        "authors": [
+          "An SI",
+          "Park SE",
+          "Moon JY",
+          "Yeh SW",
+          "Min SK",
+          "Kug JS",
+          "Keenlyside NS"
+        ],
+        "doi": "10.1016/j.scib.2026.12.030",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223786",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Net-zero CO2 emissions are commonly assumed to mark the onset of climate stabilization, yet the extent to which global temperature stabilizes after emissions cease remains uncertain. Here we show, using a 600-year ensemble zero-emission experiment with a fully coupled Earth system model, that global mean surface temperature can continue to rise long after atmospheric CO2 peaks and declines. In the simulation, atmospheric CO2 peaks in the early 22nd century and subsequently decreases, whereas global temperature initially cools modestly but later resumes warming, reaching a quasi-stabilized state about 1.5 °C warmer than at the time of peak CO2. Energy-balance decomposition reveals that this delayed warming cannot be explained by radiative forcing alone. Instead, it arises from a weakening of the effective radiative restoring strength, driven by time-evolving climate feedbacks associated with changing ocean heat uptake, Atlantic Meridional Overturning Circulation adjustment, and spatial warming-pattern reorganization. Lapse-rate and cloud feedbacks make particularly important contributions to the long-term positive shift in the net feedback parameter. Embedding this state-dependent feedback into a reduced two-layer energy-balance model reproduces continued warming under declining forcing, whereas a constant-feedback model relaxes toward cooling. These results demonstrate that post-net-zero climate evolution is governed not only by emission pathways and atmospheric CO2 concentrations, but also by the slowly evolving internal state of the ocean-atmosphere system. Climate stabilization is therefore path dependent, with long-term memory arising from feedback reorganization under zero emissions."
+      },
+      {
+        "title": "In situ mica Rb-Sr geochronology of highly fractionated granites.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223784/",
+        "pub_date": null,
+        "authors": [
+          "Wang J",
+          "Zong K",
+          "Li J",
+          "Zhu Z",
+          "Zhang X",
+          "Zhang F",
+          "Wang Z",
+          "Wang X"
+        ],
+        "doi": "10.1016/j.scib.2026.11.053",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223784",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Project Mohole: enduring scientific legacy beyond failure and scandal.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223785/",
+        "pub_date": null,
+        "authors": [
+          "Niu Y"
+        ],
+        "doi": "10.1016/j.scib.2026.11.049",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223785",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Transient tactile processing refines continuous motor control through beta-burst dynamics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223790/",
+        "pub_date": null,
+        "authors": [
+          "Huo H",
+          "Liu P",
+          "Guo H",
+          "Su H",
+          "Largeteau E",
+          "Han J",
+          "Schmirander Y",
+          "Alfayad S",
+          "Li T"
+        ],
+        "doi": "10.1016/j.scib.2026.11.047",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223790",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Interfacial field engineering enables self-cleaning oxygen reduction electrodes for magnesium hydroxide production from brine.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223788/",
+        "pub_date": null,
+        "authors": [
+          "Wang Y",
+          "Wen Y",
+          "Yi L",
+          "Zhang S",
+          "Chen H",
+          "Weng J",
+          "Wang D",
+          "Chen X",
+          "Guan W",
+          "Xu W",
+          "Lu Z"
+        ],
+        "doi": "10.1016/j.scib.2026.11.039",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223788",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Desalination brine is both an environmental pollutant and a valuable untapped mineral feedstock. However, recovering Mg(OH)2 from this brine is challenging because conventional chemical precipitation yields poor product purity and requires excessive alkali consumption, while electrochemical precipitation leads to extensive electrode-scale formation. Here, we present a self-cleaning cathode design that couples the electrode architecture with an interfacial microenvironment for sustainable Mg(OH)2 production via oxygen reduction. The hierarchical T-nPt@CoNC with high-curvature Pt nanoneedles reduces the actual solid‒solid contact area between the electrode surface and Mg(OH)2, while the tip-enhanced local electric fields further repel in situ-generated OH- away from the surface and shift Mg(OH)2 nucleation into the diffusion layer. In simulated brine, the self-cleaning electrode achieved advanced OH- utilization, high product purity and a DV(50) of 9.99 μm, and demonstrated superior stability (>1000 h) in a membrane-free flow electrolyzer with a current density of 100 mA cm-2. This work establishes a potentially low-carbon pathway for brine valorization and presents a potentially generalizable paradigm for anti-scaling electrochemistry in high-concentration ionic media."
+      },
+      {
+        "title": "Subnanometric amorphous WO(x) decorated Pt(3)Ni octahedra as effective proton-reservoir catalysts for high-performance alkaline hydrogen evolution.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223787/",
+        "pub_date": null,
+        "authors": [
+          "Huang H",
+          "Cai J",
+          "Peng Y",
+          "Wang S",
+          "Xu Z",
+          "Lin ZW",
+          "Wang Q",
+          "Yang F",
+          "Xie Z",
+          "Xie S"
+        ],
+        "doi": "10.1016/j.scib.2026.11.033",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223787",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Inefficient proton supply under alkaline conditions on catalyst surfaces severely hinders the kinetics of the cathodic hydrogen evolution reaction (HER) in anion exchange membrane water electrolysis (AEMWE), resulting in low H2-production efficiency. Here we propose a proton-reservoir nanocatalyst concept, exemplified by subnanometer amorphous WOx-modified Pt3Ni octahedra (a-WOx/Pt3Ni OCTs). Amorphous WOx overlayer acts as a dynamic proton-reservoir and protective barrier, which rapidly dissociates water and accumulates protons, forming HyWOx acidic phase. This architecture can continuously supply protons to interfacial Pt and hinder hydroxyl competition. Mechanistic studies reveal that electronic modulation at the solvated heterointerface intrinsically optimizes the hydrogen binding energy (ΔGH*) in a coverage-dependent manner, enabling efficient H* adsorption and facile H2 desorption at elevated hydrogen coverage. This design establishes a local reaction microenvironment that enables favorable HER kinetics associated with interfacial proton enrichment, yielding a low Tafel slope of 16.9 mV dec-1. In AEMWE, the a-WOx/Pt3Ni OCTs achieve 1.0 A cm-2 at only 1.64 V and operate stably for 1000 h at 1.0 A cm-2. This work introduces a proton-reservoir catalyst strategy to address proton scarcity in alkaline HER for driving high-efficiency H2 production via AEMWE technology."
+      },
+      {
+        "title": "Targeting RIPK3 signaling attenuates neuroinflammation and brain pathology in ZIKV infection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223789/",
+        "pub_date": null,
+        "authors": [
+          "Zhang H",
+          "Hu Y",
+          "Li X",
+          "Zhu T",
+          "Liu F",
+          "Zhang C",
+          "Wei X",
+          "Liu J",
+          "Deng C",
+          "Yuen TT",
+          "Zhang X",
+          "Zhang B",
+          "Chu H",
+          "Sun B"
+        ],
+        "doi": "10.1016/j.scib.2026.11.031",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43223789",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ],
+    "Nature": [
+      {
+        "title": "Job satisfaction trends need a closer look",
+        "link": "https://www.nature.com/articles/d41586-026-04182-w",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Jingrui Hou",
+          "Guangwen Hou"
+        ],
+        "doi": "10.1038/d41586-026-04182-w",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04182-wJob satisfaction trends need a closer look"
+      },
+      {
+        "title": "What is the function of consciousness? The answer could shape AI",
+        "link": "https://www.nature.com/articles/d41586-026-04185-7",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Mikael Lundqvist",
+          "Pawel Herman"
+        ],
+        "doi": "10.1038/d41586-026-04185-7",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7What is the function of consciousness? The answer could shape AI"
+      },
+      {
+        "title": "Scientific responsibility does not end at publication",
+        "link": "https://www.nature.com/articles/d41586-026-04183-9",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Zihai Li"
+        ],
+        "doi": "10.1038/d41586-026-04183-9",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04183-9Scientific responsibility does not end at publication"
+      },
+      {
+        "title": "Journals mustn’t penalize authors who use AI for language support",
+        "link": "https://www.nature.com/articles/d41586-026-04184-8",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Basem E. Keshta"
+        ],
+        "doi": "10.1038/d41586-026-04184-8",
+        "journal": "Nature",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04184-8Journals mustn’t penalize authors who use AI for language support"
+      }
+    ],
+    "Nature Genetics": [
+      {
+        "title": "Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation",
+        "link": "https://www.nature.com/articles/s41588-026-02865-8",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Adam Y. He",
+          "Charles G. Danko"
+        ],
+        "doi": "10.1038/s41588-026-02865-8",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02865-8CLIPNET is a deep learning model that predicts the position and quantity of transcription initiation at single-nucleotide resolution from DNA sequence. The authors identify core motifs that explain transcription initiation patterns across most promoters and enhancers."
+      },
+      {
+        "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+        "link": "https://www.nature.com/articles/s41588-026-02863-w",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Kelly Cochran",
+          "Melody Yin",
+          "Anika Mantripragada",
+          "Jacob Schreiber",
+          "Georgi K. Marinov",
+          "Sagar R. Shah",
+          "Haiyuan Yu",
+          "John T. Lis",
+          "Anshul Kundaje"
+        ],
+        "doi": "10.1038/s41588-026-02863-w",
+        "journal": "Nature Genetics",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Genetics, Published online: 22 December 2026; doi:10.1038/s41588-026-02863-wThe authors present a neural network called ProCapNet that models base-resolution transcriptional initiation using local DNA sequence. ProCapNet reveals a shared cis-regulatory logic across promoters and enhancers and a sequence syntax of cooperative and competitive motif interactions."
+      }
+    ],
+    "Nature Communications": [
+      {
+        "title": "Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed",
+        "link": "https://www.nature.com/articles/s41467-026-80379-x",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Opale Coutant",
+          "Vincent Prié",
+          "Manuel Lopes-Lima",
+          "Pedro Beja",
+          "Sébastien Brosse"
+        ],
+        "doi": "10.1038/s41467-026-80379-x",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80379-xBeyond methodological gaps, societal, financial, and infrastructural barriers continue to limit eDNA adoption in aquatic ecosystem conservation. Here, we examine the key obstacles and advocate for more horizontal eDNA frameworks that adhere to common methodological principles and encourage collaboration, mutual understanding, and knowledge exchange among scientists, local experts, and conservation stakeholders."
+      },
+      {
+        "title": "Replication initiation by the origin-binding protein UL9 in herpes simplex",
+        "link": "https://www.nature.com/articles/s41467-026-80597-3",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Pep Cunill-Subiranas",
+          "Eva Kummer"
+        ],
+        "doi": "10.1038/s41467-026-80597-3",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80597-3DNA replication in herpes simplex virus initiates when the helicase UL9 and ICP8 bind to replication origins. Here, the authors reveal that the UL9 dimer is activated through origin specific sequences, leading to ejection of one protomer. The active, loaded UL9 monomer then cooperates with ICP8 to drive origin unwinding."
+      },
+      {
+        "title": "An intelligent vision sensor for hyperspectral imaging and computing",
+        "link": "https://www.nature.com/articles/s41467-026-79883-x",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Fakun Wang",
+          "Chong Wang",
+          "Yue Zhang",
+          "Jianbo Yu",
+          "Shi Fang",
+          "Wenduo Chen",
+          "Bihan Wen",
+          "Qi Jie Wang"
+        ],
+        "doi": "10.1038/s41467-026-79883-x",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-79883-xA single black phosphorus device unites infrared spectral reconstruction and hyperspectral imaging in a compact platform for intelligent vision."
+      },
+      {
+        "title": "Maternal tissue polarity guides asymmetric division across generations during Ceratopteris embryogenesis",
+        "link": "https://www.nature.com/articles/s41467-026-80645-y",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Sjoerd Woudenberg",
+          "Andrew R. G. Plackett",
+          "Zhaodong Hao",
+          "Yuki Hata",
+          "Hidemasa Suzuki",
+          "Luis Alonso Baez",
+          "Cecilia Borassi",
+          "Thorsten Hamann",
+          "Minako Ueda",
+          "Jane A. Langdale",
+          "Joris Sprakel",
+          "Jasper van der Gucht",
+          "Dolf Weijers"
+        ],
+        "doi": "10.1038/s41467-026-80645-y",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80645-yHow developing plant embryos establish their orientation within maternal tissues is not fully understood. Here, the authors show that mechanical patterns in fern maternal tissue are associated with asymmetric zygote division and orientation of the embryo body axis."
+      },
+      {
+        "title": "The super elongation complex drives collective cell migration through a self-reinforcing transcriptional circuit",
+        "link": "https://www.nature.com/articles/s41467-026-80334-w",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Maimaitiaili Abudunasier",
+          "Shuhan Si",
+          "Shiqi Zhu",
+          "Junhua Geng",
+          "Ding Qiu",
+          "Yang Yu",
+          "Chengqi Lin",
+          "Wei Xie",
+          "Zhuojuan Luo"
+        ],
+        "doi": "10.1038/s41467-026-80334-w",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80334-wThe authors identify that the Super Elongation Complex (SEC) drives collective migration of Drosophila border cells. SEC and Stat92E form a self-reinforcing circuit to activate Hsp70 genes and cytoskeletal genes essential for morphogenesis."
+      },
+      {
+        "title": "Flexible sensitive PtSe2 photodetector array with GHz bandwidth and wide operational temperature range",
+        "link": "https://www.nature.com/articles/s41467-026-80742-y",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Zhiyong Zhu",
+          "Hon Ki Tsang",
+          "Yi Wang",
+          "Sheng Wang",
+          "Haoyu Zhang",
+          "Hui Wang",
+          "Dehui Li",
+          "Chenchen Ma",
+          "Jiashu Wang",
+          "Zheng You",
+          "Bo Wang",
+          "Rui You",
+          "Peng Li"
+        ],
+        "doi": "10.1038/s41467-026-80742-y",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-80742-yNear-infrared photodetectors often face trade-offs between sensitivity, speed, flexibility, and stability. Here, the authors show that atomically-thin PtSe2 photodetectors achieve 132 A/W responsivity, 37.5 ps response, flexible array imaging, and operation from −150 °C to 400 °C."
+      },
+      {
+        "title": "Gene-targeted inducers of proximity that engage CBP/EP300 utilize their protein scaffolding and catalytic functions",
+        "link": "https://www.nature.com/articles/s41467-026-81224-x",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Adithi Danda",
+          "Qi Liu",
+          "Bruce Hayward",
+          "Lei Han",
+          "Wojciech Rosikiewicz",
+          "Vernon J. Ebegboni",
+          "Bryan Glazer",
+          "Walter H. Lang",
+          "Ashraf Mohammed",
+          "Luxin Sun",
+          "Kelsi Kramer",
+          "Daman Kumari",
+          "Preeti Dabas",
+          "Jake Slavish",
+          "Anang A. Shelat",
+          "Ernst Schönbrunn",
+          "Adam D. Durbin",
+          "Beisi Xu",
+          "Karen Usdin",
+          "Jun Qi",
+          "Aseem Z. Ansari"
+        ],
+        "doi": "10.1038/s41467-026-81224-x",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-81224-xHere, the authors develop DNA-protein binding bifunctional small molecules that engage acetyltransferases CBP/p300 and demonstrate that non-enzymatic functions play a key role in targetted gene regulation."
+      },
+      {
+        "title": "Sociodemographic disparities and childhood correlates of loneliness across 22 countries",
+        "link": "https://www.nature.com/articles/s41467-026-81274-1",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Koichiro Shiba",
+          "Renae Wilkinson",
+          "Eric S. Kim",
+          "Brendan W. Case",
+          "Sakurako S. Okuzono",
+          "Richard G. Cowden",
+          "Craig Gundersen",
+          "Ying Chen",
+          "R. Noah Padgett",
+          "Julianne Holt-Lunstad",
+          "Byron R. Johnson",
+          "Tyler J. VanderWeele"
+        ],
+        "doi": "10.1038/s41467-026-81274-1",
+        "journal": "Nature Communications",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Communications, Published online: 22 December 2026; doi:10.1038/s41467-026-81274-1Loneliness is a public health concern, but its correlates across countries are unclear. Using data from 22 countries, the authors examine several sociodemographic and childhood correlates of loneliness, and how these relationships vary across countries."
+      }
+    ],
+    "Biogeosciences": [
+      {
+        "title": "Linking individual-based forest models with radar for determining forest structure and biomass",
+        "link": "https://doi.org/10.5194/bg-23-9317-2026",
+        "pub_date": "2026-12-22",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Linking individual-based forest models with radar for determining forest structure and biomass Leonard Grohmann, Lea Albrecht, Kostas Papathanassiou, and Andreas Huth Biogeosciences, 23, 9317–9328, https://doi.org/10.5194/bg-23-9317-2026, 2026 We link an individual-based forest model with a satellite radar simulator to connect forest structure directly to radar observations. The framework captures how radar coherence changes with forest structure, succession and spatial scale, enabling biomass prediction and canopy-height retrieval. This mechanistic approach can improve large-scale forest monitoring and carbon-stock assessment."
+      },
+      {
+        "title": "Satellite-based burned area reconstructions in land surface models: impacts on the land carbon cycle",
+        "link": "https://doi.org/10.5194/bg-23-9329-2026",
+        "pub_date": "2026-12-22",
+        "authors": [],
+        "doi": null,
+        "journal": "Biogeosciences",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Satellite-based burned area reconstructions in land surface models: impacts on the land carbon cycle Tim Stripp, Zhixuan Guo, Pierre Friedlingstein, Michael O'Sullivan, Stephen Sitch, Ana Bastos, Philippe Ciais, Jefferson Goncalves de Souza, Akihiko Ito, Wei Li, and Lei Ma Biogeosciences, 23, 9329–9348, https://doi.org/10.5194/bg-23-9329-2026, 2026 Fire is a key process within the Earth system, but is often poorly represented in land carbon models. By applying long-term burned area data reconstructed from satellite observations, we reduced biases and uncertainty in fire emissions and improved estimates of land carbon uptake. Our results highlight the potential to improve carbon budgets, while also revealing uncertainties in modelled combustion processes and the effects of fire history on the contemporary land carbon sink."
+      }
+    ],
+    "eLife": [
+      {
+        "title": "An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning",
+        "link": "https://elifesciences.org/articles/110624",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Emanuele Boni",
+          "Gábor Holló",
+          "Giacomo Ceracchini",
+          "Hadiastri Kusumawardhani",
+          "Hélène Siboulet",
+          "Içvara Aor",
+          "Yolanda Schaerli"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "In nature, complex multicellular structures originate from individual cells containing all essential information for differentiation, patterning, and morphogenesis. Synthetic biology enables a bottom-up approach to study these processes by engineering and combining individual modules to progressively increase the system’s complexity. Here, we engineered a multi-step program mimicking cell differentiation in the model prokaryote Escherichia coli. Starting from genetically identical cells and without providing any external positional information, we generated autonomous spatial patterns of colonies on a solid surface. We first employed a toggle switch to break population homogeneity (symmetry breaking), stochastically differentiating cells into two subpopulations: senders and receivers. Next, we activated expression of a third reporter in receiver colonies located in close proximity to sender colonies via quorum sensing (QS) based communication (paracrine signalling). Finally, we mimic maturation of the newly emerged population by expressing a fourth reporter via an orthogonal, self-activating, QS signal (autocrine signalling). The diversity of spatial patterns generated by this multi-step program was accurately captured by simulations of a corresponding mathematical model. Together, these results demonstrate that multi-step differentiation programs can be engineered in unicellular bacteria to drive fully self-organized spatial pattern formation."
+      }
+    ],
+    "Nature Climate Change": [
+      {
+        "title": "Undisturbed forest canopies slow understory warming by more than one-third across Europe",
+        "link": "https://www.nature.com/articles/s41558-026-02824-5",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Stef Haesen",
+          "Cornelius Senf",
+          "Rupert Seidl",
+          "Jonas J. Lembrechts",
+          "Jonathan Lenoir",
+          "Pieter De Frenne",
+          "Juha Aalto",
+          "Ditte Marie Christiansen",
+          "Caroline Greiser",
+          "Julia Kemppinen",
+          "David H. Klinges",
+          "Martin Kopecký",
+          "Pekka Niittynen",
+          "Ivan Nijs",
+          "Stijn Van de Vondel",
+          "Romain Bertrand",
+          "Cristina Blandino",
+          "Malin Borg",
+          "Josef Brůna",
+          "Sebastian Bury",
+          "Timo Conradi",
+          "Johan Dahlgren",
+          "Ika Djukic",
+          "Marcin K. Dyderski",
+          "Johan Ehrlén",
+          "Lucia Hederová",
+          "Marco Heurich",
+          "Kristoffer Hylander",
+          "Bence Kovács",
+          "Miska Luoto",
+          "Martin Macek",
+          "Matěj Man",
+          "Radim Matula",
+          "Sonia Merinero",
+          "Filip Meysman",
+          "Roman Plichta",
+          "René Rausch",
+          "Tuuli Rissanen",
+          "Angelo Rita",
+          "Gesa Römer",
+          "Sergio Rossi",
+          "Anna Růžičková",
+          "Antonio Saracino",
+          "Luigi Saulino",
+          "Fabien Spicher",
+          "Martin Svátek",
+          "Vilna Tyystjärvi",
+          "Thomas Vanneste",
+          "Sanne Verdonck",
+          "Robert Weigel",
+          "Jan Wild",
+          "Franz Zehetner",
+          "Florian Zellweger",
+          "Koenraad Van Meerbeek"
+        ],
+        "doi": "10.1038/s41558-026-02824-5",
+        "journal": "Nature Climate Change",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Nature Climate Change, Published online: 22 December 2026; doi:10.1038/s41558-026-02824-5The extent to which forest understory warming is decoupled from contemporary climate warming remains unresolved. The authors show that subcanopy temperatures across Europe warm substantially slower than macroclimate temperatures, but forest disturbances can rapidly erase this thermal decoupling."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Spatial Distribution of Micropollutants Is Associated with Divergent Ecological Fates in Phyllosphere Biofilms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43223864/",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Ji H",
+          "Chen J",
+          "Li Z",
+          "Liu S",
+          "Qi J",
+          "Yu H",
+          "Hu C",
+          "Qu J"
+        ],
+        "doi": "10.1021/acs.est.6c09629",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43223864",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Submerged macrophytes host surface biofilms that are critical for aquatic ecological restoration. However, how the spatial organization of these biofilms dictates micropollutant fate and plant-microbiome holobiont stability remains poorly understood. Using the submerged macrophyte Microsorum pteropus as a model, we combined three-dimensional ToF-SIMS imaging, microbial sequencing, and host multiomics analysis to compare two micropollutants. Atenolol was broadly distributed throughout the biofilm, whereas sulfamethoxazole was concentrated at the biofilm surface and in discrete internal regions. The 72 h removal rate of sulfamethoxazole was approximately one-quarter that of atenolol Its restricted distribution may have limited its exposure to reactive oxygen species. Atenolol exposure was associated with lower bacterial diversity and a smaller co-occurrence network than sulfamethoxazole exposure, although the atenolol network had a higher proportion of positive associations and greater modularity. Multiomics analyses further linked sulfamethoxazole exposure to changes in chloroplast proteins that accompanied reduced photosynthetic efficiency in the host macrophyte. Overall, our findings suggest that micropollutant spatial distribution acts as a form of microscale environmental filtering that links degradation efficiency, microbial assembly, and host responses, providing a mechanistic framework for understanding the ecological fate of micropollutants in aquatic bioremediation systems."
+      }
+    ],
+    "Nucleic Acids Research": [
+      {
+        "title": "The 2027 Nucleic Acids Research database issue and the online molecular biology database collection.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43225953/",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Rigden DJ",
+          "Fernández XM"
+        ],
+        "doi": "10.1093/nar/gkag1382",
+        "journal": "Nucleic Acids Research",
+        "source": "pubmed",
+        "pmid": "43225953",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The 2027 Nucleic Acids Research Database Issue has 201 papers spanning biology and adjacent fields. There are 84 papers describing new databases and 107 updates from resources that have previously appeared here. A further 10 cover databases were most recently published elsewhere. New nucleic acid databases include IsoAPA, IsoAtlas, and scSpAS for transcript isoforms. Protein domain and family sequences are covered by InterPro and CDD, and their structures by CATH, ECOD, and SCOPe. KEGG and VMH are among updated resources for signalling and metabolism. The Biodiversity Cell Atlas is the first of the Issue's two Breakthrough Articles, shedding light on dark areas of the eukaryotic lineage; and STRAND, for subcellular transcript localization, is the second. PubChem, DrugCentral, and SureChEMBL support small molecule therapeutic development. The BioImage Archive is another important new arrival. The Database Issue is freely available on the Nucleic Acids Research website (https://academic.oup.com/nar). At the NAR online Molecular Biology Database Collection (http://www.oxfordjournals.org/nar/database/c/), over the past year, 615 entries were reviewed, 113 new resources added, and 336 discontinued URLs removed, bringing the total number of databases to 2036. A few trends at the Collection over the past 15 years are noted."
+      },
+      {
+        "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43225927/",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Glen AK",
+          "Bazarkulov A",
+          "Witherington D",
+          "Leslie T",
+          "Baumgartner A",
+          "Fernando A",
+          "Vemuri B",
+          "Nahman O",
+          "Glusman G",
+          "Hood L",
+          "Pflieger L",
+          "Rappaport N"
+        ],
+        "doi": "10.1093/nar/gkag1113",
+        "journal": "Nucleic Acids Research",
+        "source": "pubmed",
+        "pmid": "43225927",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption <48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Elevated N(2)O after fertilization-irrigation followed by enhanced CH(4) and CO(2) after rainfall along an agricultural drainage network.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43222824/",
+        "pub_date": null,
+        "authors": [
+          "Wu W",
+          "Fu Z",
+          "Niu X",
+          "Ge Z",
+          "Hu W",
+          "Yan Z"
+        ],
+        "doi": "10.1016/j.watres.2026.127567",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43222824",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Short-term management and hydrological events can trigger greenhouse gas (GHG) emission pulses in agricultural ditches, but gas-specific responses and their variation along drainage pathways are largely unknown. We monitored dissolved concentrations and diffusive fluxes of CH4, CO2, and N2O across an agricultural drainage network during a fertilization-irrigation period and a subsequent rainfall event. The strongest increases in CH4 and CO2 were observed following rainfall, particularly in the upstream field ditch (FD), where CH4 concentration increased approximately 40-fold and CO2 concentration increased ∼1.5 times their pre-rainfall levels. In contrast, the largest increase in N2O concentration was observed following fertilization-irrigation, with a 10-fold increase in the FD. These responses coincided with contrasting changes in water chemistry: DOC, DIC, NH4+-N, and soluble reactive phosphorus (SRP) increased following rainfall, whereas NO3⁻-N and NO2⁻-N increased following fertilization-irrigation. Scenario-based integration indicated that rainfall-associated excess CH4 diffusive emissions accounted for approximately 43% (23-60% across integration windows of 4-8 days) of cumulative emissions from the FD over the monitoring period, whereas fertilization-irrigation-associated excess N2O emissions accounted for approximately 32% (20-39%) of cumulative emissions. Event responses were strongest in the FD, but the sites most sensitive to events did not always have the highest cumulative areal diffusive emissions. These findings highlight the potential importance of accounting for event timing and spatial variability when estimating GHG emissions from agricultural drainage networks."
+      },
+      {
+        "title": "Is polyester membrane necessarily resistant to chlorine attack?",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43222823/",
+        "pub_date": null,
+        "authors": [
+          "Liu B",
+          "Jiang K",
+          "Zhou S",
+          "Shih K",
+          "Tang CY"
+        ],
+        "doi": "10.1016/j.watres.2026.127555",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43222823",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Polyester (PE) membranes have been widely explored as a potential chlorine-resistant alternative to conventional polyamide membranes, since PE does not contain chlorine-vulnerable amidic nitrogen. Despite this structural advantage, reported results regarding the chlorine resistance of PE membranes have been inconsistent, and the underlying mechanisms of chlorine attack remain unclear. This study unveils that chlorine-induced degradation of PE membranes proceeds via two key mechanisms-ring chlorination and ester bond hydrolysis. Chlorine exposure of a fully aromatic mono-ester (phenyl benzoate) confirmed the products of ring chlorination and esterolysis. We further synthesized a PE membrane using resorcinol as a model aqueous monomer, and investigated its changes in physicochemical properties and separation performance after chlorine exposure. Combining these experimental results with density functional theory calculations, we identified a two-stage chlorination behavior of PE membranes. Specifically, under mild chlorine exposure (1-100 ppm), ring chlorination and ester hydrolysis coexist, jointly altering the properties and separation performance of the PE membrane. Under severe chlorination conditions (e.g., 1000 ppm and 10,000 ppm), ester hydrolysis becomes dominant, leading to severe membrane degradation. Our findings provide critical insights into the chlorination mechanisms of PE membranes, and underpin strategies for developing highly chlorine-resistant membranes."
+      },
+      {
+        "title": "Reply for Comment on \"Reversing and controlling microbial proliferation in the water system of a high-risk hospital ward after extended closure and reconstruction\" by Chaput et al. [Water Research 282 (2025), 123748].",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43222947/",
+        "pub_date": null,
+        "authors": [
+          "Chaput DL",
+          "Clarkson K",
+          "Bagrade L",
+          "Marek A",
+          "Kelly D",
+          "Watson D",
+          "Steele T",
+          "Leanord A"
+        ],
+        "doi": "10.1016/j.watres.2026.127538",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43222947",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ],
+    "npj Biofilms & Microbiomes": [
+      {
+        "title": "Mutanofactins from Streptococcus mutans reprogram competitive fitness and biofilm physiology in the oral probiotic Streptococcus oralis subsp. dentisani",
+        "link": "https://www.nature.com/articles/s41522-026-01257-4",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Muhammad Afzal",
+          "Fabian L. Kendlbacher",
+          "Miguel Carda-Diéguez",
+          "Héloïse M. A. Colombano",
+          "Leon G. S. Thies",
+          "Lukas Lüthy",
+          "Fiona F. Hager-Mair",
+          "Erick M. Carreira",
+          "Alex Mira",
+          "Christina Schäffer"
+        ],
+        "doi": "10.1038/s41522-026-01257-4",
+        "journal": "npj Biofilms & Microbiomes",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "npj Biofilms and Microbiomes, Published online: 22 December 2026; doi:10.1038/s41522-026-01257-4Mutanofactins from Streptococcus mutans reprogram competitive fitness and biofilm physiology in the oral probiotic Streptococcus oralis subsp. dentisani"
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Microbiome-mediated chronoculture: Harnessing plant-microbe circadian coordination of rhizosphere biogeochemistry for climate-resilient agroecosystems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43222882/",
+        "pub_date": null,
+        "authors": [
+          "Zhu L",
+          "Yu L",
+          "Guo R",
+          "Guo J",
+          "Zhou C"
+        ],
+        "doi": "10.1016/j.micres.2026.128899",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43222882",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "The plant circadian clock regulates daily rhythms in carbon assimilation, resource allocation, immune responses, and stress tolerance, thereby governing the timing, magnitude, and chemistry of root-derived carbon and signal fluxes that underpin rhizosphere metabolism. Reciprocal feedback from rhizosphere microbiomes modulates host clock period, amplitude, and entrainment, establishing a bidirectional communication that links host physiology to microbial circadian cycling. This co-evolved coordination is susceptible to both biotic and abiotic disturbances: pathogen effectors interfere with clock-associated immune functions, whereas asymmetric nighttime warming impairs oscillator stability, potentially desynchronizing root carbon supply, microbial metabolism, and plant defense responses. While these rhythmic disruptions strongly correlate with impaired agroecosystem performance, their long-term impacts on soil carbon sequestration and retention remain poorly characterized. We define circadian biogeochemical coupling as the alignment of plant clock outputs, microbial metabolism, and soil biogeochemical transformations, and propose microbiome-assisted chronoculture as a translational framework that synchronizes plant genotypes, microbial inoculants, and agronomic practices with diel and seasonal environmental cycles. This review synthesizes current advances in clock-dependent rhizosphere niche construction, microbiome-driven clock modulation, pathogen- and climate-induced chronodisruption, and phase-aware agricultural management. We further identify key knowledge gaps and translational strategies to advance climate-resilient, low-input agricultural systems."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Black Phosphorus‐Based Semiconductor Heterointerface Initiating In Situ Photopolymerization for Ultrathin Conformal PEDOT Coating Toward High‐Stable Lithium Storage",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78773?af=R",
+        "pub_date": "2026-12-22",
+        "authors": [
+          "Chen Zhou, Jiayi Chen, Qiucheng Xu, Xiaoning Li, Songzhu Luo, Yunjuan Ren, Jian Ma, Shufen Tan, Wei Xu, Justin Zhu Yeow Seow, Ruijin Meng, Chi Zhang, Jinhu Yang"
+        ],
+        "doi": "10.1002/advs.78773",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ]
+  }
+}
