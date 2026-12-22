@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T21:16:16.563977+00:00",
+  "total_journals": 1,
+  "total_articles": 1,
+  "journals": {
+    "Journal of Bacteriology": [
+      {
+        "title": "The evolving biology of type VI secretion: from structural architecture and effector function to predictive principles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43226634/",
+        "pub_date": "2026-12-23",
+        "authors": [
+          "Dong T"
+        ],
+        "doi": "10.1128/jb.00488-26",
+        "journal": "Journal of Bacteriology",
+        "source": "pubmed",
+        "pmid": "43226634",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "The type VI secretion system (T6SS) is a phage-tail-derived contractile injection machine that delivers diverse cargos into bacterial and eukaryotic cells, shaping microbial competition and host-microbe interactions. Over the past two decades, the field has progressed from a virulence-associated secretion pathway to a mechanically driven injection machine, from isolated toxins to diversified effector arsenals and competitive cargo-loading networks, and from static structure characterization to spatially regulated dynamic assembly. These advances reveal that T6SS functions are not intrinsically antibacterial or anti-eukaryotic, but depend on cargo repertoire, target physiology, and ecological context. Recent discoveries on condensates further reveal that T6SS biogenesis is spatially and temporally organized. Here, we revisit the conceptual transitions that have shaped the field and discuss how emerging biophysical principles may be central to understanding and engineering T6SS functions."
+      }
+    ]
+  }
+}
