@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:12:59.207343+00:00",
+  "total_journals": 5,
+  "total_articles": 30,
+  "journals": {
+    "Journal of Evolutionary Biology": [
+      {
+        "title": "Does sexual trait expression reflect adaptation in a wild insect?",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43008279/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Rodríguez-Muñoz R",
+          "Hopwood P",
+          "Tregenza T"
+        ],
+        "doi": "10.1093/jeb/voag125",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "43008279",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sexual selection has the potential to accelerate adaption if males that are better adapted to the environment are more likely to mate. This requires that a male's degree of environmental adaptation is reflected in his expression of secondary sexual traits. To test this hypothesis, we created a population of crickets in a meadow in N. Spain where half of the individuals were expected to be well adapted to the local environment and half poorly adapted. We achieved this by replacing all the crickets in the natural population with individuals derived from replicate independent source populations. Half of the introduced crickets had parents from low altitude environments similar to the experimental meadow. The other half had parents from high altitude environments to which genetic adaptation in traits has previously been identified. After tagging every adult, we observed the lives of these common-garden-reared and either genetically well-adapted or poorly adapted individuals. Using video from a network of 140 day/night cameras, we were able to quantify sexual trait expression, mating success, lifespan, and developmental timing. We observed differences between crickets from high and low altitudes in the date that they reached adulthood according to where they were reared. There were also complex interactions between genetic background, rearing environment, and trait expression that affected mating success. However, contrary to the theory, we did not find any convincing evidence for differences in sexual trait expression between well-adapted and poorly adapted males."
+      },
+      {
+        "title": "Experimental evolution of Chlamydomonas reinhardtii in fluctuating versus constant temperature stress.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42925308/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Harry-Paul YY",
+          "Ness RW"
+        ],
+        "doi": "10.1093/jeb/voag120",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42925308",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Human-driven climate change has amplified the magnitude and reduced the predictability of natural environmental fluctuations. Temperature, a major physiological stressor, is rising in both its mean and the frequency of extremes. Understanding how organisms adapt to shifts in both thermal mean and variability is therefore critical for predicting their performance under future climates. Here, we investigated the standing variation in thermal optima of ten Chlamydomonas reinhardtii strains from a broad geographic sample. We then experimentally evolved one strain for ∼900 generations under three distinct temperature stress conditions: cold, hot and fluctuating. We found that those grown in constant environmental conditions became specialized to their environment of 20°C or 37°C. Contrary to our prediction that adaptation to fluctuating temperatures would compromise fitness at each extreme, those evolved in a fluctuating regime performed comparably to the specialists, suggesting no long-term cost of this generalist phenotype. We also tested the prediction that replicate lines evolved in a fluctuating regime may diverge from one another more than temperature specialists, but found no difference in the amount of among-line variance between growth regimes. Overall, despite our predictions that a fluctuating regime would hinder adaptation, we found a high degree of adaptability even when evolved in a variable environment."
+      },
+      {
+        "title": "Artificial selection for enhanced flight propensity in an invasive species (Ceratitis capitata) reveals minimal trade-offs.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42925149/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Bosua HJ",
+          "Singh S",
+          "Karsten M",
+          "Terblanche JS"
+        ],
+        "doi": "10.1093/jeb/voag114",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42925149",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Enhanced flight propensity may facilitate range expansions with implications for evolutionary potential, population dynamics, and species invasions, but enhanced movement capacity is largely expected to incur fitness costs or lead to tradeoffs. This study investigated artificial selection for flight propensity in a highly invasive agricultural fruit pest, the Mediterranean fruit fly (Medfly), Ceratitis capitata under laboratory conditions. A selection filter was applied for four to five generations of C. capitata to select for the fastest (and as a reference group the most lethargic) flyers. Individuals that were able to rapidly overcome a flight barrier were termed \"Flyers,\" while philopatric individuals were referred to as \"Nonflyers.\" Flight propensity was quantified using flight performance measurements, whereas walking speed was used as a measurement of locomotor activity. Reproductive traits, thermal performance (i.e., chill coma recovery and heat knockdown time), and desiccation and starvation resistance were assessed for potential physiological trade-offs that may be associated with increased flight propensity. Flight performance trials showed that Flyers performed significantly better than Nonflyers after four to five generations of selection, with only female Flyers showing an increased body mass compared to Nonflyers. Cold stress-resistance was the only trait where Nonflyers outperformed Flyers, while thermal tolerance and fecundity traits remained similar between Flyers and Nonflyers. These findings demonstrated that it may be possible to select for enhanced flight propensity without incurring substantial performance or life-history costs. The ability to improve flight performance with minimal costs could be a key factor contributing to the success of invasive species, such as the Mediterranean fruit fly."
+      },
+      {
+        "title": "Retraction and replacement of: Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42872464/",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1093/jeb/voag063",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42872464",
+        "translation": null,
+        "article_type": "Retraction Notice",
+        "abstract": null
+      },
+      {
+        "title": "Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42872463/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Smith SH",
+          "Kukowka S",
+          "Böhne A"
+        ],
+        "doi": "10.1093/jeb/voag062",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42872463",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sex chromosomes are theorized to stop recombining and become fixed, yet many taxa show ambiguous genomic signals of sex consistent with either continuous recombination or sex chromosome turnover. Elucidating the basis of sex chromosome conservation or alternatively, turnover, requires comparative studies among natural populations with shared evolutionary histories. The African Great Lake radiations of cichlid fishes display an outstanding propensity to rapidly evolve novel sex-linked regions, yet older cichlid lineages external to these radiations seem to show conservation of a few sex chromosomes. Here, we studied sex-determining regions of species uniquely representing 2 older lineages within Lake Tanganyika: Oreochromis tanganicae (Oreochromini) and Tylochromis polylepis (Tylochromini). Using a combined SNP- and kmer-based approach, we confirm a ZW system on linkage group (LG) 3 in O. tanganicae, but not the previously proposed sex-determining gene. However, in T. polylepis, no clear region of sex association could be identified, although kmer-based analyses point towards LG12 as a candidate sex chromosome. Additionally, we investigated 4 other species from older, non-East African radiation lineages and confirmed LG3 to be frequently associated with sex, but also found stronger signals of sex association on different chromosomes not previously discovered. Combined, these results suggest that homomorphic sex chromosomes are a feature of African cichlids at large. LG3 frequently harbours regions of sex linkage, but is often polygenic with more strongly sex-linked regions on other chromosomes, possibly denoting its ancestral function as sex determining across African cichlids, that leaves traces as novel sex-determining regions emerge. Our investigation captures this in a phylogenetic context, from emergence to fixation, or turnover to a new sex chromosome."
+      },
+      {
+        "title": "Comparing mating systems and the strength of sexual selection across three congeneric species of pipefish spanning the continuum of sexual dimorphism.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42867220/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Tosto NM",
+          "Rose E",
+          "Mason HD",
+          "Flanagan SP"
+        ],
+        "doi": "10.1093/jeb/voag112",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42867220",
+        "translation": null,
+        "article_type": "Comparative Study",
+        "abstract": "The strength of sexual selection is often linked to the genetic mating system and is thought to be a driving force in the evolution of sexual dimorphism. Here, we compared selection between males and females across three closely related species: the dusky (Syngnathus floridae), Northern (S. fuscus), and Gulf (S. scovelli) pipefishes, using new and previously published datasets. These three species exhibit male pregnancy but vary in mating systems and sexual dimorphism, enabling us to test if (i) the species differ in their opportunities for pre- and post-copulatory selection, (ii) females demonstrate a steeper Bateman gradient in polyandrous species, and (iii) sexually dimorphic traits are targets of selection. We quantified pre- and post-copulatory selection using a variance decomposition of the opportunity of selection, Bateman gradients, and selection differentials on snout-vent length. Pre-copulatory fitness was estimated with genetic mating success and post-copulatory fitness with the number of eggs stored and proportion of developed eggs. We found polygynandrous species had higher opportunities for selection in both sexes than the polyandrous species, S. scovelli. Despite S. scovelli showing large sex differences in the opportunity for selection and selection differentials, Bateman gradients varied little between sexes and across species. Pre-copulatory selection accounted for the largest opportunity for selection across all three species; however, we identified potential sexually antagonistic selection acting on body size in S. floridae and S. fuscus, and a trade-off between pre- and post-copulatory selection for female S. fuscus and S. scovelli. Overall, the largest differences emerged between polygynandrous and polyandrous species, with potential trade-offs across episodes of selection."
+      },
+      {
+        "title": "Mechanical isolation emerges from individual-level morphological covariation under reinforcement.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42852736/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ordaz-Morales JE",
+          "Stand-Pérez M",
+          "Juárez-Jiménez AL",
+          "Ballén-Guapacha AV",
+          "Chávez-Ríos JR",
+          "Cordero-Rivera A",
+          "Sánchez-Guillén RA"
+        ],
+        "doi": "10.1093/jeb/voag109",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42852736",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mechanical isolation is often viewed as a discrete species-level premating barrier arising from divergence in reproductive morphology. However, whether such isolation reflects discrete species-level incompatibility or emerges from continuous variation in morphological matching among interacting individuals remains unclear. We investigated how reinforcement and sexual selection shape morphological compatibility between male grasping appendages and the corresponding female contact structures in the damselflies Ischnura elegans and Ischnura graellsii, and how this compatibility constrains heterospecific tandem formation. Using geometric morphometrics across allopatric and hybrid-zone populations, we quantified sex-specific evolutionary trajectories of reproductive traits. Females of I. elegans exhibited greater phenotypic change consistent with asymmetric reproductive character displacement. Female trajectories converged in morphospace during late secondary contact, whereas male trajectories showed weaker and less directional phenotypic change. Partial least squares analyses revealed asymmetric covariance between heterospecific male and female reproductive traits during late secondary contact, indicating that, despite overall divergence, some male-female trait combinations allow functional matching. Linking the major axis of heterospecific covariance to tandem success showed that the probability of tandem formation success depends asymmetrically on the degree of size mismatch between partners, and that this relationship differs between reciprocal crosses. Our results suggest that reinforcement reshapes species-level trait distributions, but the outcome of heterospecific interaction depends on morphological matching rather than between individual males and females."
+      },
+      {
+        "title": "An eco-evolutionary consumer-resource theory of host-microbe symbioses.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42849016/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Martignoni MM",
+          "Bordenstein SR",
+          "Karakoç C",
+          "Tyson RC",
+          "Brown SP",
+          "Garnier J"
+        ],
+        "doi": "10.1093/jeb/voag100",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42849016",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Symbiotic associations between microorganisms and hosts are universal, diverse, and dynamic. Yet, our ability to represent this complexity mathematically remains limited. We propose extending consumer-resource theory to incorporate evolutionary processes to advance our understanding of symbioses, from pairwise interactions to complex host-microbe assemblages. The resulting eco-evolutionary framework captures feedbacks between host-microbe interaction structure, biotic resource availability, and selection acting across biological scales. Importantly, this approach relaxes the assumption of separated ecological and evolutionary timescales so that both processes unfold simultaneously. The coupling between ecological and evolutionary dynamics allows key properties of symbioses, such as ecological dependence and functional integration, to emerge from evolving resource-mediated interactions, rather than being imposed a priori. We illustrate the framework with a mathematical model of mycorrhizal symbiosis. The proposed consumer-resource formulation provides a unified basis for linking ecological and evolutionary dynamics in host-microbe symbioses, with implications for both basic theory and applied management."
+      },
+      {
+        "title": "CpG islands are associated with conserved core functions and gene family evolution in vertebrates.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42847928/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Khan AA",
+          "Mustafa S"
+        ],
+        "doi": "10.1093/jeb/voag106",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42847928",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "CpG islands (CGIs) are key genomic features enriched in the promoters of vertebrate genes. Compared with cold-blooded animals, CGIs are markedly enriched in the promoters of warm-blooded animals and are present in the majority of mammalian housekeeping genes, highlighting their importance in transcriptional regulation. Although the distribution and physiological roles of CGIs are well characterized, their role in gene and genome evolution remains poorly understood. Here, we show that genes containing CGIs in their promoters (GCPs) are evolutionarily conserved, whereas non-GCP genes evolve under comparatively relaxed constraint. We further show that GCPs are predominantly associated with core cellular processes, including nuclear and metabolic functions, whereas non-GCP genes are enriched in specialized functions such as immune response and sensory perception. At the level of gene families, we observe phylogenetic heterogeneity among paralogs, with a preferential enrichment of GCPs in ancient, core-function genes and their depletion in more recently derived, specialized genes. Furthermore, we identify a relationship between gene family size and GCP frequency, with implications for both genome organization and evolutionary dynamics. We propose that the association of CGIs with gene conservation, together with their biased distribution among genes of different phylogenetic origins within gene families, may reflect the distinct regulatory and functional constraints acting on these genes rather than a direct causal effect of CGIs on gene conservation. Collectively, these findings provide new insights into the relationship between promoter CGIs, gene function, and vertebrate genome evolution."
+      },
+      {
+        "title": "Evolutionary and ecological determinants of complete moult duration and timing in European passerines.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42833634/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "de la Hera I",
+          "Torres-Sánchez M",
+          "Fandos G"
+        ],
+        "doi": "10.1093/jeb/voag101",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42833634",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Identifying the determinants that shape the duration and timing of avian moult is essential for understanding the evolution of moulting strategies and predicting life-cycle responses to ongoing environmental change. Although body size, migration distance, and breeding latitude have been proposed to explain interspecific variation in the annual complete moult among songbirds, breeding duration remains largely unexplored, and these factors have rarely been evaluated jointly within a phylogenetic comparative framework. We combined these four predictors in phylogenetically informed models to assess their effects on complete moult duration and timing across European passerines. Phylogenetic relationships did not explain variation in moult duration. Instead, migration distance, body mass, and breeding latitude had independent effects on summer moult duration. After accounting for these variables, species with longer breeding periods exhibited shorter moults. In contrast, moult timing was partially explained by phylogenetic structure, with no detectable effects of continuous predictors. These contrasting patterns suggest that the drivers of variation in moult duration and timing might differ. Contrary to previous parsimony-based reconstructions, maximum likelihood ancestral state reconstruction inferred winter moult as the ancestral state and detected relatively few transitions to summer moult, likely limiting statistical power to detect ecological effects on moult timing. Overall, our results provide a comparative assessment of the determinants of summer moult duration in European passerines and preliminary support for winter moult as the ancestral state. Broader phylogenetic sampling is needed to further test this latter possibility, which, if confirmed, could prompt a reassessment of prevailing interpretations of moult timing evolution."
+      },
+      {
+        "title": "Macroevolutionary patterns of chromosomal rearrangements in Siluriformes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42833630/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sornchai K",
+          "Chaianunporn T",
+          "Panthum T",
+          "Kraichak E",
+          "Muangmai N",
+          "Duengkae P",
+          "Matsuda Y",
+          "Singchat W",
+          "Srikulnath K"
+        ],
+        "doi": "10.1093/jeb/voag103",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42833630",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Chromosomal rearrangement is a primary driver of speciation. The macroevolutionary forces governing diversification, however, remain poorly understood. This study aimed to elucidate the mechanisms of karyotypic evolution across Siluriformes (catfish), with an emphasis on the genomic plasticity of Clarias. Using a dataset of 86 species, we integrated continuous and discrete evolutionary models to evaluate the ancestral chromosomal states and tempo of karyotypic diversification. Our results revealed a basal Siluriform karyotype of n = 27, followed by 13 phylogenetic rate shifts that caused saltational transitions in diploid chromosome numbers (24-100) and fundamental chromosome numbers (NF = 40-136). Phylogenetic generalized least squares and Ornstein-Uhlenbeck modelling indicated that karyotypic trait evolution in Siluriformes is better described by an Ornstein-Uhlenbeck process than by neutral Brownian motion, indicating a tendency towards a model-inferred optimum. We identified a transition of haploid chromosome numbers from 27 to 28 in the African Clarias root, consistent with the hypothesis that chromosomal rearrangements may act as a recombination suppressor and facilitate semipermeable reproductive barriers in Clarias. This result indicates that fertile interspecific hybrid occurs between species with different karyotypes in Clarias, supporting a model of speciation with gene flow. By reconciling speciational bursts with selective constraints, this study provides a robust framework for understanding the complex genomic landscapes of teleosts and highlights the ecological role of karyotypic diversity in shaping catfish diversification."
+      },
+      {
+        "title": "Spatiotemporal variation of the chick mass-brood size trade-off in the little owl.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42832044/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ambielle B",
+          "Gamelon M",
+          "Criscuolo F",
+          "Hameau O",
+          "Lecomte M",
+          "Millon A",
+          "Scaar B",
+          "Seve D",
+          "Bleu J"
+        ],
+        "doi": "10.1093/jeb/voag098",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42832044",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Resources are limited and cannot be used for multiple functions simultaneously, leading to trade-offs between life-history traits. The detection of such trade-offs depends on resource acquisition (total amount of resources) and allocation (distribution of resources between traits). When among-individual variation in acquisition exceeds that of allocation, trade-offs tend to be masked. The availability of food resources is shaped by environmental conditions, and thus is likely to vary over time and space. Thus, notable differences can arise in the strength but also the detection of trade-offs within a single species. Yet, studies spanning multiple years and assessing trade-offs among several natural populations within an acquisition-allocation framework remain relatively limited. We studied the well-known chick mass-brood size trade-off in more than 2,000 broods in three populations of little owl (Athene noctua) during 11 years, to better understand spatiotemporal changes in life-history trade-offs. We found that the negative correlations between brood size and chick mass were detected in most but not all years in the three populations. The larger the variation in allocation compared to variation in acquisition, the more pronounced the trade-off was, and the pattern was similar for all populations. These results indicate that trade-offs are detectable among individuals across different ecological conditions, and that the detection is strongly influenced by the variance in acquisition. A promising avenue of research would be to include intrinsic factors known to influence chick mass-brood size trade-offs, such as maternal age, breeding experience, or body condition."
+      },
+      {
+        "title": "Pupal colour plasticity as a strategy against desiccation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42831887/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sharma BB",
+          "Rajpurohit S",
+          "Kodandaramaiah U"
+        ],
+        "doi": "10.1093/jeb/voag099",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42831887",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Terrestrial insects are vulnerable to desiccation. Because insects lose most water through cuticular evaporation, cuticular traits strongly influence desiccation tolerance. Individuals with greater cuticular melanisation, i.e., darker ones, are hypothesised to tolerate desiccation better than less melanised ones. In many butterflies, pupal colour is plastic-individuals pupating on leaves tend to be greener, while those that pupate away from leaves (off-leaf), such as on tree bark or defoliated twigs, tend to be browner. Brown pupae are hypothesised to have more cuticular melanin and are expected to experience higher desiccation stress than leaf-borne green pupae. Thus, plasticity in pupal melanisation may be an adaptation against desiccation. We tested this in the butterfly Eurema blanda. We demonstrate that individuals pupating on on-leaf substrates are greener than those pupating on off-leaf substrates, and that desiccation stress is higher in the off-leaf substrates, a microenvironment typical of brown pupae, than in typical green pupae. Using Raman spectroscopy, we show that brown, but not green, pupal cuticles contain melanin. Following this, we obtained greener and browner pupae by manipulating substrate colour. When subjected to desiccation stress, browner pupae survived better than greener ones. There was no correlation between pupal colour and survival in the absence of desiccation stress. Melanisation did not correlate with water loss, suggesting that melanisation helps tolerate desiccation through physiological mechanisms not directly related to water loss reduction. Our findings reveal an additional, adaptive value of pupal colour plasticity, a trait that has been studied primarily from an anti-predatory perspective."
+      },
+      {
+        "title": "Disentangling local adaptation and phenotypic plasticity in traits associated with altitude and temperature in widespread tropical butterflies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42775891/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Nguyen TTT",
+          "Salazar-Carrion PA",
+          "Smith SH",
+          "Gavilanes KG",
+          "Guachamin-Rosero M",
+          "Montejo-Kovacevich G",
+          "Richardson LB",
+          "Jiggins CD",
+          "Bacquet CN",
+          "Nadeau NJ"
+        ],
+        "doi": "10.1093/jeb/voag093",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42775891",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Climatic stratifications, in particular differences in temperature, occur along altitudinal clines. Understanding divergence across these regions can give insight into speciation and diversification, as well as how species may respond to climate change scenarios. Most past research has focused on temperate regions, yet year-round stable temperatures in the tropics make altitudinal temperature variation more pronounced and increase the likelihood of local adaptation across relatively narrow gradients. Here we investigate how genetics and the environment influence a wide range of traits in two widespread neotropical butterfly species, Heliconius erato and Heliconius melpomene, which occur across an altitudinal cline in the Andes. Using \"common garden\" rearing of over 1,000 offspring from over 70 wild females caught along an altitudinal gradient, as well as rearing of populations from either end of the altitudinal range in their reciprocal temperature environments, we investigate genetic, environmental and gene-by-environment interaction effects on developmental, morphological, and thermal tolerance traits. We find parallel divergence in wing colour in both species, with darker colours at higher altitude, consistent with a role in thermoregulation. We also find evidence for gene-by-environment interactions: In H. erato we found local differences in heat acclimation response, with increased heat knock-out times at higher rearing temperatures found only in low altitude populations, which are exposed to the hottest temperatures. We find evidence for heritable genetic variation in most traits measured, with positive implications for adaptation to climate change, although our results suggest that selection may not act in a straightforward way on these traits."
+      },
+      {
+        "title": "A framework for integrating natural and sexual selection within and across generations of biphasic eukaryotic life cycles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42642038/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Purchase CF",
+          "Evans JP",
+          "Roncal J"
+        ],
+        "doi": "10.1093/jeb/voag078",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42642038",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "An alternation between diploid and haploid phases is universal among sexual eukaryotes, with three kinds of biphasic life cycle distinguished by the presence or absence of mitosis in each phase. Across these biphasic cycles, \"narrow-sense\" natural selection and sexual selection occur in both phases. These opportunities for selection arise from variation in the phenotypes of individuals and influence the evolutionary trajectories of populations. However, selection concepts are not equally understood or applied to different cycles, and the same terms have different meanings for universal processes. Here, we provide a conceptual framework that transcends taxonomic groups and unifies the entire selection landscape within and across the diploid and haploid phases. Within a biphasic cycle, selection opportunities are modified by within-phase two-way interactions, and across-phase one-way bridges, where selection in one phase is tethered to a given genotype's phenotypic experience in the previous phase. From this, we define four types of parental effect throughout a wide conceptual context, expanding on the conventional definition of a connection crossing two circuits of the cycle from diploid to diploid. Examples traversing sexual eukaryotes for each interaction and bridge are presented with the aim to highlight knowledge gaps and inspire new research in different taxa."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Geographic variation in host defence chemistry shapes symbiotic fungal function across a bark beetle host range.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233697/",
+        "pub_date": null,
+        "authors": [
+          "Liu Y",
+          "Han C",
+          "Ishangulyyeva G",
+          "Shao Z",
+          "Zhang D",
+          "Zhao X",
+          "Erbilgin N"
+        ],
+        "doi": "10.1016/j.micres.2026.128908",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233697",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Plant defence chemistry can influence insect-host interactions by affecting microbial symbiont growth and metabolism, but how these responses correspond across host environments remains unclear. We exposed three geographically distinct isolates of the mountain pine beetle symbiont Grosmannia clavigera to six reconstructed monoterpene profiles representing lodgepole, ponderosa, whitebark, and jack pine. We quantified fungal biomass, residual monoterpenes, and volatiles in culture medium and characterized intracellular metabolomes under four representative profiles. Growth inhibition did not consistently correspond to monoterpene depletion. Lodgepole and ponderosa pine profiles from Oregon strongly suppressed growth, but monoterpene reductions were more widespread under ponderosa pine from Oregon. Responses to whitebark pine differed markedly among isolates. All three isolates grew under the tested profile from jack pine, a novel beetle host, although median biomass was 4-42% lower than in the corresponding solvent-only controls. This growth occurred with limited monoterpene depletion and selective increases in residual compounds, indicating that tolerance need not require broad depletion of host defences. Host chemistry primarily structured volatile composition, whereas host profile and isolate identity contributed comparably to intracellular metabolome variation. Metabolic responses involved nucleotide and cofactor metabolism and isolate-dependent differences in metabolites associated with cellular protection. The three isolates showed no consistent growth advantage under profiles representing hosts from their regions of origin. These findings show that growth tolerance alone does not capture the broader physiological and metabolic responses of fungal symbionts to host defences. Such functional flexibility may help maintain insect-fungus symbioses across chemically distinct hosts and facilitate expansion to novel hosts."
+      },
+      {
+        "title": "Mycobacterium tuberculosis PknG protein negatively regulates type I IFN responses by promoting the interaction between PDCD6 and STING.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233698/",
+        "pub_date": null,
+        "authors": [
+          "Xu H",
+          "Pan C",
+          "Xue M",
+          "Yi Z",
+          "Xu Y",
+          "Huang M",
+          "Li S",
+          "Zhang G"
+        ],
+        "doi": "10.1016/j.micres.2026.128901",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233698",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Type I interferons (IFN-I) play critical yet multifaceted roles in tuberculosis (TB) pathogenesis; however, the molecular mechanisms by which secreted proteins of Mycobacterium tuberculosis (Mtb) modulate IFN-I signaling remain poorly defined. In a functional screen of 183 proteins secreted by Mtb, we identified protein kinase G (PknG) as a potent suppressor of cGAS-STING-triggered IFN-I production. Genetic deletion of pknG markedly enhanced IFN-I responses during Mtb infection, and this immunosuppressive activity was strictly dependent on the kinase domain of PknG. Mechanistically, PknG directly interacts with the host protein programmed cell death protein 6 (PDCD6), promotes assembly of the PDCD6-STING complex, and blocks perinuclear translocation of STING, thereby attenuating activation of downstream IFN-I signaling. Collectively, our findings uncover a previously unrecognized role of Mtb PknG in modulating host immunity through targeting PDCD6 to inhibit IFN‑I production."
+      },
+      {
+        "title": "Characterization of two major groups of plasmids from Edwardsiella tarda isolated from Chinese bullfrog farms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233699/",
+        "pub_date": null,
+        "authors": [
+          "Kalinina V",
+          "He Q",
+          "Chen M",
+          "Zhuang M",
+          "Li B",
+          "Liu X",
+          "Siame BA",
+          "Chen L",
+          "Leung KY"
+        ],
+        "doi": "10.1016/j.micres.2026.128895",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233699",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Intensive aquaculture systems, such as Chinese bullfrog farms, are hotspots for the emergence and spread of antibiotic resistance genes (ARGs) due to the overuse of antibiotics. Edwardsiella tarda is a common bacterium of aquatic environments that carries distinct plasmids that differ from other Enterobacterales. Conjugative plasmids can rapidly mobilize and disseminate ARGs through type IV secretion systems. A comparative analysis of 385 publicly available Edwardsiella plasmids identified 58 plasmids that belonged to plasmid taxonomic unit 1 (PTU1). These plasmids shared an IncFII backbone (incFIIrepA), 22 genes of tra/trb (transfer)-associated T4SS cluster, a fertility inhibition gene finO, and 2 protein-coding genes with unknown functions. PTU1 was further divided into three subtypes (PTU1-1, 1-2, and 1-3). Two plasmids (pGT45-1 and pGT163-1), previously isolated from frog farms were further characterized as representatives of PTU1-1 and 1-3, respectively. pGT45-1 carries multiple ARGs and has high inter- and intra-species transfer efficiency. Targeted one-step gene inactivation of pGT45-1 revealed six novel genes that reduced conjugation efficiency by approximately 2 log units. pGT163 also carries multiple ARGs but does not demonstrate any detectable transfer activity. Transposon mutagenesis of E. tarda GT163 strain identified four putative biofilm-associated loci, comprising one plasmid-borne and three chromosomal determinants. The plasmid determinant was localized in a transposase-coding gene upstream of a pap fimbrial operon. This is the first report that uses a PTU-based classification of Edwardsiella plasmids. Since biofilms are ideally suited to the exchange of genetic material, our findings suggest that plasmids actively contribute to ARG dissemination and possibly to biofilm-associated persistence."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Oxygen-stratified niches shape multiple PAH biodegradation pathways in aerobic granular sludge treating shale gas flowback and produced water.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233532/",
+        "pub_date": null,
+        "authors": [
+          "Ding A",
+          "Hou Z",
+          "Quan L",
+          "Tong Y",
+          "Yao W",
+          "Yang D",
+          "Pan J",
+          "Lu P"
+        ],
+        "doi": "10.1016/j.watres.2026.127593",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233532",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aerobic granular sludge (AGS) represents a promising approach for treating shale gas flowback and produced water (FPW), a complex wastewater in which polycyclic aromatic hydrocarbon (PAH) are a major environmental concern. However, the microscale mechanisms underlying PAH biodegradation within the oxygen-stratified structure of AGS remain unclear. In this study, microsensor profiling, physical slicing, and metagenomic analysis were combined to construct a functional potential of mature AGS granules cultivated with FPW. The results showed that mature FPW-AGS achieved stable degradation of representative PAH. 70% of granules developed oxygen-stratified niches, including an outer aerobic zone approximately 498 μm thick, an anoxic zone, and an anaerobic core. Granules with limited oxygen diffusion resulted in oxygen-stratified niches with distinct microbial community and functional potential. The aerobic zone, dominated by Azoarcus and Thauera, showed genetic potential for oxygen-dependent PAH degradation through ring dihydroxylation and cleavage and contained higher levels of compatible solutes. The anoxic zone, enriched with Iodidimonas and Defluviicoccus, showed genetic potential to high-molecular-weight PAH degradation and Na⁺-based ion pumps. Defluviicoccus and Nitratireductor predominated in the anaerobic core, where methylation-associated activation was proposed as a potential initial step in PAH transformation and K⁺ transport genes suggested a potential role in osmotic balance. Batch experiments revealed distinct naphthalene degradation dynamics and intermediate consistent with aerobic dihydroxylation in the outer layer, phthalate-associated transformation in the anoxic zone, and possible methylation-associated activation in the anaerobic core. These findings deepen the understanding of PAH biodegradation within AGS and support FPW treatment based on AGS technology."
+      },
+      {
+        "title": "Janus aerogel with strong interfacial bonding for solar‑driven interfacial evaporation and synergistically enhanced adsorption‑photocatalytic removal of phosphorus and antibiotics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233530/",
+        "pub_date": null,
+        "authors": [
+          "Zheng Q",
+          "Liu H",
+          "Wei Y",
+          "Zhang X",
+          "Tan J",
+          "Zhao H",
+          "Li J",
+          "Zhang P",
+          "Huang Y",
+          "Lai X",
+          "Li Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127594",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233530",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The escalating challenges of freshwater scarcity, eutrophication, and antibiotic pollution-particularly in coastal regions-pose interconnected threats to both ecosystems and public health. However, addressing these multifaceted threats remains a formidable challenge. In this study, a self-floating Janus aerogel J-CAGE was constructed by secondary crosslinking of two colloids with different incompletely crosslinked states, enabling simultaneous solar-driven interfacial evaporation and synergistically enhanced adsorption-photocatalytic removal of phosphorus and antibiotics. J‑CAGE featured a hydrophobic top layer with efficient photothermal conversion and a hydrophilic bottom layer with sustained water supply, endowing it with favorable salt resistance and a significantly reduced water evaporation enthalpy (1105.70 J/g), and it achieved a high evaporation rate of 3.43 kg m-2 h-1 in 3.5 wt% NaCl water under one-sun illumination. J‑CAGE exhibited removal rates of 81.31% for phosphorus and 92.10% for tetracycline. Furthermore, the interfacial evaporation process not only enhanced pollutant mass transfer and reaction kinetics but also promoted the migration and separation of photogenerated carriers, accelerating phosphorus adsorption and tetracycline photodegradation. The successful integration of high evaporation efficiency and multi-pollutant removal performance in J‑CAGE offers a sustainable strategy for addressing water scarcity and wastewater treatment, while also providing a new approach for the design of multifunctional Janus aerogels."
+      },
+      {
+        "title": "Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233531/",
+        "pub_date": null,
+        "authors": [
+          "Liu J",
+          "Ma Y",
+          "Jiang Y",
+          "Jiang Z",
+          "Tang X",
+          "Tang CJ"
+        ],
+        "doi": "10.1016/j.watres.2026.127580",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233531",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Enhanced biological phosphorus removal (EBPR) often fails to meet stringent effluent phosphorus limits under carbon-limited conditions. It is because canonical polyphosphate-accumulating organisms (PAOs) depend strongly on organic carbon to support excess phosphorus uptake. Recently, sulfur-supplemented and sulfur-rich systems have demonstrated sustained phosphorus removal at lower carbon inputs. These observations have been attributed to sulfur-associated PAOs (S-PAOs), which are organisms that couple polyphosphate (polyP) cycling with sulfur redox transformations. However, sulfur-associated phosphorus removal is not equivalent to S-PAO metabolism. Similar system-level removal outcomes can arise from intracellular sulfur-polyP coupling, sulfur-driven interactions among community members, or sulfur-induced physicochemical phosphorus retention. By critically reassessing the physiological and metabolic evidence for reported S-PAO candidates, this review develops an evidence-tiered framework for evaluating intracellular sulfur-polyP coupling. We further examine how environmental factors (e.g., temperature, pH, carbon composition, and sulfur speciation) shape these competing routes, and finally we propose a minimum validation package integrating phosphorus and sulfur mass balances, lineage-resolved identification, single-cell polyP dynamics, and phosphorus fractionation. The proposed mechanism and evidence-tiered identification framework aims to provide a basis for elucidating sulfur-phosphorus biogeochemical coupling. Overall, this review distinguishes alternative phosphorus-removal pathways, thereby guiding targeted regulation of microbial and physicochemical phosphorus transformations to reduce organic carbon demand and improve the stability of phosphorus removal."
+      },
+      {
+        "title": "Regime-dependent chlorophyll a sensitivity to drawdown in a drinking-water reservoir.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233527/",
+        "pub_date": null,
+        "authors": [
+          "Askar A",
+          "Li H",
+          "Andersen TK",
+          "Geng J"
+        ],
+        "doi": "10.1016/j.watres.2026.127586",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233527",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Water-level drawdown is a growing concern for drinking-water reservoirs under intensifying drought, yet quantifying its direct water-quality effect is confounded by concurrent changes in inflow, meteorology, and external loading. Whether a single drawdown threshold exists, or whether sensitivity itself shifts with hydrological regime, has therefore remained unresolved. Using a calibrated one-dimensional hydrodynamic-biogeochemical model (GOTM-WET) of a subtropical drinking-water reservoir, we ran 88 controlled scenarios across four hydrologically contrasting years while holding forcing, inflow, and inflow nutrient concentrations fixed within each year. No universal within-year chlorophyll a breakpoint emerged. Instead, the principal nonlinearity was a shift in drawdown sensitivity among regimes: summer mean chlorophyll a declined with increasing annual mean water level at -0.79 µg L-1 m-1 in a typical year and -2.31 µg L-1 m-1 in a dry year. This 2.9-fold amplification tracked a 4.4-fold increase in the sensitivity of hydraulic retention time to water level, implying that drawdown sensitivity may amplify where inflow becomes small relative to storage. In a wet year dominated by episodic external loading, the net water-level effect across the full operating range was weak. A complementary analysis further revealed that removing antecedent drought reduced the magnitude of the following-year response slope by about 35%, whereas antecedent wet conditions had negligible carry-over. Drawdown risk in drinking-water reservoirs therefore depends on hydrological regime and antecedent conditions rather than a fixed water level threshold."
+      },
+      {
+        "title": "Geological controls on the formation of saturated-zone PFAS plumes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233529/",
+        "pub_date": null,
+        "authors": [
+          "Wallis I",
+          "Partington D",
+          "Ortega-Tong P",
+          "Moore C",
+          "Davis GB",
+          "Rayner J",
+          "Navarro DA",
+          "Prommer H"
+        ],
+        "doi": "10.1016/j.watres.2026.127539",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233529",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) form persistent groundwater plumes that commonly extend kilometres from source areas, often substantially exceeding conventional hydrocarbon plumes. Understanding the controls on macroscale PFAS transport in groundwaters remains a key challenge for risk assessment and remediation design. Here, a high-resolution dataset from an AFFF-impacted aquifer is used to investigate the controls on kilometre-scale PFAS transport through process-based modelling and uncertainty analysis. The aquifer is representative of heterogeneous groundwater systems, with hydraulic conductivities spanning several orders of magnitude. PFAS distributions are highly asymmetric, with substantial mass retention near source zones, alongside extensive downgradient spreading at low concentrations. Multiple-point geostatistics was used to construct high-resolution hydrostratigraphic realisations conditioned to bore logs. Hydrochemical tracers and groundwater age indicators (δ²H, δ¹⁸O, ³H) document groundwater velocities spanning at least two orders of magnitude, consistent with simulations showing that PFAS migration is controlled primarily by hydraulically connected high-permeability pathways rather than the bulk aquifer matrix. Connectivity of high-conductivity lithologies emerges as the key control on distal PFAS occurrence. The study highlights that PFAS' persistence and relative mobility in groundwater increases the likelihood of plumes encountering subsurface heterogeneity, leading to more complex spreading patterns including low-concentration plumes extending far beyond source zones. Consequently, reliable transport predictions rely more heavily on explicit representation of geological complexity, compared to attenuated classical organic pollutants. Simulations further indicate that mass transfer between advection-dominated high-permeability pathways and diffusion-dominated low-permeability domains limits the effectiveness of pump-and-treat strategies, whereas source-zone treatment likely provides greater reductions in long-term groundwater mass discharge."
+      },
+      {
+        "title": "Multi-decadal groundwater quality evolution across Denmark: Disentangling climatic, anthropogenic and hydrogeochemical drivers.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233528/",
+        "pub_date": null,
+        "authors": [
+          "Xenakis GI",
+          "Jessen S",
+          "Koch J",
+          "Thorling L",
+          "Podgorski J",
+          "Berg M",
+          "Kazmierczak J"
+        ],
+        "doi": "10.1016/j.watres.2026.127556",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233528",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Groundwater quality is increasingly influenced by climate change and anthropogenic pressures, yet distinguishing their respective impacts from natural hydrogeochemical evolution remains a major challenge for sustainable groundwater management. Here, we assess multi-decadal changes in groundwater temperature, water levels, carbonate-system parameters, major ions, and redox-sensitive constituents using more than 2.8 million groundwater observations collected since 1988 from Denmark's nationwide groundwater-monitoring network. During 1988-2024, groundwater temperature observations increased by ∼0.65 °C nationally, with the strongest warming in shallow and young groundwater. Increasing pCO2 and HCO3-, together with declining pH and O2, indicate substantial hydrogeochemical change. Comparison with PHREEQC simulations showed that warming alone could not reproduce these changes. Shallow and young groundwater exhibited declining NO3- and SO42- concentrations, whereas deeper and older groundwater generally showed stable or increasing concentrations, consistent with delayed responses to historical loading. Groundwater mineralization increased, while redox-sensitive constituents showed heterogeneous, limited responses. The observed patterns are most consistent with enhanced soil-derived CO2 inputs, weathering, and spatially variable redox processes, while groundwater warming acts as a secondary factor. Contrasting responses between depth and age groups highlight the importance of groundwater travel times and legacy effects in regulating groundwater quality and recovery. These results demonstrate how multi-decadal monitoring combined with groundwater age, depth, and hydrogeochemical process interpretation can help distinguish climate-related influences from anthropogenic and hydrogeochemical drivers of groundwater quality change. The findings and analytical framework are relevant to groundwater systems worldwide and may support groundwater management under changing environmental conditions."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234760/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Wen H",
+          "Chen J",
+          "Chen JP"
+        ],
+        "doi": "10.1021/acs.est.6c15315",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234760",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar-1 and a Cl-/SO42- selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4-50.4%) > RATZ(20.4-26.5%) > RBPA(16.4-20.7%) > RNP(6.7-8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal."
+      },
+      {
+        "title": "Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234602/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sun Z",
+          "Luo H",
+          "Claus H",
+          "Welch D",
+          "Ma B",
+          "Mathur A",
+          "Mahmoud H",
+          "Mao T",
+          "Miller CC",
+          "Renaud J",
+          "Williamson RD",
+          "Montavon J",
+          "Blatchley ER 3rd"
+        ],
+        "doi": "10.1021/acs.est.6c09724",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234602",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies."
+      },
+      {
+        "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234586/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Niu Z",
+          "Xu M",
+          "Shi Z",
+          "Yang X",
+          "Yang Y"
+        ],
+        "doi": "10.1021/acs.est.6c10184",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234586",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Population movement and the spread of eyed needles across Ice Age Eurasia.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234686/",
+        "pub_date": null,
+        "authors": [
+          "d'Errico F",
+          "Wang Y",
+          "Goñi MFS",
+          "Doyon L",
+          "Li H",
+          "Chen F"
+        ],
+        "doi": "10.1016/j.scib.2026.12.015",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234686",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "A 1.5-million-year Paleolithic assemblage in central China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234685/",
+        "pub_date": null,
+        "authors": [
+          "Wang S",
+          "Xia W",
+          "Sun X",
+          "Zhang H",
+          "Wang X",
+          "Zhang G",
+          "Yi L",
+          "Lu H"
+        ],
+        "doi": "10.1016/j.scib.2026.12.002",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234685",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Fiber-optic seismic sensing reveals a lava-tube system recording episodic magma transport.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234684/",
+        "pub_date": null,
+        "authors": [
+          "Guan J",
+          "Cheng F",
+          "Li J",
+          "Xia C",
+          "Zhao K",
+          "Li J",
+          "Zhu X",
+          "Xia J",
+          "Tong P",
+          "Yao H",
+          "Chen L"
+        ],
+        "doi": "10.1016/j.scib.2026.11.027",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234684",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Basaltic lava tubes are commonly mapped as voids, yet their buried architecture can preserve one of the most direct records of how effusive eruptions organize, drain, and vertically build volcanic fields. The key obstacle is that the meter-scale conduit networks controlling this record are usually inaccessible. Here we show that ultra-dense distributed acoustic sensing (DAS) can convert an ordinary fiber-optic cable into a high-resolution seismic imaging array for resolving lava-tube architecture and constraining magma-transport evolution. In the Jingpo Lake Volcanic Field, northeastern China, DAS waveform imaging recovers the Shenyang main tube with LiDAR-validated void boundaries and resolves flank low-velocity-zone (LVZ) clusters that delineate a previously unmapped shallow distributary tube network. Beneath the tube, laterally persistent conduit-like LVZs are isolated by an intact lava layer and exhibit intermediate velocities between open cavities and host basalt, favoring their interpretation as modified, partly infilled buried paleo-conduits. The deeper conduit generation also shows larger imaged LVZ cross-sectional areas, coherent along-strike alignment, greater resistance in strength-reduction simulations, and a local tube-fed discharge estimate of 17.88±9.42 m3/s, compared with 3.15±1.66 m3/s for the shallow Holocene main tube. Integrated with regional chronostratigraphic and petrological constraints, these observations support a vertically accreted archive of episodic basaltic volcanism, in which an earlier high-capacity, channelized transport phase was overprinted by a later, lower-flux distributary Holocene system. Our study moves lava tubes from static exploration targets to quantitative records of magma-transport evolution and provides a transferable framework for hidden volcanic conduits on Earth and future lunar lava-tube characterization."
+      }
+    ]
+  }
+}
