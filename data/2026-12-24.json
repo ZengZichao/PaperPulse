@@ -1,9 +1,1134 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T11:12:59.207343+00:00",
-  "total_journals": 5,
-  "total_articles": 30,
+  "generated_at": "2026-12-24T21:04:43.495504+00:00",
+  "total_journals": 11,
+  "total_articles": 83,
   "journals": {
+    "eLife": [
+      {
+        "title": "The Digital Botanical Gardens Initiative",
+        "link": "https://elifesciences.org/articles/113476",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Plant Biology",
+        "abstract": "The Digital Botanical Gardens Initiative introduces a global, open-science framework for digitizing plant chemodiversity and related metadata in living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets generated from nearly 7,500 samples collected across five botanical gardens establish a foundation for scaling this effort across botanical collections worldwide."
+      },
+      {
+        "title": "Correction: Meisosomes, folded membrane microdomains between the apical extracellular matrix and epidermis",
+        "link": "https://elifesciences.org/articles/114123",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Cell Biology",
+        "abstract": null
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Population movement and the spread of eyed needles across Ice Age Eurasia.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234686/",
+        "pub_date": null,
+        "authors": [
+          "d'Errico F",
+          "Wang Y",
+          "Goñi MFS",
+          "Doyon L",
+          "Li H",
+          "Chen F"
+        ],
+        "doi": "10.1016/j.scib.2026.12.015",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234686",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "A 1.5-million-year Paleolithic assemblage in central China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234685/",
+        "pub_date": null,
+        "authors": [
+          "Wang S",
+          "Xia W",
+          "Sun X",
+          "Zhang H",
+          "Wang X",
+          "Zhang G",
+          "Yi L",
+          "Lu H"
+        ],
+        "doi": "10.1016/j.scib.2026.12.002",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234685",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Fiber-optic seismic sensing reveals a lava-tube system recording episodic magma transport.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234684/",
+        "pub_date": null,
+        "authors": [
+          "Guan J",
+          "Cheng F",
+          "Li J",
+          "Xia C",
+          "Zhao K",
+          "Li J",
+          "Zhu X",
+          "Xia J",
+          "Tong P",
+          "Yao H",
+          "Chen L"
+        ],
+        "doi": "10.1016/j.scib.2026.11.027",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43234684",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Basaltic lava tubes are commonly mapped as voids, yet their buried architecture can preserve one of the most direct records of how effusive eruptions organize, drain, and vertically build volcanic fields. The key obstacle is that the meter-scale conduit networks controlling this record are usually inaccessible. Here we show that ultra-dense distributed acoustic sensing (DAS) can convert an ordinary fiber-optic cable into a high-resolution seismic imaging array for resolving lava-tube architecture and constraining magma-transport evolution. In the Jingpo Lake Volcanic Field, northeastern China, DAS waveform imaging recovers the Shenyang main tube with LiDAR-validated void boundaries and resolves flank low-velocity-zone (LVZ) clusters that delineate a previously unmapped shallow distributary tube network. Beneath the tube, laterally persistent conduit-like LVZs are isolated by an intact lava layer and exhibit intermediate velocities between open cavities and host basalt, favoring their interpretation as modified, partly infilled buried paleo-conduits. The deeper conduit generation also shows larger imaged LVZ cross-sectional areas, coherent along-strike alignment, greater resistance in strength-reduction simulations, and a local tube-fed discharge estimate of 17.88±9.42 m3/s, compared with 3.15±1.66 m3/s for the shallow Holocene main tube. Integrated with regional chronostratigraphic and petrological constraints, these observations support a vertically accreted archive of episodic basaltic volcanism, in which an earlier high-capacity, channelized transport phase was overprinted by a later, lower-flux distributary Holocene system. Our study moves lava tubes from static exploration targets to quantitative records of magma-transport evolution and provides a transferable framework for hidden volcanic conduits on Earth and future lunar lava-tube characterization."
+      }
+    ],
+    "Current Biology": [
+      {
+        "title": "Over half of all species are national endemics",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01639-8?rss=yes",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Andrés Rodríguez-Zumbado, Thomas M. Brooks, Charlotte Boyd, Neil Cox, Eduardo Gallo-Cajiao, Frank Hawkins, Craig Hilton-Taylor, Michael Hoffmann, John Lamoreux, Nicholas B.W. Macfarlane, Russell A. Mittermeier"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Rodríguez-Zumbado et al. show that over half of the species in comprehensively assessed groups on the IUCN Red List are confined to a single country and are disproportionately threatened. National endemics are concentrated in few countries, underscoring the need for national action supported by international cooperation."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "Molecular dissection of protein complexes isolated from sections of human brain",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01452-2?rss=yes",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Tarick J. El-Baba, Corinne A. Lutomski, Jack L. Bennett, Sophie A.S. Lawrence, Sean A. Burnap, Frances I. Butroid, Olivia B. Ramsay, Titas Radzevičius, Di Wu, Haigang Song, Kenny L. Chan, Lyonna F. Parise, Eric M. Parise, Weston B. Struwe, James W. Murrough, Scott J. Russo, Carol V. Robinson"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Glutamate receptors assemble in distinct brain environments, but quantifying specific complexes and regional differences remains challenging. A native mass spectrometry workflow revealed the extent of mGluR2/3 heterodimerization in brain. In mouse and human regions, species-specific heterodimer abundance was revealed, enabling exploration of how receptor organization relates to psychiatric disease."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Oxygen-stratified niches shape multiple PAH biodegradation pathways in aerobic granular sludge treating shale gas flowback and produced water.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233532/",
+        "pub_date": null,
+        "authors": [
+          "Ding A",
+          "Hou Z",
+          "Quan L",
+          "Tong Y",
+          "Yao W",
+          "Yang D",
+          "Pan J",
+          "Lu P"
+        ],
+        "doi": "10.1016/j.watres.2026.127593",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233532",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aerobic granular sludge (AGS) represents a promising approach for treating shale gas flowback and produced water (FPW), a complex wastewater in which polycyclic aromatic hydrocarbon (PAH) are a major environmental concern. However, the microscale mechanisms underlying PAH biodegradation within the oxygen-stratified structure of AGS remain unclear. In this study, microsensor profiling, physical slicing, and metagenomic analysis were combined to construct a functional potential of mature AGS granules cultivated with FPW. The results showed that mature FPW-AGS achieved stable degradation of representative PAH. 70% of granules developed oxygen-stratified niches, including an outer aerobic zone approximately 498 μm thick, an anoxic zone, and an anaerobic core. Granules with limited oxygen diffusion resulted in oxygen-stratified niches with distinct microbial community and functional potential. The aerobic zone, dominated by Azoarcus and Thauera, showed genetic potential for oxygen-dependent PAH degradation through ring dihydroxylation and cleavage and contained higher levels of compatible solutes. The anoxic zone, enriched with Iodidimonas and Defluviicoccus, showed genetic potential to high-molecular-weight PAH degradation and Na⁺-based ion pumps. Defluviicoccus and Nitratireductor predominated in the anaerobic core, where methylation-associated activation was proposed as a potential initial step in PAH transformation and K⁺ transport genes suggested a potential role in osmotic balance. Batch experiments revealed distinct naphthalene degradation dynamics and intermediate consistent with aerobic dihydroxylation in the outer layer, phthalate-associated transformation in the anoxic zone, and possible methylation-associated activation in the anaerobic core. These findings deepen the understanding of PAH biodegradation within AGS and support FPW treatment based on AGS technology."
+      },
+      {
+        "title": "Janus aerogel with strong interfacial bonding for solar‑driven interfacial evaporation and synergistically enhanced adsorption‑photocatalytic removal of phosphorus and antibiotics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233530/",
+        "pub_date": null,
+        "authors": [
+          "Zheng Q",
+          "Liu H",
+          "Wei Y",
+          "Zhang X",
+          "Tan J",
+          "Zhao H",
+          "Li J",
+          "Zhang P",
+          "Huang Y",
+          "Lai X",
+          "Li Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127594",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233530",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The escalating challenges of freshwater scarcity, eutrophication, and antibiotic pollution-particularly in coastal regions-pose interconnected threats to both ecosystems and public health. However, addressing these multifaceted threats remains a formidable challenge. In this study, a self-floating Janus aerogel J-CAGE was constructed by secondary crosslinking of two colloids with different incompletely crosslinked states, enabling simultaneous solar-driven interfacial evaporation and synergistically enhanced adsorption-photocatalytic removal of phosphorus and antibiotics. J‑CAGE featured a hydrophobic top layer with efficient photothermal conversion and a hydrophilic bottom layer with sustained water supply, endowing it with favorable salt resistance and a significantly reduced water evaporation enthalpy (1105.70 J/g), and it achieved a high evaporation rate of 3.43 kg m-2 h-1 in 3.5 wt% NaCl water under one-sun illumination. J‑CAGE exhibited removal rates of 81.31% for phosphorus and 92.10% for tetracycline. Furthermore, the interfacial evaporation process not only enhanced pollutant mass transfer and reaction kinetics but also promoted the migration and separation of photogenerated carriers, accelerating phosphorus adsorption and tetracycline photodegradation. The successful integration of high evaporation efficiency and multi-pollutant removal performance in J‑CAGE offers a sustainable strategy for addressing water scarcity and wastewater treatment, while also providing a new approach for the design of multifunctional Janus aerogels."
+      },
+      {
+        "title": "Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233531/",
+        "pub_date": null,
+        "authors": [
+          "Liu J",
+          "Ma Y",
+          "Jiang Y",
+          "Jiang Z",
+          "Tang X",
+          "Tang CJ"
+        ],
+        "doi": "10.1016/j.watres.2026.127580",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233531",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Enhanced biological phosphorus removal (EBPR) often fails to meet stringent effluent phosphorus limits under carbon-limited conditions. It is because canonical polyphosphate-accumulating organisms (PAOs) depend strongly on organic carbon to support excess phosphorus uptake. Recently, sulfur-supplemented and sulfur-rich systems have demonstrated sustained phosphorus removal at lower carbon inputs. These observations have been attributed to sulfur-associated PAOs (S-PAOs), which are organisms that couple polyphosphate (polyP) cycling with sulfur redox transformations. However, sulfur-associated phosphorus removal is not equivalent to S-PAO metabolism. Similar system-level removal outcomes can arise from intracellular sulfur-polyP coupling, sulfur-driven interactions among community members, or sulfur-induced physicochemical phosphorus retention. By critically reassessing the physiological and metabolic evidence for reported S-PAO candidates, this review develops an evidence-tiered framework for evaluating intracellular sulfur-polyP coupling. We further examine how environmental factors (e.g., temperature, pH, carbon composition, and sulfur speciation) shape these competing routes, and finally we propose a minimum validation package integrating phosphorus and sulfur mass balances, lineage-resolved identification, single-cell polyP dynamics, and phosphorus fractionation. The proposed mechanism and evidence-tiered identification framework aims to provide a basis for elucidating sulfur-phosphorus biogeochemical coupling. Overall, this review distinguishes alternative phosphorus-removal pathways, thereby guiding targeted regulation of microbial and physicochemical phosphorus transformations to reduce organic carbon demand and improve the stability of phosphorus removal."
+      },
+      {
+        "title": "Regime-dependent chlorophyll a sensitivity to drawdown in a drinking-water reservoir.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233527/",
+        "pub_date": null,
+        "authors": [
+          "Askar A",
+          "Li H",
+          "Andersen TK",
+          "Geng J"
+        ],
+        "doi": "10.1016/j.watres.2026.127586",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233527",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Water-level drawdown is a growing concern for drinking-water reservoirs under intensifying drought, yet quantifying its direct water-quality effect is confounded by concurrent changes in inflow, meteorology, and external loading. Whether a single drawdown threshold exists, or whether sensitivity itself shifts with hydrological regime, has therefore remained unresolved. Using a calibrated one-dimensional hydrodynamic-biogeochemical model (GOTM-WET) of a subtropical drinking-water reservoir, we ran 88 controlled scenarios across four hydrologically contrasting years while holding forcing, inflow, and inflow nutrient concentrations fixed within each year. No universal within-year chlorophyll a breakpoint emerged. Instead, the principal nonlinearity was a shift in drawdown sensitivity among regimes: summer mean chlorophyll a declined with increasing annual mean water level at -0.79 µg L-1 m-1 in a typical year and -2.31 µg L-1 m-1 in a dry year. This 2.9-fold amplification tracked a 4.4-fold increase in the sensitivity of hydraulic retention time to water level, implying that drawdown sensitivity may amplify where inflow becomes small relative to storage. In a wet year dominated by episodic external loading, the net water-level effect across the full operating range was weak. A complementary analysis further revealed that removing antecedent drought reduced the magnitude of the following-year response slope by about 35%, whereas antecedent wet conditions had negligible carry-over. Drawdown risk in drinking-water reservoirs therefore depends on hydrological regime and antecedent conditions rather than a fixed water level threshold."
+      },
+      {
+        "title": "Geological controls on the formation of saturated-zone PFAS plumes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233529/",
+        "pub_date": null,
+        "authors": [
+          "Wallis I",
+          "Partington D",
+          "Ortega-Tong P",
+          "Moore C",
+          "Davis GB",
+          "Rayner J",
+          "Navarro DA",
+          "Prommer H"
+        ],
+        "doi": "10.1016/j.watres.2026.127539",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233529",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) form persistent groundwater plumes that commonly extend kilometres from source areas, often substantially exceeding conventional hydrocarbon plumes. Understanding the controls on macroscale PFAS transport in groundwaters remains a key challenge for risk assessment and remediation design. Here, a high-resolution dataset from an AFFF-impacted aquifer is used to investigate the controls on kilometre-scale PFAS transport through process-based modelling and uncertainty analysis. The aquifer is representative of heterogeneous groundwater systems, with hydraulic conductivities spanning several orders of magnitude. PFAS distributions are highly asymmetric, with substantial mass retention near source zones, alongside extensive downgradient spreading at low concentrations. Multiple-point geostatistics was used to construct high-resolution hydrostratigraphic realisations conditioned to bore logs. Hydrochemical tracers and groundwater age indicators (δ²H, δ¹⁸O, ³H) document groundwater velocities spanning at least two orders of magnitude, consistent with simulations showing that PFAS migration is controlled primarily by hydraulically connected high-permeability pathways rather than the bulk aquifer matrix. Connectivity of high-conductivity lithologies emerges as the key control on distal PFAS occurrence. The study highlights that PFAS' persistence and relative mobility in groundwater increases the likelihood of plumes encountering subsurface heterogeneity, leading to more complex spreading patterns including low-concentration plumes extending far beyond source zones. Consequently, reliable transport predictions rely more heavily on explicit representation of geological complexity, compared to attenuated classical organic pollutants. Simulations further indicate that mass transfer between advection-dominated high-permeability pathways and diffusion-dominated low-permeability domains limits the effectiveness of pump-and-treat strategies, whereas source-zone treatment likely provides greater reductions in long-term groundwater mass discharge."
+      },
+      {
+        "title": "Multi-decadal groundwater quality evolution across Denmark: Disentangling climatic, anthropogenic and hydrogeochemical drivers.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233528/",
+        "pub_date": null,
+        "authors": [
+          "Xenakis GI",
+          "Jessen S",
+          "Koch J",
+          "Thorling L",
+          "Podgorski J",
+          "Berg M",
+          "Kazmierczak J"
+        ],
+        "doi": "10.1016/j.watres.2026.127556",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43233528",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Groundwater quality is increasingly influenced by climate change and anthropogenic pressures, yet distinguishing their respective impacts from natural hydrogeochemical evolution remains a major challenge for sustainable groundwater management. Here, we assess multi-decadal changes in groundwater temperature, water levels, carbonate-system parameters, major ions, and redox-sensitive constituents using more than 2.8 million groundwater observations collected since 1988 from Denmark's nationwide groundwater-monitoring network. During 1988-2024, groundwater temperature observations increased by ∼0.65 °C nationally, with the strongest warming in shallow and young groundwater. Increasing pCO2 and HCO3-, together with declining pH and O2, indicate substantial hydrogeochemical change. Comparison with PHREEQC simulations showed that warming alone could not reproduce these changes. Shallow and young groundwater exhibited declining NO3- and SO42- concentrations, whereas deeper and older groundwater generally showed stable or increasing concentrations, consistent with delayed responses to historical loading. Groundwater mineralization increased, while redox-sensitive constituents showed heterogeneous, limited responses. The observed patterns are most consistent with enhanced soil-derived CO2 inputs, weathering, and spatially variable redox processes, while groundwater warming acts as a secondary factor. Contrasting responses between depth and age groups highlight the importance of groundwater travel times and legacy effects in regulating groundwater quality and recovery. These results demonstrate how multi-decadal monitoring combined with groundwater age, depth, and hydrogeochemical process interpretation can help distinguish climate-related influences from anthropogenic and hydrogeochemical drivers of groundwater quality change. The findings and analytical framework are relevant to groundwater systems worldwide and may support groundwater management under changing environmental conditions."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Antimicrobial resistance and genomic characterization of Salmonella enterica serovar London isolated from diarrheal patients in China, 2014-2024.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237499/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Han L",
+          "Yan S",
+          "Wu B",
+          "Yang X",
+          "Li B",
+          "Liu D",
+          "Tan D",
+          "Li J",
+          "Jia H",
+          "Han H",
+          "Liu J",
+          "Hu Q",
+          "Shan F",
+          "Li W",
+          "Guo Y"
+        ],
+        "doi": "10.1128/spectrum.02582-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237499",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Salmonella enterica serovar London has emerged as a significant public health threat in China, characterized by a rapidly increasing infection burden and escalating antimicrobial resistance. We present the first large-scale, nationwide genomic epidemiological analysis of 1,370 clinical isolates collected between 2014 and 2024. Integrating antimicrobial susceptibility testing with phylogenomics and gene-MGE co-occurrence network analysis, we uncovered a multidrug resistance rate of 65.3%, with high resistance to ampicillin (73.7%), tetracyclines (72.9%), and trimethoprim-sulfamethoxazole (67.7%). Resistance to fluoroquinolones and third-generation cephalosporins remained at relatively low levels, but the detection of the extended-spectrum beta-lactamase (ESBL) gene blaCTX-M-55, which has also been reported in food- and animal-derived isolates in China, highlights a potential \"farm-to-fork\" transmission risk. Virulence profiling revealed that the high-pathogenicity island (ybt/irp/fyuA) was present in only 5 of 1,370 isolates. Crucially, phylogenomic analysis identified Clade 7 as a virulence gene-enriched clade, wherein the P-fimbria regulator genes papI-papB were found to co-occur with the IS3 insertion sequence. Genetic context analysis demonstrated 100% sequence identity of this papI-papB-IS3 module with that of a reference Escherichia coli, suggesting IS3-mediated horizontal acquisition of a key virulence determinant. This study elucidates the molecular mechanisms underlying the co-evolution of antimicrobial resistance and virulence in Salmonella London, providing a scientific basis for refining surveillance systems and formulating precision intervention strategies to curtail the dissemination of highly virulent and drug-resistant clones.IMPORTANCESalmonella infection causes severe diarrhea worldwide. The London serotype, which is relatively rare in Europe and America, has become a major public health threat in China due to its increasing infection rate and intensified drug resistance. Moreover, research on this serovar remains scarce. Based on a patient sample library spanning over 10 years, we have systematically revealed the epidemiological characteristics and drug resistance trends of this bacterium in China, as well as its genetic distribution features. At the same time, the study found that mobile genetic elements may act as carriers, transferring virulence genes among bacteria and enhancing the environmental adaptability of Salmonella London. These results provide a scientific basis for clinical precise medication and the improvement of Salmonella monitoring systems by public health departments, and are of great significance for resisting emerging drug-resistant and virulent pathogens and safeguarding public health."
+      },
+      {
+        "title": "Benchmarking commercial lateral flow assays against whole-genome sequencing for the rapid detection of carbapenemases and CTX-M ESBLs in clinical gram-negative pathogens.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237494/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Heimgartner LS",
+          "Neidhöfer C",
+          "Schläpfer P",
+          "Keller PM",
+          "Ivan B"
+        ],
+        "doi": "10.1128/spectrum.03138-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237494",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Global dissemination of carbapenemase- and extended-spectrum β-lactamase (ESBL)-producing gram-negative bacteria demands rapid diagnostic tools to optimize targeted antimicrobial therapy. We evaluated the diagnostic accuracy of six commercial lateral flow assays (LFAs) for rapid phenotypic detection of carbapenemases and CTX-M ESBLs. We evaluated gram-negative clinical isolates across three LFA test groups: generic carbapenemases (n = 61; Coris RESIST-5, NG-Test CARBA 5, Jianbo Carbapenemase Cassette), CTX-M ESBLs (n = 40; Coris RESIST CTX-M, NG-Test CTX-M MULTI), and Acinetobacter-specific carbapenemases (n = 40 total; n = 40 for Coris RESIST ACINETO, n = 25 for Jianbo). Performance metrics were calculated using whole-genome sequencing (WGS) as the genotypic reference standard. For generic carbapenemases, NG Biotech and Coris demonstrated 100% specificity and high sensitivity (96.4% and 91.1%, respectively), although Coris exhibited reduced sensitivity for VIM. The Jianbo assay yielded pan-target false positivity and poor VIM detection (20%). For CTX-M, NG Biotech achieved 100% sensitivity and specificity, while Coris missed two unvalidated variants (93.3% sensitivity). In the Acinetobacter cohort, both Coris and Jianbo LFAs achieved 100% accuracy for targeted OXA enzymes but demonstrated critical deficits in NDM detection (20% and 80% sensitivity, respectively). NG Biotech and Coris LFAs offer highly reliable, rapid phenotypic profiling suitable for routine diagnostic stewardship. However, assay-specific vulnerabilities, particularly concerning NDM detection in Acinetobacter and metallo-β-lactamase variants, necessitate continuous validation against the local epidemiology.IMPORTANCERapid lateral flow assays accelerate targeted therapy for multidrug-resistant infections, yet their real-world reliability often goes unchecked. By benchmarking six such commercial assays against whole-genome sequencing, we expose critical potential diagnostic blind spots, such as catastrophic failures in detecting NDM carbapenemases in Acinetobacter. These variant-specific false-negatives risk inappropriate treatment. While such assays are advantageous, our findings dictate that their safe clinical deployment strictly requires continuous validation against local molecular epidemiology."
+      },
+      {
+        "title": "In vitro activity of epetraborole, a novel LeuRS inhibitor, against pathogenic rapidly growing mycobacteria.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237493/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "DeStefano MS",
+          "Alley MRK",
+          "Shoen CM",
+          "Cynamon MH"
+        ],
+        "doi": "10.1128/spectrum.01822-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237493",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Rapidly growing mycobacteria (RGM) are intrinsically drug-resistant, leading to complex and often unsuccessful long-term treatment for infections. Standard treatment generally includes a macrolide, but inducible and mutational resistance are problematic. Epetraborole (EBO) is a boron-containing, oral inhibitor of bacterial leucyl-tRNA synthetase, an essential enzyme in protein synthesis. In these studies, we determined the minimal inhibitory concentration (MIC) values of EBO against 39 isolates of Mycobacterium abscessus, 10 isolates of Mycobacterium chelonae, and 10 isolates of Mycobacterium fortuitum in cation-adjusted Mueller-Hinton broth according to Clinical and Laboratory Standards Institute standards. In addition to EBO, included in this panel were drugs that are used clinically: clarithromycin (CLR), amikacin (AMK), clofazimine (CFZ), cefoxitin (CFX), linezolid (LZD), and tigecycline (TIG). Ten of the M. abscessus isolates were further tested in pairwise drug combinations in a checkerboard assay. EBO was combined with either CLR, AMK, CFZ, CFX, LZD, TIG, or imipenem in the checkerboard assay. EBO has potent in vitro activity versus RGM with MIC50 and MIC90 of 0.06 µg/mL. Additionally, EBO activity was not affected by resistance to the macrolides, aminoglycosides, or oxazolidinones in the M. abscessus isolates tested. In the checkerboard assay, no antagonisms were observed, and all the combinations tested resulted in indifference when definitive European Committee on Antimicrobial Susceptibility Testing calculations were made. The potent in vitro activity of EBO supports the continued investigation of EBO as a potential therapy for RGM infections. [IMPORTANCE] Nontuberculous mycobacteria (NTM) are thought to be opportunistic pathogens, afflicting mainly immunocompromised individuals or those with underlying diseases. The number of NTM infections continues to increase, surpassing the number of tuberculosis cases in developed countries. Effective therapies are limited due to their natural resistance to most antimycobacterial agents. Combination therapy is the hallmark of antimycobacterial regimens, including the standard of care for Mycobacterium abscessus pulmonary disease, where there is a need for new and better therapies. We examined the in vitro activity of epetraborole (EBO) against isolates of M. abscessus, Mycobacterium chelonae, and Mycobacterium fortuitum. EBO blocks protein synthesis by inhibiting bacterial leucyl-tRNA synthetase, which is an essential enzyme in protein synthesis. EBO is active against the most common NTM pathogens."
+      },
+      {
+        "title": "Population-based genomic surveillance of drug-resistant Mycobacterium tuberculosis in Southern Taiwan using whole-genome sequencing.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237484/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Lie W",
+          "Wu C-Y",
+          "Lee C-H",
+          "Lin J-N",
+          "Lee SS-J",
+          "Chiang C-Y",
+          "Lu P-L",
+          "Lin H-H"
+        ],
+        "doi": "10.1128/spectrum.02345-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237484",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Mycobacterium tuberculosis remains the leading cause of death from a single infectious agent worldwide, and drug-resistant tuberculosis (DR-TB) threatens global TB control. Whole-genome sequencing (WGS) enables comprehensive detection of resistance-associated mutations and offers opportunities for genomic surveillance. We evaluated the utility of WGS for population-based surveillance of DR-TB and to characterize the genomic epidemiology of resistance in southern Taiwan. We analyzed M. tuberculosis isolates collected between January 2019 and September 2023 from a population-based prospective cohort in Kaohsiung, Taiwan. A total of 3,714 isolates with paired WGS and phenotypic drug susceptibility testing (DST) results were included. Resistance-associated mutations were identified from WGS data and compared with culture-based phenotypic DST results. Resistance prevalence and mutation distributions were assessed. WGS showed high concordance with phenotypic DST for major first-line drugs, with sensitivities of 90%-92% for isoniazid and 100% for rifampicin, and specificities exceeding 90% for all drugs tested. Genomic resistance prevalence estimates closely matched those obtained using phenotypic DST, including multidrug-resistant TB prevalence of approximately 1%. Predicted resistance to most second-line drugs was rare, with no resistance-associated mutations detected for bedaquiline, linezolid, clofazimine, cycloserine, or delamanid. Among isoniazid-resistant isolates, the fabG1 -15C>T mutation predominated. In this population-based study, WGS provided comprehensive genomic insights into DR-TB and generated resistance prevalence estimates consistent with phenotypic testing. These findings highlight the value of WGS as a scalable tool for population-level genomic surveillance of DR-TB and support its integration into routine TB control programs. [IMPORTANCE] Drug-resistant tuberculosis is difficult to control because conventional drug susceptibility testing is slow and is not routinely available for all antituberculosis drugs. In this population-based study of more than 3,700 tuberculosis cases in southern Taiwan, whole-genome sequencing provided resistance estimates that closely matched conventional laboratory testing for major first-line drugs while also identifying resistance patterns for drugs that are not routinely tested. The study also showed that a small number of resistance mutations accounted for a large proportion of drug-resistant cases and that locally common mutations differed from patterns reported in global data sets. These findings show how whole-genome sequencing can provide a broader and more representative picture of drug resistance at the population level and support its use in routine tuberculosis surveillance and public health planning."
+      },
+      {
+        "title": "Pathogen-mediated metabolism of cytochrome bc(1) inhibitors in Mycobacterium tuberculosis is structure-dependent and distinct from host metabolism.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237481/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Maes V",
+          "Van Vlaslaer A",
+          "Winkler KR",
+          "Mason MK",
+          "Samby K",
+          "Lamprecht DA",
+          "Masschelein J",
+          "Aguilar Pérez C"
+        ],
+        "doi": "10.1128/spectrum.03902-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237481",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Tuberculosis drug development has traditionally focused on host metabolism, whereas the ability of Mycobacterium tuberculosis to metabolize active compounds remains poorly understood. Here, we investigated pathogen-mediated metabolism of three cytochrome bc₁ inhibitors, Q203 (telacebec), JNJ2901, and JNJ4052, which target the validated respiratory-chain component cytochrome bc₁. Compound depletion and metabolite formation were characterized by high-resolution LC-MS in the reference strain H37Rv and in clinical isolates across multiple lineages and culture conditions. Under standard laboratory conditions, Q203 and JNJ2901 underwent substantial bacteria-associated depletion, whereas JNJ4052 remained comparatively stable in H37Rv. Metabolism of all three compounds was strongly reduced under hypoxia and in low-pH medium containing cholesterol, indicating that bacterial physiology influences drug metabolism. Metabolite profiling identified oxidative and hydrolytic transformations, including a shared amide hydrolysis product formed from Q203 and JNJ2901 but not from JNJ4052, revealing a structure-dependent metabolic liability. Comparison with available human metabolism data sets showed only partial overlap in metabolite profiles, suggesting that traditional host-focused studies may not capture all pathogen-mediated drug transformations. Clinical isolates showed strain-dependent differences in compound metabolism, and selected metabolites exhibited little or no antibacterial activity, supporting bacterial metabolism as a potential inactivation route. A genome-wide gene knockdown screen identified candidate genes that may contribute to these biotransformations. Together, our findings show that M. tuberculosis metabolizes cytochrome bc₁ inhibitors in a compound-, condition-, and strain-dependent manner. Incorporating bacterial metabolic stability into tuberculosis drug discovery and development programs may improve prioritization of compounds that remain stable in both the human host and the pathogen. [IMPORTANCE] Tuberculosis remains one of the world's deadliest infectious diseases, and new drugs are urgently needed. During drug development, researchers usually study how the human body breaks down a medicine, but rarely how the tuberculosis bacterium itself may alter it. We show that Mycobacterium tuberculosis can chemically modify a promising class of experimental tuberculosis drugs that block the bacterium's energy production. This modification depended on the drug's chemical structure, the growth conditions, and the bacterial strain, and the products we tested were far less effective at stopping bacterial growth. Some of these changes were not seen in available human metabolism data. Although the relevance in patients remains to be established, our findings suggest that testing how stable a drug candidate is in the bacterium, as well as in the human body, could help identify better tuberculosis treatments."
+      },
+      {
+        "title": "Comparing different serological diagnostic methods for detecting anti-Brucella antibodies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237470/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zhoukai Y",
+          "Bao Y",
+          "Huang C",
+          "Mu H",
+          "Li L",
+          "Zhang Q",
+          "Shao Y",
+          "Cong P",
+          "Han X",
+          "Yin H",
+          "Jiang W"
+        ],
+        "doi": "10.1128/spectrum.02124-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237470",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Accurate detection of anti-Brucella antibodies is important for brucellosis surveillance and control. We evaluated 331 serum samples (170 bovine and 161 ovine) collected from li vestock farms across China. Vaccinated sheep and cattle had received the Brucella melitensis M5 and Brucella abortus A19 vaccines, respectively. One in-house indirect ELISA (iELISA) was compared with five commercial assays, comprising three ELISA and two Rose Bengal plate agglutination test (RBT) kits. Samples positive in at least two of the four ELISAs were classified as composite-reference-positive. Relative assay performance, pairwise agreement, and analytical sensitivity were evaluated. The commercial iELISA kit 1 showed a relative sensitivity of 98.26% and specificity of 99.37%, whereas the commercial cELISA kit 2 showed 97.67% and 98.74%, respectively. The two RBT kits showed lower relative sensitivities of 86.05% and 81.40%. The strongest pairwise agreement was observed between the commercial iELISA kit 1 and commercial cELISA kit 2 (Cohen's κ = 0.94), whereas agreement between RBT and ELISA was lower. Serial dilution of Brucella standard serum showed that the ELISAs detected lower antibody concentrations than RBT. The limit of detection was 3.125 × 10-² IU/mL for the commercial iELISA kit 1 and 2 IU/mL for both RBT kits. Under the composite serological reference framework, the commercial iELISA kit 1 and commercial cELISA kit 2 showed the most favorable relative performance. RBT remains suitable for rapid preliminary screening, but its lower analytical sensitivity should be considered when interpreting negative results. [IMPORTANCE] Animal brucellosis remains an important zoonotic disease that threatens livestock production and public health worldwide. Reliable diagnosis in animals is essential for detecting infected herds, controlling disease spread, and reducing the risk of human infection. Although many commercial tests are available, laboratories and veterinary authorities often lack clear evidence to choose the most suitable assay for different surveillance needs. To our knowledge, this study is the first to systematically compare multiple Brucella antibody detection kits using the same serum panel. The findings show that test performance can differ substantially among methods and provide practical guidance for selecting assays for large-scale screening, outbreak investigation, and rapid field diagnosis. Overall, this work supports more accurate animal brucellosis surveillance and better evidence-based disease control."
+      },
+      {
+        "title": "Mycobacterial Rv2569c inhibits host autophagy and promotes intracellular survival by targeting the Rab14-mtROS pathway.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237467/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zang X",
+          "Li Y",
+          "Shen D",
+          "Chen X",
+          "Zhong Y",
+          "Fu X",
+          "Xu A",
+          "Huang B",
+          "Song H",
+          "Liu S",
+          "Dang G",
+          "Yang Y"
+        ],
+        "doi": "10.1128/spectrum.03108-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237467",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Autophagy plays a crucial role in defending against intracellular bacterial infections. Mycobacterium tuberculosis (Mtb) is an extremely successful intracellular pathogen that evades autophagic elimination by interfering with autophagy-related proteins; however, the precise mechanisms remain unclear. In this study, using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model, we show that the mycobacterial effector protein Rv2569c interacts with Rab14 in macrophages, and that this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of mycobacteria. These findings support a proposed model in which Rv2569c contributes to Mtb pathogenesis by modulating the Rab14-mtROS-autophagy pathway. Collectively, our results suggest that the Rv2569c-Rab14 interaction contributes to Mtb pathogenesis by modulating mtROS generation and autophagic progression, providing a potential target for future anti-TB strategies.IMPORTANCETuberculosis, caused by Mycobacterium tuberculosis (Mtb), remains a devastating global infectious disease with high morbidity and mortality. Hence, elucidating the pathogenic mechanisms of Mtb is crucial for tuberculosis prevention and control. Here, we report a previously uncharacterized function of the mycobacterial effector protein Rv2569c using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model. Rv2569c interacts with the small GTPase Rab14, and this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of Mycobacterium smegmatis. These findings provide new mechanistic insights into the host-Mtb interactome and identify the Rv2569c-Rab14 interaction as a potential target for future anti-tuberculosis strategies."
+      },
+      {
+        "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237460/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Polasko AL",
+          "Park H",
+          "Garcia-Marques F",
+          "Abdellatiff Y",
+          "Ramraj A",
+          "Jeon AE",
+          "Seeram D",
+          "Bermudez A",
+          "Mach K",
+          "Zhao H",
+          "Pitteri S",
+          "Liao JC",
+          "Uhlemann A-C",
+          "Brooks JD"
+        ],
+        "doi": "10.1128/spectrum.02706-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237460",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-dependent stress response genes. Proteomics identified 10,591 protein groups (79.7% microbial and 20.3% human) and revealed a shift toward a higher microbial-to-human protein ratio in high-biofilm catheters, with cross-genus upregulation of ATP synthase, molecular chaperones, and transcription/translation machinery. Host proteins identified in the catheter biofilm were enriched for epithelial damage markers, with a reduction in immune defenses, keratinization, and barrier proteins. Intracellular ATP was the strongest predictor of biofilm-forming capacity (R2 = 0.76, P < 0.001), while colony-forming units, total protein, and turbidity did not fully discriminate biofilm groups. To test whether proton-driven ATP generation promotes biofilm formation, we cultured Enterococcus faecalis ATCC 29212 under acidic conditions mimicking proton accumulation at the catheter surface, which increased both per-cell intracellular ATP and biofilm production. Additionally, because negative surface charge can concentrate protons at the catheter-cell interface, E. faecalis and Escherichia coli K-12 cultured on negatively charged surfaces compared to charge-neutral surfaces similarly showed higher per-cell ATP and biofilm. Together, these findings characterize catheter biofilm microbiomes and identify ATP synthesis as a candidate therapeutic target for catheter biofilm reduction. [IMPORTANCE] Urinary catheters are among the most common medical devices, yet the microbial communities and drivers of catheter biofilm remain poorly characterized. We profiled 38 urinary catheter biofilms from chronically catheterized patients using shotgun metagenomics, proteomics, and microbiological assays, identifying species and metabolic pathways enriched in high-biofilm-forming communities. Across both omics datasets, ATP-dependent energy metabolism emerged as a defining feature of high-biofilm formers, and intracellular ATP, not bacterial counts or turbidity, was the strongest predictor of biofilm formation. In vitro, acidic conditions in Enterococcus faecalis and negatively charged surfaces in both E. faecalis and Escherichia coli significantly increased intracellular ATP and biofilm, linking proton availability and surface charge to the biofilm phenotype. Together, these data nominate intracellular ATP as a candidate driver of catheter biofilm formation and suggest that targeting bacterial ATP synthesis or modifying catheter surface charge could reduce biofilm burden."
+      },
+      {
+        "title": "Stress-induced DNA methylome plasticity and transcriptional reprogramming in Staphylococcus aureus.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237454/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Jones LB",
+          "Laabei M",
+          "Bagby S"
+        ],
+        "doi": "10.1128/spectrum.02728-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237454",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Staphylococcus aureus, a major human and livestock pathogen, is the second biggest cause of antimicrobial resistance-associated mortality. Although S. aureus transcriptional regulation has been extensively characterized; the potential role of DNA methylation in S. aureus transcriptional regulation and stress response remains largely undefined. We tackled this gap by combining genome-wide nanopore sequencing-derived DNA methylation and transcriptomic data from methicillin-resistant S. aureus USA300 cultures exposed to clinically relevant oxidative, antibiotic, and nitrosative stresses, and time-matched untreated controls. Candidate stress-induced DNA methylation changes were rare, with <0.1% of cytosines/adenines undergoing ≥20% change in methylation; these changes were enriched within genomic features (protein-coding genes, predicted promoter regions, and non-coding RNAs). Transcription changes reflected metabolic, regulatory, and stress-specific pathway adjustments. Many stress-induced DNA methylation changes occurred alongside transcription changes, although there was no obvious overarching relationship between the directions of changes in DNA methylation and transcription; nevertheless, candidate methylation-responsive sites showed positional correspondence with transcriptomic responses, suggesting treatment-specific cross-omic concordance. Untreated-control methylation entropy tended to be elevated at sites containing a base that underwent stress-induced change in methylation level, identifying focal sites of pre-existing methylome heterogeneity relative to both local and genome-wide backgrounds; the magnitude of the site-specific methylation entropy peak, moreover, correlated with the magnitude of subsequent methylation change. Genome-wide entropy levels were consistent with a finite number of methylation patterns, distinguished by key bases; we hypothesize that these patterns correspond to clinically important S. aureus subpopulations occupying distinct phenotypic states associated with persistence, dormancy, and immune evasion, suggesting that DNA methylation contributes to stress-responsive phenotypic heterogeneity.IMPORTANCEStaphylococcus aureus survives antibiotic treatment and host immune attack partly through phenotypic diversity, yet the regulatory processes that support this adaptability remain incompletely understood. Here, we integrate genome-wide DNA methylation and transcriptomic profiling to examine how epidemic methicillin-resistant S. aureus USA300 responds to oxidative, antibiotic, and nitrosative stresses. Stress-induced methylation changes were rare but non-random, concentrated in coding and regulatory regions linked to stress defense, metabolism, persistence, virulence, biofilm formation, and host interaction. Sites that underwent stress-induced methylation changes tended to have unusually high pre-stress methylation pattern diversity relative to local and genome-wide pattern diversity. These findings support a model in which an S. aureus population contains a pre-stress repertoire of epigenetic states that stress selectively redistributes via bases that differentiate stable methylation patterns. By revealing a layer of heterogeneity that may support pathogen resilience, this work provides a framework for investigating whether bacterial methylation dynamics can be exploited clinically."
+      },
+      {
+        "title": "Characterizing geographic and temporal heterogeneity in SARS-CoV-2 seropositivity among domestic cats across the United States.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237452/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Chen C",
+          "Naru A",
+          "Nooruzzaman M",
+          "Varga C",
+          "Hernandez N",
+          "Cho S",
+          "Cohen HR",
+          "Varvil MS",
+          "Michael S",
+          "Schnelle A",
+          "Reinhart J",
+          "Diel DG",
+          "Fang Y"
+        ],
+        "doi": "10.1128/spectrum.01462-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237452",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has been reported to infect a broad range of animal species. Domestic cats are highly susceptible to SARS-CoV-2 infection and frequently live in close contact with humans. Currently, large-scale evaluation of geographic distribution and temporal dynamics for the virus exposure among domestic cats in the United States remain limited. In this study, we conducted a nationwide serological investigation on the prevalence and spatiotemporal distribution of SARS-CoV-2 seropositivity among household cats across the United States. Serum samples from 1,475 domestic cats collected from three major veterinary diagnostic laboratories/hospitals between January 2020 and December 2025, involving 149 counties, were tested using a blocking ELISA or virus neutralization assay, and subsequently confirmed using a commercial antibody detection assay. Overall, 158 cats (10.7%) were seropositive. Spatial scan statistics identified a significant primary cluster of high relative risk in Illinois, where SARS-CoV-2 seroprevalence was higher than expected, while the space-time scan statistics detected a significant primary cluster from September 2022 to December 2024, with locations with high RR identified in Illinois, Arizona, and Idaho. A multivariable logistic regression analysis evaluated the associations of age and sex with SARS-CoV-2 seropositivity in domestic cats. Age was significantly associated with test positivity (OR = 1.0001; 95% CI: 1.0000-1.0002; P = 0.023), indicating that older cats had higher odds of testing positive. This study highlights the importance of monitoring SARS-CoV-2 exposure at the human-cat interface for understanding the role of domestic cats as sentinel hosts with zoonotic and anthropozoonotic potential. [IMPORTANCE] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has posed a significant impact on public health. Domestic cats are naturally susceptible to SARS-CoV-2 and live in close contact with humans. However, the exposure patterns of domestic cats at a national scale remain poorly understood. To address this concern, we combined large-scale serological testing with spatial and temporal analyses to characterize SARS-CoV-2 exposure across the United States. This study enhanced our understanding of geographic and time-associated clusters of seropositivity of SARS-CoV-2 in companion animals."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234760/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Wen H",
+          "Chen J",
+          "Chen JP"
+        ],
+        "doi": "10.1021/acs.est.6c15315",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234760",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar-1 and a Cl-/SO42- selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4-50.4%) > RATZ(20.4-26.5%) > RBPA(16.4-20.7%) > RNP(6.7-8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal."
+      },
+      {
+        "title": "Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234602/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sun Z",
+          "Luo H",
+          "Claus H",
+          "Welch D",
+          "Ma B",
+          "Mathur A",
+          "Mahmoud H",
+          "Mao T",
+          "Miller CC",
+          "Renaud J",
+          "Williamson RD",
+          "Montavon J",
+          "Blatchley ER 3rd"
+        ],
+        "doi": "10.1021/acs.est.6c09724",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234602",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies."
+      },
+      {
+        "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234586/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Niu Z",
+          "Xu M",
+          "Shi Z",
+          "Yang X",
+          "Yang Y"
+        ],
+        "doi": "10.1021/acs.est.6c10184",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234586",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution."
+      }
+    ],
+    "Science": [
+      {
+        "title": "A bestiary of our new familiars",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Diane Ackerman"
+        ],
+        "doi": "10.1126/science.aek9760",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1413-1413, December 2026."
+      },
+      {
+        "title": "The rise of Latin American development theory",
+        "link": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Roger Atwood"
+        ],
+        "doi": "10.1126/science.ael5829",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1414-1414, December 2026."
+      },
+      {
+        "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes, Anton Banta, Alice Giannotti, Tobias E. Naegele, Jiyoon Kim, Kesi Liang, Matthew K. Hogan, Jay Lesny Drake, Zixuan Lu, Philip J. Horner, Silvestro Micera, Damiano G. Barone, George G. Malliaras"
+        ],
+        "doi": "10.1126/science.aee0655",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Le Tracy Yu, Xinqi Li, Harley Pyles, Anjali P. Patni, Andrew J. Borst, Neville P. Bethel, Paul S. Kwon, Connor Weidle, Ryan D. Kibler, Kenneth D. Carr, Yulai Liu, Dongsheng Li, Stanislav Moroz, Hannele Ruohola-Baker, Shuai Zhang, James De Yoreo, David Baker"
+        ],
+        "doi": "10.1126/science.aef2946",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Amijai Saragovi, Harley Pyles, Evelyn B. Huddy, Andrew J. Borst, Nikita Hanikel, Paul S. Kwon, Fátima A. Dávila-Hernández, Xinqi Li, Alexis Courbet, Ryan D. Kibler, Wenzhao Dai, Lukasz Goldschmidt, Dionne K. Vafeados, Aza Allen, Kenneth D. Carr, Asim K. Bera, Alex Kang, Evans Brackenbrough, Sakshi Yadav Schmid, Yuna Bae, Lance Stewart, Shuai Zhang, James J. De Yoreo, David Baker"
+        ],
+        "doi": "10.1126/science.aef4193",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Valeria Villa, Zachary E. Ross, Nadia Lapusta"
+        ],
+        "doi": "10.1126/science.aeh5191",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1475-1479, December 2026."
+      },
+      {
+        "title": "Zero-shot de novo design of a metalloenzyme",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Gina El Nesr, Simon L. Dürr, Irimpan I. Mathews, Qi Wen, Kewei Zhao, Ritimukta Sarangi, Ursula Rothlisberger, Fanny Sunden, Po-Ssu Huang"
+        ],
+        "doi": "10.1126/science.aej3009",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Christopher Waas, Timo Dolné, Hans K. C. Beukers, Alexander M. Stramma, Nina Codreanu, Noé Mathieu, Ronald Hanson"
+        ],
+        "doi": "10.1126/science.aej9605",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1480-1484, December 2026."
+      },
+      {
+        "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zhiying Zhang, Yi Wu, Yan-Jiun Lee, Gianlucca G. Nicastro, Arpita Chakravarti, Hui Fang, Daniela Taverner, Chengliang Liu, James A. Milton, Matthew J. Cooper, Peter R. Weigele, L. Aravind, Dinshaw J. Patel, Franklin L. Nobrega"
+        ],
+        "doi": "10.1126/science.aeg3532",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Xiaoxu Li, Ping Chen, Yuan Jiang, Yifu Feng, Xiaodong Zhao, Juejing Liu, Ravi Kukkadapu, Nikita Basilyan, Dawn Raja Somu, Liming Huang, Daniel E. Perea, Mark G. Wirth, Hsin-Mei Kao, Zihua Zhu, Chris B. Young, Xiang Wang, Marie L. Mortensen, Lili Liu, Wei Wang, Ajith Pattammattel, Hanfei Yan, Evan J. Musterman, Andrew M. Kiss, Yang Yang, Lu Ma, Dali Yang, Luxi Li, Tianyi Li, Xingzhi Wang, Qian Chen, Xiaofeng Guo, Roberto A. Colina-Ruiz, Alexandra Navrotsky, Zheming Wang, Kevin M. Rosso, Xin Zhang"
+        ],
+        "doi": "10.1126/science.aeh3926",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1454-1460, December 2026."
+      },
+      {
+        "title": "Abandonment of safe medical advice by large language models under patient resistance",
+        "link": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, Luyang Luo, Pranav Rajpurkar"
+        ],
+        "doi": "10.1126/science.ael6556",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026."
+      },
+      {
+        "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Yangyang Liu, Zhen-Yang Suo, Jian-An Li, Yaoyao Zhang, Xiaowei Li, Lingyuan Wang, Tianxiao Liu, Jing Cao, Zijia Li, Wei Wang, Feng Gao, Shangshang Chen"
+        ],
+        "doi": "10.1126/science.aei7982",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Niladri K. Sinha and Rachel Green"
+        ],
+        "doi": "10.1126/science.aej0882",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1417-1426, December 2026."
+      },
+      {
+        "title": "In Other Journals",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep1974?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Corinne Simonti, and Jesse Smith, Di Jiang, Priscilla N. Kelly, Cheri Sirois, Bianca Lopez, Jelena Stajic, Keith T. Smith, and Yury Suleymanov"
+        ],
+        "doi": "10.1126/science.aep1974",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1428-1429, December 2026."
+      },
+      {
+        "title": "The joy of teaching",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep1975?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Motunrayo Oladele"
+        ],
+        "doi": "10.1126/science.aep1975",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1494-1494, December 2026."
+      },
+      {
+        "title": "Chetverikov’s century of genetics",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aem8745?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ilya Ruvinsky, Joshua M. Akey, and Stanislav Y. Shvartsman"
+        ],
+        "doi": "10.1126/science.aem8745",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1402-1404, December 2026."
+      },
+      {
+        "title": "Engineered proteins grow minerals",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Aitziber L. Cortajarena and Mantas Liutkus"
+        ],
+        "doi": "10.1126/science.aen8485",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1406-1407, December 2026."
+      },
+      {
+        "title": "Implantable bioelectronic medicine for spinal cord injury",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Aaron A. Phillips and Gregoire Courtine"
+        ],
+        "doi": "10.1126/science.aen8494",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1405-1406, December 2026."
+      },
+      {
+        "title": "Why some infections spark outbreaks",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ana I. Bento and Raina K. Plowright"
+        ],
+        "doi": "10.1126/science.aen7008",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1407-1408, December 2026."
+      },
+      {
+        "title": "A restorative walk through nature",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen4668?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zishan Ahmad Wani"
+        ],
+        "doi": "10.1126/science.aen4668",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1416-1416, December 2026."
+      },
+      {
+        "title": "Climate change imperils noncharismatic species",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Jiangwei Zhu, Li Fu, Min Wang, and Meixia Guo"
+        ],
+        "doi": "10.1126/science.aen2439",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1415-1416, December 2026."
+      },
+      {
+        "title": "Emerging pollutant risks in urban floods",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Licheng Peng, Yanping Fan, Hanxu Bu, and Yifei Sun"
+        ],
+        "doi": "10.1126/science.aen4515",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1415-1415, December 2026."
+      },
+      {
+        "title": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1126/science.aeo5076",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Erratum for the Research Article “Device-independent quantum key distribution over 100 km with single atoms”",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeo9981?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1126/science.aeo9981",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "Erratum for the Research Article “Homing pigeon navigation relies on superparamagnetic macrophages under overcast conditions”",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep0985?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1126/science.aep0985",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "U.S. firm aims to fix sickle cell gene inside patients",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Jocelyn Kaiser"
+        ],
+        "doi": "10.1126/science.aep2560",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1388-1389, December 2026."
+      },
+      {
+        "title": "New approach could create richer vision for blind people",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2561?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sara Reardon"
+        ],
+        "doi": "10.1126/science.aep2561",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1389-1390, December 2026."
+      },
+      {
+        "title": "Meet the scientists testing peptide health claims",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2562?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sara Talpos"
+        ],
+        "doi": "10.1126/science.aep2562",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1391-1392, December 2026."
+      },
+      {
+        "title": "After AI backlash, U.K. funder returns to human reviewers",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Catherine Offord"
+        ],
+        "doi": "10.1126/science.aep2563",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1392-1393, December 2026."
+      },
+      {
+        "title": "Human pathogen takes ‘violent’ approach to invading the nucleus",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2564?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Catherine Offord"
+        ],
+        "doi": "10.1126/science.aep2564",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1394-1394, December 2026."
+      },
+      {
+        "title": "PET detects ‘zombie’ cells linked to aging and cancer",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2565?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Mitch Leslie"
+        ],
+        "doi": "10.1126/science.aep2565",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1395-1395, December 2026."
+      },
+      {
+        "title": "The shapeshifter",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2566?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Joshua Sokol"
+        ],
+        "doi": "10.1126/science.aep2566",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1396-1401, December 2026."
+      },
+      {
+        "title": "‘Giant experiment’ to let fish through century-old dike",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2559?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Richard Stone"
+        ],
+        "doi": "10.1126/science.aep2559",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1386-1387, December 2026."
+      },
+      {
+        "title": "The skills that must not be lost",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aeo0635?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Effy Vayena"
+        ],
+        "doi": "10.1126/science.aeo0635",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, December 2026."
+      },
+      {
+        "title": "More AI requires more mathematicians",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aen5026?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Jesse Wolfson and Jeffrey Streets"
+        ],
+        "doi": "10.1126/science.aen5026",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1385-1385, December 2026."
+      },
+      {
+        "title": "2026 AAAS Kavli Science Journalism Award winners named",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep2567?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1126/science.aep2567",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1491-1492, December 2026."
+      },
+      {
+        "title": "Governance constructs for space diplomacy",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aei8981?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "S. M. Pekkanen"
+        ],
+        "doi": "10.1126/science.aei8981",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1409-1412, December 2026."
+      },
+      {
+        "title": "In Science Journals",
+        "link": "https://www.science.org/doi/abs/10.1126/science.aep1973?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Michael Funk, and Jesse Smith, Ian S. Osborne, Yevgeniya Nusinovich, Angela Hessler, Jelena Stajic, Leslie Ferrarelli, Seth Thomas Scanlon, Mattia Maroso, Michael A. Funk, L. Bryan Ray, Stella M. Hurtley, Phil Szuromi, Di Jiang, and Cheri Sirois"
+        ],
+        "doi": "10.1126/science.aep1973",
+        "journal": "Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science, Volume 394, Issue 6831, Page 1427-1429, December 2026."
+      }
+    ],
     "Journal of Evolutionary Biology": [
       {
         "title": "Does sexual trait expression reflect adaptation in a wild insect?",
@@ -283,6 +1408,29 @@
         "abstract": "An alternation between diploid and haploid phases is universal among sexual eukaryotes, with three kinds of biphasic life cycle distinguished by the presence or absence of mitosis in each phase. Across these biphasic cycles, \"narrow-sense\" natural selection and sexual selection occur in both phases. These opportunities for selection arise from variation in the phenotypes of individuals and influence the evolutionary trajectories of populations. However, selection concepts are not equally understood or applied to different cycles, and the same terms have different meanings for universal processes. Here, we provide a conceptual framework that transcends taxonomic groups and unifies the entire selection landscape within and across the diploid and haploid phases. Within a biphasic cycle, selection opportunities are modified by within-phase two-way interactions, and across-phase one-way bridges, where selection in one phase is tethered to a given genotype's phenotypic experience in the previous phase. From this, we define four types of parental effect throughout a wide conceptual context, expanding on the conventional definition of a connection crossing two circuits of the cycle from diploid to diploid. Examples traversing sexual eukaryotes for each interaction and bridge are presented with the aim to highlight knowledge gaps and inspire new research in different taxa."
       }
     ],
+    "Genomics Proteomics & Bioinformatics": [
+      {
+        "title": "Phosphoproteomic Heterogeneity Reveals p-SRSF3-Driven Metastasis in Early Hepatocellular Carcinoma.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237627/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ren L",
+          "Jiang J",
+          "Ning C",
+          "Lin W",
+          "Qi L",
+          "Li C",
+          "Jiang Y"
+        ],
+        "doi": "10.1093/gpbjnl/qzag124",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43237627",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mechanisms driving progression and metastasis in early-stage hepatocellular carcinoma (HCC) remain poorly clarified. Although phosphoproteomics has been applied to broader HCC cohorts, the heterogeneity of phosphorylation signaling in early-stage HCC remains unexplored. Here, we conducted integrated phosphoproteomic and proteomic analysis on early-stage HCC tumors and paired non-tumor tissues. By comparing tumor and non-tumor tissues, we identified markedly reduced phosphorylation of EGFR-mediated canonical ERK/MAPK signaling, alongside elevated atypical MAPK signaling in HCC. To further explore the signaling heterogeneity within tumors, we applied nonnegative matrix factorization (NMF) and consensus-clustering, and identified three distinct phosphoproteomic subtypes with unique phosphorylation signatures and clinical characteristics. Interrogating the most malignant subtype, we found markedly high abundance of phosphorylation of mRNA splicing regulators, and an enrichment of epithelial-mesenchymal transition (EMT) pathways in the proteome, with phosphorylation of the splicing factor SRSF3 emerging as a critical feature. Mechanistically, we show that SRSF3 hyperphosphorylation, driven by SRPK1/CLKs and potential protein phosphatase 1 (PP1) phosphatase suppression, promotes metastasis and proliferation. Critically, SRPK1/CLKs inhibitors effectively suppressed SRSF3 hyperphosphorylation-mediated migration and invasion of HCC cells. Our study uncovers a new dimension of signaling-driven tumor heterogeneity in early-stage HCC and identifies the SRPK1/CLKs-SRSF3 hyperphosphorylation axis as a key metastatic driver, suggesting a potential therapeutic target for early intervention in HCC."
+      }
+    ],
     "Microbiological Research": [
       {
         "title": "Geographic variation in host defence chemistry shapes symbiotic fungal function across a bark beetle host range.",
@@ -349,270 +1497,6 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Intensive aquaculture systems, such as Chinese bullfrog farms, are hotspots for the emergence and spread of antibiotic resistance genes (ARGs) due to the overuse of antibiotics. Edwardsiella tarda is a common bacterium of aquatic environments that carries distinct plasmids that differ from other Enterobacterales. Conjugative plasmids can rapidly mobilize and disseminate ARGs through type IV secretion systems. A comparative analysis of 385 publicly available Edwardsiella plasmids identified 58 plasmids that belonged to plasmid taxonomic unit 1 (PTU1). These plasmids shared an IncFII backbone (incFIIrepA), 22 genes of tra/trb (transfer)-associated T4SS cluster, a fertility inhibition gene finO, and 2 protein-coding genes with unknown functions. PTU1 was further divided into three subtypes (PTU1-1, 1-2, and 1-3). Two plasmids (pGT45-1 and pGT163-1), previously isolated from frog farms were further characterized as representatives of PTU1-1 and 1-3, respectively. pGT45-1 carries multiple ARGs and has high inter- and intra-species transfer efficiency. Targeted one-step gene inactivation of pGT45-1 revealed six novel genes that reduced conjugation efficiency by approximately 2 log units. pGT163 also carries multiple ARGs but does not demonstrate any detectable transfer activity. Transposon mutagenesis of E. tarda GT163 strain identified four putative biofilm-associated loci, comprising one plasmid-borne and three chromosomal determinants. The plasmid determinant was localized in a transposase-coding gene upstream of a pap fimbrial operon. This is the first report that uses a PTU-based classification of Edwardsiella plasmids. Since biofilms are ideally suited to the exchange of genetic material, our findings suggest that plasmids actively contribute to ARG dissemination and possibly to biofilm-associated persistence."
-      }
-    ],
-    "Water Research": [
-      {
-        "title": "Oxygen-stratified niches shape multiple PAH biodegradation pathways in aerobic granular sludge treating shale gas flowback and produced water.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233532/",
-        "pub_date": null,
-        "authors": [
-          "Ding A",
-          "Hou Z",
-          "Quan L",
-          "Tong Y",
-          "Yao W",
-          "Yang D",
-          "Pan J",
-          "Lu P"
-        ],
-        "doi": "10.1016/j.watres.2026.127593",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233532",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Aerobic granular sludge (AGS) represents a promising approach for treating shale gas flowback and produced water (FPW), a complex wastewater in which polycyclic aromatic hydrocarbon (PAH) are a major environmental concern. However, the microscale mechanisms underlying PAH biodegradation within the oxygen-stratified structure of AGS remain unclear. In this study, microsensor profiling, physical slicing, and metagenomic analysis were combined to construct a functional potential of mature AGS granules cultivated with FPW. The results showed that mature FPW-AGS achieved stable degradation of representative PAH. 70% of granules developed oxygen-stratified niches, including an outer aerobic zone approximately 498 μm thick, an anoxic zone, and an anaerobic core. Granules with limited oxygen diffusion resulted in oxygen-stratified niches with distinct microbial community and functional potential. The aerobic zone, dominated by Azoarcus and Thauera, showed genetic potential for oxygen-dependent PAH degradation through ring dihydroxylation and cleavage and contained higher levels of compatible solutes. The anoxic zone, enriched with Iodidimonas and Defluviicoccus, showed genetic potential to high-molecular-weight PAH degradation and Na⁺-based ion pumps. Defluviicoccus and Nitratireductor predominated in the anaerobic core, where methylation-associated activation was proposed as a potential initial step in PAH transformation and K⁺ transport genes suggested a potential role in osmotic balance. Batch experiments revealed distinct naphthalene degradation dynamics and intermediate consistent with aerobic dihydroxylation in the outer layer, phthalate-associated transformation in the anoxic zone, and possible methylation-associated activation in the anaerobic core. These findings deepen the understanding of PAH biodegradation within AGS and support FPW treatment based on AGS technology."
-      },
-      {
-        "title": "Janus aerogel with strong interfacial bonding for solar‑driven interfacial evaporation and synergistically enhanced adsorption‑photocatalytic removal of phosphorus and antibiotics.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233530/",
-        "pub_date": null,
-        "authors": [
-          "Zheng Q",
-          "Liu H",
-          "Wei Y",
-          "Zhang X",
-          "Tan J",
-          "Zhao H",
-          "Li J",
-          "Zhang P",
-          "Huang Y",
-          "Lai X",
-          "Li Y"
-        ],
-        "doi": "10.1016/j.watres.2026.127594",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233530",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "The escalating challenges of freshwater scarcity, eutrophication, and antibiotic pollution-particularly in coastal regions-pose interconnected threats to both ecosystems and public health. However, addressing these multifaceted threats remains a formidable challenge. In this study, a self-floating Janus aerogel J-CAGE was constructed by secondary crosslinking of two colloids with different incompletely crosslinked states, enabling simultaneous solar-driven interfacial evaporation and synergistically enhanced adsorption-photocatalytic removal of phosphorus and antibiotics. J‑CAGE featured a hydrophobic top layer with efficient photothermal conversion and a hydrophilic bottom layer with sustained water supply, endowing it with favorable salt resistance and a significantly reduced water evaporation enthalpy (1105.70 J/g), and it achieved a high evaporation rate of 3.43 kg m-2 h-1 in 3.5 wt% NaCl water under one-sun illumination. J‑CAGE exhibited removal rates of 81.31% for phosphorus and 92.10% for tetracycline. Furthermore, the interfacial evaporation process not only enhanced pollutant mass transfer and reaction kinetics but also promoted the migration and separation of photogenerated carriers, accelerating phosphorus adsorption and tetracycline photodegradation. The successful integration of high evaporation efficiency and multi-pollutant removal performance in J‑CAGE offers a sustainable strategy for addressing water scarcity and wastewater treatment, while also providing a new approach for the design of multifunctional Janus aerogels."
-      },
-      {
-        "title": "Sulfur-polyphosphate coupling in enhanced biological phosphorus removal: Mechanistic pathways and an evidence-tiered framework for identifying sulfur-associated polyphosphate-accumulating organisms.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233531/",
-        "pub_date": null,
-        "authors": [
-          "Liu J",
-          "Ma Y",
-          "Jiang Y",
-          "Jiang Z",
-          "Tang X",
-          "Tang CJ"
-        ],
-        "doi": "10.1016/j.watres.2026.127580",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233531",
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "Enhanced biological phosphorus removal (EBPR) often fails to meet stringent effluent phosphorus limits under carbon-limited conditions. It is because canonical polyphosphate-accumulating organisms (PAOs) depend strongly on organic carbon to support excess phosphorus uptake. Recently, sulfur-supplemented and sulfur-rich systems have demonstrated sustained phosphorus removal at lower carbon inputs. These observations have been attributed to sulfur-associated PAOs (S-PAOs), which are organisms that couple polyphosphate (polyP) cycling with sulfur redox transformations. However, sulfur-associated phosphorus removal is not equivalent to S-PAO metabolism. Similar system-level removal outcomes can arise from intracellular sulfur-polyP coupling, sulfur-driven interactions among community members, or sulfur-induced physicochemical phosphorus retention. By critically reassessing the physiological and metabolic evidence for reported S-PAO candidates, this review develops an evidence-tiered framework for evaluating intracellular sulfur-polyP coupling. We further examine how environmental factors (e.g., temperature, pH, carbon composition, and sulfur speciation) shape these competing routes, and finally we propose a minimum validation package integrating phosphorus and sulfur mass balances, lineage-resolved identification, single-cell polyP dynamics, and phosphorus fractionation. The proposed mechanism and evidence-tiered identification framework aims to provide a basis for elucidating sulfur-phosphorus biogeochemical coupling. Overall, this review distinguishes alternative phosphorus-removal pathways, thereby guiding targeted regulation of microbial and physicochemical phosphorus transformations to reduce organic carbon demand and improve the stability of phosphorus removal."
-      },
-      {
-        "title": "Regime-dependent chlorophyll a sensitivity to drawdown in a drinking-water reservoir.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233527/",
-        "pub_date": null,
-        "authors": [
-          "Askar A",
-          "Li H",
-          "Andersen TK",
-          "Geng J"
-        ],
-        "doi": "10.1016/j.watres.2026.127586",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233527",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Water-level drawdown is a growing concern for drinking-water reservoirs under intensifying drought, yet quantifying its direct water-quality effect is confounded by concurrent changes in inflow, meteorology, and external loading. Whether a single drawdown threshold exists, or whether sensitivity itself shifts with hydrological regime, has therefore remained unresolved. Using a calibrated one-dimensional hydrodynamic-biogeochemical model (GOTM-WET) of a subtropical drinking-water reservoir, we ran 88 controlled scenarios across four hydrologically contrasting years while holding forcing, inflow, and inflow nutrient concentrations fixed within each year. No universal within-year chlorophyll a breakpoint emerged. Instead, the principal nonlinearity was a shift in drawdown sensitivity among regimes: summer mean chlorophyll a declined with increasing annual mean water level at -0.79 µg L-1 m-1 in a typical year and -2.31 µg L-1 m-1 in a dry year. This 2.9-fold amplification tracked a 4.4-fold increase in the sensitivity of hydraulic retention time to water level, implying that drawdown sensitivity may amplify where inflow becomes small relative to storage. In a wet year dominated by episodic external loading, the net water-level effect across the full operating range was weak. A complementary analysis further revealed that removing antecedent drought reduced the magnitude of the following-year response slope by about 35%, whereas antecedent wet conditions had negligible carry-over. Drawdown risk in drinking-water reservoirs therefore depends on hydrological regime and antecedent conditions rather than a fixed water level threshold."
-      },
-      {
-        "title": "Geological controls on the formation of saturated-zone PFAS plumes.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233529/",
-        "pub_date": null,
-        "authors": [
-          "Wallis I",
-          "Partington D",
-          "Ortega-Tong P",
-          "Moore C",
-          "Davis GB",
-          "Rayner J",
-          "Navarro DA",
-          "Prommer H"
-        ],
-        "doi": "10.1016/j.watres.2026.127539",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233529",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Per- and polyfluoroalkyl substances (PFAS) form persistent groundwater plumes that commonly extend kilometres from source areas, often substantially exceeding conventional hydrocarbon plumes. Understanding the controls on macroscale PFAS transport in groundwaters remains a key challenge for risk assessment and remediation design. Here, a high-resolution dataset from an AFFF-impacted aquifer is used to investigate the controls on kilometre-scale PFAS transport through process-based modelling and uncertainty analysis. The aquifer is representative of heterogeneous groundwater systems, with hydraulic conductivities spanning several orders of magnitude. PFAS distributions are highly asymmetric, with substantial mass retention near source zones, alongside extensive downgradient spreading at low concentrations. Multiple-point geostatistics was used to construct high-resolution hydrostratigraphic realisations conditioned to bore logs. Hydrochemical tracers and groundwater age indicators (δ²H, δ¹⁸O, ³H) document groundwater velocities spanning at least two orders of magnitude, consistent with simulations showing that PFAS migration is controlled primarily by hydraulically connected high-permeability pathways rather than the bulk aquifer matrix. Connectivity of high-conductivity lithologies emerges as the key control on distal PFAS occurrence. The study highlights that PFAS' persistence and relative mobility in groundwater increases the likelihood of plumes encountering subsurface heterogeneity, leading to more complex spreading patterns including low-concentration plumes extending far beyond source zones. Consequently, reliable transport predictions rely more heavily on explicit representation of geological complexity, compared to attenuated classical organic pollutants. Simulations further indicate that mass transfer between advection-dominated high-permeability pathways and diffusion-dominated low-permeability domains limits the effectiveness of pump-and-treat strategies, whereas source-zone treatment likely provides greater reductions in long-term groundwater mass discharge."
-      },
-      {
-        "title": "Multi-decadal groundwater quality evolution across Denmark: Disentangling climatic, anthropogenic and hydrogeochemical drivers.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233528/",
-        "pub_date": null,
-        "authors": [
-          "Xenakis GI",
-          "Jessen S",
-          "Koch J",
-          "Thorling L",
-          "Podgorski J",
-          "Berg M",
-          "Kazmierczak J"
-        ],
-        "doi": "10.1016/j.watres.2026.127556",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43233528",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Groundwater quality is increasingly influenced by climate change and anthropogenic pressures, yet distinguishing their respective impacts from natural hydrogeochemical evolution remains a major challenge for sustainable groundwater management. Here, we assess multi-decadal changes in groundwater temperature, water levels, carbonate-system parameters, major ions, and redox-sensitive constituents using more than 2.8 million groundwater observations collected since 1988 from Denmark's nationwide groundwater-monitoring network. During 1988-2024, groundwater temperature observations increased by ∼0.65 °C nationally, with the strongest warming in shallow and young groundwater. Increasing pCO2 and HCO3-, together with declining pH and O2, indicate substantial hydrogeochemical change. Comparison with PHREEQC simulations showed that warming alone could not reproduce these changes. Shallow and young groundwater exhibited declining NO3- and SO42- concentrations, whereas deeper and older groundwater generally showed stable or increasing concentrations, consistent with delayed responses to historical loading. Groundwater mineralization increased, while redox-sensitive constituents showed heterogeneous, limited responses. The observed patterns are most consistent with enhanced soil-derived CO2 inputs, weathering, and spatially variable redox processes, while groundwater warming acts as a secondary factor. Contrasting responses between depth and age groups highlight the importance of groundwater travel times and legacy effects in regulating groundwater quality and recovery. These results demonstrate how multi-decadal monitoring combined with groundwater age, depth, and hydrogeochemical process interpretation can help distinguish climate-related influences from anthropogenic and hydrogeochemical drivers of groundwater quality change. The findings and analytical framework are relevant to groundwater systems worldwide and may support groundwater management under changing environmental conditions."
-      }
-    ],
-    "Environmental Science & Technology": [
-      {
-        "title": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234760/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Wen H",
-          "Chen J",
-          "Chen JP"
-        ],
-        "doi": "10.1021/acs.est.6c15315",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43234760",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar-1 and a Cl-/SO42- selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4-50.4%) > RATZ(20.4-26.5%) > RBPA(16.4-20.7%) > RNP(6.7-8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal."
-      },
-      {
-        "title": "Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234602/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Sun Z",
-          "Luo H",
-          "Claus H",
-          "Welch D",
-          "Ma B",
-          "Mathur A",
-          "Mahmoud H",
-          "Mao T",
-          "Miller CC",
-          "Renaud J",
-          "Williamson RD",
-          "Montavon J",
-          "Blatchley ER 3rd"
-        ],
-        "doi": "10.1021/acs.est.6c09724",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43234602",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies."
-      },
-      {
-        "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234586/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Niu Z",
-          "Xu M",
-          "Shi Z",
-          "Yang X",
-          "Yang Y"
-        ],
-        "doi": "10.1021/acs.est.6c10184",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43234586",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution."
-      }
-    ],
-    "Science Bulletin": [
-      {
-        "title": "Population movement and the spread of eyed needles across Ice Age Eurasia.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234686/",
-        "pub_date": null,
-        "authors": [
-          "d'Errico F",
-          "Wang Y",
-          "Goñi MFS",
-          "Doyon L",
-          "Li H",
-          "Chen F"
-        ],
-        "doi": "10.1016/j.scib.2026.12.015",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43234686",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
-      },
-      {
-        "title": "A 1.5-million-year Paleolithic assemblage in central China.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234685/",
-        "pub_date": null,
-        "authors": [
-          "Wang S",
-          "Xia W",
-          "Sun X",
-          "Zhang H",
-          "Wang X",
-          "Zhang G",
-          "Yi L",
-          "Lu H"
-        ],
-        "doi": "10.1016/j.scib.2026.12.002",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43234685",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
-      },
-      {
-        "title": "Fiber-optic seismic sensing reveals a lava-tube system recording episodic magma transport.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234684/",
-        "pub_date": null,
-        "authors": [
-          "Guan J",
-          "Cheng F",
-          "Li J",
-          "Xia C",
-          "Zhao K",
-          "Li J",
-          "Zhu X",
-          "Xia J",
-          "Tong P",
-          "Yao H",
-          "Chen L"
-        ],
-        "doi": "10.1016/j.scib.2026.11.027",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43234684",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Basaltic lava tubes are commonly mapped as voids, yet their buried architecture can preserve one of the most direct records of how effusive eruptions organize, drain, and vertically build volcanic fields. The key obstacle is that the meter-scale conduit networks controlling this record are usually inaccessible. Here we show that ultra-dense distributed acoustic sensing (DAS) can convert an ordinary fiber-optic cable into a high-resolution seismic imaging array for resolving lava-tube architecture and constraining magma-transport evolution. In the Jingpo Lake Volcanic Field, northeastern China, DAS waveform imaging recovers the Shenyang main tube with LiDAR-validated void boundaries and resolves flank low-velocity-zone (LVZ) clusters that delineate a previously unmapped shallow distributary tube network. Beneath the tube, laterally persistent conduit-like LVZs are isolated by an intact lava layer and exhibit intermediate velocities between open cavities and host basalt, favoring their interpretation as modified, partly infilled buried paleo-conduits. The deeper conduit generation also shows larger imaged LVZ cross-sectional areas, coherent along-strike alignment, greater resistance in strength-reduction simulations, and a local tube-fed discharge estimate of 17.88±9.42 m3/s, compared with 3.15±1.66 m3/s for the shallow Holocene main tube. Integrated with regional chronostratigraphic and petrological constraints, these observations support a vertically accreted archive of episodic basaltic volcanism, in which an earlier high-capacity, channelized transport phase was overprinted by a later, lower-flux distributary Holocene system. Our study moves lava tubes from static exploration targets to quantitative records of magma-transport evolution and provides a transferable framework for hidden volcanic conduits on Earth and future lunar lava-tube characterization."
       }
     ]
   }
