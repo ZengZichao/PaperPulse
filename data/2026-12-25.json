@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:22:02.290110+00:00",
+  "total_journals": 4,
+  "total_articles": 12,
+  "journals": {
+    "Science Bulletin": [
+      {
+        "title": "From mitochondrial stress to cytoskeletal collapse: MYH9 executes cuproptosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241217/",
+        "pub_date": null,
+        "authors": [
+          "Li D",
+          "Meng Y",
+          "Su J",
+          "Deng G"
+        ],
+        "doi": "10.1016/j.scib.2026.12.031",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43241217",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Chemodenitrification potential across a river-estuary-shelf continuum.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240131/",
+        "pub_date": null,
+        "authors": [
+          "Zheng X",
+          "Ji Q",
+          "Chen Z",
+          "Zhang L"
+        ],
+        "doi": "10.1016/j.watres.2026.127588",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240131",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microbial pathways are widely regarded as the dominant sources of nitrous oxide (N2O) in coastal waters, whereas abiotic production (chemodenitrification) in natural surface-water matrices remains inadequately quantified. Here, the spatial and temporal distributions of chemodenitrification were measured during multiple sampling campaigns across the Pearl River Delta and the adjacent northern South China Sea shelf, revealing potential environmental controls. An inhibitor-free, double-filtration workflow that effectively removed detectable microbial N2O-producing potential was combined with stable nitrogen isotope tracing and metal-amendment incubations in the dark, attributing nitrite-derived N2O production to chemodenitrification in natural waters. Under the oxic condition, chemodenitrification potential differed at Shawan and A08 stations by approximately 85-fold (10.5 versus 0.124 pmol N L-1 d-1). The anoxic condition generally increased the chemodenitrification rates. The effects of metals varied, with manganese generally stimulating chemodenitrification, copper showing no consistent effect, and zinc enhancing production only at selected anoxic shelf stations. Chemodenitrification remained detectable at the estuary-ocean interface across three seasonal sampling campaigns, despite substantial variation in bulk N2O production potential (35.3-578.8 pmol N L-1 d-1). In a controlled cooling experiment using the water sample from a single sampling event at Hu Men station, chemodenitrification remained detectable at both 28 and 16 °C. As the result of cooling chemodenitrification rate declined proportionally less than the bulk N2O production rate. These results identify chemodenitrification as an underrecognized abiotic pathway for N2O production under varying temperature, inorganic nitrogen and oxygen availabilities across riverine, estuarine and shelf waters."
+      },
+      {
+        "title": "Habitat-associated viral auxiliary metabolic gene repertoires in a shallow macrophyte-dominated lake with low water phosphorus.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240136/",
+        "pub_date": null,
+        "authors": [
+          "Zheng C",
+          "Liao H",
+          "Boeing WJ"
+        ],
+        "doi": "10.1016/j.watres.2026.127592",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240136",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Phosphorus (P) availability is an important environmental feature of freshwater ecosystems, yet the distribution of viral functional genes under P-depleted conditions remains incompletely characterized. We investigated viral communities and auxiliary metabolic genes (AMGs) in paired water and sediment metagenomes collected from six sites in Lake Caohai, a shallow macrophyte-dominated lake where water total P concentrations were low (1-3 μg L⁻¹) during the growing season. We recovered 15,448 non-redundant viral metagenome-assembled genomes (vMAGs; ≥10 kb). Viral composition differed between water and sediment, and viral-prokaryotic concordance was significant only in water after controlling for site. We identified 1729 candidate AMGs assigned to 27 KEGG Orthology (KO) families. The replication-supporting genes nrdA and nrdB were abundant in both habitats. Among P-related genes, pstS showed water-associated enrichment in the differential-abundance analysis, whereas phoH and ppk2 showed modest water bias below the enrichment threshold. The photosynthesis-related genes psbA and psbD were associated with Cyanobacteriota-affiliated predicted hosts rather than demonstrating a general water-specific enrichment pattern. Because this cross-sectional survey compares habitats that differ in many properties besides P, and gene presence does not show activity, the patterns describe genomic potential and cannot be attributed to P availability. We propose the viral metabolic economy as a conceptual framework to be tested with metatranscriptomic and experimental data. Together, these findings reveal habitat-associated patterns in viral metabolic gene repertoires in a low-P freshwater lake."
+      },
+      {
+        "title": "Kinetically decoupled capacitive-Faradaic storage enables rapid lithium capture and staged ion recovery in hybrid capacitive deionization.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240135/",
+        "pub_date": null,
+        "authors": [
+          "Wei B",
+          "Liu D",
+          "Li Q",
+          "Chen C"
+        ],
+        "doi": "10.1016/j.watres.2026.127589",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240135",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Lithium-selective hybrid capacitive deionization (HCDI) offers a promising route for direct lithium extraction from saline waters, but reconciling rapid salt removal with selective Li⁺ recovery remains challenging. Herein, we exploit the kinetic disparity between capacitive and Faradaic storage using a LiFePO4/activated carbon (LFP/AC) composite electrode, enabling temporal decoupling of bulk-salt release and Li+ recovery in HCDI. Capacitive coupling accelerated ion-storage kinetics, increasing the Li+ extraction rate to 23 mg·gLFP-1·h-1 compared with 9.76 mg·gLFP-1·h-1 for pristine LFP. During extraction, AC rapidly accommodated bulk salts while FePO4 preferentially stored Li+, preserving Li/Na selectivity under strong cathodic polarization. A short high-current pulse then released the rapidly reversible salt fraction while retaining most intercalated Li+ for subsequent low-rate recovery, yielding a Li/Na separation factor of 99 in the Li-rich stream. This kinetic separation remained effective across varying Na/Li ratios and natural brines. Over 14 cycles, separate salt-rich and Li-rich streams were maintained, with the recovery stream reaching 12.26 mM Li+ (3.7-fold enrichment) and a Li/Na separation factor of 80.1. These results establish kinetic differentiation of capacitive and Faradaic storage as a route to integrate rapid lithium capture, desalination, and selective resource recovery within a single HCDI platform."
+      },
+      {
+        "title": "Reservoirs actively accumulate pharmaceutical risk across continents.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240134/",
+        "pub_date": null,
+        "authors": [
+          "Guo ZF",
+          "Ateia M",
+          "Boeing WJ",
+          "Zhu G",
+          "Borgomeo E",
+          "Malnes D",
+          "Chen C",
+          "Zhu YG",
+          "Xu YY"
+        ],
+        "doi": "10.1016/j.watres.2026.127596",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240134",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pharmaceutical contamination is an emerging threat to reservoir-based water supply systems, yet the large-scale process structures governing pharmaceutical risk remain poorly understood. Here, we compiled 974 samples from 133 reservoirs across six continents and developed a data-driven Compilation-Arrangement-Statistics (CAS) framework to identify contamination regimes that define pharmaceutical risk patterns globally. We identified 189 active pharmaceutical ingredients (APIs), revealing pervasive but geographically uneven contamination. Nearly 35% of reservoirs contained more than ten compounds, with continental contrasts: antibiotics dominated in Asia, antivirals were prominent in Africa, while analgesics, antipyretics and anti-inflammatory agents prevailed in the Americas, Europe and Oceania. Europe showed the highest API diversity, whereas extreme concentrations in North America were driven by a single highly contaminated reservoir rather than region-wide elevation. Clustering analysis revealed three pollution regimes, categorized as climate-catchment constrained pattern, diffuse multi-source pattern, and geography-hydrology dependent pattern, which are shaped by the interactions between climate, hydrology, and anthropogenic pressures. These regimes consistently prioritized antibiotics and antivirals as dominant risk contributors despite geographic variability. Our findings reveal distinct global patterns of pharmaceutical contamination and risk across reservoirs and identify environmental factors associated with their spatial and compositional variation. The CAS framework establishes a scalable pathway for regime-based global assessment of emerging contaminants, providing a foundation for adaptive monitoring and risk governance under accelerating global environmental change."
+      },
+      {
+        "title": "Beyond water in river health monitoring: incorporating epilithic biofilms and passive sampling into assessments of faecal pollution.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240132/",
+        "pub_date": null,
+        "authors": [
+          "Soler ID",
+          "Diaz-Nieto J",
+          "Ruiz AGV",
+          "Soady J"
+        ],
+        "doi": "10.1016/j.watres.2026.127532",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240132",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biofilms play a key role in river contaminant dynamics, yet they are not considered in monitoring strategies. To overcome the limitations of conventional water testing, this study evaluated faecal pollution dynamics in the River Kent (UK), using a multi-matrix monitoring framework consisting of water, epilithic biofilms, and passive samplers. Across the 2024 bathing season, samples from these matrices were collected upstream, at discharge points, and downstream of two wastewater treatment plants (WWTPs) and agricultural sites under different hydrological conditions. Samples were analysed using DNA-based droplet digital PCR microbial source tracking (ddPCR-MST) to characterise pollution sources and 16S rRNA amplicon sequencing to assess bacterial community dynamics and response to pollution. The human-associated MST marker (HF183) was consistently found at WWTP discharge points and associated with nutrient enrichment, whereas the ruminant-associated marker (BacB2) was detected across both agricultural and WWTP sites with spikes during high-flow events, but did not correlate significantly with short-term rainfall. Antecedent 24 h rainfall correlated significantly (p < 0.05) with water column general faecal indicator (GenBac3) and HF183. MST markers in biofilm samples peaked at the WWTP discharge points and did not significantly correlate with short-term rainfall events. Statistically distinct bacterial community structures were found across all matrices (p < 0.01). Passive samplers deployed for 24h at the outlet of the WWTPs captured high bacterial diversity. Water samples reflected short-term responses to hydrological and effluent inputs, while biofilms at discharge points were enriched in sewage-associated taxa and taxa containing species with potential opportunistic pathogenicity, showing their potential for indicating longer-term exposure to pollution. Integrating biofilm and passive sampler data with DNA-based molecular tracking enhances pollution assessment beyond the limitations of grab water sampling, providing a multi-matrix framework for evaluating mixed pollution sources and informing catchment management."
+      },
+      {
+        "title": "Nationwide occurrence and prioritization of liquid crystal monomers as emerging contaminants in coastal sediments across China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240133/",
+        "pub_date": null,
+        "authors": [
+          "Tang Z",
+          "Wu Z",
+          "Jia X",
+          "Zhang M",
+          "Liu X",
+          "Liu Z",
+          "Xiong X",
+          "Kong Y",
+          "Wang W",
+          "Yao Z"
+        ],
+        "doi": "10.1016/j.watres.2026.127549",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240133",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Liquid crystal monomers (LCMs) are a new class of emerging persistent, bioaccumulative and toxic contaminants. As of 2023, China accounts for approximately 73% of the global liquid crystal display panel production volumes. However, knowledge of the contamination status and drivers, and prioritization of LCMs associated with the liquid crystal display (LCD) industry in marine ecosystems remains poorly understood. This study presents the first nationwide assessment of 58 LCMs in 91 coastal sediments collected from Chinese coastlines. A total of 39 LCMs were found in coastal sediments, with total concentrations ranging from 7.84 to 49.63 ng/g. Fluorinated biphenyls and analogues (FBAs) and biphenyls/bicyclohexyls and analogues (BAs) exhibited significantly higher concentration levels than those of cyanobiphenyl analogues (CBAs) (p < 0.05). Elevated LCM contaminant levels were observed in coastal sediments from the Pearl River Estuary, Yangtze River Estuary and Beibu Gulf. The spatial distribution of LCMs was influenced by environmental and socioeconomic factors, particularly sediment total organic carbon and LCD industry development. The estimated sediment mass inventories of LCMs ranged from 49.2 to 305.6 ng/cm2, exceeding those reported for several well-known persistent organic contaminants. Ecological risk assessment indicated that 26 LCMs posed medium to high risks. Furthermore, based on the multi-criteria scoring assessment, 10 and 5 LCMs were identified as high- and medium-priority contaminants, respectively. These findings highlight that emerging pollutant LCMs place significant contamination pressure on coasts and inform their prioritization for environmental management in a global display manufacturing hotspot."
+      },
+      {
+        "title": "Hazard-driven prioritisation of transformation products during drinking water treatment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240137/",
+        "pub_date": null,
+        "authors": [
+          "Bagdonaite I",
+          "Houthuijs KJ",
+          "Margalef M",
+          "Lamoree MH",
+          "Béen F"
+        ],
+        "doi": "10.1016/j.watres.2026.127512",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43240137",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Advanced oxidation processes (AOPs) based on UV photolysis combined with hydrogen peroxide (H₂O₂) are increasingly implemented in drinking water treatment to degrade organic micropollutants (OMPs). However, AOPs rarely achieve full mineralisation and instead generate a broad array of transformation products (TPs), some of which may pose greater hazards than their parent compounds. Understanding how TP formation, persistence and potential biological activity are influenced by AOP operating conditions remains a critical challenge. This study presents an integrated, semi-automated workflow for the prioritisation and tentative structural annotation of potentially hazardous TPs formed during UV/H₂O₂ drinking water treatment, with the ultimate aim of identifying compounds of concern under varying treatment conditions to support AOP optimisation. The workflow combines feature clustering, molecular networking based on spectral and structural similarity metrics (modified cosine, MS2DeepScore and Tanimoto), collision cross-section (CCS)-based candidate filtering using ion mobility data, and in silico biological activity prediction using the machine learning model MLinvitroTox. The workflow was applied to and evaluated using samples from a pilot-scale UV/H₂O₂ reactor treating real surface water across three UV doses and three H₂O₂ concentrations. Of 19,072 features detected in positive ionisation mode, 201 were prioritised for further investigation based on predicted biological activity within parent-TP and TP-TP molecular network clusters. Distinct patterns of TP formation, removal and persistence were observed across treatment conditions, with 15 mg/L H₂O₂ achieving the highest overall removal for parent compounds and TPs combined. These results demonstrate the value of integrated hazard-driven prioritisation strategies for supporting structural elucidation and informed decision-making in AOP-based drinking water treatment."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241357/",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Pan G",
+          "Yu S",
+          "Zhang N",
+          "Cheng Y",
+          "Huang Y",
+          "Wang X",
+          "Zhang M",
+          "Xia Y"
+        ],
+        "doi": "10.1021/acs.est.6c15897",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43241357",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Preconception exposure to fine particulate matter (PM2.5) may influence maternal thyroid function, yet its temporal, compositional, and metabolic characteristics remain unclear. We conducted a dual-cohort study in Nanjing, China, including a retrospective birth cohort (n = 11504) and an independent prospective cohort (n = 577). Monthly preconception PM2.5 and constituent exposures were evaluated in relation to gestational hypothyroidism, thyroid biomarkers, mixture effects, and urinary metabolomic profiles (n = 483). In the retrospective cohort, PM2.5 exposure in the first preconception month was associated with increased odds of gestational hypothyroidism (OR: 1.161, 95% CI: 1.031 to 1.307; Holm-adjusted P = 0.042), with significant heterogeneity across monthly estimates (P = 0.009). In the prospective cohort, PM2.5 was inversely associated with free thyroxine (FT4) (β: -0.484, 95% CI: -0.732 to -0.236, P < 0.001), providing complementary biomarker-level evidence relevant to the clinical hypothyroidism findings. Organic matter and black carbon received the largest relative weights in the constituent mixture associated with lower FT4. Among the 483 participants with available metabolomic data in the prospective cohort, 47 metabolites were associated with both preconception PM2.5 and FT4 after false discovery rate (FDR) correction. Pathway analysis identified nominal enrichment of primary bile acid biosynthesis, the tricarboxylic acid (TCA) cycle, and β-alanine metabolism. These findings identify temporal, compositional, and metabolomic patterns associated with preconception PM2.5-related maternal thyroid alterations."
+      },
+      {
+        "title": "True Compass: Rethinking the Directions and Destinations for Sustainable Design.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241355/",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Anastas PT",
+          "Zimmerman JB"
+        ],
+        "doi": "10.1021/acs.est.6c10925",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43241355",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "If we are striving for the wrong goals, we are unlikely to achieve the right goals. While societies have relied on chemistry, materials, and industrial systems to satisfy basic needs, we've done it in was that are profoundly unsustainable from the perspective of human health and the global ecosystem. Historical design principles and even more recent approaches to sustainable design have focused on goals of efficiency, stability, reductionist knowledge, purity, and narrowly specified functional performance as ways of mitigating harm. But what if these goals, while well-intentioned, were inadvertently driving the harm? What is required is a new, clear statement of the directionality and the destination of our design goals if we are going to achieve sustainability. These goals evolve from and build on the foundational precedents of sustainability frameworks of the past 30 years and yet, are orthogonal ways of defining what we are striving to achieve."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Antibiotic-guided culturomics identifies a metformin-associated Limosilactobacillus reuteri isolate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240382/",
+        "pub_date": null,
+        "authors": [
+          "Cheng M",
+          "Jia X",
+          "Chen S",
+          "Wang W",
+          "Chen Y",
+          "Cong B"
+        ],
+        "doi": "10.1016/j.micres.2026.128907",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43240382",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The gut microbiome has been implicated in the metabolic actions of metformin, but the culturable bacterial candidates associated with treatment response remain incompletely resolved. Here, we combined in vivo antibiotic perturbation, culturomics, full-length 16S rRNA gene profiling and targeted metabolomics in high-fat-diet (HFD)-fed mice. Metformin-associated metabolic improvements were less evident in broad-spectrum antibiotic-treated mice. Defined antibiotic regimens then revealed an MVN-retained, AC-depleted community pattern associated with metformin-responsive metabolic phenotypes. Culturomics of the MVN-treated, metformin-responsive cohort yielded several isolates, among which Limosilactobacillus reuteri was prioritized by its association with favorable metabolic indices and its enrichment in metformin-treated mice. Daily oral administration of the L. reuteri isolate improved glucose tolerance, fasting glycemia, fasting insulin, hepatic lipid accumulation and adipose hypertrophy in HFD-fed mice. In the HFD vehicle and L. reuteri groups, fasting glucose was 8.55 ± 0.25 versus 6.70 ± 0.37 mmol/L, respectively (mean ± SEM). Administration of this isolate was associated with changes in the colonic metabolite profile, including elevated pyruvate levels. Exploratory pathway-network analysis suggested an association with pyruvate-related metabolic pathways, without establishing causality. These findings establish an antibiotic-guided culturomics workflow for prioritizing metformin-responsive bacterial candidates and identify an L. reuteri isolate for further genome-based characterization and mechanistic investigation."
+      },
+      {
+        "title": "Alginate oligosaccharides enhance tobacco drought resistance with rhizosphere microbiome remodeling and jasmonic acid responses.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240381/",
+        "pub_date": null,
+        "authors": [
+          "Chen Q",
+          "Zhao L",
+          "Yang K",
+          "Zou P",
+          "Ren T",
+          "Shi H",
+          "Song Y",
+          "Wang Q",
+          "Liu Z",
+          "Yang G",
+          "Jia L",
+          "Han G",
+          "Li Y",
+          "Ma S",
+          "Jing C"
+        ],
+        "doi": "10.1016/j.micres.2026.128892",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43240381",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Drought is a major abiotic stress factor that limits agricultural productivity worldwide. Alginate oligosaccharides (AOS) are marine-derived biostimulants with reported plant growth-promoting and enhanced defence responses. However, their effects on tobacco drought resistance, and underlying mechanisms, remain insufficiently understood. Here, transcriptomic and microbiome analyses were conducted to investigate the potential mechanisms underlying AOS-enhanced drought resistance. AOS-treated plants showed improved performance under drought, accompanied by increased antioxidant enzyme activities and proline content and reduced malondialdehyde (MDA) content. Microbiome analyses revealed changes in rhizosphere bacterial community composition and increased relative abundance of Sphingomonadaceae in the rhizosphere following treatment with AOS. The isolate Novosphingobium subterraneum AR5-1, obtained from AOS-treated rhizosphere soil, promoted tobacco growth and improved plant survival under drought. Transcriptomic profiling revealed a pronounced enrichment of plant hormone signal transduction pathway. Further analysis indicated that AOS treatment altered the expressions of jasmonic acid (JA)-related genes and increased JA accumulation under drought stress. AR5-1 inoculation likewise increased JA accumulation and altered the expression of JA-related genes in tobacco under drought stress. These findings suggest that JA-associated responses may be a common feature of the improved drought resistance observed following AOS and AR5-1 treatments. In summary, AOS enhances drought resistance in tobacco and induces JA-associated responses and alterations in the rhizosphere bacterial community."
+      }
+    ]
+  }
+}

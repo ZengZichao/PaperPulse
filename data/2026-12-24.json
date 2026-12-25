@@ -1,34 +1,286 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T21:04:43.495504+00:00",
-  "total_journals": 11,
-  "total_articles": 83,
+  "generated_at": "2026-12-25T11:22:02.288204+00:00",
+  "total_journals": 17,
+  "total_articles": 96,
   "journals": {
-    "eLife": [
+    "Genomics Proteomics & Bioinformatics": [
       {
-        "title": "The Digital Botanical Gardens Initiative",
-        "link": "https://elifesciences.org/articles/113476",
+        "title": "Phosphoproteomic Heterogeneity Reveals p-SRSF3-Driven Metastasis in Early Hepatocellular Carcinoma.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237627/",
         "pub_date": "2026-12-24",
-        "authors": [],
-        "doi": null,
-        "journal": "eLife",
-        "source": "rss",
-        "pmid": null,
+        "authors": [
+          "Ren L",
+          "Jiang J",
+          "Ning C",
+          "Lin W",
+          "Qi L",
+          "Li C",
+          "Jiang Y"
+        ],
+        "doi": "10.1093/gpbjnl/qzag124",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43237627",
         "translation": null,
-        "article_type": "Plant Biology",
-        "abstract": "The Digital Botanical Gardens Initiative introduces a global, open-science framework for digitizing plant chemodiversity and related metadata in living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets generated from nearly 7,500 samples collected across five botanical gardens establish a foundation for scaling this effort across botanical collections worldwide."
+        "article_type": "Journal Article",
+        "abstract": "Mechanisms driving progression and metastasis in early-stage hepatocellular carcinoma (HCC) remain poorly clarified. Although phosphoproteomics has been applied to broader HCC cohorts, the heterogeneity of phosphorylation signaling in early-stage HCC remains unexplored. Here, we conducted integrated phosphoproteomic and proteomic analysis on early-stage HCC tumors and paired non-tumor tissues. By comparing tumor and non-tumor tissues, we identified markedly reduced phosphorylation of EGFR-mediated canonical ERK/MAPK signaling, alongside elevated atypical MAPK signaling in HCC. To further explore the signaling heterogeneity within tumors, we applied nonnegative matrix factorization (NMF) and consensus-clustering, and identified three distinct phosphoproteomic subtypes with unique phosphorylation signatures and clinical characteristics. Interrogating the most malignant subtype, we found markedly high abundance of phosphorylation of mRNA splicing regulators, and an enrichment of epithelial-mesenchymal transition (EMT) pathways in the proteome, with phosphorylation of the splicing factor SRSF3 emerging as a critical feature. Mechanistically, we show that SRSF3 hyperphosphorylation, driven by SRPK1/CLKs and potential protein phosphatase 1 (PP1) phosphatase suppression, promotes metastasis and proliferation. Critically, SRPK1/CLKs inhibitors effectively suppressed SRSF3 hyperphosphorylation-mediated migration and invasion of HCC cells. Our study uncovers a new dimension of signaling-driven tumor heterogeneity in early-stage HCC and identifies the SRPK1/CLKs-SRSF3 hyperphosphorylation axis as a key metastatic driver, suggesting a potential therapeutic target for early intervention in HCC."
       },
       {
-        "title": "Correction: Meisosomes, folded membrane microdomains between the apical extracellular matrix and epidermis",
-        "link": "https://elifesciences.org/articles/114123",
+        "title": "Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240075/",
         "pub_date": "2026-12-24",
-        "authors": [],
+        "authors": [
+          "Xin J",
+          "Chen S",
+          "Liu B",
+          "Ma Q",
+          "Shao Y",
+          "Ding Z",
+          "Gong Q",
+          "Zhou Y",
+          "Wu J",
+          "Wang M",
+          "Gu D",
+          "Du M"
+        ],
+        "doi": "10.1093/gpbjnl/qzag126",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43240075",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089 cases and 4843 controls, and identified three novel subsite-specific colorectal cancer risk loci, including rs3767605 (1p13.2, near OVGP1) and rs73175134 (22q13.32, near FAM19A5) for colon cancer, and rs17289925 (3q27.2, near IGF2BP2) for both rectal cancer and left-sided colorectal cancer. Especially, the addition of the three novel loci into previously reported loci could significantly improve the discrimination for subsite-specific colorectal cancer risk evaluation (P < 0.01). Therefore, we developed a user-friendly risk prediction web-server, SubCRC-GWAS, to help users estimate individual 5-year absolute risk of developing subsite-specific colorectal cancer. Furthermore, by integrating subsite-specific GWAS and scRNA-seq datasets, we observed that stromal cells showed stronger GWAS enrichment signals in colorectal cancer susceptibility across all subsites, especially for left-sided subsite. Notably, compared to proximal tissues, IGF2BP2+  COL11A1+ fibroblast exhibited greater enrichment in left-sided subsite, which may contribute to left-sided colorectal tumorigenesis through enhancing epithelial-mesenchymal transition (EMT) signaling and intercellular communication within tumor microenvironment, as supported by multiplexed immunofluorescence experiments and spatial transcriptomics. In summary, our findings revealed distinct genetic architecture between different sublocations of colorectal cancer among EAS populations, providing new insight into the heterogeneous etiology for colorectal cancer."
+      },
+      {
+        "title": "Global Profiling of RNA Modifications and Functional Characterization of m7G/m3C in Mycobacterium tuberculosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240074/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Yang M",
+          "Wang R",
+          "Wu Q",
+          "Lu Y",
+          "He X",
+          "Zhao L",
+          "Li M",
+          "Chen Y",
+          "Liu H",
+          "Ge F"
+        ],
+        "doi": "10.1093/gpbjnl/qzag125",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43240074",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "RNA modification, a critical post-transcriptional regulatory mechanism, plays a pivotal role across all kingdoms of life. However, the distribution, functions, and regulatory mechanisms of these modifications in Mycobacterium tuberculosis (Mtb) remain poorly understood. In this study, we employed a quantitative RNA profiling strategy utilizing mass spectrometry (MS) to systematically identify 20 distinct RNA modifications in the virulent Mtb H37Rv. Our MS analyses revealed dynamic changes in these modifications across different bacterial growth stages. To further investigate their roles, transcriptome-wide mapping of 7-methylguanosine (m7G) and 3-methylcytosine (m3C) was performed in H37Rv via AlkAniline sequencing. This approach identified 1110 high-confidence m7G sites and 734 m3C sites across diverse RNA species, suggesting distinct yet potentially complementary roles in bacterial physiology. Integrated analysis of transcriptomic, proteomic, and m7G/m3C methylome datasets revealed that these modifications are positively correlated with protein abundance and associated with RNA-protein expression discordance, underscoring their potential importance in post-transcriptional regulation. We quantified m7G/m3C modifications in 50 clinical Mtb isolates and observed distinct modification patterns between drug-resistant and drug-sensitive strains. Antibiotic exposure experiments further demonstrated that m7G and m3C levels were dynamically remodeled in response to isoniazid and rifampicin stress. Moreover, biochemical validation of predicted RNA methyltransferases provided evidence supporting their RNA methyltransferase activities and revealed potential enzymatic contributors to the Mtb RNA modification landscape. Collectively, this study provides a comprehensive landscape of RNA modifications in Mtb and establishes the first epitranscriptomic atlas of m7G/m3C modifications in prokaryotes, offering a critical resource for functional studies of RNA modifications in this pathogen."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234760/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Wen H",
+          "Chen J",
+          "Chen JP"
+        ],
+        "doi": "10.1021/acs.est.6c15315",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234760",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar-1 and a Cl-/SO42- selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4-50.4%) > RATZ(20.4-26.5%) > RBPA(16.4-20.7%) > RNP(6.7-8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal."
+      },
+      {
+        "title": "Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234602/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sun Z",
+          "Luo H",
+          "Claus H",
+          "Welch D",
+          "Ma B",
+          "Mathur A",
+          "Mahmoud H",
+          "Mao T",
+          "Miller CC",
+          "Renaud J",
+          "Williamson RD",
+          "Montavon J",
+          "Blatchley ER 3rd"
+        ],
+        "doi": "10.1021/acs.est.6c09724",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234602",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies."
+      },
+      {
+        "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43234586/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Niu Z",
+          "Xu M",
+          "Shi Z",
+          "Yang X",
+          "Yang Y"
+        ],
+        "doi": "10.1021/acs.est.6c10184",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43234586",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution."
+      },
+      {
+        "title": "Paired Samarium Sites Direct Site-Partitioned Oxygen Transfer for N2-Selective Electrocatalytic Denitrification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240057/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Song W",
+          "Zou H",
+          "Yao Y",
+          "Zhang C",
+          "Liu G",
+          "You S"
+        ],
+        "doi": "10.1021/acs.est.6c17417",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43240057",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Electrocatalytic denitrification (ECDN) of nitrate (NO3-) to benign dinitrogen (N2) is attractive for wastewater remediation, yet conventional H*-driven ECDN suffers from intrinsically limited N2 selectivity. In this study, a diatomic samarium catalyst (Sm2-NC) is designed to implement a novel oxygen-atom-transfer (OAT) route to achieve efficient N2-selective ECDN. By spatially decoupling deoxygenation at oxophilic sites from *N coupling at adjacent centers, this architecture enables *N accumulation and direct N-N bond formation. Sm2-NC achieves high nitrate removal (95.3%) with N2 selectivity up to 96.2% and a peak N2 Faradaic efficiency (FE) of 89.4%. Kinetic isotope effect (KIE), differential electrochemical mass spectrometry (DEMS), and operando electrochemical X-ray absorption fine spectroscopy (XAFS) demonstrate that Sm site-dependent OAT pathway is responsible for efficient N2-selective ECDN. Density functional theory (DFT) calculations further show that Sm2-NC facilitates an OAT-mediated deoxygenation process, directing the reaction from NO3- to N2 (*NO3 → *NO2 → *NO → *N → N2) and suppressing the competing NH3 formation pathway. A 240 h continuous test in nitrified municipal secondary effluent further demonstrates stable nitrate removal and N2 selectivity. This work establishes OAT-driven ECDN as a viable design principle for steering nitrate electroreduction toward N2 under practical conditions."
+      },
+      {
+        "title": "Global Distribution and Direct Radiative Forcing of Airborne Tire Wear Particles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43239734/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Liu Y",
+          "Song J",
+          "Tang X",
+          "Natsagdorj A",
+          "Shindell D",
+          "Fu H"
+        ],
+        "doi": "10.1021/acs.est.6c07435",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43239734",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Tire wear particles (TWPs) are a major component of nonexhaust traffic emissions, yet their global atmospheric abundance and radiative effects remain poorly constrained. Here, we combine a global TWP generation inventory, atmospheric transport simulations, and measured optical properties to quantify the atmospheric distribution and direct radiative forcing of airborne TWPs. Global road-traffic TWP generation is estimated at 5.05 Mt yr-1 (3.61-6.49 Mt yr-1), with the United States, China, and India as the largest national contributors. Airborne TWPs are concentrated over traffic-intensive midlatitude regions of the Northern Hemisphere, particularly western Europe, East Asia, and the eastern United States. The annual fields yield global means of 28.54 ng m-3 near the surface and 0.056 mg m-2 in the column. The mean all-sky top-of-atmosphere shortwave direct radiative forcing was 0.032 W m-2 (range, 0.0014-0.098 W m-2), equivalent to about 89% of the modeled forcing from traffic-related black carbon. These results identify airborne TWPs as a potentially climatically relevant light-absorbing component of nonexhaust traffic emissions."
+      }
+    ],
+    "Current Biology": [
+      {
+        "title": "Over half of all species are national endemics",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01639-8?rss=yes",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Andrés Rodríguez-Zumbado, Thomas M. Brooks, Charlotte Boyd, Neil Cox, Eduardo Gallo-Cajiao, Frank Hawkins, Craig Hilton-Taylor, Michael Hoffmann, John Lamoreux, Nicholas B.W. Macfarlane, Russell A. Mittermeier"
+        ],
         "doi": null,
-        "journal": "eLife",
+        "journal": "Current Biology",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": "Cell Biology",
+        "article_type": null,
+        "abstract": "Rodríguez-Zumbado et al. show that over half of the species in comprehensively assessed groups on the IUCN Red List are confined to a single country and are disproportionately threatened. National endemics are concentrated in few countries, underscoring the need for national action supported by international cooperation."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Geographic variation in host defence chemistry shapes symbiotic fungal function across a bark beetle host range.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233697/",
+        "pub_date": null,
+        "authors": [
+          "Liu Y",
+          "Han C",
+          "Ishangulyyeva G",
+          "Shao Z",
+          "Zhang D",
+          "Zhao X",
+          "Erbilgin N"
+        ],
+        "doi": "10.1016/j.micres.2026.128908",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233697",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Plant defence chemistry can influence insect-host interactions by affecting microbial symbiont growth and metabolism, but how these responses correspond across host environments remains unclear. We exposed three geographically distinct isolates of the mountain pine beetle symbiont Grosmannia clavigera to six reconstructed monoterpene profiles representing lodgepole, ponderosa, whitebark, and jack pine. We quantified fungal biomass, residual monoterpenes, and volatiles in culture medium and characterized intracellular metabolomes under four representative profiles. Growth inhibition did not consistently correspond to monoterpene depletion. Lodgepole and ponderosa pine profiles from Oregon strongly suppressed growth, but monoterpene reductions were more widespread under ponderosa pine from Oregon. Responses to whitebark pine differed markedly among isolates. All three isolates grew under the tested profile from jack pine, a novel beetle host, although median biomass was 4-42% lower than in the corresponding solvent-only controls. This growth occurred with limited monoterpene depletion and selective increases in residual compounds, indicating that tolerance need not require broad depletion of host defences. Host chemistry primarily structured volatile composition, whereas host profile and isolate identity contributed comparably to intracellular metabolome variation. Metabolic responses involved nucleotide and cofactor metabolism and isolate-dependent differences in metabolites associated with cellular protection. The three isolates showed no consistent growth advantage under profiles representing hosts from their regions of origin. These findings show that growth tolerance alone does not capture the broader physiological and metabolic responses of fungal symbionts to host defences. Such functional flexibility may help maintain insect-fungus symbioses across chemically distinct hosts and facilitate expansion to novel hosts."
+      },
+      {
+        "title": "Mycobacterium tuberculosis PknG protein negatively regulates type I IFN responses by promoting the interaction between PDCD6 and STING.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233698/",
+        "pub_date": null,
+        "authors": [
+          "Xu H",
+          "Pan C",
+          "Xue M",
+          "Yi Z",
+          "Xu Y",
+          "Huang M",
+          "Li S",
+          "Zhang G"
+        ],
+        "doi": "10.1016/j.micres.2026.128901",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233698",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Type I interferons (IFN-I) play critical yet multifaceted roles in tuberculosis (TB) pathogenesis; however, the molecular mechanisms by which secreted proteins of Mycobacterium tuberculosis (Mtb) modulate IFN-I signaling remain poorly defined. In a functional screen of 183 proteins secreted by Mtb, we identified protein kinase G (PknG) as a potent suppressor of cGAS-STING-triggered IFN-I production. Genetic deletion of pknG markedly enhanced IFN-I responses during Mtb infection, and this immunosuppressive activity was strictly dependent on the kinase domain of PknG. Mechanistically, PknG directly interacts with the host protein programmed cell death protein 6 (PDCD6), promotes assembly of the PDCD6-STING complex, and blocks perinuclear translocation of STING, thereby attenuating activation of downstream IFN-I signaling. Collectively, our findings uncover a previously unrecognized role of Mtb PknG in modulating host immunity through targeting PDCD6 to inhibit IFN‑I production."
+      },
+      {
+        "title": "Characterization of two major groups of plasmids from Edwardsiella tarda isolated from Chinese bullfrog farms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43233699/",
+        "pub_date": null,
+        "authors": [
+          "Kalinina V",
+          "He Q",
+          "Chen M",
+          "Zhuang M",
+          "Li B",
+          "Liu X",
+          "Siame BA",
+          "Chen L",
+          "Leung KY"
+        ],
+        "doi": "10.1016/j.micres.2026.128895",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43233699",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Intensive aquaculture systems, such as Chinese bullfrog farms, are hotspots for the emergence and spread of antibiotic resistance genes (ARGs) due to the overuse of antibiotics. Edwardsiella tarda is a common bacterium of aquatic environments that carries distinct plasmids that differ from other Enterobacterales. Conjugative plasmids can rapidly mobilize and disseminate ARGs through type IV secretion systems. A comparative analysis of 385 publicly available Edwardsiella plasmids identified 58 plasmids that belonged to plasmid taxonomic unit 1 (PTU1). These plasmids shared an IncFII backbone (incFIIrepA), 22 genes of tra/trb (transfer)-associated T4SS cluster, a fertility inhibition gene finO, and 2 protein-coding genes with unknown functions. PTU1 was further divided into three subtypes (PTU1-1, 1-2, and 1-3). Two plasmids (pGT45-1 and pGT163-1), previously isolated from frog farms were further characterized as representatives of PTU1-1 and 1-3, respectively. pGT45-1 carries multiple ARGs and has high inter- and intra-species transfer efficiency. Targeted one-step gene inactivation of pGT45-1 revealed six novel genes that reduced conjugation efficiency by approximately 2 log units. pGT163 also carries multiple ARGs but does not demonstrate any detectable transfer activity. Transposon mutagenesis of E. tarda GT163 strain identified four putative biofilm-associated loci, comprising one plasmid-borne and three chromosomal determinants. The plasmid determinant was localized in a transposase-coding gene upstream of a pap fimbrial operon. This is the first report that uses a PTU-based classification of Edwardsiella plasmids. Since biofilms are ideally suited to the exchange of genetic material, our findings suggest that plasmids actively contribute to ARG dissemination and possibly to biofilm-associated persistence."
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "From Monitoring to Intervention: An AI-Driven New Paradigm for Desertification Governance",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00452-2?rss=yes",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Xiaosong Li, Qi Lu, Jiaqiang Lei, Bo Wu, Yubo Zhi, Chaochao Chen, Lei Huang, Huadong Guo"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
         "abstract": null
       }
     ],
@@ -101,38 +353,21 @@
         "abstract": "Basaltic lava tubes are commonly mapped as voids, yet their buried architecture can preserve one of the most direct records of how effusive eruptions organize, drain, and vertically build volcanic fields. The key obstacle is that the meter-scale conduit networks controlling this record are usually inaccessible. Here we show that ultra-dense distributed acoustic sensing (DAS) can convert an ordinary fiber-optic cable into a high-resolution seismic imaging array for resolving lava-tube architecture and constraining magma-transport evolution. In the Jingpo Lake Volcanic Field, northeastern China, DAS waveform imaging recovers the Shenyang main tube with LiDAR-validated void boundaries and resolves flank low-velocity-zone (LVZ) clusters that delineate a previously unmapped shallow distributary tube network. Beneath the tube, laterally persistent conduit-like LVZs are isolated by an intact lava layer and exhibit intermediate velocities between open cavities and host basalt, favoring their interpretation as modified, partly infilled buried paleo-conduits. The deeper conduit generation also shows larger imaged LVZ cross-sectional areas, coherent along-strike alignment, greater resistance in strength-reduction simulations, and a local tube-fed discharge estimate of 17.88±9.42 m3/s, compared with 3.15±1.66 m3/s for the shallow Holocene main tube. Integrated with regional chronostratigraphic and petrological constraints, these observations support a vertically accreted archive of episodic basaltic volcanism, in which an earlier high-capacity, channelized transport phase was overprinted by a later, lower-flux distributary Holocene system. Our study moves lava tubes from static exploration targets to quantitative records of magma-transport evolution and provides a transferable framework for hidden volcanic conduits on Earth and future lunar lava-tube characterization."
       }
     ],
-    "Current Biology": [
+    "Advanced Science": [
       {
-        "title": "Over half of all species are national endemics",
-        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01639-8?rss=yes",
+        "title": "VEGF‐Induced Oxidation of SH3BP5 Promotes Ocular Neovascularization by Activating Rab11a to Sustain VEGFR2 Recycling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79175?af=R",
         "pub_date": "2026-12-24",
         "authors": [
-          "Andrés Rodríguez-Zumbado, Thomas M. Brooks, Charlotte Boyd, Neil Cox, Eduardo Gallo-Cajiao, Frank Hawkins, Craig Hilton-Taylor, Michael Hoffmann, John Lamoreux, Nicholas B.W. Macfarlane, Russell A. Mittermeier"
+          "Jun‐Song Ren, Jing‐Juan Ding, Xing Zuo, Yu‐Ting Shao, Yi‐Yang Zhang, Su‐Yu Wang, Zi‐Qian Wang, Wen Bai, Qin Jiang, Yan‐Long Bi"
         ],
-        "doi": null,
-        "journal": "Current Biology",
+        "doi": "10.1002/advs.79175",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "Rodríguez-Zumbado et al. show that over half of the species in comprehensively assessed groups on the IUCN Red List are confined to a single country and are disproportionately threatened. National endemics are concentrated in few countries, underscoring the need for national action supported by international cooperation."
-      }
-    ],
-    "Cell": [
-      {
-        "title": "Molecular dissection of protein complexes isolated from sections of human brain",
-        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01452-2?rss=yes",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Tarick J. El-Baba, Corinne A. Lutomski, Jack L. Bennett, Sophie A.S. Lawrence, Sean A. Burnap, Frances I. Butroid, Olivia B. Ramsay, Titas Radzevičius, Di Wu, Haigang Song, Kenny L. Chan, Lyonna F. Parise, Eric M. Parise, Weston B. Struwe, James W. Murrough, Scott J. Russo, Carol V. Robinson"
-        ],
-        "doi": null,
-        "journal": "Cell",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Glutamate receptors assemble in distinct brain environments, but quantifying specific complexes and regional differences remains challenging. A native mass spectrometry workflow revealed the extent of mGluR2/3 heterodimerization in brain. In mouse and human regions, species-specific heterodimer abundance was revealed, enabling exploration of how receptor organization relates to psychiatric disease."
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
       }
     ],
     "Water Research": [
@@ -265,304 +500,369 @@
         "abstract": "Groundwater quality is increasingly influenced by climate change and anthropogenic pressures, yet distinguishing their respective impacts from natural hydrogeochemical evolution remains a major challenge for sustainable groundwater management. Here, we assess multi-decadal changes in groundwater temperature, water levels, carbonate-system parameters, major ions, and redox-sensitive constituents using more than 2.8 million groundwater observations collected since 1988 from Denmark's nationwide groundwater-monitoring network. During 1988-2024, groundwater temperature observations increased by ∼0.65 °C nationally, with the strongest warming in shallow and young groundwater. Increasing pCO2 and HCO3-, together with declining pH and O2, indicate substantial hydrogeochemical change. Comparison with PHREEQC simulations showed that warming alone could not reproduce these changes. Shallow and young groundwater exhibited declining NO3- and SO42- concentrations, whereas deeper and older groundwater generally showed stable or increasing concentrations, consistent with delayed responses to historical loading. Groundwater mineralization increased, while redox-sensitive constituents showed heterogeneous, limited responses. The observed patterns are most consistent with enhanced soil-derived CO2 inputs, weathering, and spatially variable redox processes, while groundwater warming acts as a secondary factor. Contrasting responses between depth and age groups highlight the importance of groundwater travel times and legacy effects in regulating groundwater quality and recovery. These results demonstrate how multi-decadal monitoring combined with groundwater age, depth, and hydrogeochemical process interpretation can help distinguish climate-related influences from anthropogenic and hydrogeochemical drivers of groundwater quality change. The findings and analytical framework are relevant to groundwater systems worldwide and may support groundwater management under changing environmental conditions."
       }
     ],
-    "Microbiology Spectrum": [
+    "Molecular Biology and Evolution": [
       {
-        "title": "Antimicrobial resistance and genomic characterization of Salmonella enterica serovar London isolated from diarrheal patients in China, 2014-2024.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237499/",
+        "title": "Correction to: ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 2: IBD scores and general principles and technical aspects",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag204/9285926?rss=1",
         "pub_date": "2026-12-24",
-        "authors": [
-          "Han L",
-          "Yan S",
-          "Wu B",
-          "Yang X",
-          "Li B",
-          "Liu D",
-          "Tan D",
-          "Li J",
-          "Jia H",
-          "Han H",
-          "Liu J",
-          "Hu Q",
-          "Shan F",
-          "Li W",
-          "Guo Y"
-        ],
-        "doi": "10.1128/spectrum.02582-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237499",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag204",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Salmonella enterica serovar London has emerged as a significant public health threat in China, characterized by a rapidly increasing infection burden and escalating antimicrobial resistance. We present the first large-scale, nationwide genomic epidemiological analysis of 1,370 clinical isolates collected between 2014 and 2024. Integrating antimicrobial susceptibility testing with phylogenomics and gene-MGE co-occurrence network analysis, we uncovered a multidrug resistance rate of 65.3%, with high resistance to ampicillin (73.7%), tetracyclines (72.9%), and trimethoprim-sulfamethoxazole (67.7%). Resistance to fluoroquinolones and third-generation cephalosporins remained at relatively low levels, but the detection of the extended-spectrum beta-lactamase (ESBL) gene blaCTX-M-55, which has also been reported in food- and animal-derived isolates in China, highlights a potential \"farm-to-fork\" transmission risk. Virulence profiling revealed that the high-pathogenicity island (ybt/irp/fyuA) was present in only 5 of 1,370 isolates. Crucially, phylogenomic analysis identified Clade 7 as a virulence gene-enriched clade, wherein the P-fimbria regulator genes papI-papB were found to co-occur with the IS3 insertion sequence. Genetic context analysis demonstrated 100% sequence identity of this papI-papB-IS3 module with that of a reference Escherichia coli, suggesting IS3-mediated horizontal acquisition of a key virulence determinant. This study elucidates the molecular mechanisms underlying the co-evolution of antimicrobial resistance and virulence in Salmonella London, providing a scientific basis for refining surveillance systems and formulating precision intervention strategies to curtail the dissemination of highly virulent and drug-resistant clones.IMPORTANCESalmonella infection causes severe diarrhea worldwide. The London serotype, which is relatively rare in Europe and America, has become a major public health threat in China due to its increasing infection rate and intensified drug resistance. Moreover, research on this serovar remains scarce. Based on a patient sample library spanning over 10 years, we have systematically revealed the epidemiological characteristics and drug resistance trends of this bacterium in China, as well as its genetic distribution features. At the same time, the study found that mobile genetic elements may act as carriers, transferring virulence genes among bacteria and enhancing the environmental adaptability of Salmonella London. These results provide a scientific basis for clinical precise medication and the improvement of Salmonella monitoring systems by public health departments, and are of great significance for resisting emerging drug-resistant and virulent pathogens and safeguarding public health."
+        "article_type": null,
+        "abstract": "This is a correction to: Henit Yanai, Roger Feakins, Mariangela Allocca, Johan Burisch, Pierre Ellul, Marietta Iacucci, Christian Maaser, Alessandra Zilli, Nina Zidar, Rune Wilkens, Bram Verstockt, Stephan Vavricka, Mathieu Uzzan, Jaap Stoker, Martina Scharitzer, David Rubin, Francesca Rosini, Jordi Rimola, Patrick van Rheenen, Paula Borralho Nunes, Kerri Novak, Nurulamin M Noor, Olga Maria Nardone, Cathy Lu, Uri Kopylov, Konstantinos Katsanos, Isabelle de Kock, Amelia Kellar, Konstaninos Karmiris, Giovanni Maconi, Frederica Furfaro, Emma Flanagan, Ann Driessen, Mallory Chavannes, Dominik Bettenworth, Shomron Ben-Horin, Gauraang Bhatnagar, Pamela Baldin, Torsten Kucharzik, Stuart Taylor, on behalf of the European Crohn’s and Colitis Organisation [ECCO], the European Society of Gastrointestinal and Abdominal Radiology [ESGAR], the European Society of Pathology [ESP], and the International Bowel Ultrasonography Group [IBUS], ECCO-ESGAR-ESP-IBUS Guideline on Diagnostics and Monitoring of Patients with Inflammatory Bowel Disease: Part 2: IBD scores and general principles and technical aspects, Journal of Crohn’s and Colitis, Volume 19, Issue 7, July 2025, jjaf107, https://doi.org/10.1093/ecco-jcc/jjaf107"
       },
       {
-        "title": "Benchmarking commercial lateral flow assays against whole-genome sequencing for the rapid detection of carbapenemases and CTX-M ESBLs in clinical gram-negative pathogens.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237494/",
+        "title": "Correction to: Real-world effectiveness and safety of risankizumab induction and maintenance therapy in pediatric patients with Crohn’s disease: a multicenter retrospective analysis",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag203/9285920?rss=1",
         "pub_date": "2026-12-24",
-        "authors": [
-          "Heimgartner LS",
-          "Neidhöfer C",
-          "Schläpfer P",
-          "Keller PM",
-          "Ivan B"
-        ],
-        "doi": "10.1128/spectrum.03138-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237494",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag203",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Global dissemination of carbapenemase- and extended-spectrum β-lactamase (ESBL)-producing gram-negative bacteria demands rapid diagnostic tools to optimize targeted antimicrobial therapy. We evaluated the diagnostic accuracy of six commercial lateral flow assays (LFAs) for rapid phenotypic detection of carbapenemases and CTX-M ESBLs. We evaluated gram-negative clinical isolates across three LFA test groups: generic carbapenemases (n = 61; Coris RESIST-5, NG-Test CARBA 5, Jianbo Carbapenemase Cassette), CTX-M ESBLs (n = 40; Coris RESIST CTX-M, NG-Test CTX-M MULTI), and Acinetobacter-specific carbapenemases (n = 40 total; n = 40 for Coris RESIST ACINETO, n = 25 for Jianbo). Performance metrics were calculated using whole-genome sequencing (WGS) as the genotypic reference standard. For generic carbapenemases, NG Biotech and Coris demonstrated 100% specificity and high sensitivity (96.4% and 91.1%, respectively), although Coris exhibited reduced sensitivity for VIM. The Jianbo assay yielded pan-target false positivity and poor VIM detection (20%). For CTX-M, NG Biotech achieved 100% sensitivity and specificity, while Coris missed two unvalidated variants (93.3% sensitivity). In the Acinetobacter cohort, both Coris and Jianbo LFAs achieved 100% accuracy for targeted OXA enzymes but demonstrated critical deficits in NDM detection (20% and 80% sensitivity, respectively). NG Biotech and Coris LFAs offer highly reliable, rapid phenotypic profiling suitable for routine diagnostic stewardship. However, assay-specific vulnerabilities, particularly concerning NDM detection in Acinetobacter and metallo-β-lactamase variants, necessitate continuous validation against the local epidemiology.IMPORTANCERapid lateral flow assays accelerate targeted therapy for multidrug-resistant infections, yet their real-world reliability often goes unchecked. By benchmarking six such commercial assays against whole-genome sequencing, we expose critical potential diagnostic blind spots, such as catastrophic failures in detecting NDM carbapenemases in Acinetobacter. These variant-specific false-negatives risk inappropriate treatment. While such assays are advantageous, our findings dictate that their safe clinical deployment strictly requires continuous validation against local molecular epidemiology."
+        "article_type": null,
+        "abstract": "This is a correction to: Elizabeth A Spencer, Quentin Buck, Lauren V Collen, Ronen Stein, Tyler Babinski, Dror S Shouval, Firas Rinawi, Richard K Russell, Eyal Zifman, Chani Topf-Olivestone, Christos Tzivinikos, Mordechai Slae, Raffi Lev-Tzion, Dan Turner, Marla C Dubinsky, Amit Assa, Real-world effectiveness and safety of risankizumab induction and maintenance therapy in pediatric patients with Crohn’s disease: a multicenter retrospective analysis, Journal of Crohn’s and Colitis, Volume 20, Issue 9, September 2026, jjag134, https://doi.org/10.1093/ecco-jcc/jjag134"
       },
       {
-        "title": "In vitro activity of epetraborole, a novel LeuRS inhibitor, against pathogenic rapidly growing mycobacteria.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237493/",
+        "title": "Correction to: Anti-tumor necrosis factor treatment from diagnosis is more effective and less costly than conventional “step-up” care for patients with active Crohn’s disease: a cost-effectiveness analysis from the PROFILE trial",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag205/9285919?rss=1",
         "pub_date": "2026-12-24",
-        "authors": [
-          "DeStefano MS",
-          "Alley MRK",
-          "Shoen CM",
-          "Cynamon MH"
-        ],
-        "doi": "10.1128/spectrum.01822-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237493",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag205",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Rapidly growing mycobacteria (RGM) are intrinsically drug-resistant, leading to complex and often unsuccessful long-term treatment for infections. Standard treatment generally includes a macrolide, but inducible and mutational resistance are problematic. Epetraborole (EBO) is a boron-containing, oral inhibitor of bacterial leucyl-tRNA synthetase, an essential enzyme in protein synthesis. In these studies, we determined the minimal inhibitory concentration (MIC) values of EBO against 39 isolates of Mycobacterium abscessus, 10 isolates of Mycobacterium chelonae, and 10 isolates of Mycobacterium fortuitum in cation-adjusted Mueller-Hinton broth according to Clinical and Laboratory Standards Institute standards. In addition to EBO, included in this panel were drugs that are used clinically: clarithromycin (CLR), amikacin (AMK), clofazimine (CFZ), cefoxitin (CFX), linezolid (LZD), and tigecycline (TIG). Ten of the M. abscessus isolates were further tested in pairwise drug combinations in a checkerboard assay. EBO was combined with either CLR, AMK, CFZ, CFX, LZD, TIG, or imipenem in the checkerboard assay. EBO has potent in vitro activity versus RGM with MIC50 and MIC90 of 0.06 µg/mL. Additionally, EBO activity was not affected by resistance to the macrolides, aminoglycosides, or oxazolidinones in the M. abscessus isolates tested. In the checkerboard assay, no antagonisms were observed, and all the combinations tested resulted in indifference when definitive European Committee on Antimicrobial Susceptibility Testing calculations were made. The potent in vitro activity of EBO supports the continued investigation of EBO as a potential therapy for RGM infections. [IMPORTANCE] Nontuberculous mycobacteria (NTM) are thought to be opportunistic pathogens, afflicting mainly immunocompromised individuals or those with underlying diseases. The number of NTM infections continues to increase, surpassing the number of tuberculosis cases in developed countries. Effective therapies are limited due to their natural resistance to most antimycobacterial agents. Combination therapy is the hallmark of antimycobacterial regimens, including the standard of care for Mycobacterium abscessus pulmonary disease, where there is a need for new and better therapies. We examined the in vitro activity of epetraborole (EBO) against isolates of M. abscessus, Mycobacterium chelonae, and Mycobacterium fortuitum. EBO blocks protein synthesis by inhibiting bacterial leucyl-tRNA synthetase, which is an essential enzyme in protein synthesis. EBO is active against the most common NTM pathogens."
+        "article_type": null,
+        "abstract": "This is a correction to: Nurulamin M Noor, Neil Davies, Warda Tahir, Simon Bond, Francis Dowling, Kamal V Patel, Paul A Lyons, Eoin F McKinney, Kenneth G C Smith, James C Lee, Vanessa Buchanan, Miles Parkes, PROFILE Study Group , Anti-tumor necrosis factor treatment from diagnosis is more effective and less costly than conventional “step-up” care for patients with active Crohn’s disease: a cost-effectiveness analysis from the PROFILE trial, Journal of Crohn’s and Colitis, Volume 19, Issue 9, September 2025, jjaf150, https://doi.org/10.1093/ecco-jcc/jjaf150"
       },
       {
-        "title": "Population-based genomic surveillance of drug-resistant Mycobacterium tuberculosis in Southern Taiwan using whole-genome sequencing.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237484/",
+        "title": "Correction to: Fatigue in Patients with Newly Diagnosed Inflammatory Bowel Disease: Results from a Prospective Inception Cohort, the IBSEN III Study",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag206/9285918?rss=1",
         "pub_date": "2026-12-24",
-        "authors": [
-          "Lie W",
-          "Wu C-Y",
-          "Lee C-H",
-          "Lin J-N",
-          "Lee SS-J",
-          "Chiang C-Y",
-          "Lu P-L",
-          "Lin H-H"
-        ],
-        "doi": "10.1128/spectrum.02345-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237484",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag206",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Mycobacterium tuberculosis remains the leading cause of death from a single infectious agent worldwide, and drug-resistant tuberculosis (DR-TB) threatens global TB control. Whole-genome sequencing (WGS) enables comprehensive detection of resistance-associated mutations and offers opportunities for genomic surveillance. We evaluated the utility of WGS for population-based surveillance of DR-TB and to characterize the genomic epidemiology of resistance in southern Taiwan. We analyzed M. tuberculosis isolates collected between January 2019 and September 2023 from a population-based prospective cohort in Kaohsiung, Taiwan. A total of 3,714 isolates with paired WGS and phenotypic drug susceptibility testing (DST) results were included. Resistance-associated mutations were identified from WGS data and compared with culture-based phenotypic DST results. Resistance prevalence and mutation distributions were assessed. WGS showed high concordance with phenotypic DST for major first-line drugs, with sensitivities of 90%-92% for isoniazid and 100% for rifampicin, and specificities exceeding 90% for all drugs tested. Genomic resistance prevalence estimates closely matched those obtained using phenotypic DST, including multidrug-resistant TB prevalence of approximately 1%. Predicted resistance to most second-line drugs was rare, with no resistance-associated mutations detected for bedaquiline, linezolid, clofazimine, cycloserine, or delamanid. Among isoniazid-resistant isolates, the fabG1 -15C>T mutation predominated. In this population-based study, WGS provided comprehensive genomic insights into DR-TB and generated resistance prevalence estimates consistent with phenotypic testing. These findings highlight the value of WGS as a scalable tool for population-level genomic surveillance of DR-TB and support its integration into routine TB control programs. [IMPORTANCE] Drug-resistant tuberculosis is difficult to control because conventional drug susceptibility testing is slow and is not routinely available for all antituberculosis drugs. In this population-based study of more than 3,700 tuberculosis cases in southern Taiwan, whole-genome sequencing provided resistance estimates that closely matched conventional laboratory testing for major first-line drugs while also identifying resistance patterns for drugs that are not routinely tested. The study also showed that a small number of resistance mutations accounted for a large proportion of drug-resistant cases and that locally common mutations differed from patterns reported in global data sets. These findings show how whole-genome sequencing can provide a broader and more representative picture of drug resistance at the population level and support its use in routine tuberculosis surveillance and public health planning."
-      },
-      {
-        "title": "Pathogen-mediated metabolism of cytochrome bc(1) inhibitors in Mycobacterium tuberculosis is structure-dependent and distinct from host metabolism.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237481/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Maes V",
-          "Van Vlaslaer A",
-          "Winkler KR",
-          "Mason MK",
-          "Samby K",
-          "Lamprecht DA",
-          "Masschelein J",
-          "Aguilar Pérez C"
-        ],
-        "doi": "10.1128/spectrum.03902-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237481",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Tuberculosis drug development has traditionally focused on host metabolism, whereas the ability of Mycobacterium tuberculosis to metabolize active compounds remains poorly understood. Here, we investigated pathogen-mediated metabolism of three cytochrome bc₁ inhibitors, Q203 (telacebec), JNJ2901, and JNJ4052, which target the validated respiratory-chain component cytochrome bc₁. Compound depletion and metabolite formation were characterized by high-resolution LC-MS in the reference strain H37Rv and in clinical isolates across multiple lineages and culture conditions. Under standard laboratory conditions, Q203 and JNJ2901 underwent substantial bacteria-associated depletion, whereas JNJ4052 remained comparatively stable in H37Rv. Metabolism of all three compounds was strongly reduced under hypoxia and in low-pH medium containing cholesterol, indicating that bacterial physiology influences drug metabolism. Metabolite profiling identified oxidative and hydrolytic transformations, including a shared amide hydrolysis product formed from Q203 and JNJ2901 but not from JNJ4052, revealing a structure-dependent metabolic liability. Comparison with available human metabolism data sets showed only partial overlap in metabolite profiles, suggesting that traditional host-focused studies may not capture all pathogen-mediated drug transformations. Clinical isolates showed strain-dependent differences in compound metabolism, and selected metabolites exhibited little or no antibacterial activity, supporting bacterial metabolism as a potential inactivation route. A genome-wide gene knockdown screen identified candidate genes that may contribute to these biotransformations. Together, our findings show that M. tuberculosis metabolizes cytochrome bc₁ inhibitors in a compound-, condition-, and strain-dependent manner. Incorporating bacterial metabolic stability into tuberculosis drug discovery and development programs may improve prioritization of compounds that remain stable in both the human host and the pathogen. [IMPORTANCE] Tuberculosis remains one of the world's deadliest infectious diseases, and new drugs are urgently needed. During drug development, researchers usually study how the human body breaks down a medicine, but rarely how the tuberculosis bacterium itself may alter it. We show that Mycobacterium tuberculosis can chemically modify a promising class of experimental tuberculosis drugs that block the bacterium's energy production. This modification depended on the drug's chemical structure, the growth conditions, and the bacterial strain, and the products we tested were far less effective at stopping bacterial growth. Some of these changes were not seen in available human metabolism data. Although the relevance in patients remains to be established, our findings suggest that testing how stable a drug candidate is in the bacterium, as well as in the human body, could help identify better tuberculosis treatments."
-      },
-      {
-        "title": "Comparing different serological diagnostic methods for detecting anti-Brucella antibodies.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237470/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Zhoukai Y",
-          "Bao Y",
-          "Huang C",
-          "Mu H",
-          "Li L",
-          "Zhang Q",
-          "Shao Y",
-          "Cong P",
-          "Han X",
-          "Yin H",
-          "Jiang W"
-        ],
-        "doi": "10.1128/spectrum.02124-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237470",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Accurate detection of anti-Brucella antibodies is important for brucellosis surveillance and control. We evaluated 331 serum samples (170 bovine and 161 ovine) collected from li vestock farms across China. Vaccinated sheep and cattle had received the Brucella melitensis M5 and Brucella abortus A19 vaccines, respectively. One in-house indirect ELISA (iELISA) was compared with five commercial assays, comprising three ELISA and two Rose Bengal plate agglutination test (RBT) kits. Samples positive in at least two of the four ELISAs were classified as composite-reference-positive. Relative assay performance, pairwise agreement, and analytical sensitivity were evaluated. The commercial iELISA kit 1 showed a relative sensitivity of 98.26% and specificity of 99.37%, whereas the commercial cELISA kit 2 showed 97.67% and 98.74%, respectively. The two RBT kits showed lower relative sensitivities of 86.05% and 81.40%. The strongest pairwise agreement was observed between the commercial iELISA kit 1 and commercial cELISA kit 2 (Cohen's κ = 0.94), whereas agreement between RBT and ELISA was lower. Serial dilution of Brucella standard serum showed that the ELISAs detected lower antibody concentrations than RBT. The limit of detection was 3.125 × 10-² IU/mL for the commercial iELISA kit 1 and 2 IU/mL for both RBT kits. Under the composite serological reference framework, the commercial iELISA kit 1 and commercial cELISA kit 2 showed the most favorable relative performance. RBT remains suitable for rapid preliminary screening, but its lower analytical sensitivity should be considered when interpreting negative results. [IMPORTANCE] Animal brucellosis remains an important zoonotic disease that threatens livestock production and public health worldwide. Reliable diagnosis in animals is essential for detecting infected herds, controlling disease spread, and reducing the risk of human infection. Although many commercial tests are available, laboratories and veterinary authorities often lack clear evidence to choose the most suitable assay for different surveillance needs. To our knowledge, this study is the first to systematically compare multiple Brucella antibody detection kits using the same serum panel. The findings show that test performance can differ substantially among methods and provide practical guidance for selecting assays for large-scale screening, outbreak investigation, and rapid field diagnosis. Overall, this work supports more accurate animal brucellosis surveillance and better evidence-based disease control."
-      },
-      {
-        "title": "Mycobacterial Rv2569c inhibits host autophagy and promotes intracellular survival by targeting the Rab14-mtROS pathway.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237467/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Zang X",
-          "Li Y",
-          "Shen D",
-          "Chen X",
-          "Zhong Y",
-          "Fu X",
-          "Xu A",
-          "Huang B",
-          "Song H",
-          "Liu S",
-          "Dang G",
-          "Yang Y"
-        ],
-        "doi": "10.1128/spectrum.03108-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237467",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Autophagy plays a crucial role in defending against intracellular bacterial infections. Mycobacterium tuberculosis (Mtb) is an extremely successful intracellular pathogen that evades autophagic elimination by interfering with autophagy-related proteins; however, the precise mechanisms remain unclear. In this study, using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model, we show that the mycobacterial effector protein Rv2569c interacts with Rab14 in macrophages, and that this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of mycobacteria. These findings support a proposed model in which Rv2569c contributes to Mtb pathogenesis by modulating the Rab14-mtROS-autophagy pathway. Collectively, our results suggest that the Rv2569c-Rab14 interaction contributes to Mtb pathogenesis by modulating mtROS generation and autophagic progression, providing a potential target for future anti-TB strategies.IMPORTANCETuberculosis, caused by Mycobacterium tuberculosis (Mtb), remains a devastating global infectious disease with high morbidity and mortality. Hence, elucidating the pathogenic mechanisms of Mtb is crucial for tuberculosis prevention and control. Here, we report a previously uncharacterized function of the mycobacterial effector protein Rv2569c using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model. Rv2569c interacts with the small GTPase Rab14, and this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of Mycobacterium smegmatis. These findings provide new mechanistic insights into the host-Mtb interactome and identify the Rv2569c-Rab14 interaction as a potential target for future anti-tuberculosis strategies."
-      },
-      {
-        "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237460/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Polasko AL",
-          "Park H",
-          "Garcia-Marques F",
-          "Abdellatiff Y",
-          "Ramraj A",
-          "Jeon AE",
-          "Seeram D",
-          "Bermudez A",
-          "Mach K",
-          "Zhao H",
-          "Pitteri S",
-          "Liao JC",
-          "Uhlemann A-C",
-          "Brooks JD"
-        ],
-        "doi": "10.1128/spectrum.02706-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237460",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-dependent stress response genes. Proteomics identified 10,591 protein groups (79.7% microbial and 20.3% human) and revealed a shift toward a higher microbial-to-human protein ratio in high-biofilm catheters, with cross-genus upregulation of ATP synthase, molecular chaperones, and transcription/translation machinery. Host proteins identified in the catheter biofilm were enriched for epithelial damage markers, with a reduction in immune defenses, keratinization, and barrier proteins. Intracellular ATP was the strongest predictor of biofilm-forming capacity (R2 = 0.76, P < 0.001), while colony-forming units, total protein, and turbidity did not fully discriminate biofilm groups. To test whether proton-driven ATP generation promotes biofilm formation, we cultured Enterococcus faecalis ATCC 29212 under acidic conditions mimicking proton accumulation at the catheter surface, which increased both per-cell intracellular ATP and biofilm production. Additionally, because negative surface charge can concentrate protons at the catheter-cell interface, E. faecalis and Escherichia coli K-12 cultured on negatively charged surfaces compared to charge-neutral surfaces similarly showed higher per-cell ATP and biofilm. Together, these findings characterize catheter biofilm microbiomes and identify ATP synthesis as a candidate therapeutic target for catheter biofilm reduction. [IMPORTANCE] Urinary catheters are among the most common medical devices, yet the microbial communities and drivers of catheter biofilm remain poorly characterized. We profiled 38 urinary catheter biofilms from chronically catheterized patients using shotgun metagenomics, proteomics, and microbiological assays, identifying species and metabolic pathways enriched in high-biofilm-forming communities. Across both omics datasets, ATP-dependent energy metabolism emerged as a defining feature of high-biofilm formers, and intracellular ATP, not bacterial counts or turbidity, was the strongest predictor of biofilm formation. In vitro, acidic conditions in Enterococcus faecalis and negatively charged surfaces in both E. faecalis and Escherichia coli significantly increased intracellular ATP and biofilm, linking proton availability and surface charge to the biofilm phenotype. Together, these data nominate intracellular ATP as a candidate driver of catheter biofilm formation and suggest that targeting bacterial ATP synthesis or modifying catheter surface charge could reduce biofilm burden."
-      },
-      {
-        "title": "Stress-induced DNA methylome plasticity and transcriptional reprogramming in Staphylococcus aureus.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237454/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Jones LB",
-          "Laabei M",
-          "Bagby S"
-        ],
-        "doi": "10.1128/spectrum.02728-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237454",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Staphylococcus aureus, a major human and livestock pathogen, is the second biggest cause of antimicrobial resistance-associated mortality. Although S. aureus transcriptional regulation has been extensively characterized; the potential role of DNA methylation in S. aureus transcriptional regulation and stress response remains largely undefined. We tackled this gap by combining genome-wide nanopore sequencing-derived DNA methylation and transcriptomic data from methicillin-resistant S. aureus USA300 cultures exposed to clinically relevant oxidative, antibiotic, and nitrosative stresses, and time-matched untreated controls. Candidate stress-induced DNA methylation changes were rare, with <0.1% of cytosines/adenines undergoing ≥20% change in methylation; these changes were enriched within genomic features (protein-coding genes, predicted promoter regions, and non-coding RNAs). Transcription changes reflected metabolic, regulatory, and stress-specific pathway adjustments. Many stress-induced DNA methylation changes occurred alongside transcription changes, although there was no obvious overarching relationship between the directions of changes in DNA methylation and transcription; nevertheless, candidate methylation-responsive sites showed positional correspondence with transcriptomic responses, suggesting treatment-specific cross-omic concordance. Untreated-control methylation entropy tended to be elevated at sites containing a base that underwent stress-induced change in methylation level, identifying focal sites of pre-existing methylome heterogeneity relative to both local and genome-wide backgrounds; the magnitude of the site-specific methylation entropy peak, moreover, correlated with the magnitude of subsequent methylation change. Genome-wide entropy levels were consistent with a finite number of methylation patterns, distinguished by key bases; we hypothesize that these patterns correspond to clinically important S. aureus subpopulations occupying distinct phenotypic states associated with persistence, dormancy, and immune evasion, suggesting that DNA methylation contributes to stress-responsive phenotypic heterogeneity.IMPORTANCEStaphylococcus aureus survives antibiotic treatment and host immune attack partly through phenotypic diversity, yet the regulatory processes that support this adaptability remain incompletely understood. Here, we integrate genome-wide DNA methylation and transcriptomic profiling to examine how epidemic methicillin-resistant S. aureus USA300 responds to oxidative, antibiotic, and nitrosative stresses. Stress-induced methylation changes were rare but non-random, concentrated in coding and regulatory regions linked to stress defense, metabolism, persistence, virulence, biofilm formation, and host interaction. Sites that underwent stress-induced methylation changes tended to have unusually high pre-stress methylation pattern diversity relative to local and genome-wide pattern diversity. These findings support a model in which an S. aureus population contains a pre-stress repertoire of epigenetic states that stress selectively redistributes via bases that differentiate stable methylation patterns. By revealing a layer of heterogeneity that may support pathogen resilience, this work provides a framework for investigating whether bacterial methylation dynamics can be exploited clinically."
-      },
-      {
-        "title": "Characterizing geographic and temporal heterogeneity in SARS-CoV-2 seropositivity among domestic cats across the United States.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237452/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Chen C",
-          "Naru A",
-          "Nooruzzaman M",
-          "Varga C",
-          "Hernandez N",
-          "Cho S",
-          "Cohen HR",
-          "Varvil MS",
-          "Michael S",
-          "Schnelle A",
-          "Reinhart J",
-          "Diel DG",
-          "Fang Y"
-        ],
-        "doi": "10.1128/spectrum.01462-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43237452",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has been reported to infect a broad range of animal species. Domestic cats are highly susceptible to SARS-CoV-2 infection and frequently live in close contact with humans. Currently, large-scale evaluation of geographic distribution and temporal dynamics for the virus exposure among domestic cats in the United States remain limited. In this study, we conducted a nationwide serological investigation on the prevalence and spatiotemporal distribution of SARS-CoV-2 seropositivity among household cats across the United States. Serum samples from 1,475 domestic cats collected from three major veterinary diagnostic laboratories/hospitals between January 2020 and December 2025, involving 149 counties, were tested using a blocking ELISA or virus neutralization assay, and subsequently confirmed using a commercial antibody detection assay. Overall, 158 cats (10.7%) were seropositive. Spatial scan statistics identified a significant primary cluster of high relative risk in Illinois, where SARS-CoV-2 seroprevalence was higher than expected, while the space-time scan statistics detected a significant primary cluster from September 2022 to December 2024, with locations with high RR identified in Illinois, Arizona, and Idaho. A multivariable logistic regression analysis evaluated the associations of age and sex with SARS-CoV-2 seropositivity in domestic cats. Age was significantly associated with test positivity (OR = 1.0001; 95% CI: 1.0000-1.0002; P = 0.023), indicating that older cats had higher odds of testing positive. This study highlights the importance of monitoring SARS-CoV-2 exposure at the human-cat interface for understanding the role of domestic cats as sentinel hosts with zoonotic and anthropozoonotic potential. [IMPORTANCE] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has posed a significant impact on public health. Domestic cats are naturally susceptible to SARS-CoV-2 and live in close contact with humans. However, the exposure patterns of domestic cats at a national scale remain poorly understood. To address this concern, we combined large-scale serological testing with spatial and temporal analyses to characterize SARS-CoV-2 exposure across the United States. This study enhanced our understanding of geographic and time-associated clusters of seropositivity of SARS-CoV-2 in companion animals."
+        "article_type": null,
+        "abstract": "This is a correction to: Kristina I Aass Holten, Tomm Bernklev, Randi Opheim, Ingunn Johansen, Bjørn C Olsen, Charlotte Lund, Vibeke Strande, Asle W Medhus, Gøri Perminow, May-Bente Bengtson, Raziye Boyar Cetinkaya, Simen Vatn, Svein Oskar Frigstad, Tone B Aabrekk, Trond Espen Detlie, Øistein Hovde, Vendel A Kristensen, Milada Cvancarova Småstuen, Magne Henriksen, Gert Huppertz-Hauss, Marte Lie Høivik, Lars-Petter Jelsness-Jørgensen, Fatigue in Patients with Newly Diagnosed Inflammatory Bowel Disease: Results from a Prospective Inception Cohort, the IBSEN III Study, Journal of Crohn’s and Colitis, Volume 17, Issue 11, November 2023, Pages 1781–1790, https://doi.org/10.1093/ecco-jcc/jjad094"
       }
     ],
-    "Environmental Science & Technology": [
+    "Lancet Microbe": [
       {
-        "title": "Tailoring Polyamide Nanofiltration Membranes for Selective Ion Separation and Endocrine-Disrupting Compounds Removal: Mechanistic Insights into Distinct Transport Behaviors.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234760/",
+        "title": "Measles elimination: a verb, not a status.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43240570/",
         "pub_date": "2026-12-24",
         "authors": [
-          "Wen H",
-          "Chen J",
-          "Chen JP"
+          "The Lancet Microbe"
         ],
-        "doi": "10.1021/acs.est.6c15315",
-        "journal": "Environmental Science & Technology",
+        "doi": "10.1016/j.lanmic.2026.101634",
+        "journal": "Lancet Microbe",
         "source": "pubmed",
-        "pmid": "43234760",
+        "pmid": "43240570",
+        "translation": null,
+        "article_type": "Editorial",
+        "abstract": null
+      }
+    ],
+    "Global Change Biology": [
+      {
+        "title": "Correction to “Global Bias‐Aware Synthesis of Meta‐Analyses Reveals Agroforestry's Potential for Improving Soil Health”",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71259?af=R",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1111/gcb.71259",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
+      }
+    ],
+    "Journal of Evolutionary Biology": [
+      {
+        "title": "Does sexual trait expression reflect adaptation in a wild insect?",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43008279/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Rodríguez-Muñoz R",
+          "Hopwood P",
+          "Tregenza T"
+        ],
+        "doi": "10.1093/jeb/voag125",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "43008279",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Simultaneously achieving efficient ion separation and removal of endocrine-disrupting compounds (EDCs) remains challenging for polyamide (PA) nanofiltration (NF) membranes because of their distinct transport mechanisms. Here, a poly(vinylpyrrolidone) (PVP)-mediated interfacial polymerization strategy was developed to regulate monomer diffusion and interfacial reactions. PVP incorporation produced a thinner, more hydrophilic PA layer with optimized pore characteristics, achieving an ultrahigh water permeance of 41.6 LMH·bar-1 and a Cl-/SO42- selectivity of 145.9. Four EDCs (namely bisphenol A (BPA), atrazine (ATZ), 4-nonylphenol (NP), and 2,4,6-trichlorophenol (TCP)) with comparable molecular weights but different physicochemical properties were selected to evaluate separation performance. Their rejections varied markedly, following the order of RTCP(24.4-50.4%) > RATZ(20.4-26.5%) > RBPA(16.4-20.7%) > RNP(6.7-8.8%), highlighting the complex interplay of multiple mechanisms governing EDC separation beyond size sieving. Ion separation was primarily governed by size and electrostatic exclusion, whereas transport of EDC was influenced by size exclusion, hydrophobic partitioning, and hydration. Potential of mean force calculations further showed that PVP incorporation increased the free-energy barrier for TCP permeation despite the slightly enlarged pores. These findings provide mechanistic insights into the distinct transport behaviors of ion and EDC and offer guidance for the rational design of PA NF membranes for simultaneous ion separation and contaminant removal."
+        "abstract": "Sexual selection has the potential to accelerate adaption if males that are better adapted to the environment are more likely to mate. This requires that a male's degree of environmental adaptation is reflected in his expression of secondary sexual traits. To test this hypothesis, we created a population of crickets in a meadow in N. Spain where half of the individuals were expected to be well adapted to the local environment and half poorly adapted. We achieved this by replacing all the crickets in the natural population with individuals derived from replicate independent source populations. Half of the introduced crickets had parents from low altitude environments similar to the experimental meadow. The other half had parents from high altitude environments to which genetic adaptation in traits has previously been identified. After tagging every adult, we observed the lives of these common-garden-reared and either genetically well-adapted or poorly adapted individuals. Using video from a network of 140 day/night cameras, we were able to quantify sexual trait expression, mating success, lifespan, and developmental timing. We observed differences between crickets from high and low altitudes in the date that they reached adulthood according to where they were reared. There were also complex interactions between genetic background, rearing environment, and trait expression that affected mating success. However, contrary to the theory, we did not find any convincing evidence for differences in sexual trait expression between well-adapted and poorly adapted males."
       },
       {
-        "title": "Measuring UV Inactivation Kinetics of Airborne Microorganisms: Factors, Challenges, and Interpretation.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234602/",
+        "title": "Experimental evolution of Chlamydomonas reinhardtii in fluctuating versus constant temperature stress.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42925308/",
         "pub_date": "2026-12-24",
         "authors": [
-          "Sun Z",
-          "Luo H",
-          "Claus H",
-          "Welch D",
-          "Ma B",
-          "Mathur A",
-          "Mahmoud H",
-          "Mao T",
-          "Miller CC",
-          "Renaud J",
-          "Williamson RD",
-          "Montavon J",
-          "Blatchley ER 3rd"
+          "Harry-Paul YY",
+          "Ness RW"
         ],
-        "doi": "10.1021/acs.est.6c09724",
-        "journal": "Environmental Science & Technology",
+        "doi": "10.1093/jeb/voag120",
+        "journal": "Journal of Evolutionary Biology",
         "source": "pubmed",
-        "pmid": "43234602",
+        "pmid": "42925308",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Ultraviolet (UV) irradiation is increasingly recognized as a promising strategy for inactivating airborne microorganisms in indoor environments. Reliable UV inactivation kinetics are essential for evaluating system performance, comparing microbial susceptibility, developing predictive models, and supporting engineering design. However, reported kinetic values for the same or similar airborne microorganisms often vary substantially across studies, limiting their comparability and transferability. This variability reflects both genuine condition-dependent differences in UV inactivation kinetics and differences across the measurement and interpretation processes, including bioaerosol state, environmental conditions, UV exposure chamber configuration, and fluence determination, sample collection and analytical methods, and assumptions used in kinetic interpretation. This Review examines these factors across the full measurement chain by which UV inactivation kinetics are measured and interpreted. It also provides conditional methodological guidance, recommends reporting elements, and identifies key research needs to improve transparency, comparability, and methodological consistency. By clarifying major sources of variability and uncertainty, this Review provides guidance for interpreting reported kinetic values and supporting the development of standardized measurement and reporting practices, thereby promoting more reliable application of UV air-disinfection technologies."
+        "abstract": "Human-driven climate change has amplified the magnitude and reduced the predictability of natural environmental fluctuations. Temperature, a major physiological stressor, is rising in both its mean and the frequency of extremes. Understanding how organisms adapt to shifts in both thermal mean and variability is therefore critical for predicting their performance under future climates. Here, we investigated the standing variation in thermal optima of ten Chlamydomonas reinhardtii strains from a broad geographic sample. We then experimentally evolved one strain for ∼900 generations under three distinct temperature stress conditions: cold, hot and fluctuating. We found that those grown in constant environmental conditions became specialized to their environment of 20°C or 37°C. Contrary to our prediction that adaptation to fluctuating temperatures would compromise fitness at each extreme, those evolved in a fluctuating regime performed comparably to the specialists, suggesting no long-term cost of this generalist phenotype. We also tested the prediction that replicate lines evolved in a fluctuating regime may diverge from one another more than temperature specialists, but found no difference in the amount of among-line variance between growth regimes. Overall, despite our predictions that a fluctuating regime would hinder adaptation, we found a high degree of adaptability even when evolved in a variable environment."
       },
       {
-        "title": "Elucidating the Importance of Magnetite Nanosized Particles in Emission Reduction Strategy for Power and Steel Plants.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43234586/",
+        "title": "Artificial selection for enhanced flight propensity in an invasive species (Ceratitis capitata) reveals minimal trade-offs.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42925149/",
         "pub_date": "2026-12-24",
         "authors": [
-          "Niu Z",
-          "Xu M",
-          "Shi Z",
-          "Yang X",
-          "Yang Y"
+          "Bosua HJ",
+          "Singh S",
+          "Karsten M",
+          "Terblanche JS"
         ],
-        "doi": "10.1021/acs.est.6c10184",
-        "journal": "Environmental Science & Technology",
+        "doi": "10.1093/jeb/voag114",
+        "journal": "Journal of Evolutionary Biology",
         "source": "pubmed",
-        "pmid": "43234586",
+        "pmid": "42925149",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Current air pollution control strategies focus on total particulate matter reduction while largely neglecting the marked toxicity variability among its components, with magnetite nanosized particles (MNPs) representing a globally significant health hazard. Here, two major air-polluting industrial sectors in China, coal-fired power plants (CFPPs) and iron-steel plants (ISPs), were selected to elucidate the importance of MNPs in emission reduction strategies. Our findings indicate that MNPs from ISPs exhibit toxic potency that is up to 10 times higher than that of CFPPs. Notably, MNPs constituted only 10.9 ± 4.9% of CFPP- and ISP-derived nanosized PM by mass, but they contributed 46.1 ± 20.8% of oxidative stress and 40.1 ± 18.8% of cytotoxicity. The toxicity of MNPs is determined by distinct factors, with oxidative stress driven by single-metal(loid) MNPs and Fe-rich MNPs and with cytotoxicity controlled by toxic metal(loid)s (e.g., Zn) associated with Fe-rich MNPs. After ultralow emission retrofits, ISPs emitted 2.1 times more MNP mass than CFPPs, yet their toxicity-adjusted emission indices, with sintering and steelmaking as the dominant contributors, were 26 times higher at the national level. These results suggest that shifting from a mass-based to a toxicity-adjusted approach would more effectively reduce the health burden of industrial air pollution."
+        "abstract": "Enhanced flight propensity may facilitate range expansions with implications for evolutionary potential, population dynamics, and species invasions, but enhanced movement capacity is largely expected to incur fitness costs or lead to tradeoffs. This study investigated artificial selection for flight propensity in a highly invasive agricultural fruit pest, the Mediterranean fruit fly (Medfly), Ceratitis capitata under laboratory conditions. A selection filter was applied for four to five generations of C. capitata to select for the fastest (and as a reference group the most lethargic) flyers. Individuals that were able to rapidly overcome a flight barrier were termed \"Flyers,\" while philopatric individuals were referred to as \"Nonflyers.\" Flight propensity was quantified using flight performance measurements, whereas walking speed was used as a measurement of locomotor activity. Reproductive traits, thermal performance (i.e., chill coma recovery and heat knockdown time), and desiccation and starvation resistance were assessed for potential physiological trade-offs that may be associated with increased flight propensity. Flight performance trials showed that Flyers performed significantly better than Nonflyers after four to five generations of selection, with only female Flyers showing an increased body mass compared to Nonflyers. Cold stress-resistance was the only trait where Nonflyers outperformed Flyers, while thermal tolerance and fecundity traits remained similar between Flyers and Nonflyers. These findings demonstrated that it may be possible to select for enhanced flight propensity without incurring substantial performance or life-history costs. The ability to improve flight performance with minimal costs could be a key factor contributing to the success of invasive species, such as the Mediterranean fruit fly."
+      },
+      {
+        "title": "Retraction and replacement of: Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42872464/",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": "10.1093/jeb/voag063",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42872464",
+        "translation": null,
+        "article_type": "Retraction Notice",
+        "abstract": null
+      },
+      {
+        "title": "Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42872463/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Smith SH",
+          "Kukowka S",
+          "Böhne A"
+        ],
+        "doi": "10.1093/jeb/voag062",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42872463",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sex chromosomes are theorized to stop recombining and become fixed, yet many taxa show ambiguous genomic signals of sex consistent with either continuous recombination or sex chromosome turnover. Elucidating the basis of sex chromosome conservation or alternatively, turnover, requires comparative studies among natural populations with shared evolutionary histories. The African Great Lake radiations of cichlid fishes display an outstanding propensity to rapidly evolve novel sex-linked regions, yet older cichlid lineages external to these radiations seem to show conservation of a few sex chromosomes. Here, we studied sex-determining regions of species uniquely representing 2 older lineages within Lake Tanganyika: Oreochromis tanganicae (Oreochromini) and Tylochromis polylepis (Tylochromini). Using a combined SNP- and kmer-based approach, we confirm a ZW system on linkage group (LG) 3 in O. tanganicae, but not the previously proposed sex-determining gene. However, in T. polylepis, no clear region of sex association could be identified, although kmer-based analyses point towards LG12 as a candidate sex chromosome. Additionally, we investigated 4 other species from older, non-East African radiation lineages and confirmed LG3 to be frequently associated with sex, but also found stronger signals of sex association on different chromosomes not previously discovered. Combined, these results suggest that homomorphic sex chromosomes are a feature of African cichlids at large. LG3 frequently harbours regions of sex linkage, but is often polygenic with more strongly sex-linked regions on other chromosomes, possibly denoting its ancestral function as sex determining across African cichlids, that leaves traces as novel sex-determining regions emerge. Our investigation captures this in a phylogenetic context, from emergence to fixation, or turnover to a new sex chromosome."
+      },
+      {
+        "title": "Comparing mating systems and the strength of sexual selection across three congeneric species of pipefish spanning the continuum of sexual dimorphism.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42867220/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Tosto NM",
+          "Rose E",
+          "Mason HD",
+          "Flanagan SP"
+        ],
+        "doi": "10.1093/jeb/voag112",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42867220",
+        "translation": null,
+        "article_type": "Comparative Study",
+        "abstract": "The strength of sexual selection is often linked to the genetic mating system and is thought to be a driving force in the evolution of sexual dimorphism. Here, we compared selection between males and females across three closely related species: the dusky (Syngnathus floridae), Northern (S. fuscus), and Gulf (S. scovelli) pipefishes, using new and previously published datasets. These three species exhibit male pregnancy but vary in mating systems and sexual dimorphism, enabling us to test if (i) the species differ in their opportunities for pre- and post-copulatory selection, (ii) females demonstrate a steeper Bateman gradient in polyandrous species, and (iii) sexually dimorphic traits are targets of selection. We quantified pre- and post-copulatory selection using a variance decomposition of the opportunity of selection, Bateman gradients, and selection differentials on snout-vent length. Pre-copulatory fitness was estimated with genetic mating success and post-copulatory fitness with the number of eggs stored and proportion of developed eggs. We found polygynandrous species had higher opportunities for selection in both sexes than the polyandrous species, S. scovelli. Despite S. scovelli showing large sex differences in the opportunity for selection and selection differentials, Bateman gradients varied little between sexes and across species. Pre-copulatory selection accounted for the largest opportunity for selection across all three species; however, we identified potential sexually antagonistic selection acting on body size in S. floridae and S. fuscus, and a trade-off between pre- and post-copulatory selection for female S. fuscus and S. scovelli. Overall, the largest differences emerged between polygynandrous and polyandrous species, with potential trade-offs across episodes of selection."
+      },
+      {
+        "title": "Mechanical isolation emerges from individual-level morphological covariation under reinforcement.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42852736/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ordaz-Morales JE",
+          "Stand-Pérez M",
+          "Juárez-Jiménez AL",
+          "Ballén-Guapacha AV",
+          "Chávez-Ríos JR",
+          "Cordero-Rivera A",
+          "Sánchez-Guillén RA"
+        ],
+        "doi": "10.1093/jeb/voag109",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42852736",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mechanical isolation is often viewed as a discrete species-level premating barrier arising from divergence in reproductive morphology. However, whether such isolation reflects discrete species-level incompatibility or emerges from continuous variation in morphological matching among interacting individuals remains unclear. We investigated how reinforcement and sexual selection shape morphological compatibility between male grasping appendages and the corresponding female contact structures in the damselflies Ischnura elegans and Ischnura graellsii, and how this compatibility constrains heterospecific tandem formation. Using geometric morphometrics across allopatric and hybrid-zone populations, we quantified sex-specific evolutionary trajectories of reproductive traits. Females of I. elegans exhibited greater phenotypic change consistent with asymmetric reproductive character displacement. Female trajectories converged in morphospace during late secondary contact, whereas male trajectories showed weaker and less directional phenotypic change. Partial least squares analyses revealed asymmetric covariance between heterospecific male and female reproductive traits during late secondary contact, indicating that, despite overall divergence, some male-female trait combinations allow functional matching. Linking the major axis of heterospecific covariance to tandem success showed that the probability of tandem formation success depends asymmetrically on the degree of size mismatch between partners, and that this relationship differs between reciprocal crosses. Our results suggest that reinforcement reshapes species-level trait distributions, but the outcome of heterospecific interaction depends on morphological matching rather than between individual males and females."
+      },
+      {
+        "title": "An eco-evolutionary consumer-resource theory of host-microbe symbioses.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42849016/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Martignoni MM",
+          "Bordenstein SR",
+          "Karakoç C",
+          "Tyson RC",
+          "Brown SP",
+          "Garnier J"
+        ],
+        "doi": "10.1093/jeb/voag100",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42849016",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Symbiotic associations between microorganisms and hosts are universal, diverse, and dynamic. Yet, our ability to represent this complexity mathematically remains limited. We propose extending consumer-resource theory to incorporate evolutionary processes to advance our understanding of symbioses, from pairwise interactions to complex host-microbe assemblages. The resulting eco-evolutionary framework captures feedbacks between host-microbe interaction structure, biotic resource availability, and selection acting across biological scales. Importantly, this approach relaxes the assumption of separated ecological and evolutionary timescales so that both processes unfold simultaneously. The coupling between ecological and evolutionary dynamics allows key properties of symbioses, such as ecological dependence and functional integration, to emerge from evolving resource-mediated interactions, rather than being imposed a priori. We illustrate the framework with a mathematical model of mycorrhizal symbiosis. The proposed consumer-resource formulation provides a unified basis for linking ecological and evolutionary dynamics in host-microbe symbioses, with implications for both basic theory and applied management."
+      },
+      {
+        "title": "CpG islands are associated with conserved core functions and gene family evolution in vertebrates.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42847928/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Khan AA",
+          "Mustafa S"
+        ],
+        "doi": "10.1093/jeb/voag106",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42847928",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "CpG islands (CGIs) are key genomic features enriched in the promoters of vertebrate genes. Compared with cold-blooded animals, CGIs are markedly enriched in the promoters of warm-blooded animals and are present in the majority of mammalian housekeeping genes, highlighting their importance in transcriptional regulation. Although the distribution and physiological roles of CGIs are well characterized, their role in gene and genome evolution remains poorly understood. Here, we show that genes containing CGIs in their promoters (GCPs) are evolutionarily conserved, whereas non-GCP genes evolve under comparatively relaxed constraint. We further show that GCPs are predominantly associated with core cellular processes, including nuclear and metabolic functions, whereas non-GCP genes are enriched in specialized functions such as immune response and sensory perception. At the level of gene families, we observe phylogenetic heterogeneity among paralogs, with a preferential enrichment of GCPs in ancient, core-function genes and their depletion in more recently derived, specialized genes. Furthermore, we identify a relationship between gene family size and GCP frequency, with implications for both genome organization and evolutionary dynamics. We propose that the association of CGIs with gene conservation, together with their biased distribution among genes of different phylogenetic origins within gene families, may reflect the distinct regulatory and functional constraints acting on these genes rather than a direct causal effect of CGIs on gene conservation. Collectively, these findings provide new insights into the relationship between promoter CGIs, gene function, and vertebrate genome evolution."
+      },
+      {
+        "title": "Evolutionary and ecological determinants of complete moult duration and timing in European passerines.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42833634/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "de la Hera I",
+          "Torres-Sánchez M",
+          "Fandos G"
+        ],
+        "doi": "10.1093/jeb/voag101",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42833634",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Identifying the determinants that shape the duration and timing of avian moult is essential for understanding the evolution of moulting strategies and predicting life-cycle responses to ongoing environmental change. Although body size, migration distance, and breeding latitude have been proposed to explain interspecific variation in the annual complete moult among songbirds, breeding duration remains largely unexplored, and these factors have rarely been evaluated jointly within a phylogenetic comparative framework. We combined these four predictors in phylogenetically informed models to assess their effects on complete moult duration and timing across European passerines. Phylogenetic relationships did not explain variation in moult duration. Instead, migration distance, body mass, and breeding latitude had independent effects on summer moult duration. After accounting for these variables, species with longer breeding periods exhibited shorter moults. In contrast, moult timing was partially explained by phylogenetic structure, with no detectable effects of continuous predictors. These contrasting patterns suggest that the drivers of variation in moult duration and timing might differ. Contrary to previous parsimony-based reconstructions, maximum likelihood ancestral state reconstruction inferred winter moult as the ancestral state and detected relatively few transitions to summer moult, likely limiting statistical power to detect ecological effects on moult timing. Overall, our results provide a comparative assessment of the determinants of summer moult duration in European passerines and preliminary support for winter moult as the ancestral state. Broader phylogenetic sampling is needed to further test this latter possibility, which, if confirmed, could prompt a reassessment of prevailing interpretations of moult timing evolution."
+      },
+      {
+        "title": "Macroevolutionary patterns of chromosomal rearrangements in Siluriformes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42833630/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sornchai K",
+          "Chaianunporn T",
+          "Panthum T",
+          "Kraichak E",
+          "Muangmai N",
+          "Duengkae P",
+          "Matsuda Y",
+          "Singchat W",
+          "Srikulnath K"
+        ],
+        "doi": "10.1093/jeb/voag103",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42833630",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Chromosomal rearrangement is a primary driver of speciation. The macroevolutionary forces governing diversification, however, remain poorly understood. This study aimed to elucidate the mechanisms of karyotypic evolution across Siluriformes (catfish), with an emphasis on the genomic plasticity of Clarias. Using a dataset of 86 species, we integrated continuous and discrete evolutionary models to evaluate the ancestral chromosomal states and tempo of karyotypic diversification. Our results revealed a basal Siluriform karyotype of n = 27, followed by 13 phylogenetic rate shifts that caused saltational transitions in diploid chromosome numbers (24-100) and fundamental chromosome numbers (NF = 40-136). Phylogenetic generalized least squares and Ornstein-Uhlenbeck modelling indicated that karyotypic trait evolution in Siluriformes is better described by an Ornstein-Uhlenbeck process than by neutral Brownian motion, indicating a tendency towards a model-inferred optimum. We identified a transition of haploid chromosome numbers from 27 to 28 in the African Clarias root, consistent with the hypothesis that chromosomal rearrangements may act as a recombination suppressor and facilitate semipermeable reproductive barriers in Clarias. This result indicates that fertile interspecific hybrid occurs between species with different karyotypes in Clarias, supporting a model of speciation with gene flow. By reconciling speciational bursts with selective constraints, this study provides a robust framework for understanding the complex genomic landscapes of teleosts and highlights the ecological role of karyotypic diversity in shaping catfish diversification."
+      },
+      {
+        "title": "Spatiotemporal variation of the chick mass-brood size trade-off in the little owl.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42832044/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Ambielle B",
+          "Gamelon M",
+          "Criscuolo F",
+          "Hameau O",
+          "Lecomte M",
+          "Millon A",
+          "Scaar B",
+          "Seve D",
+          "Bleu J"
+        ],
+        "doi": "10.1093/jeb/voag098",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42832044",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Resources are limited and cannot be used for multiple functions simultaneously, leading to trade-offs between life-history traits. The detection of such trade-offs depends on resource acquisition (total amount of resources) and allocation (distribution of resources between traits). When among-individual variation in acquisition exceeds that of allocation, trade-offs tend to be masked. The availability of food resources is shaped by environmental conditions, and thus is likely to vary over time and space. Thus, notable differences can arise in the strength but also the detection of trade-offs within a single species. Yet, studies spanning multiple years and assessing trade-offs among several natural populations within an acquisition-allocation framework remain relatively limited. We studied the well-known chick mass-brood size trade-off in more than 2,000 broods in three populations of little owl (Athene noctua) during 11 years, to better understand spatiotemporal changes in life-history trade-offs. We found that the negative correlations between brood size and chick mass were detected in most but not all years in the three populations. The larger the variation in allocation compared to variation in acquisition, the more pronounced the trade-off was, and the pattern was similar for all populations. These results indicate that trade-offs are detectable among individuals across different ecological conditions, and that the detection is strongly influenced by the variance in acquisition. A promising avenue of research would be to include intrinsic factors known to influence chick mass-brood size trade-offs, such as maternal age, breeding experience, or body condition."
+      },
+      {
+        "title": "Pupal colour plasticity as a strategy against desiccation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42831887/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Sharma BB",
+          "Rajpurohit S",
+          "Kodandaramaiah U"
+        ],
+        "doi": "10.1093/jeb/voag099",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42831887",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Terrestrial insects are vulnerable to desiccation. Because insects lose most water through cuticular evaporation, cuticular traits strongly influence desiccation tolerance. Individuals with greater cuticular melanisation, i.e., darker ones, are hypothesised to tolerate desiccation better than less melanised ones. In many butterflies, pupal colour is plastic-individuals pupating on leaves tend to be greener, while those that pupate away from leaves (off-leaf), such as on tree bark or defoliated twigs, tend to be browner. Brown pupae are hypothesised to have more cuticular melanin and are expected to experience higher desiccation stress than leaf-borne green pupae. Thus, plasticity in pupal melanisation may be an adaptation against desiccation. We tested this in the butterfly Eurema blanda. We demonstrate that individuals pupating on on-leaf substrates are greener than those pupating on off-leaf substrates, and that desiccation stress is higher in the off-leaf substrates, a microenvironment typical of brown pupae, than in typical green pupae. Using Raman spectroscopy, we show that brown, but not green, pupal cuticles contain melanin. Following this, we obtained greener and browner pupae by manipulating substrate colour. When subjected to desiccation stress, browner pupae survived better than greener ones. There was no correlation between pupal colour and survival in the absence of desiccation stress. Melanisation did not correlate with water loss, suggesting that melanisation helps tolerate desiccation through physiological mechanisms not directly related to water loss reduction. Our findings reveal an additional, adaptive value of pupal colour plasticity, a trait that has been studied primarily from an anti-predatory perspective."
+      },
+      {
+        "title": "Disentangling local adaptation and phenotypic plasticity in traits associated with altitude and temperature in widespread tropical butterflies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42775891/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Nguyen TTT",
+          "Salazar-Carrion PA",
+          "Smith SH",
+          "Gavilanes KG",
+          "Guachamin-Rosero M",
+          "Montejo-Kovacevich G",
+          "Richardson LB",
+          "Jiggins CD",
+          "Bacquet CN",
+          "Nadeau NJ"
+        ],
+        "doi": "10.1093/jeb/voag093",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42775891",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Climatic stratifications, in particular differences in temperature, occur along altitudinal clines. Understanding divergence across these regions can give insight into speciation and diversification, as well as how species may respond to climate change scenarios. Most past research has focused on temperate regions, yet year-round stable temperatures in the tropics make altitudinal temperature variation more pronounced and increase the likelihood of local adaptation across relatively narrow gradients. Here we investigate how genetics and the environment influence a wide range of traits in two widespread neotropical butterfly species, Heliconius erato and Heliconius melpomene, which occur across an altitudinal cline in the Andes. Using \"common garden\" rearing of over 1,000 offspring from over 70 wild females caught along an altitudinal gradient, as well as rearing of populations from either end of the altitudinal range in their reciprocal temperature environments, we investigate genetic, environmental and gene-by-environment interaction effects on developmental, morphological, and thermal tolerance traits. We find parallel divergence in wing colour in both species, with darker colours at higher altitude, consistent with a role in thermoregulation. We also find evidence for gene-by-environment interactions: In H. erato we found local differences in heat acclimation response, with increased heat knock-out times at higher rearing temperatures found only in low altitude populations, which are exposed to the hottest temperatures. We find evidence for heritable genetic variation in most traits measured, with positive implications for adaptation to climate change, although our results suggest that selection may not act in a straightforward way on these traits."
+      },
+      {
+        "title": "A framework for integrating natural and sexual selection within and across generations of biphasic eukaryotic life cycles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/42642038/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Purchase CF",
+          "Evans JP",
+          "Roncal J"
+        ],
+        "doi": "10.1093/jeb/voag078",
+        "journal": "Journal of Evolutionary Biology",
+        "source": "pubmed",
+        "pmid": "42642038",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "An alternation between diploid and haploid phases is universal among sexual eukaryotes, with three kinds of biphasic life cycle distinguished by the presence or absence of mitosis in each phase. Across these biphasic cycles, \"narrow-sense\" natural selection and sexual selection occur in both phases. These opportunities for selection arise from variation in the phenotypes of individuals and influence the evolutionary trajectories of populations. However, selection concepts are not equally understood or applied to different cycles, and the same terms have different meanings for universal processes. Here, we provide a conceptual framework that transcends taxonomic groups and unifies the entire selection landscape within and across the diploid and haploid phases. Within a biphasic cycle, selection opportunities are modified by within-phase two-way interactions, and across-phase one-way bridges, where selection in one phase is tethered to a given genotype's phenotypic experience in the previous phase. From this, we define four types of parental effect throughout a wide conceptual context, expanding on the conventional definition of a connection crossing two circuits of the cycle from diploid to diploid. Examples traversing sexual eukaryotes for each interaction and bridge are presented with the aim to highlight knowledge gaps and inspire new research in different taxa."
       }
     ],
     "Science": [
@@ -1129,374 +1429,299 @@
         "abstract": "Science, Volume 394, Issue 6831, Page 1427-1429, December 2026."
       }
     ],
-    "Journal of Evolutionary Biology": [
+    "Cell": [
       {
-        "title": "Does sexual trait expression reflect adaptation in a wild insect?",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43008279/",
+        "title": "Molecular dissection of protein complexes isolated from sections of human brain",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01452-2?rss=yes",
         "pub_date": "2026-12-24",
         "authors": [
-          "Rodríguez-Muñoz R",
-          "Hopwood P",
-          "Tregenza T"
+          "Tarick J. El-Baba, Corinne A. Lutomski, Jack L. Bennett, Sophie A.S. Lawrence, Sean A. Burnap, Frances I. Butroid, Olivia B. Ramsay, Titas Radzevičius, Di Wu, Haigang Song, Kenny L. Chan, Lyonna F. Parise, Eric M. Parise, Weston B. Struwe, James W. Murrough, Scott J. Russo, Carol V. Robinson"
         ],
-        "doi": "10.1093/jeb/voag125",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "43008279",
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Sexual selection has the potential to accelerate adaption if males that are better adapted to the environment are more likely to mate. This requires that a male's degree of environmental adaptation is reflected in his expression of secondary sexual traits. To test this hypothesis, we created a population of crickets in a meadow in N. Spain where half of the individuals were expected to be well adapted to the local environment and half poorly adapted. We achieved this by replacing all the crickets in the natural population with individuals derived from replicate independent source populations. Half of the introduced crickets had parents from low altitude environments similar to the experimental meadow. The other half had parents from high altitude environments to which genetic adaptation in traits has previously been identified. After tagging every adult, we observed the lives of these common-garden-reared and either genetically well-adapted or poorly adapted individuals. Using video from a network of 140 day/night cameras, we were able to quantify sexual trait expression, mating success, lifespan, and developmental timing. We observed differences between crickets from high and low altitudes in the date that they reached adulthood according to where they were reared. There were also complex interactions between genetic background, rearing environment, and trait expression that affected mating success. However, contrary to the theory, we did not find any convincing evidence for differences in sexual trait expression between well-adapted and poorly adapted males."
-      },
+        "article_type": null,
+        "abstract": "Glutamate receptors assemble in distinct brain environments, but quantifying specific complexes and regional differences remains challenging. A native mass spectrometry workflow revealed the extent of mGluR2/3 heterodimerization in brain. In mouse and human regions, species-specific heterodimer abundance was revealed, enabling exploration of how receptor organization relates to psychiatric disease."
+      }
+    ],
+    "mLife": [
       {
-        "title": "Experimental evolution of Chlamydomonas reinhardtii in fluctuating versus constant temperature stress.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42925308/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Harry-Paul YY",
-          "Ness RW"
-        ],
-        "doi": "10.1093/jeb/voag120",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42925308",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Human-driven climate change has amplified the magnitude and reduced the predictability of natural environmental fluctuations. Temperature, a major physiological stressor, is rising in both its mean and the frequency of extremes. Understanding how organisms adapt to shifts in both thermal mean and variability is therefore critical for predicting their performance under future climates. Here, we investigated the standing variation in thermal optima of ten Chlamydomonas reinhardtii strains from a broad geographic sample. We then experimentally evolved one strain for ∼900 generations under three distinct temperature stress conditions: cold, hot and fluctuating. We found that those grown in constant environmental conditions became specialized to their environment of 20°C or 37°C. Contrary to our prediction that adaptation to fluctuating temperatures would compromise fitness at each extreme, those evolved in a fluctuating regime performed comparably to the specialists, suggesting no long-term cost of this generalist phenotype. We also tested the prediction that replicate lines evolved in a fluctuating regime may diverge from one another more than temperature specialists, but found no difference in the amount of among-line variance between growth regimes. Overall, despite our predictions that a fluctuating regime would hinder adaptation, we found a high degree of adaptability even when evolved in a variable environment."
-      },
-      {
-        "title": "Artificial selection for enhanced flight propensity in an invasive species (Ceratitis capitata) reveals minimal trade-offs.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42925149/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Bosua HJ",
-          "Singh S",
-          "Karsten M",
-          "Terblanche JS"
-        ],
-        "doi": "10.1093/jeb/voag114",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42925149",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Enhanced flight propensity may facilitate range expansions with implications for evolutionary potential, population dynamics, and species invasions, but enhanced movement capacity is largely expected to incur fitness costs or lead to tradeoffs. This study investigated artificial selection for flight propensity in a highly invasive agricultural fruit pest, the Mediterranean fruit fly (Medfly), Ceratitis capitata under laboratory conditions. A selection filter was applied for four to five generations of C. capitata to select for the fastest (and as a reference group the most lethargic) flyers. Individuals that were able to rapidly overcome a flight barrier were termed \"Flyers,\" while philopatric individuals were referred to as \"Nonflyers.\" Flight propensity was quantified using flight performance measurements, whereas walking speed was used as a measurement of locomotor activity. Reproductive traits, thermal performance (i.e., chill coma recovery and heat knockdown time), and desiccation and starvation resistance were assessed for potential physiological trade-offs that may be associated with increased flight propensity. Flight performance trials showed that Flyers performed significantly better than Nonflyers after four to five generations of selection, with only female Flyers showing an increased body mass compared to Nonflyers. Cold stress-resistance was the only trait where Nonflyers outperformed Flyers, while thermal tolerance and fecundity traits remained similar between Flyers and Nonflyers. These findings demonstrated that it may be possible to select for enhanced flight propensity without incurring substantial performance or life-history costs. The ability to improve flight performance with minimal costs could be a key factor contributing to the success of invasive species, such as the Mediterranean fruit fly."
-      },
-      {
-        "title": "Retraction and replacement of: Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42872464/",
+        "title": "Correction to “Identification of a phenyl ester covalent inhibitor of caseinolytic protease and analysis of the ClpP1P2 inhibition in mycobacteria”",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70131?af=R",
         "pub_date": "2026-12-24",
         "authors": [],
-        "doi": "10.1093/jeb/voag063",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42872464",
+        "doi": "10.1002/mlf2.70131",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Retraction Notice",
-        "abstract": null
-      },
-      {
-        "title": "Investigation of sex determination in African cichlids reveals lack of fixed sex chromosomes in wild populations.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42872463/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Smith SH",
-          "Kukowka S",
-          "Böhne A"
-        ],
-        "doi": "10.1093/jeb/voag062",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42872463",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Sex chromosomes are theorized to stop recombining and become fixed, yet many taxa show ambiguous genomic signals of sex consistent with either continuous recombination or sex chromosome turnover. Elucidating the basis of sex chromosome conservation or alternatively, turnover, requires comparative studies among natural populations with shared evolutionary histories. The African Great Lake radiations of cichlid fishes display an outstanding propensity to rapidly evolve novel sex-linked regions, yet older cichlid lineages external to these radiations seem to show conservation of a few sex chromosomes. Here, we studied sex-determining regions of species uniquely representing 2 older lineages within Lake Tanganyika: Oreochromis tanganicae (Oreochromini) and Tylochromis polylepis (Tylochromini). Using a combined SNP- and kmer-based approach, we confirm a ZW system on linkage group (LG) 3 in O. tanganicae, but not the previously proposed sex-determining gene. However, in T. polylepis, no clear region of sex association could be identified, although kmer-based analyses point towards LG12 as a candidate sex chromosome. Additionally, we investigated 4 other species from older, non-East African radiation lineages and confirmed LG3 to be frequently associated with sex, but also found stronger signals of sex association on different chromosomes not previously discovered. Combined, these results suggest that homomorphic sex chromosomes are a feature of African cichlids at large. LG3 frequently harbours regions of sex linkage, but is often polygenic with more strongly sex-linked regions on other chromosomes, possibly denoting its ancestral function as sex determining across African cichlids, that leaves traces as novel sex-determining regions emerge. Our investigation captures this in a phylogenetic context, from emergence to fixation, or turnover to a new sex chromosome."
-      },
-      {
-        "title": "Comparing mating systems and the strength of sexual selection across three congeneric species of pipefish spanning the continuum of sexual dimorphism.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42867220/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Tosto NM",
-          "Rose E",
-          "Mason HD",
-          "Flanagan SP"
-        ],
-        "doi": "10.1093/jeb/voag112",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42867220",
-        "translation": null,
-        "article_type": "Comparative Study",
-        "abstract": "The strength of sexual selection is often linked to the genetic mating system and is thought to be a driving force in the evolution of sexual dimorphism. Here, we compared selection between males and females across three closely related species: the dusky (Syngnathus floridae), Northern (S. fuscus), and Gulf (S. scovelli) pipefishes, using new and previously published datasets. These three species exhibit male pregnancy but vary in mating systems and sexual dimorphism, enabling us to test if (i) the species differ in their opportunities for pre- and post-copulatory selection, (ii) females demonstrate a steeper Bateman gradient in polyandrous species, and (iii) sexually dimorphic traits are targets of selection. We quantified pre- and post-copulatory selection using a variance decomposition of the opportunity of selection, Bateman gradients, and selection differentials on snout-vent length. Pre-copulatory fitness was estimated with genetic mating success and post-copulatory fitness with the number of eggs stored and proportion of developed eggs. We found polygynandrous species had higher opportunities for selection in both sexes than the polyandrous species, S. scovelli. Despite S. scovelli showing large sex differences in the opportunity for selection and selection differentials, Bateman gradients varied little between sexes and across species. Pre-copulatory selection accounted for the largest opportunity for selection across all three species; however, we identified potential sexually antagonistic selection acting on body size in S. floridae and S. fuscus, and a trade-off between pre- and post-copulatory selection for female S. fuscus and S. scovelli. Overall, the largest differences emerged between polygynandrous and polyandrous species, with potential trade-offs across episodes of selection."
-      },
-      {
-        "title": "Mechanical isolation emerges from individual-level morphological covariation under reinforcement.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42852736/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Ordaz-Morales JE",
-          "Stand-Pérez M",
-          "Juárez-Jiménez AL",
-          "Ballén-Guapacha AV",
-          "Chávez-Ríos JR",
-          "Cordero-Rivera A",
-          "Sánchez-Guillén RA"
-        ],
-        "doi": "10.1093/jeb/voag109",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42852736",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Mechanical isolation is often viewed as a discrete species-level premating barrier arising from divergence in reproductive morphology. However, whether such isolation reflects discrete species-level incompatibility or emerges from continuous variation in morphological matching among interacting individuals remains unclear. We investigated how reinforcement and sexual selection shape morphological compatibility between male grasping appendages and the corresponding female contact structures in the damselflies Ischnura elegans and Ischnura graellsii, and how this compatibility constrains heterospecific tandem formation. Using geometric morphometrics across allopatric and hybrid-zone populations, we quantified sex-specific evolutionary trajectories of reproductive traits. Females of I. elegans exhibited greater phenotypic change consistent with asymmetric reproductive character displacement. Female trajectories converged in morphospace during late secondary contact, whereas male trajectories showed weaker and less directional phenotypic change. Partial least squares analyses revealed asymmetric covariance between heterospecific male and female reproductive traits during late secondary contact, indicating that, despite overall divergence, some male-female trait combinations allow functional matching. Linking the major axis of heterospecific covariance to tandem success showed that the probability of tandem formation success depends asymmetrically on the degree of size mismatch between partners, and that this relationship differs between reciprocal crosses. Our results suggest that reinforcement reshapes species-level trait distributions, but the outcome of heterospecific interaction depends on morphological matching rather than between individual males and females."
-      },
-      {
-        "title": "An eco-evolutionary consumer-resource theory of host-microbe symbioses.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42849016/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Martignoni MM",
-          "Bordenstein SR",
-          "Karakoç C",
-          "Tyson RC",
-          "Brown SP",
-          "Garnier J"
-        ],
-        "doi": "10.1093/jeb/voag100",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42849016",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Symbiotic associations between microorganisms and hosts are universal, diverse, and dynamic. Yet, our ability to represent this complexity mathematically remains limited. We propose extending consumer-resource theory to incorporate evolutionary processes to advance our understanding of symbioses, from pairwise interactions to complex host-microbe assemblages. The resulting eco-evolutionary framework captures feedbacks between host-microbe interaction structure, biotic resource availability, and selection acting across biological scales. Importantly, this approach relaxes the assumption of separated ecological and evolutionary timescales so that both processes unfold simultaneously. The coupling between ecological and evolutionary dynamics allows key properties of symbioses, such as ecological dependence and functional integration, to emerge from evolving resource-mediated interactions, rather than being imposed a priori. We illustrate the framework with a mathematical model of mycorrhizal symbiosis. The proposed consumer-resource formulation provides a unified basis for linking ecological and evolutionary dynamics in host-microbe symbioses, with implications for both basic theory and applied management."
-      },
-      {
-        "title": "CpG islands are associated with conserved core functions and gene family evolution in vertebrates.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42847928/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Khan AA",
-          "Mustafa S"
-        ],
-        "doi": "10.1093/jeb/voag106",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42847928",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "CpG islands (CGIs) are key genomic features enriched in the promoters of vertebrate genes. Compared with cold-blooded animals, CGIs are markedly enriched in the promoters of warm-blooded animals and are present in the majority of mammalian housekeeping genes, highlighting their importance in transcriptional regulation. Although the distribution and physiological roles of CGIs are well characterized, their role in gene and genome evolution remains poorly understood. Here, we show that genes containing CGIs in their promoters (GCPs) are evolutionarily conserved, whereas non-GCP genes evolve under comparatively relaxed constraint. We further show that GCPs are predominantly associated with core cellular processes, including nuclear and metabolic functions, whereas non-GCP genes are enriched in specialized functions such as immune response and sensory perception. At the level of gene families, we observe phylogenetic heterogeneity among paralogs, with a preferential enrichment of GCPs in ancient, core-function genes and their depletion in more recently derived, specialized genes. Furthermore, we identify a relationship between gene family size and GCP frequency, with implications for both genome organization and evolutionary dynamics. We propose that the association of CGIs with gene conservation, together with their biased distribution among genes of different phylogenetic origins within gene families, may reflect the distinct regulatory and functional constraints acting on these genes rather than a direct causal effect of CGIs on gene conservation. Collectively, these findings provide new insights into the relationship between promoter CGIs, gene function, and vertebrate genome evolution."
-      },
-      {
-        "title": "Evolutionary and ecological determinants of complete moult duration and timing in European passerines.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42833634/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "de la Hera I",
-          "Torres-Sánchez M",
-          "Fandos G"
-        ],
-        "doi": "10.1093/jeb/voag101",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42833634",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Identifying the determinants that shape the duration and timing of avian moult is essential for understanding the evolution of moulting strategies and predicting life-cycle responses to ongoing environmental change. Although body size, migration distance, and breeding latitude have been proposed to explain interspecific variation in the annual complete moult among songbirds, breeding duration remains largely unexplored, and these factors have rarely been evaluated jointly within a phylogenetic comparative framework. We combined these four predictors in phylogenetically informed models to assess their effects on complete moult duration and timing across European passerines. Phylogenetic relationships did not explain variation in moult duration. Instead, migration distance, body mass, and breeding latitude had independent effects on summer moult duration. After accounting for these variables, species with longer breeding periods exhibited shorter moults. In contrast, moult timing was partially explained by phylogenetic structure, with no detectable effects of continuous predictors. These contrasting patterns suggest that the drivers of variation in moult duration and timing might differ. Contrary to previous parsimony-based reconstructions, maximum likelihood ancestral state reconstruction inferred winter moult as the ancestral state and detected relatively few transitions to summer moult, likely limiting statistical power to detect ecological effects on moult timing. Overall, our results provide a comparative assessment of the determinants of summer moult duration in European passerines and preliminary support for winter moult as the ancestral state. Broader phylogenetic sampling is needed to further test this latter possibility, which, if confirmed, could prompt a reassessment of prevailing interpretations of moult timing evolution."
-      },
-      {
-        "title": "Macroevolutionary patterns of chromosomal rearrangements in Siluriformes.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42833630/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Sornchai K",
-          "Chaianunporn T",
-          "Panthum T",
-          "Kraichak E",
-          "Muangmai N",
-          "Duengkae P",
-          "Matsuda Y",
-          "Singchat W",
-          "Srikulnath K"
-        ],
-        "doi": "10.1093/jeb/voag103",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42833630",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Chromosomal rearrangement is a primary driver of speciation. The macroevolutionary forces governing diversification, however, remain poorly understood. This study aimed to elucidate the mechanisms of karyotypic evolution across Siluriformes (catfish), with an emphasis on the genomic plasticity of Clarias. Using a dataset of 86 species, we integrated continuous and discrete evolutionary models to evaluate the ancestral chromosomal states and tempo of karyotypic diversification. Our results revealed a basal Siluriform karyotype of n = 27, followed by 13 phylogenetic rate shifts that caused saltational transitions in diploid chromosome numbers (24-100) and fundamental chromosome numbers (NF = 40-136). Phylogenetic generalized least squares and Ornstein-Uhlenbeck modelling indicated that karyotypic trait evolution in Siluriformes is better described by an Ornstein-Uhlenbeck process than by neutral Brownian motion, indicating a tendency towards a model-inferred optimum. We identified a transition of haploid chromosome numbers from 27 to 28 in the African Clarias root, consistent with the hypothesis that chromosomal rearrangements may act as a recombination suppressor and facilitate semipermeable reproductive barriers in Clarias. This result indicates that fertile interspecific hybrid occurs between species with different karyotypes in Clarias, supporting a model of speciation with gene flow. By reconciling speciational bursts with selective constraints, this study provides a robust framework for understanding the complex genomic landscapes of teleosts and highlights the ecological role of karyotypic diversity in shaping catfish diversification."
-      },
-      {
-        "title": "Spatiotemporal variation of the chick mass-brood size trade-off in the little owl.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42832044/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Ambielle B",
-          "Gamelon M",
-          "Criscuolo F",
-          "Hameau O",
-          "Lecomte M",
-          "Millon A",
-          "Scaar B",
-          "Seve D",
-          "Bleu J"
-        ],
-        "doi": "10.1093/jeb/voag098",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42832044",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Resources are limited and cannot be used for multiple functions simultaneously, leading to trade-offs between life-history traits. The detection of such trade-offs depends on resource acquisition (total amount of resources) and allocation (distribution of resources between traits). When among-individual variation in acquisition exceeds that of allocation, trade-offs tend to be masked. The availability of food resources is shaped by environmental conditions, and thus is likely to vary over time and space. Thus, notable differences can arise in the strength but also the detection of trade-offs within a single species. Yet, studies spanning multiple years and assessing trade-offs among several natural populations within an acquisition-allocation framework remain relatively limited. We studied the well-known chick mass-brood size trade-off in more than 2,000 broods in three populations of little owl (Athene noctua) during 11 years, to better understand spatiotemporal changes in life-history trade-offs. We found that the negative correlations between brood size and chick mass were detected in most but not all years in the three populations. The larger the variation in allocation compared to variation in acquisition, the more pronounced the trade-off was, and the pattern was similar for all populations. These results indicate that trade-offs are detectable among individuals across different ecological conditions, and that the detection is strongly influenced by the variance in acquisition. A promising avenue of research would be to include intrinsic factors known to influence chick mass-brood size trade-offs, such as maternal age, breeding experience, or body condition."
-      },
-      {
-        "title": "Pupal colour plasticity as a strategy against desiccation.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42831887/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Sharma BB",
-          "Rajpurohit S",
-          "Kodandaramaiah U"
-        ],
-        "doi": "10.1093/jeb/voag099",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42831887",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Terrestrial insects are vulnerable to desiccation. Because insects lose most water through cuticular evaporation, cuticular traits strongly influence desiccation tolerance. Individuals with greater cuticular melanisation, i.e., darker ones, are hypothesised to tolerate desiccation better than less melanised ones. In many butterflies, pupal colour is plastic-individuals pupating on leaves tend to be greener, while those that pupate away from leaves (off-leaf), such as on tree bark or defoliated twigs, tend to be browner. Brown pupae are hypothesised to have more cuticular melanin and are expected to experience higher desiccation stress than leaf-borne green pupae. Thus, plasticity in pupal melanisation may be an adaptation against desiccation. We tested this in the butterfly Eurema blanda. We demonstrate that individuals pupating on on-leaf substrates are greener than those pupating on off-leaf substrates, and that desiccation stress is higher in the off-leaf substrates, a microenvironment typical of brown pupae, than in typical green pupae. Using Raman spectroscopy, we show that brown, but not green, pupal cuticles contain melanin. Following this, we obtained greener and browner pupae by manipulating substrate colour. When subjected to desiccation stress, browner pupae survived better than greener ones. There was no correlation between pupal colour and survival in the absence of desiccation stress. Melanisation did not correlate with water loss, suggesting that melanisation helps tolerate desiccation through physiological mechanisms not directly related to water loss reduction. Our findings reveal an additional, adaptive value of pupal colour plasticity, a trait that has been studied primarily from an anti-predatory perspective."
-      },
-      {
-        "title": "Disentangling local adaptation and phenotypic plasticity in traits associated with altitude and temperature in widespread tropical butterflies.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42775891/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Nguyen TTT",
-          "Salazar-Carrion PA",
-          "Smith SH",
-          "Gavilanes KG",
-          "Guachamin-Rosero M",
-          "Montejo-Kovacevich G",
-          "Richardson LB",
-          "Jiggins CD",
-          "Bacquet CN",
-          "Nadeau NJ"
-        ],
-        "doi": "10.1093/jeb/voag093",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42775891",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Climatic stratifications, in particular differences in temperature, occur along altitudinal clines. Understanding divergence across these regions can give insight into speciation and diversification, as well as how species may respond to climate change scenarios. Most past research has focused on temperate regions, yet year-round stable temperatures in the tropics make altitudinal temperature variation more pronounced and increase the likelihood of local adaptation across relatively narrow gradients. Here we investigate how genetics and the environment influence a wide range of traits in two widespread neotropical butterfly species, Heliconius erato and Heliconius melpomene, which occur across an altitudinal cline in the Andes. Using \"common garden\" rearing of over 1,000 offspring from over 70 wild females caught along an altitudinal gradient, as well as rearing of populations from either end of the altitudinal range in their reciprocal temperature environments, we investigate genetic, environmental and gene-by-environment interaction effects on developmental, morphological, and thermal tolerance traits. We find parallel divergence in wing colour in both species, with darker colours at higher altitude, consistent with a role in thermoregulation. We also find evidence for gene-by-environment interactions: In H. erato we found local differences in heat acclimation response, with increased heat knock-out times at higher rearing temperatures found only in low altitude populations, which are exposed to the hottest temperatures. We find evidence for heritable genetic variation in most traits measured, with positive implications for adaptation to climate change, although our results suggest that selection may not act in a straightforward way on these traits."
-      },
-      {
-        "title": "A framework for integrating natural and sexual selection within and across generations of biphasic eukaryotic life cycles.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/42642038/",
-        "pub_date": "2026-12-24",
-        "authors": [
-          "Purchase CF",
-          "Evans JP",
-          "Roncal J"
-        ],
-        "doi": "10.1093/jeb/voag078",
-        "journal": "Journal of Evolutionary Biology",
-        "source": "pubmed",
-        "pmid": "42642038",
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "An alternation between diploid and haploid phases is universal among sexual eukaryotes, with three kinds of biphasic life cycle distinguished by the presence or absence of mitosis in each phase. Across these biphasic cycles, \"narrow-sense\" natural selection and sexual selection occur in both phases. These opportunities for selection arise from variation in the phenotypes of individuals and influence the evolutionary trajectories of populations. However, selection concepts are not equally understood or applied to different cycles, and the same terms have different meanings for universal processes. Here, we provide a conceptual framework that transcends taxonomic groups and unifies the entire selection landscape within and across the diploid and haploid phases. Within a biphasic cycle, selection opportunities are modified by within-phase two-way interactions, and across-phase one-way bridges, where selection in one phase is tethered to a given genotype's phenotypic experience in the previous phase. From this, we define four types of parental effect throughout a wide conceptual context, expanding on the conventional definition of a connection crossing two circuits of the cycle from diploid to diploid. Examples traversing sexual eukaryotes for each interaction and bridge are presented with the aim to highlight knowledge gaps and inspire new research in different taxa."
+        "article_type": "Correction",
+        "abstract": "mLife, EarlyView."
       }
     ],
-    "Genomics Proteomics & Bioinformatics": [
+    "Microbiology Spectrum": [
       {
-        "title": "Phosphoproteomic Heterogeneity Reveals p-SRSF3-Driven Metastasis in Early Hepatocellular Carcinoma.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43237627/",
+        "title": "Antimicrobial resistance and genomic characterization of Salmonella enterica serovar London isolated from diarrheal patients in China, 2014-2024.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237499/",
         "pub_date": "2026-12-24",
         "authors": [
-          "Ren L",
-          "Jiang J",
-          "Ning C",
-          "Lin W",
-          "Qi L",
-          "Li C",
-          "Jiang Y"
-        ],
-        "doi": "10.1093/gpbjnl/qzag124",
-        "journal": "Genomics Proteomics & Bioinformatics",
-        "source": "pubmed",
-        "pmid": "43237627",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Mechanisms driving progression and metastasis in early-stage hepatocellular carcinoma (HCC) remain poorly clarified. Although phosphoproteomics has been applied to broader HCC cohorts, the heterogeneity of phosphorylation signaling in early-stage HCC remains unexplored. Here, we conducted integrated phosphoproteomic and proteomic analysis on early-stage HCC tumors and paired non-tumor tissues. By comparing tumor and non-tumor tissues, we identified markedly reduced phosphorylation of EGFR-mediated canonical ERK/MAPK signaling, alongside elevated atypical MAPK signaling in HCC. To further explore the signaling heterogeneity within tumors, we applied nonnegative matrix factorization (NMF) and consensus-clustering, and identified three distinct phosphoproteomic subtypes with unique phosphorylation signatures and clinical characteristics. Interrogating the most malignant subtype, we found markedly high abundance of phosphorylation of mRNA splicing regulators, and an enrichment of epithelial-mesenchymal transition (EMT) pathways in the proteome, with phosphorylation of the splicing factor SRSF3 emerging as a critical feature. Mechanistically, we show that SRSF3 hyperphosphorylation, driven by SRPK1/CLKs and potential protein phosphatase 1 (PP1) phosphatase suppression, promotes metastasis and proliferation. Critically, SRPK1/CLKs inhibitors effectively suppressed SRSF3 hyperphosphorylation-mediated migration and invasion of HCC cells. Our study uncovers a new dimension of signaling-driven tumor heterogeneity in early-stage HCC and identifies the SRPK1/CLKs-SRSF3 hyperphosphorylation axis as a key metastatic driver, suggesting a potential therapeutic target for early intervention in HCC."
-      }
-    ],
-    "Microbiological Research": [
-      {
-        "title": "Geographic variation in host defence chemistry shapes symbiotic fungal function across a bark beetle host range.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233697/",
-        "pub_date": null,
-        "authors": [
-          "Liu Y",
-          "Han C",
-          "Ishangulyyeva G",
-          "Shao Z",
-          "Zhang D",
-          "Zhao X",
-          "Erbilgin N"
-        ],
-        "doi": "10.1016/j.micres.2026.128908",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43233697",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Plant defence chemistry can influence insect-host interactions by affecting microbial symbiont growth and metabolism, but how these responses correspond across host environments remains unclear. We exposed three geographically distinct isolates of the mountain pine beetle symbiont Grosmannia clavigera to six reconstructed monoterpene profiles representing lodgepole, ponderosa, whitebark, and jack pine. We quantified fungal biomass, residual monoterpenes, and volatiles in culture medium and characterized intracellular metabolomes under four representative profiles. Growth inhibition did not consistently correspond to monoterpene depletion. Lodgepole and ponderosa pine profiles from Oregon strongly suppressed growth, but monoterpene reductions were more widespread under ponderosa pine from Oregon. Responses to whitebark pine differed markedly among isolates. All three isolates grew under the tested profile from jack pine, a novel beetle host, although median biomass was 4-42% lower than in the corresponding solvent-only controls. This growth occurred with limited monoterpene depletion and selective increases in residual compounds, indicating that tolerance need not require broad depletion of host defences. Host chemistry primarily structured volatile composition, whereas host profile and isolate identity contributed comparably to intracellular metabolome variation. Metabolic responses involved nucleotide and cofactor metabolism and isolate-dependent differences in metabolites associated with cellular protection. The three isolates showed no consistent growth advantage under profiles representing hosts from their regions of origin. These findings show that growth tolerance alone does not capture the broader physiological and metabolic responses of fungal symbionts to host defences. Such functional flexibility may help maintain insect-fungus symbioses across chemically distinct hosts and facilitate expansion to novel hosts."
-      },
-      {
-        "title": "Mycobacterium tuberculosis PknG protein negatively regulates type I IFN responses by promoting the interaction between PDCD6 and STING.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233698/",
-        "pub_date": null,
-        "authors": [
-          "Xu H",
-          "Pan C",
-          "Xue M",
-          "Yi Z",
-          "Xu Y",
-          "Huang M",
-          "Li S",
-          "Zhang G"
-        ],
-        "doi": "10.1016/j.micres.2026.128901",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43233698",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Type I interferons (IFN-I) play critical yet multifaceted roles in tuberculosis (TB) pathogenesis; however, the molecular mechanisms by which secreted proteins of Mycobacterium tuberculosis (Mtb) modulate IFN-I signaling remain poorly defined. In a functional screen of 183 proteins secreted by Mtb, we identified protein kinase G (PknG) as a potent suppressor of cGAS-STING-triggered IFN-I production. Genetic deletion of pknG markedly enhanced IFN-I responses during Mtb infection, and this immunosuppressive activity was strictly dependent on the kinase domain of PknG. Mechanistically, PknG directly interacts with the host protein programmed cell death protein 6 (PDCD6), promotes assembly of the PDCD6-STING complex, and blocks perinuclear translocation of STING, thereby attenuating activation of downstream IFN-I signaling. Collectively, our findings uncover a previously unrecognized role of Mtb PknG in modulating host immunity through targeting PDCD6 to inhibit IFN‑I production."
-      },
-      {
-        "title": "Characterization of two major groups of plasmids from Edwardsiella tarda isolated from Chinese bullfrog farms.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43233699/",
-        "pub_date": null,
-        "authors": [
-          "Kalinina V",
-          "He Q",
-          "Chen M",
-          "Zhuang M",
+          "Han L",
+          "Yan S",
+          "Wu B",
+          "Yang X",
           "Li B",
-          "Liu X",
-          "Siame BA",
-          "Chen L",
-          "Leung KY"
+          "Liu D",
+          "Tan D",
+          "Li J",
+          "Jia H",
+          "Han H",
+          "Liu J",
+          "Hu Q",
+          "Shan F",
+          "Li W",
+          "Guo Y"
         ],
-        "doi": "10.1016/j.micres.2026.128895",
-        "journal": "Microbiological Research",
+        "doi": "10.1128/spectrum.02582-26",
+        "journal": "Microbiology Spectrum",
         "source": "pubmed",
-        "pmid": "43233699",
+        "pmid": "43237499",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Intensive aquaculture systems, such as Chinese bullfrog farms, are hotspots for the emergence and spread of antibiotic resistance genes (ARGs) due to the overuse of antibiotics. Edwardsiella tarda is a common bacterium of aquatic environments that carries distinct plasmids that differ from other Enterobacterales. Conjugative plasmids can rapidly mobilize and disseminate ARGs through type IV secretion systems. A comparative analysis of 385 publicly available Edwardsiella plasmids identified 58 plasmids that belonged to plasmid taxonomic unit 1 (PTU1). These plasmids shared an IncFII backbone (incFIIrepA), 22 genes of tra/trb (transfer)-associated T4SS cluster, a fertility inhibition gene finO, and 2 protein-coding genes with unknown functions. PTU1 was further divided into three subtypes (PTU1-1, 1-2, and 1-3). Two plasmids (pGT45-1 and pGT163-1), previously isolated from frog farms were further characterized as representatives of PTU1-1 and 1-3, respectively. pGT45-1 carries multiple ARGs and has high inter- and intra-species transfer efficiency. Targeted one-step gene inactivation of pGT45-1 revealed six novel genes that reduced conjugation efficiency by approximately 2 log units. pGT163 also carries multiple ARGs but does not demonstrate any detectable transfer activity. Transposon mutagenesis of E. tarda GT163 strain identified four putative biofilm-associated loci, comprising one plasmid-borne and three chromosomal determinants. The plasmid determinant was localized in a transposase-coding gene upstream of a pap fimbrial operon. This is the first report that uses a PTU-based classification of Edwardsiella plasmids. Since biofilms are ideally suited to the exchange of genetic material, our findings suggest that plasmids actively contribute to ARG dissemination and possibly to biofilm-associated persistence."
+        "abstract": "Salmonella enterica serovar London has emerged as a significant public health threat in China, characterized by a rapidly increasing infection burden and escalating antimicrobial resistance. We present the first large-scale, nationwide genomic epidemiological analysis of 1,370 clinical isolates collected between 2014 and 2024. Integrating antimicrobial susceptibility testing with phylogenomics and gene-MGE co-occurrence network analysis, we uncovered a multidrug resistance rate of 65.3%, with high resistance to ampicillin (73.7%), tetracyclines (72.9%), and trimethoprim-sulfamethoxazole (67.7%). Resistance to fluoroquinolones and third-generation cephalosporins remained at relatively low levels, but the detection of the extended-spectrum beta-lactamase (ESBL) gene blaCTX-M-55, which has also been reported in food- and animal-derived isolates in China, highlights a potential \"farm-to-fork\" transmission risk. Virulence profiling revealed that the high-pathogenicity island (ybt/irp/fyuA) was present in only 5 of 1,370 isolates. Crucially, phylogenomic analysis identified Clade 7 as a virulence gene-enriched clade, wherein the P-fimbria regulator genes papI-papB were found to co-occur with the IS3 insertion sequence. Genetic context analysis demonstrated 100% sequence identity of this papI-papB-IS3 module with that of a reference Escherichia coli, suggesting IS3-mediated horizontal acquisition of a key virulence determinant. This study elucidates the molecular mechanisms underlying the co-evolution of antimicrobial resistance and virulence in Salmonella London, providing a scientific basis for refining surveillance systems and formulating precision intervention strategies to curtail the dissemination of highly virulent and drug-resistant clones.IMPORTANCESalmonella infection causes severe diarrhea worldwide. The London serotype, which is relatively rare in Europe and America, has become a major public health threat in China due to its increasing infection rate and intensified drug resistance. Moreover, research on this serovar remains scarce. Based on a patient sample library spanning over 10 years, we have systematically revealed the epidemiological characteristics and drug resistance trends of this bacterium in China, as well as its genetic distribution features. At the same time, the study found that mobile genetic elements may act as carriers, transferring virulence genes among bacteria and enhancing the environmental adaptability of Salmonella London. These results provide a scientific basis for clinical precise medication and the improvement of Salmonella monitoring systems by public health departments, and are of great significance for resisting emerging drug-resistant and virulent pathogens and safeguarding public health."
+      },
+      {
+        "title": "Benchmarking commercial lateral flow assays against whole-genome sequencing for the rapid detection of carbapenemases and CTX-M ESBLs in clinical gram-negative pathogens.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237494/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Heimgartner LS",
+          "Neidhöfer C",
+          "Schläpfer P",
+          "Keller PM",
+          "Ivan B"
+        ],
+        "doi": "10.1128/spectrum.03138-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237494",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Global dissemination of carbapenemase- and extended-spectrum β-lactamase (ESBL)-producing gram-negative bacteria demands rapid diagnostic tools to optimize targeted antimicrobial therapy. We evaluated the diagnostic accuracy of six commercial lateral flow assays (LFAs) for rapid phenotypic detection of carbapenemases and CTX-M ESBLs. We evaluated gram-negative clinical isolates across three LFA test groups: generic carbapenemases (n = 61; Coris RESIST-5, NG-Test CARBA 5, Jianbo Carbapenemase Cassette), CTX-M ESBLs (n = 40; Coris RESIST CTX-M, NG-Test CTX-M MULTI), and Acinetobacter-specific carbapenemases (n = 40 total; n = 40 for Coris RESIST ACINETO, n = 25 for Jianbo). Performance metrics were calculated using whole-genome sequencing (WGS) as the genotypic reference standard. For generic carbapenemases, NG Biotech and Coris demonstrated 100% specificity and high sensitivity (96.4% and 91.1%, respectively), although Coris exhibited reduced sensitivity for VIM. The Jianbo assay yielded pan-target false positivity and poor VIM detection (20%). For CTX-M, NG Biotech achieved 100% sensitivity and specificity, while Coris missed two unvalidated variants (93.3% sensitivity). In the Acinetobacter cohort, both Coris and Jianbo LFAs achieved 100% accuracy for targeted OXA enzymes but demonstrated critical deficits in NDM detection (20% and 80% sensitivity, respectively). NG Biotech and Coris LFAs offer highly reliable, rapid phenotypic profiling suitable for routine diagnostic stewardship. However, assay-specific vulnerabilities, particularly concerning NDM detection in Acinetobacter and metallo-β-lactamase variants, necessitate continuous validation against the local epidemiology.IMPORTANCERapid lateral flow assays accelerate targeted therapy for multidrug-resistant infections, yet their real-world reliability often goes unchecked. By benchmarking six such commercial assays against whole-genome sequencing, we expose critical potential diagnostic blind spots, such as catastrophic failures in detecting NDM carbapenemases in Acinetobacter. These variant-specific false-negatives risk inappropriate treatment. While such assays are advantageous, our findings dictate that their safe clinical deployment strictly requires continuous validation against local molecular epidemiology."
+      },
+      {
+        "title": "In vitro activity of epetraborole, a novel LeuRS inhibitor, against pathogenic rapidly growing mycobacteria.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237493/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "DeStefano MS",
+          "Alley MRK",
+          "Shoen CM",
+          "Cynamon MH"
+        ],
+        "doi": "10.1128/spectrum.01822-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237493",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Rapidly growing mycobacteria (RGM) are intrinsically drug-resistant, leading to complex and often unsuccessful long-term treatment for infections. Standard treatment generally includes a macrolide, but inducible and mutational resistance are problematic. Epetraborole (EBO) is a boron-containing, oral inhibitor of bacterial leucyl-tRNA synthetase, an essential enzyme in protein synthesis. In these studies, we determined the minimal inhibitory concentration (MIC) values of EBO against 39 isolates of Mycobacterium abscessus, 10 isolates of Mycobacterium chelonae, and 10 isolates of Mycobacterium fortuitum in cation-adjusted Mueller-Hinton broth according to Clinical and Laboratory Standards Institute standards. In addition to EBO, included in this panel were drugs that are used clinically: clarithromycin (CLR), amikacin (AMK), clofazimine (CFZ), cefoxitin (CFX), linezolid (LZD), and tigecycline (TIG). Ten of the M. abscessus isolates were further tested in pairwise drug combinations in a checkerboard assay. EBO was combined with either CLR, AMK, CFZ, CFX, LZD, TIG, or imipenem in the checkerboard assay. EBO has potent in vitro activity versus RGM with MIC50 and MIC90 of 0.06 µg/mL. Additionally, EBO activity was not affected by resistance to the macrolides, aminoglycosides, or oxazolidinones in the M. abscessus isolates tested. In the checkerboard assay, no antagonisms were observed, and all the combinations tested resulted in indifference when definitive European Committee on Antimicrobial Susceptibility Testing calculations were made. The potent in vitro activity of EBO supports the continued investigation of EBO as a potential therapy for RGM infections. [IMPORTANCE] Nontuberculous mycobacteria (NTM) are thought to be opportunistic pathogens, afflicting mainly immunocompromised individuals or those with underlying diseases. The number of NTM infections continues to increase, surpassing the number of tuberculosis cases in developed countries. Effective therapies are limited due to their natural resistance to most antimycobacterial agents. Combination therapy is the hallmark of antimycobacterial regimens, including the standard of care for Mycobacterium abscessus pulmonary disease, where there is a need for new and better therapies. We examined the in vitro activity of epetraborole (EBO) against isolates of M. abscessus, Mycobacterium chelonae, and Mycobacterium fortuitum. EBO blocks protein synthesis by inhibiting bacterial leucyl-tRNA synthetase, which is an essential enzyme in protein synthesis. EBO is active against the most common NTM pathogens."
+      },
+      {
+        "title": "Population-based genomic surveillance of drug-resistant Mycobacterium tuberculosis in Southern Taiwan using whole-genome sequencing.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237484/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Lie W",
+          "Wu C-Y",
+          "Lee C-H",
+          "Lin J-N",
+          "Lee SS-J",
+          "Chiang C-Y",
+          "Lu P-L",
+          "Lin H-H"
+        ],
+        "doi": "10.1128/spectrum.02345-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237484",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Mycobacterium tuberculosis remains the leading cause of death from a single infectious agent worldwide, and drug-resistant tuberculosis (DR-TB) threatens global TB control. Whole-genome sequencing (WGS) enables comprehensive detection of resistance-associated mutations and offers opportunities for genomic surveillance. We evaluated the utility of WGS for population-based surveillance of DR-TB and to characterize the genomic epidemiology of resistance in southern Taiwan. We analyzed M. tuberculosis isolates collected between January 2019 and September 2023 from a population-based prospective cohort in Kaohsiung, Taiwan. A total of 3,714 isolates with paired WGS and phenotypic drug susceptibility testing (DST) results were included. Resistance-associated mutations were identified from WGS data and compared with culture-based phenotypic DST results. Resistance prevalence and mutation distributions were assessed. WGS showed high concordance with phenotypic DST for major first-line drugs, with sensitivities of 90%-92% for isoniazid and 100% for rifampicin, and specificities exceeding 90% for all drugs tested. Genomic resistance prevalence estimates closely matched those obtained using phenotypic DST, including multidrug-resistant TB prevalence of approximately 1%. Predicted resistance to most second-line drugs was rare, with no resistance-associated mutations detected for bedaquiline, linezolid, clofazimine, cycloserine, or delamanid. Among isoniazid-resistant isolates, the fabG1 -15C>T mutation predominated. In this population-based study, WGS provided comprehensive genomic insights into DR-TB and generated resistance prevalence estimates consistent with phenotypic testing. These findings highlight the value of WGS as a scalable tool for population-level genomic surveillance of DR-TB and support its integration into routine TB control programs. [IMPORTANCE] Drug-resistant tuberculosis is difficult to control because conventional drug susceptibility testing is slow and is not routinely available for all antituberculosis drugs. In this population-based study of more than 3,700 tuberculosis cases in southern Taiwan, whole-genome sequencing provided resistance estimates that closely matched conventional laboratory testing for major first-line drugs while also identifying resistance patterns for drugs that are not routinely tested. The study also showed that a small number of resistance mutations accounted for a large proportion of drug-resistant cases and that locally common mutations differed from patterns reported in global data sets. These findings show how whole-genome sequencing can provide a broader and more representative picture of drug resistance at the population level and support its use in routine tuberculosis surveillance and public health planning."
+      },
+      {
+        "title": "Pathogen-mediated metabolism of cytochrome bc(1) inhibitors in Mycobacterium tuberculosis is structure-dependent and distinct from host metabolism.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237481/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Maes V",
+          "Van Vlaslaer A",
+          "Winkler KR",
+          "Mason MK",
+          "Samby K",
+          "Lamprecht DA",
+          "Masschelein J",
+          "Aguilar Pérez C"
+        ],
+        "doi": "10.1128/spectrum.03902-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237481",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Tuberculosis drug development has traditionally focused on host metabolism, whereas the ability of Mycobacterium tuberculosis to metabolize active compounds remains poorly understood. Here, we investigated pathogen-mediated metabolism of three cytochrome bc₁ inhibitors, Q203 (telacebec), JNJ2901, and JNJ4052, which target the validated respiratory-chain component cytochrome bc₁. Compound depletion and metabolite formation were characterized by high-resolution LC-MS in the reference strain H37Rv and in clinical isolates across multiple lineages and culture conditions. Under standard laboratory conditions, Q203 and JNJ2901 underwent substantial bacteria-associated depletion, whereas JNJ4052 remained comparatively stable in H37Rv. Metabolism of all three compounds was strongly reduced under hypoxia and in low-pH medium containing cholesterol, indicating that bacterial physiology influences drug metabolism. Metabolite profiling identified oxidative and hydrolytic transformations, including a shared amide hydrolysis product formed from Q203 and JNJ2901 but not from JNJ4052, revealing a structure-dependent metabolic liability. Comparison with available human metabolism data sets showed only partial overlap in metabolite profiles, suggesting that traditional host-focused studies may not capture all pathogen-mediated drug transformations. Clinical isolates showed strain-dependent differences in compound metabolism, and selected metabolites exhibited little or no antibacterial activity, supporting bacterial metabolism as a potential inactivation route. A genome-wide gene knockdown screen identified candidate genes that may contribute to these biotransformations. Together, our findings show that M. tuberculosis metabolizes cytochrome bc₁ inhibitors in a compound-, condition-, and strain-dependent manner. Incorporating bacterial metabolic stability into tuberculosis drug discovery and development programs may improve prioritization of compounds that remain stable in both the human host and the pathogen. [IMPORTANCE] Tuberculosis remains one of the world's deadliest infectious diseases, and new drugs are urgently needed. During drug development, researchers usually study how the human body breaks down a medicine, but rarely how the tuberculosis bacterium itself may alter it. We show that Mycobacterium tuberculosis can chemically modify a promising class of experimental tuberculosis drugs that block the bacterium's energy production. This modification depended on the drug's chemical structure, the growth conditions, and the bacterial strain, and the products we tested were far less effective at stopping bacterial growth. Some of these changes were not seen in available human metabolism data. Although the relevance in patients remains to be established, our findings suggest that testing how stable a drug candidate is in the bacterium, as well as in the human body, could help identify better tuberculosis treatments."
+      },
+      {
+        "title": "Comparing different serological diagnostic methods for detecting anti-Brucella antibodies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237470/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zhoukai Y",
+          "Bao Y",
+          "Huang C",
+          "Mu H",
+          "Li L",
+          "Zhang Q",
+          "Shao Y",
+          "Cong P",
+          "Han X",
+          "Yin H",
+          "Jiang W"
+        ],
+        "doi": "10.1128/spectrum.02124-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237470",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Accurate detection of anti-Brucella antibodies is important for brucellosis surveillance and control. We evaluated 331 serum samples (170 bovine and 161 ovine) collected from li vestock farms across China. Vaccinated sheep and cattle had received the Brucella melitensis M5 and Brucella abortus A19 vaccines, respectively. One in-house indirect ELISA (iELISA) was compared with five commercial assays, comprising three ELISA and two Rose Bengal plate agglutination test (RBT) kits. Samples positive in at least two of the four ELISAs were classified as composite-reference-positive. Relative assay performance, pairwise agreement, and analytical sensitivity were evaluated. The commercial iELISA kit 1 showed a relative sensitivity of 98.26% and specificity of 99.37%, whereas the commercial cELISA kit 2 showed 97.67% and 98.74%, respectively. The two RBT kits showed lower relative sensitivities of 86.05% and 81.40%. The strongest pairwise agreement was observed between the commercial iELISA kit 1 and commercial cELISA kit 2 (Cohen's κ = 0.94), whereas agreement between RBT and ELISA was lower. Serial dilution of Brucella standard serum showed that the ELISAs detected lower antibody concentrations than RBT. The limit of detection was 3.125 × 10-² IU/mL for the commercial iELISA kit 1 and 2 IU/mL for both RBT kits. Under the composite serological reference framework, the commercial iELISA kit 1 and commercial cELISA kit 2 showed the most favorable relative performance. RBT remains suitable for rapid preliminary screening, but its lower analytical sensitivity should be considered when interpreting negative results. [IMPORTANCE] Animal brucellosis remains an important zoonotic disease that threatens livestock production and public health worldwide. Reliable diagnosis in animals is essential for detecting infected herds, controlling disease spread, and reducing the risk of human infection. Although many commercial tests are available, laboratories and veterinary authorities often lack clear evidence to choose the most suitable assay for different surveillance needs. To our knowledge, this study is the first to systematically compare multiple Brucella antibody detection kits using the same serum panel. The findings show that test performance can differ substantially among methods and provide practical guidance for selecting assays for large-scale screening, outbreak investigation, and rapid field diagnosis. Overall, this work supports more accurate animal brucellosis surveillance and better evidence-based disease control."
+      },
+      {
+        "title": "Mycobacterial Rv2569c inhibits host autophagy and promotes intracellular survival by targeting the Rab14-mtROS pathway.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237467/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Zang X",
+          "Li Y",
+          "Shen D",
+          "Chen X",
+          "Zhong Y",
+          "Fu X",
+          "Xu A",
+          "Huang B",
+          "Song H",
+          "Liu S",
+          "Dang G",
+          "Yang Y"
+        ],
+        "doi": "10.1128/spectrum.03108-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237467",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Autophagy plays a crucial role in defending against intracellular bacterial infections. Mycobacterium tuberculosis (Mtb) is an extremely successful intracellular pathogen that evades autophagic elimination by interfering with autophagy-related proteins; however, the precise mechanisms remain unclear. In this study, using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model, we show that the mycobacterial effector protein Rv2569c interacts with Rab14 in macrophages, and that this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of mycobacteria. These findings support a proposed model in which Rv2569c contributes to Mtb pathogenesis by modulating the Rab14-mtROS-autophagy pathway. Collectively, our results suggest that the Rv2569c-Rab14 interaction contributes to Mtb pathogenesis by modulating mtROS generation and autophagic progression, providing a potential target for future anti-TB strategies.IMPORTANCETuberculosis, caused by Mycobacterium tuberculosis (Mtb), remains a devastating global infectious disease with high morbidity and mortality. Hence, elucidating the pathogenic mechanisms of Mtb is crucial for tuberculosis prevention and control. Here, we report a previously uncharacterized function of the mycobacterial effector protein Rv2569c using recombinant Mycobacterium smegmatis as a surrogate mycobacterial model. Rv2569c interacts with the small GTPase Rab14, and this interaction is associated with suppressed mtROS generation, impaired autophagic progression, and enhanced intracellular survival of Mycobacterium smegmatis. These findings provide new mechanistic insights into the host-Mtb interactome and identify the Rv2569c-Rab14 interaction as a potential target for future anti-tuberculosis strategies."
+      },
+      {
+        "title": "Multi-omics identifies intracellular ATP as a candidate driver of biofilm formation in long-term catheterized patients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237460/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Polasko AL",
+          "Park H",
+          "Garcia-Marques F",
+          "Abdellatiff Y",
+          "Ramraj A",
+          "Jeon AE",
+          "Seeram D",
+          "Bermudez A",
+          "Mach K",
+          "Zhao H",
+          "Pitteri S",
+          "Liao JC",
+          "Uhlemann A-C",
+          "Brooks JD"
+        ],
+        "doi": "10.1128/spectrum.02706-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237460",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Biofilm formation on urinary catheters promotes persistent bacterial colonization and catheter-associated urinary tract infections, yet its drivers remain poorly defined. We integrated shotgun metagenomics, proteomics, and phenotypic assays across 38 indwelling urinary catheters from chronically catheterized patients. Catheters were stratified into high-, moderate-, and low-biofilm groups by crystal violet quantification. Metagenomics identified Serratia, Brevundimonas, and Pseudomonas species enriched in high-biofilm formers and showed enrichment of F-type H+-transporting ATPase and ATP-dependent stress response genes. Proteomics identified 10,591 protein groups (79.7% microbial and 20.3% human) and revealed a shift toward a higher microbial-to-human protein ratio in high-biofilm catheters, with cross-genus upregulation of ATP synthase, molecular chaperones, and transcription/translation machinery. Host proteins identified in the catheter biofilm were enriched for epithelial damage markers, with a reduction in immune defenses, keratinization, and barrier proteins. Intracellular ATP was the strongest predictor of biofilm-forming capacity (R2 = 0.76, P < 0.001), while colony-forming units, total protein, and turbidity did not fully discriminate biofilm groups. To test whether proton-driven ATP generation promotes biofilm formation, we cultured Enterococcus faecalis ATCC 29212 under acidic conditions mimicking proton accumulation at the catheter surface, which increased both per-cell intracellular ATP and biofilm production. Additionally, because negative surface charge can concentrate protons at the catheter-cell interface, E. faecalis and Escherichia coli K-12 cultured on negatively charged surfaces compared to charge-neutral surfaces similarly showed higher per-cell ATP and biofilm. Together, these findings characterize catheter biofilm microbiomes and identify ATP synthesis as a candidate therapeutic target for catheter biofilm reduction. [IMPORTANCE] Urinary catheters are among the most common medical devices, yet the microbial communities and drivers of catheter biofilm remain poorly characterized. We profiled 38 urinary catheter biofilms from chronically catheterized patients using shotgun metagenomics, proteomics, and microbiological assays, identifying species and metabolic pathways enriched in high-biofilm-forming communities. Across both omics datasets, ATP-dependent energy metabolism emerged as a defining feature of high-biofilm formers, and intracellular ATP, not bacterial counts or turbidity, was the strongest predictor of biofilm formation. In vitro, acidic conditions in Enterococcus faecalis and negatively charged surfaces in both E. faecalis and Escherichia coli significantly increased intracellular ATP and biofilm, linking proton availability and surface charge to the biofilm phenotype. Together, these data nominate intracellular ATP as a candidate driver of catheter biofilm formation and suggest that targeting bacterial ATP synthesis or modifying catheter surface charge could reduce biofilm burden."
+      },
+      {
+        "title": "Stress-induced DNA methylome plasticity and transcriptional reprogramming in Staphylococcus aureus.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237454/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Jones LB",
+          "Laabei M",
+          "Bagby S"
+        ],
+        "doi": "10.1128/spectrum.02728-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237454",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Staphylococcus aureus, a major human and livestock pathogen, is the second biggest cause of antimicrobial resistance-associated mortality. Although S. aureus transcriptional regulation has been extensively characterized; the potential role of DNA methylation in S. aureus transcriptional regulation and stress response remains largely undefined. We tackled this gap by combining genome-wide nanopore sequencing-derived DNA methylation and transcriptomic data from methicillin-resistant S. aureus USA300 cultures exposed to clinically relevant oxidative, antibiotic, and nitrosative stresses, and time-matched untreated controls. Candidate stress-induced DNA methylation changes were rare, with <0.1% of cytosines/adenines undergoing ≥20% change in methylation; these changes were enriched within genomic features (protein-coding genes, predicted promoter regions, and non-coding RNAs). Transcription changes reflected metabolic, regulatory, and stress-specific pathway adjustments. Many stress-induced DNA methylation changes occurred alongside transcription changes, although there was no obvious overarching relationship between the directions of changes in DNA methylation and transcription; nevertheless, candidate methylation-responsive sites showed positional correspondence with transcriptomic responses, suggesting treatment-specific cross-omic concordance. Untreated-control methylation entropy tended to be elevated at sites containing a base that underwent stress-induced change in methylation level, identifying focal sites of pre-existing methylome heterogeneity relative to both local and genome-wide backgrounds; the magnitude of the site-specific methylation entropy peak, moreover, correlated with the magnitude of subsequent methylation change. Genome-wide entropy levels were consistent with a finite number of methylation patterns, distinguished by key bases; we hypothesize that these patterns correspond to clinically important S. aureus subpopulations occupying distinct phenotypic states associated with persistence, dormancy, and immune evasion, suggesting that DNA methylation contributes to stress-responsive phenotypic heterogeneity.IMPORTANCEStaphylococcus aureus survives antibiotic treatment and host immune attack partly through phenotypic diversity, yet the regulatory processes that support this adaptability remain incompletely understood. Here, we integrate genome-wide DNA methylation and transcriptomic profiling to examine how epidemic methicillin-resistant S. aureus USA300 responds to oxidative, antibiotic, and nitrosative stresses. Stress-induced methylation changes were rare but non-random, concentrated in coding and regulatory regions linked to stress defense, metabolism, persistence, virulence, biofilm formation, and host interaction. Sites that underwent stress-induced methylation changes tended to have unusually high pre-stress methylation pattern diversity relative to local and genome-wide pattern diversity. These findings support a model in which an S. aureus population contains a pre-stress repertoire of epigenetic states that stress selectively redistributes via bases that differentiate stable methylation patterns. By revealing a layer of heterogeneity that may support pathogen resilience, this work provides a framework for investigating whether bacterial methylation dynamics can be exploited clinically."
+      },
+      {
+        "title": "Characterizing geographic and temporal heterogeneity in SARS-CoV-2 seropositivity among domestic cats across the United States.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43237452/",
+        "pub_date": "2026-12-24",
+        "authors": [
+          "Chen C",
+          "Naru A",
+          "Nooruzzaman M",
+          "Varga C",
+          "Hernandez N",
+          "Cho S",
+          "Cohen HR",
+          "Varvil MS",
+          "Michael S",
+          "Schnelle A",
+          "Reinhart J",
+          "Diel DG",
+          "Fang Y"
+        ],
+        "doi": "10.1128/spectrum.01462-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43237452",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has been reported to infect a broad range of animal species. Domestic cats are highly susceptible to SARS-CoV-2 infection and frequently live in close contact with humans. Currently, large-scale evaluation of geographic distribution and temporal dynamics for the virus exposure among domestic cats in the United States remain limited. In this study, we conducted a nationwide serological investigation on the prevalence and spatiotemporal distribution of SARS-CoV-2 seropositivity among household cats across the United States. Serum samples from 1,475 domestic cats collected from three major veterinary diagnostic laboratories/hospitals between January 2020 and December 2025, involving 149 counties, were tested using a blocking ELISA or virus neutralization assay, and subsequently confirmed using a commercial antibody detection assay. Overall, 158 cats (10.7%) were seropositive. Spatial scan statistics identified a significant primary cluster of high relative risk in Illinois, where SARS-CoV-2 seroprevalence was higher than expected, while the space-time scan statistics detected a significant primary cluster from September 2022 to December 2024, with locations with high RR identified in Illinois, Arizona, and Idaho. A multivariable logistic regression analysis evaluated the associations of age and sex with SARS-CoV-2 seropositivity in domestic cats. Age was significantly associated with test positivity (OR = 1.0001; 95% CI: 1.0000-1.0002; P = 0.023), indicating that older cats had higher odds of testing positive. This study highlights the importance of monitoring SARS-CoV-2 exposure at the human-cat interface for understanding the role of domestic cats as sentinel hosts with zoonotic and anthropozoonotic potential. [IMPORTANCE] Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has posed a significant impact on public health. Domestic cats are naturally susceptible to SARS-CoV-2 and live in close contact with humans. However, the exposure patterns of domestic cats at a national scale remain poorly understood. To address this concern, we combined large-scale serological testing with spatial and temporal analyses to characterize SARS-CoV-2 exposure across the United States. This study enhanced our understanding of geographic and time-associated clusters of seropositivity of SARS-CoV-2 in companion animals."
+      }
+    ],
+    "eLife": [
+      {
+        "title": "The Digital Botanical Gardens Initiative",
+        "link": "https://elifesciences.org/articles/113476",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Plant Biology",
+        "abstract": "The Digital Botanical Gardens Initiative introduces a global, open-science framework for digitizing plant chemodiversity and related metadata in living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets generated from nearly 7,500 samples collected across five botanical gardens establish a foundation for scaling this effort across botanical collections worldwide."
+      },
+      {
+        "title": "Correction: Meisosomes, folded membrane microdomains between the apical extracellular matrix and epidermis",
+        "link": "https://elifesciences.org/articles/114123",
+        "pub_date": "2026-12-24",
+        "authors": [],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Cell Biology",
+        "abstract": null
       }
     ]
   }
