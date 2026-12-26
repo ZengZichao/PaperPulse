@@ -1,9 +1,31 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T10:50:24.180099+00:00",
-  "total_journals": 1,
-  "total_articles": 1,
+  "generated_at": "2026-12-26T19:57:27.912557+00:00",
+  "total_journals": 3,
+  "total_articles": 3,
   "journals": {
+    "FEMS Microbiology Ecology": [
+      {
+        "title": "From complexity to specificity: microbial partners shape methanotroph growth and gene expression.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242523/",
+        "pub_date": "2026-12-26",
+        "authors": [
+          "Krause SMB",
+          "Chen Y",
+          "Cheng X",
+          "Kroese S",
+          "Zweers H",
+          "Bodelier PLE"
+        ],
+        "doi": "10.1093/femsec/fiag144",
+        "journal": "FEMS Microbiology Ecology",
+        "source": "pubmed",
+        "pmid": "43242523",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Methanotroph-methylotroph cross-feeding is well established, but whether these associations shape methanotroph growth and physiology, and whether such effects depend on the specific partner combination, remains unclear. Here, we used split-plate shared-headspace co-cultures to test pairwise interactions between the non-methanotrophic methylotroph Methylotenera mobilis 13 and either Methylobacter tundripaludum 21/22 or Methylocystis sp. LW5. By preventing direct contact and diffusion-mediated exchange through the growth medium, this system isolated interactions operating through the shared headspace. The same Methylotenera partner had opposite effects on different methanotrophs, increasing biomass accumulation of Methylobacter but reducing growth of Methylocystis. These contrasting outcomes were accompanied by partner-associated transcriptional responses, with Methylobacter showing broad changes in redox, respiratory and membrane-associated functions rather than strong induction of CH4 oxidation genes. Volatile compound profiles also differed among partner combinations, including candidate sulfur-containing headspace signatures in Methylobacter-containing treatments. Reanalysis of published 13CH4-SIP datasets supported the ecological relevance of this pairing, showing Methylotenera as a recurrent methylotrophic partner in CH4-labelled communities. Together, our findings suggest that CH4-cycling function depends not only on which guilds are present, but also on which taxa interact and the nature of those interactions."
+      }
+    ],
     "Cell Host & Microbe": [
       {
         "title": "β1-Integrin Accumulates in Cystic Fibrosis Luminal Airway Epithelial Membranes and Decreases Sphingosine, Promoting Bacterial Infections",
@@ -19,6 +41,27 @@
         "translation": null,
         "article_type": null,
         "abstract": "(Cell Host & Microbe 21, 707–718.e1–e8; June 14, 2017)"
+      }
+    ],
+    "FEMS Microbiology Reviews": [
+      {
+        "title": "Rhizosphere Microbiome-Mediated Plant Abiotic Stress Tolerance: From Chemical Communication to Transgenerational Stress Memory.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242538/",
+        "pub_date": "2026-12-26",
+        "authors": [
+          "Chen L",
+          "Ma Q",
+          "Li J",
+          "Wang J",
+          "Liu Y"
+        ],
+        "doi": "10.1093/femsre/fuag072",
+        "journal": "FEMS Microbiology Reviews",
+        "source": "pubmed",
+        "pmid": "43242538",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Abiotic stresses severely threaten plant growth and development. Beneficial rhizosphere microorganisms play a pivotal role in mitigating stress damage through complex interactions with plants. Notably, this microbe-induced stress tolerance is not limited to the current generation and, in some cases, can be transmitted across plant generations. However, the mechanistic synthesis linking bidirectional chemical communication, microbe-mediated contemporary cross-stress adaptation, and transgenerational stress memory has not been thoroughly reviewed. This review first examines the bidirectional chemical communication under abiotic stress, covering plant-derived signals, microbial perception mechanisms, and major classes of beneficial microbe-derived signaling substances. Then, the multilayered mechanisms through which these initial dialogues trigger cross-stress tolerance are dissected, spanning rhizosphere environment modulation, physiological priming, and rewiring of core molecular signaling networks. Crucially, this review explores how these transient priming transitions into persistent epigenetic memory through DNA methylation, histone modifications, and small RNA regulation. Finally, this review also highlights that this memory can be transmitted across generations through heritable epigenetic reprogramming, vertical microbiome transmission, and soil legacy effects. This review thereby elucidates the regulatory framework governing plant-microbe interactions from initial signal exchange to sustained stress tolerance and transgenerational memory, providing theoretical guidance for microbiome-driven stress-resilient agroforestry."
       }
     ]
   }
