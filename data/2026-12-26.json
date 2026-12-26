@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:50:24.180099+00:00",
+  "total_journals": 1,
+  "total_articles": 1,
+  "journals": {
+    "Cell Host & Microbe": [
+      {
+        "title": "β1-Integrin Accumulates in Cystic Fibrosis Luminal Airway Epithelial Membranes and Decreases Sphingosine, Promoting Bacterial Infections",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00519-6?rss=yes",
+        "pub_date": "2026-12-26",
+        "authors": [
+          "Heike Grassmé, Brian Henry, Regan Ziobro, Katrin Anne Becker, Joachim Riethmüller, Aaron Gardner, Aaron P. Seitz, Joerg Steinmann, Stephan Lang, Christopher Ward, Edward H. Schuchman, Charles C. Caldwell, Markus Kamler, Michael J. Edwards, Malcolm Brodlie, Erich Gulbins"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "(Cell Host & Microbe 21, 707–718.e1–e8; June 14, 2017)"
+      }
+    ]
+  }
+}

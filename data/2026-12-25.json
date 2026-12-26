@@ -1,27 +1,611 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T11:22:02.290110+00:00",
-  "total_journals": 4,
-  "total_articles": 12,
+  "generated_at": "2026-12-26T10:50:24.147300+00:00",
+  "total_journals": 9,
+  "total_articles": 59,
   "journals": {
-    "Science Bulletin": [
+    "Advanced Science": [
       {
-        "title": "From mitochondrial stress to cytoskeletal collapse: MYH9 executes cuproptosis.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241217/",
-        "pub_date": null,
+        "title": "Hemicellulose‐First Dissolution Enabling Full‐Component Lignocellulose Recombination Toward Ionic Gel Electrolytes",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79408?af=R",
+        "pub_date": "2026-12-25",
         "authors": [
-          "Li D",
-          "Meng Y",
-          "Su J",
-          "Deng G"
+          "Zhongguo Wang, Dantong Wang, Xinyue Zhang, Yunhua Bai, Qing He, Zongge Li, Xiong‐Fei Zhang, Xiangjin Kong, Jianfeng Yao"
         ],
-        "doi": "10.1016/j.scib.2026.12.031",
-        "journal": "Science Bulletin",
+        "doi": "10.1002/advs.79408",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Lewis‐Acidic Ternary Mixed‐Oxide Separators for Regulated Anion Transport and Stable Anode‐Free Lithium Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79430?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Zhanghua Fu, Shiyu Xu, Jiajia Ye, Zhiqiang Zheng, Chuang Chen, Jing Wang, Guang Xia, Fei Weng, Huijun Yu, Chuanzhong Chen"
+        ],
+        "doi": "10.1002/advs.79430",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Regionally Enriched Zn Active Sites on β‐ZnS Enabling S8/Li2S8 Shear‐Type Catalysis for High‐Performance Li‐S Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79388?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Zhenhang Huang, Yumei Wang, Shaoming Qiao, Fengxiang Zhang, Weiya Tan, Zhongting Wang, Haobo Wu, Qiang Yi, Rongrui Deng, Wee Shong Chin"
+        ],
+        "doi": "10.1002/advs.79388",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Global Deep Soil Carbon Sequestration Is Limited by Plant Input",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79434?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Feng Tao, Benjamin Z. Houlton, Huadong Zang, Yuan Wen, Yuanyuan Huang, Umakant Mishra, Mingming Wang, Hui Yang, Lifen Jiang, Xiaomeng Huang, Yiqi Luo"
+        ],
+        "doi": "10.1002/advs.79434",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Disrupting Bacteria‐Driven Glycolysis‐Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79374?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Fangyi Yu, Zifan Pei, Nan Jiang, Xiaofen Zhang, Shiji Fang, Longxiao Li, Shumin Sun, Zhihui Han, Lin Shen, Jianfei Tu, Zhongwei Zhao, Liyun Zheng, Youdong Chen, Fei Gong, Yang Yang, Gaofeng Shu, Minjiang Chen, Liang Cheng, Jiansong Ji"
+        ],
+        "doi": "10.1002/advs.79374",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "GLRA3 Restrains Breast Cancer Metastasis via Calcium‐Dependent Signaling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79416?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Xiaoling Li, Josh Haipeng Lei, Min Deng, Yanjie Wang, Huaxing Xiong, Sek Man Su, Jianjie Li, Yuqing Wang, Jun Xu, Lijian Wang, Tingting An, Kathy Qian Luo, Chuxia Deng, Xiaoling Xu"
+        ],
+        "doi": "10.1002/advs.79416",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Steric–Electronic Engineering of a Fluorinated Nitrile Solvent Enables Solvation‐Regulated Interphases for Anode‐Free Lithium Metal Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79340?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Ayenew Meniber Mihiretu, Kassie Nigus Shitaw, Abebe Taye Fenta, Liyew Yizengaw Yitayih, Siyanand Kumar Chaudhary, Teshome Gonfa Hordofa, Felika Valencia, Tzu‐Ting Hung, Teklay Mezgebe Hagos, Chung Ray Weng, Sheng‐Chiang Yang, Bereket Woldegbreal Taklu, Yosef Nikodimos, She‐Huang Wu, Wei‐Nien Su, Bing Joe Hwang"
+        ],
+        "doi": "10.1002/advs.79340",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Engineered Brain‐Targeting Extracellular Vesicles from Antler Blastema Progenitor Cells Ameliorate Comorbid Depression and Bone Loss by Attenuating Cross‐Organ APP‐CD74 Signaling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79397?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Rui Zhao, Guang Kong, Anhui Qin, Xinxin Bai, Zhenguo Wang, Ziqing Zhu, Yongfeng Zhang, Qi Liu, Hongyu Li, Mingze Qin, Dong Lei, Yiming Hao, Shengyou Li, Lingli Guo, Bing Xia, Xue Gao, Yujie Yang, Zhuojin Luo, Teng Ma, Jinghui Huang"
+        ],
+        "doi": "10.1002/advs.79397",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Beyond Strain Sensing: Decoding Damage Onset in 3D‐Printed Conductive Polymer Nanocomposites",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78564?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Flavia Caronna, Ludovico Musenich, Flavia Libonati"
+        ],
+        "doi": "10.1002/advs.78564",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Human Bone Marrow‐on‐a‐Chip for Sustained High‐Yield Multilineage Hematopoiesis and Continuous Physiologic Egress",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79189?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Sunbeen Choi, Evelyn Zarate‐Sanchez, Madison Judy, Go Eun Son, Jaejune Lee, Steven C. George, Noo Li Jeon"
+        ],
+        "doi": "10.1002/advs.79189",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Donor‐Linker‐Driven Electronic Modulation of Metal‐Cluster Nodes in MNC‐COF for Highly Efficient and Selective Bifunctional Electroreduction of NO3− and CO2",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77815?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Imran Hussain, Sreeram Jayan, Sriyanka Bhandari, Arupjyoti Pathak, Sabuj Kanti Das, Santanu Chand, Rohit Sankapal, Shiho Tomihari, Kotaro Sato, Tokuhisa Kawawaki, Ranjit Thapa, Yuichi Negishi"
+        ],
+        "doi": "10.1002/advs.77815",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Zolpidem Restores GABAAR Function to Prevent Cognitive and Ictal Pathology in In Silico, In Vitro and In Vivo Models of Autoimmune Encephalitis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79223?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Manoj Upadhya, Zaid Alobaidi, Joseph Hall, Max A. Wilson, Jakob Kreye, Roslyn M. Bill, Raj Badhan, Stuart Greenhill, Harald Prϋss, Gavin L. Woodhall, Sukhvir K. Wright"
+        ],
+        "doi": "10.1002/advs.79223",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ascitic Oleic Acid–LPAR6 Pathway Drives Ovarian Cancer Platinum Chemoresistance and CD8+ T‐Cell Senescence",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79390?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Qinkun Sun, Chunliang Shang, Yuelin Song, Tianhui He, Molin Wang, Yanan Zhang, Ayala Zuha, Bixia Jin, Qiyu Liu, Hongyan Guo"
+        ],
+        "doi": "10.1002/advs.79390",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Endothelial CRBN Deficiency Aggravates Cerebral Edema after Traumatic Brain Injury through PDK1‐Driven Epigenetic Reprogramming",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79402?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Liangbo Wang, Wencong Li, Juanjuan Chang, Ziwen Zhang, Kai Wang, Zijuan Qin, Yaning Cai, Fujuan Ma, Jiahui Ren, Ting Zhu, Yumeng Qu, Tinghao Wang, Ruize Ma, Jiahui Wang, Ping Wang, Meng Xu, Yufeng Ge, Liying Han, Chengxuan Guo, Shuoyao Ma, Chenyi Yuan, Yifan Wei, Yang Tian, Jinpeng Zhou, Wenxing Cui, Hao Guo, Haixiao Liu, Xun Wu, Yan Qu"
+        ],
+        "doi": "10.1002/advs.79402",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Interconnected Cathode–Anode Redox Chemistry Accelerates Cathode Degradation in Aqueous Zinc Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79414?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Kiyeon Sim, Seung Joon Yoo, JunHwa Kwon, Jaehyeon Park, Subin Kim, Enyuan Hu, Seungmin Lee, KwangSup Eom"
+        ],
+        "doi": "10.1002/advs.79414",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "In Vivo CAR‐T Cell Generation Through Combined Chemical and Lentiviral Engineering for Hematologic and Solid Tumor Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79163?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Jingyu Zhao, Limei Shen, Elisa Landoni, Marshall Fritz, Zhaojun Qiu, Yu Zhang, Feifei Song, Madison P. Card, Lucas C. Olson, Stephen R. Szpak, Chad V. Pecot, Gianpietro Dotti, Samuel K. Lai"
+        ],
+        "doi": "10.1002/advs.79163",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Single Acetylation Switch Controls Tau Condensation by Allosterically Disrupting a Protective β‐Hairpin and Exposing Condensation‐Driving Motifs",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79436?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Tong Pan, Yang Wen, Yiming Tang, Yujie Chen, Yuan Tan, Xuewei Dong, Yuying Liu, Zhongyuan Yang, Yun Zhou, Sarah Perrett, Si Wu, Guanghong Wei"
+        ],
+        "doi": "10.1002/advs.79436",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Chaperone‐Controlled Proteostasis Checkpoint Governs Antioxidant Defense and Disc Degeneration",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79428?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Zeng Xu, Hui Wang, Wenyu Zhang, Jinquan Ma, Shatong He, Zhengzhong Lu, Genjiang Zheng, Fazhi Zang, Yunhao Wang, Xiaodong Wu, Chen Yang, Huajiang Chen"
+        ],
+        "doi": "10.1002/advs.79428",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Photoresponsive Brookite/Graphene Oxide Lamellar Membranes for Selective Uranium‐Vanadium Separation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79421?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Weifan Xu, Wenbin Liang, Honghong Cao, Hongyan Wan, Yaoling Zhang, Zhan Li"
+        ],
+        "doi": "10.1002/advs.79421",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Foveated Vision System Inspired by Midget and Parasol Pathways of Retinal Hierarchy for Priority‐Driven AI Computing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79435?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Min Su Kim, Jong Ik Kwon, Joonha Hwang, Dagam Kim, Eungseon Yeon, Youson Kim, Jae‐Young Yoo, Sang Min Won, Do Kyung Hwang, Jung Ah Lim, Changsoon Choi"
+        ],
+        "doi": "10.1002/advs.79435",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "HSP90α Lactylation‐Mediated Metabolic Memory Induces Prolonged Endothelial Dysfunction in Diabetic Wounds",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79423?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Shitian Qin, Xuting Chen, Fei Zhou, Fan Bie, Ziying Chen, Xiaoxiang Wang, Zhongye Xu, Yahui Xiong, Rui Yang, Yue Chen, Xuefeng He, Yiling Liu, Lei Chen, Yingbin Xu, Julin Xie, Shuai Yang, Jingling Zhao"
+        ],
+        "doi": "10.1002/advs.79423",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "GPC3‐Directed CAF‐Membrane Biomimetic Nanoparticles Remodel Stromal and Immune Barriers in Hepatocellular Carcinoma",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79433?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Chen Ouyang, Pengpeng Liu, Huaying Hou, Chuang Fang, Jinfeng Ma, Zhuo Meng, Youai Song, Jianwei Lan, Binjie Li, Liangchen Lei, Sen Yuan, Yi Liu, Shulan Li, Quanyan Liu"
+        ],
+        "doi": "10.1002/advs.79433",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "CDH6 Functions as a Macrophage‐Responsive Regulator That Transduces Macrophage‐Derived Paracrine Signals to Drive Endometrial Stem Cell Regeneration",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79427?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Eun‐kyung Min, Soo‐Rim Kim, Choon‐Mi Lee, Kunhee Na, Chan Hum Park, YunJae Jung, In‐Sun Hong"
+        ],
+        "doi": "10.1002/advs.79427",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "ZyGuard: A Multimodal Deep Learning System for Supporting Surgical Technique Selection in Zygomatic Implant Placement",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79398?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Baoxin Tao, Binghuan Sun, Yixuan Li, Yuan Gao, Wenying Wang, Yihan Shen, Zhenhua Gao, Tiliang Liu, Jingyu Xiong, Guohua He, James Kuofai Chow, Rubén Davó, Wei Huang, Feng Wang, Xiaojun Chen, Yiqun Wu"
+        ],
+        "doi": "10.1002/advs.79398",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Primate‐Specific microRNA‐1202 Regulates Dopaminergic Neurogenesis by Targeting APC2 and Modulates Wnt/β‐Catenin Signaling Pathway in Midbrain Organoid",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79399?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Xiaohang Long, Yiting Liu, Dandan Cao, See‐Wing Chan, Suyu Hao, Lingxiao Liu, Wai‐Yee Chan, Hoi‐Hung Cheung"
+        ],
+        "doi": "10.1002/advs.79399",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Extreme Localization Via a Singular Edge Mode in an Asymmetric Linkage System",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79441?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Myeonggyun Joo, Dongwook Kwak, Rajesh Chaunsali, Panayotis G. Kevrekidis, Jinkyu Yang"
+        ],
+        "doi": "10.1002/advs.79441",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Mesopore‐to‐Macropore Ratio as a Structural Descriptor for Stable, High‐Specific‐Energy Lean‐Electrolyte Lithium‐Oxygen Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79438?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Arghya Dutta, Takashi Kameda, Anna Myojin, Minako Nishioka, Junji Takada, Yuuka Nakajima, Takahiro Morishita, Shoichi Matsuda"
+        ],
+        "doi": "10.1002/advs.79438",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Autophagic Flux Blockade Enabled Safe Radio‐Sonodynamic Immunotherapy With β‐Glucan‐Stabilized Oxygen‐Vacancy Hafnia",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79440?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Cheng Cao, Huifang Hao, Yu Cao, Yanfei Fu, Yingao Jiao, Yan Gao, Dengyao Gao, Xinyuan Cui, Qian Zhang, Yanlei Liu"
+        ],
+        "doi": "10.1002/advs.79440",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Spatially Confined Piezo‐Photocatalytic Nanoarchitectures Enabling Integrated Charge Separation‐Extraction and Boosted C─C Coupling Toward High‐Efficiency Selective Polyethylene Upcycling to Acetic Acid",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79439?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Jingren Ni, Yilei Yue, Linan Xu, Hongjian Yu, Yihan Jiao, Ju Huang, Wenhao Hui, Yan Zhang, Shu‐Yan Wang, Hiang Kwee Lee, Minghao Zhou, Chuanqiang Zhou, Jinxing Chen, Hongwei Huang, Jie Han"
+        ],
+        "doi": "10.1002/advs.79439",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Distributed Phase Change Photonic Synapses for Multi‐Dimensional Learning and Computing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79445?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Hengyu Zhang, Bing Song, Zhenyuan Sun, Hui Xu, Wei Wang, Rongrong Cao, Xuan Li, Yang Chai, Qingjiang Li, Jianlu Wang"
+        ],
+        "doi": "10.1002/advs.79445",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Microwave‐Driven Construction of Hollow CoSx/WS2 Heterostructures on N, S Co‐Doped Carbon for Efficient Anion Exchange Membrane Water Electrolysis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79446?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Jiyun Shin, Yuna Choi, Sang Eun Shim, Sung‐Hyeon Baeck"
+        ],
+        "doi": "10.1002/advs.79446",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Wheat Organelle Genome Variation Highlights Breeding‐Associated Cytoplasmic Shifts and Candidate Cytonuclear Associations",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79492?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Yongchao Hao, Xuhui Liu, Hongmei Ge, Lihua Liu, Xinyu Tian, Shengjian Wang, Xiaofeng Cao, Xiaojian Fang, Qing Chang, Ying Hu, Liang Wang, Guohang Yang, Binshuang Pang, Xueyong Zhang, Chengzhi Jiao"
+        ],
+        "doi": "10.1002/advs.79492",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Attraction Basin‐Based Consistency Generative Model Redefines Chemical Space Exploration in Target‐Specific Drug Discovery",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79466?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Mingyang Wang, Xinyang Li, Jike Wang, Odin Zhang, Shuai Li, Xiaorui Wang, Zhenxing Wu, Xujun Zhang, Chao Shen, Yu Kang, Peichen Pan, Chang‐Yu Hsieh, Xuli Meng, Tingjun Hou"
+        ],
+        "doi": "10.1002/advs.79466",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Polar‐Correlation Reconstruction for Field‐Efficient Capacitive Energy Storage",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79449?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Xiaoyu Xu, Ziyang Cheng, Jiayu Cai, Mengyuan Fan, Ziyi Zhan, Jie Xu, Leiyang Zhang, Li Jin, Feng Gao"
+        ],
+        "doi": "10.1002/advs.79449",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Donor–Acceptor Positional Isomerism Boosts Type I Photosensitization in Fluorenone Derivatives via Site‐Selected Intersystem Crossing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79489?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Lei An, Tian Zhang, Anqing Mei, Weili Wang, Yiyuan Tang, Hanjun Sun, Jinjun Shao, Xiaochen Dong, Yu Cai"
+        ],
+        "doi": "10.1002/advs.79489",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Biomimetic Microneedles Reprogram Foam Cell Glycolysis to Alleviate Inflammation and Promote Repair after Spinal Cord Injury",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79448?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Zhenyang Zhu, Yuchen Zhou, Wei Shi, Zongze Yang, Xianrui Song, Tao Xu, Fan Qian, Haokai Zhang, Yahong Zhao, Yumin Yang, Xiaoqing Chen"
+        ],
+        "doi": "10.1002/advs.79448",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241357/",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Pan G",
+          "Yu S",
+          "Zhang N",
+          "Cheng Y",
+          "Huang Y",
+          "Wang X",
+          "Zhang M",
+          "Xia Y"
+        ],
+        "doi": "10.1021/acs.est.6c15897",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43241217",
+        "pmid": "43241357",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": null
+        "abstract": "Preconception exposure to fine particulate matter (PM2.5) may influence maternal thyroid function, yet its temporal, compositional, and metabolic characteristics remain unclear. We conducted a dual-cohort study in Nanjing, China, including a retrospective birth cohort (n = 11504) and an independent prospective cohort (n = 577). Monthly preconception PM2.5 and constituent exposures were evaluated in relation to gestational hypothyroidism, thyroid biomarkers, mixture effects, and urinary metabolomic profiles (n = 483). In the retrospective cohort, PM2.5 exposure in the first preconception month was associated with increased odds of gestational hypothyroidism (OR: 1.161, 95% CI: 1.031 to 1.307; Holm-adjusted P = 0.042), with significant heterogeneity across monthly estimates (P = 0.009). In the prospective cohort, PM2.5 was inversely associated with free thyroxine (FT4) (β: -0.484, 95% CI: -0.732 to -0.236, P < 0.001), providing complementary biomarker-level evidence relevant to the clinical hypothyroidism findings. Organic matter and black carbon received the largest relative weights in the constituent mixture associated with lower FT4. Among the 483 participants with available metabolomic data in the prospective cohort, 47 metabolites were associated with both preconception PM2.5 and FT4 after false discovery rate (FDR) correction. Pathway analysis identified nominal enrichment of primary bile acid biosynthesis, the tricarboxylic acid (TCA) cycle, and β-alanine metabolism. These findings identify temporal, compositional, and metabolomic patterns associated with preconception PM2.5-related maternal thyroid alterations."
+      },
+      {
+        "title": "True Compass: Rethinking the Directions and Destinations for Sustainable Design.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241355/",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Anastas PT",
+          "Zimmerman JB"
+        ],
+        "doi": "10.1021/acs.est.6c10925",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43241355",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "If we are striving for the wrong goals, we are unlikely to achieve the right goals. While societies have relied on chemistry, materials, and industrial systems to satisfy basic needs, we've done it in was that are profoundly unsustainable from the perspective of human health and the global ecosystem. Historical design principles and even more recent approaches to sustainable design have focused on goals of efficiency, stability, reductionist knowledge, purity, and narrowly specified functional performance as ways of mitigating harm. But what if these goals, while well-intentioned, were inadvertently driving the harm? What is required is a new, clear statement of the directionality and the destination of our design goals if we are going to achieve sustainability. These goals evolve from and build on the foundational precedents of sustainability frameworks of the past 30 years and yet, are orthogonal ways of defining what we are striving to achieve."
+      },
+      {
+        "title": "Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241538/",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Chen X",
+          "Gu Y",
+          "Guo H",
+          "Chen J",
+          "Cui J",
+          "Wei J",
+          "Chen H",
+          "Li H"
+        ],
+        "doi": "10.1021/acs.est.6c12364",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43241538",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Agricultural plastic mulching films (APMF) enhance agricultural production efficiency, but they leave a large amount of residues in the soil. The chemical additives in them migrate with water, posing a potential threat to the ecosystem. This study found that environmental aging alters the physical and chemical properties of APMF and promotes the release of internal additives. Therefore, the Caenorhabditis elegans was used to assess the neurotoxic effects of 10%, 20%, 50%, and 100% leachate. Toxicological experiments showed that both unused- and residual-APMF leachates contained various inorganic and organic constituents, with residual-APMF leachate inducing more pronounced locomotor impairment in nematode. Further investigations of residual-APMF leachate revealed decreased dopamine levels, dopaminergic neuronal damage, and alterations in α-synuclein-associated responses. Using average locomotor amplitude as the toxicity end point, an EC50-based toxicity-unit analysis identified Ni (34.45%), Co (9.75%), Pb (9.67%), and As (9.37%) as the major estimated contributors. Mechanistic investigations revealed increased reactive oxygen species (ROS) production, decreased SOD and GST activities, and reduced ATP levels following residual-APMF leachate exposure. Importantly, NAC intervention significantly alleviated ROS accumulation, restored ATP levels, and improved dopaminergic neuronal integrity, α-synuclein-related fluorescence responses, and locomotor behavior. These findings provide functional evidence supporting the involvement of oxidative stress in residual-APMF leachate-induced PD-like neurotoxicity."
       }
     ],
     "Water Research": [
@@ -163,44 +747,56 @@
         "abstract": "Advanced oxidation processes (AOPs) based on UV photolysis combined with hydrogen peroxide (H₂O₂) are increasingly implemented in drinking water treatment to degrade organic micropollutants (OMPs). However, AOPs rarely achieve full mineralisation and instead generate a broad array of transformation products (TPs), some of which may pose greater hazards than their parent compounds. Understanding how TP formation, persistence and potential biological activity are influenced by AOP operating conditions remains a critical challenge. This study presents an integrated, semi-automated workflow for the prioritisation and tentative structural annotation of potentially hazardous TPs formed during UV/H₂O₂ drinking water treatment, with the ultimate aim of identifying compounds of concern under varying treatment conditions to support AOP optimisation. The workflow combines feature clustering, molecular networking based on spectral and structural similarity metrics (modified cosine, MS2DeepScore and Tanimoto), collision cross-section (CCS)-based candidate filtering using ion mobility data, and in silico biological activity prediction using the machine learning model MLinvitroTox. The workflow was applied to and evaluated using samples from a pilot-scale UV/H₂O₂ reactor treating real surface water across three UV doses and three H₂O₂ concentrations. Of 19,072 features detected in positive ionisation mode, 201 were prioritised for further investigation based on predicted biological activity within parent-TP and TP-TP molecular network clusters. Distinct patterns of TP formation, removal and persistence were observed across treatment conditions, with 15 mg/L H₂O₂ achieving the highest overall removal for parent compounds and TPs combined. These results demonstrate the value of integrated hazard-driven prioritisation strategies for supporting structural elucidation and informed decision-making in AOP-based drinking water treatment."
       }
     ],
-    "Environmental Science & Technology": [
+    "Science Bulletin": [
       {
-        "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241357/",
-        "pub_date": "2026-12-25",
+        "title": "From mitochondrial stress to cytoskeletal collapse: MYH9 executes cuproptosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43241217/",
+        "pub_date": null,
         "authors": [
-          "Pan G",
-          "Yu S",
-          "Zhang N",
-          "Cheng Y",
-          "Huang Y",
-          "Wang X",
-          "Zhang M",
-          "Xia Y"
+          "Li D",
+          "Meng Y",
+          "Su J",
+          "Deng G"
         ],
-        "doi": "10.1021/acs.est.6c15897",
-        "journal": "Environmental Science & Technology",
+        "doi": "10.1016/j.scib.2026.12.031",
+        "journal": "Science Bulletin",
         "source": "pubmed",
-        "pmid": "43241357",
+        "pmid": "43241217",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Preconception exposure to fine particulate matter (PM2.5) may influence maternal thyroid function, yet its temporal, compositional, and metabolic characteristics remain unclear. We conducted a dual-cohort study in Nanjing, China, including a retrospective birth cohort (n = 11504) and an independent prospective cohort (n = 577). Monthly preconception PM2.5 and constituent exposures were evaluated in relation to gestational hypothyroidism, thyroid biomarkers, mixture effects, and urinary metabolomic profiles (n = 483). In the retrospective cohort, PM2.5 exposure in the first preconception month was associated with increased odds of gestational hypothyroidism (OR: 1.161, 95% CI: 1.031 to 1.307; Holm-adjusted P = 0.042), with significant heterogeneity across monthly estimates (P = 0.009). In the prospective cohort, PM2.5 was inversely associated with free thyroxine (FT4) (β: -0.484, 95% CI: -0.732 to -0.236, P < 0.001), providing complementary biomarker-level evidence relevant to the clinical hypothyroidism findings. Organic matter and black carbon received the largest relative weights in the constituent mixture associated with lower FT4. Among the 483 participants with available metabolomic data in the prospective cohort, 47 metabolites were associated with both preconception PM2.5 and FT4 after false discovery rate (FDR) correction. Pathway analysis identified nominal enrichment of primary bile acid biosynthesis, the tricarboxylic acid (TCA) cycle, and β-alanine metabolism. These findings identify temporal, compositional, and metabolomic patterns associated with preconception PM2.5-related maternal thyroid alterations."
+        "abstract": null
+      }
+    ],
+    "Global Change Biology": [
+      {
+        "title": "Warming‐Induced Sex Bias Underlies Rapid Recovery but May Generate Demographic Imbalance in Sea Turtles",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71264?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Fitra Arya Dwi Nugraha, Rebekka Allgayer, James D. Gilbert, Laura Sivess, Kirsten Fairweather, Artur Lopes, Sandra M. Correia, Berta Renom, Albert Taxonera, Stephen J. Rossiter, Justin M. J. Travis, Christophe Eizaguirre"
+        ],
+        "doi": "10.1111/gcb.71264",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
       },
       {
-        "title": "True Compass: Rethinking the Directions and Destinations for Sustainable Design.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43241355/",
+        "title": "Implications of C and N Co‐Limitation in Boreal Conifer Forests Under Climate Change",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71262?af=R",
         "pub_date": "2026-12-25",
         "authors": [
-          "Anastas PT",
-          "Zimmerman JB"
+          "Annikki Mäkelä, Francesco Minunno, Ritika Srinet, Virpi Junttila, Torgny Näsholm, Mikko Peltoniemi"
         ],
-        "doi": "10.1021/acs.est.6c10925",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43241355",
+        "doi": "10.1111/gcb.71262",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "If we are striving for the wrong goals, we are unlikely to achieve the right goals. While societies have relied on chemistry, materials, and industrial systems to satisfy basic needs, we've done it in was that are profoundly unsustainable from the perspective of human health and the global ecosystem. Historical design principles and even more recent approaches to sustainable design have focused on goals of efficiency, stability, reductionist knowledge, purity, and narrowly specified functional performance as ways of mitigating harm. But what if these goals, while well-intentioned, were inadvertently driving the harm? What is required is a new, clear statement of the directionality and the destination of our design goals if we are going to achieve sustainability. These goals evolve from and build on the foundational precedents of sustainability frameworks of the past 30 years and yet, are orthogonal ways of defining what we are striving to achieve."
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 32, Issue 12, December 2026."
       }
     ],
     "Microbiological Research": [
@@ -252,6 +848,132 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Drought is a major abiotic stress factor that limits agricultural productivity worldwide. Alginate oligosaccharides (AOS) are marine-derived biostimulants with reported plant growth-promoting and enhanced defence responses. However, their effects on tobacco drought resistance, and underlying mechanisms, remain insufficiently understood. Here, transcriptomic and microbiome analyses were conducted to investigate the potential mechanisms underlying AOS-enhanced drought resistance. AOS-treated plants showed improved performance under drought, accompanied by increased antioxidant enzyme activities and proline content and reduced malondialdehyde (MDA) content. Microbiome analyses revealed changes in rhizosphere bacterial community composition and increased relative abundance of Sphingomonadaceae in the rhizosphere following treatment with AOS. The isolate Novosphingobium subterraneum AR5-1, obtained from AOS-treated rhizosphere soil, promoted tobacco growth and improved plant survival under drought. Transcriptomic profiling revealed a pronounced enrichment of plant hormone signal transduction pathway. Further analysis indicated that AOS treatment altered the expressions of jasmonic acid (JA)-related genes and increased JA accumulation under drought stress. AR5-1 inoculation likewise increased JA accumulation and altered the expression of JA-related genes in tobacco under drought stress. These findings suggest that JA-associated responses may be a common feature of the improved drought resistance observed following AOS and AR5-1 treatments. In summary, AOS enhances drought resistance in tobacco and induces JA-associated responses and alterations in the rhizosphere bacterial community."
+      }
+    ],
+    "Journal of Ecology": [
+      {
+        "title": "Partner fidelity with root symbionts impacts plant performance in the face of changing above‐ and below‐ground community context",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70536?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Anne M. McLeod, Daniel B. Stouffer, Jason M. Tylianakis, Warwick J. Allen, Lauren P. Waller, Ian A. Dickie, Hao Ran Lai, Bernat Bramon Mora, Jonathan D. Tonkin"
+        ],
+        "doi": "10.1111/1365-2745.70536",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      },
+      {
+        "title": "Soil seed bank‐based mechanisms explain the species diversity loss due to nitrogen enrichment",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70521?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Miaojun Ma, Yunpeng Zhao, Chunming Xin, Mingrui He, Guozhen Du"
+        ],
+        "doi": "10.1111/1365-2745.70521",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      },
+      {
+        "title": "Incorporating multiple sampling methodologies in characterising plant interactions reveals overlooked foraging diversity for a wild bumblebee",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70546?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Christian Gostout, Luis J. Chueca, Jon Poza, Xabier Salgado‐Irazabal, Estefanía Tobajas, Jennifer Rose, Brais Hermosilla, Marion Donald, Manpreet K. Dhami, Ainhoa Magrach"
+        ],
+        "doi": "10.1111/1365-2745.70546",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      },
+      {
+        "title": "Warming alters resistance and tolerance to vertebrate herbivory across island and mainland plant lineages",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70542?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Xoaquín Moreira, Irene Virseda, Luis Abdala‐Roberts, Beatriz Lago‐Núñez, Carlos García‐Verdugo"
+        ],
+        "doi": "10.1111/1365-2745.70542",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      }
+    ],
+    "Environmental Microbiology": [
+      {
+        "title": "Diazotrophic Communities of Great Lakes Benthic Algae, Sediment, and Water: Potential Implications for Nitrogen Cycling in Nearshore Areas",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70536?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Hao Wang, Muruleedhara Byappanahalli, Katarzyna Przybyla‐Kelly, Mary Anne Evans, Satoshi Ishii"
+        ],
+        "doi": "10.1111/1462-2920.70536",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "Sea‐Level and Climate Changes Drive Lineage Diversification in the Imperilled Venus Flytrap (Dionaea muscipula J. Ellis, Droseraceae)",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70714?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Wenbin Zhou, Derick B. Poindexter, Jamie Winshell, Diego Urquia, Parul Johri, Corbin D. Jones, Gregory P. Copenhaver, Michael Kunz, John L. Randall"
+        ],
+        "doi": "10.1111/mec.70714",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
+      },
+      {
+        "title": "Spatial Genotypic Patterns Within Monospecific Stands of a Dominant Coral Revealed Through Photogrammetry‐Guided Sampling",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70721?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Dennis van Hulten, Libby Liggins, Matan Yuval, Mary A. Sewell, Pim Bongaerts"
+        ],
+        "doi": "10.1111/mec.70721",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
+      },
+      {
+        "title": "Toll‐Like Receptor Variation Associated With Avian Cholera Survival in an Arctic Duck Species",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70711?af=R",
+        "pub_date": "2026-12-25",
+        "authors": [
+          "Eva Burguete‐Innocente, Shayla L. Kroeze, H. Grant Gilchrist, Oliver P. Love, Mark R. Forbes, Vicki L. Friesen"
+        ],
+        "doi": "10.1111/mec.70711",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
       }
     ]
   }
