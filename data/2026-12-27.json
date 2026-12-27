@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:58:59.932658+00:00",
+  "total_journals": 1,
+  "total_articles": 6,
+  "journals": {
+    "Water Research": [
+      {
+        "title": "Ecological risk prioritization and microbial associations reveal site-specific emerging-contaminant signals within conventional pollution gradients across surface- and groundwater.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242814/",
+        "pub_date": null,
+        "authors": [
+          "Zheng H",
+          "Wang H",
+          "Li S",
+          "Hou Y",
+          "Li Z",
+          "Qi Y",
+          "Yu M",
+          "Deng X",
+          "Ding Z",
+          "Fan Y",
+          "Xiao C",
+          "Yang G",
+          "Xu N",
+          "Ding A"
+        ],
+        "doi": "10.1016/j.watres.2026.127587",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242814",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Emerging-contaminant (EC) associations with aquatic microbiomes are difficult to distinguish from co-occurring conventional pollution and habitat differences. We screened conventional pollutants at 162 sites (74 surface water and 88 groundwater sites) and jointly characterized 52 target ECs, screening-level ecological risks, and shotgun metagenomes at 20 selected sites (10 surface water and 10 groundwater sites) in the Danjiang River Basin, China. EC occurrence was spatially heterogeneous, with 27 compounds detected in surface water and 11 in groundwater, comprising antibiotics, per- and polyfluoroalkyl substances, and organophosphate esters (OPEs). Metals/metalloids contributed 68.7% and 81.9% of summed risk quotients in surface water and groundwater, respectively, and antibiotics contributed 18.8% in surface water. Microbial associations involved major ions and metals in surface water and nutrients and selected OPEs in groundwater. After accounting for water type and ECs, conventional contaminants explained an additional 18.4%, 10.2%, and 9.6% of variation in taxonomic composition, KEGG Ortholog (KO) profiles, and MetaCyc pathways, respectively (adjusted R2), whereas EC-only adjusted fractions were nonsignificant. The taxonomic and KO associations persisted after five-context adjustment. Conventional contaminants retained larger unique adjusted fractions than ECs under both adjustment schemes and across all 20 leave-one-site-out refits of the three-PC water-type model. Exploratory analyses identified candidate associations between individual ECs and selected taxa or functional modules. Collectively, these results place compound-specific EC associations within broader microbial variation associated with conventional pollution gradients. Integrating chemical risk prioritization with background-adjusted microbial analyses provides a framework for interpreting the ecological relevance of ECs and guiding targeted monitoring in multipollutant watersheds."
+      },
+      {
+        "title": "Covalent polyphenol network as a nanoscale Mg(2+) trap for regulating polyamide sieving for precise Li(+)/Mg(2+) separation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242811/",
+        "pub_date": null,
+        "authors": [
+          "Zhao S",
+          "Dai L",
+          "Yang F",
+          "Li B",
+          "Zhang P",
+          "Guan K",
+          "Takagi R",
+          "Nakagawa K",
+          "Yoshioka T",
+          "Matsuyama H",
+          "Kamio E"
+        ],
+        "doi": "10.1016/j.watres.2026.127573",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242811",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Selective Li+/Mg2+ separation from salt-lake brines is critically limited by the similar charge and comparable hydrated radii of the two ions, which weakens the selectivity of conventional polyamide (PA) nanofiltration membranes. Herein, we report a covalent polyphenol network (CPN) interlayer strategy that simultaneously governs interfacial polymerization kinetics and establishes a chemical ion-selective barrier within functional layer. The CPN interlayer was firstly constructed via in-situ diazo coupling of polyphenols with distinct molecular architectures on polysulfone (PSF) substrates. It can effectively achieve the regulation of aqueous monomer enrichment and diffusion through hydrogen bonding and electrostatic interactions, inducing the formation of an ultrathin, highly crosslinked PA selective layer with Turing wrinkled morphology and sharply defined sub-nanometer sieving channels. Beyond structural regulation, the abundant catechol and sulfonate groups within the CPN act as nanoscale Mg2+ traps to further impose selective chemical barrier against divalent ion permeation while allowing Li+ transport freely. This dual-barrier architecture, combining physical size sieving with chemical Mg2+ capture, breaks throughs the permeability-selectivity trade-off inherent to conventional PA membranes. The optimized membrane achieves a water permeance more than twice that of the pristine PA membrane alongside a Li+/Mg2+ separation factor of ∼120, with robust performance retained under high-salinity, high Mg2+/Li+ ratio, and long-term operation conditions. This work shows a covalent polyphenol interlayer to act as both an interfacial modulator and a chemically active ion-selective barrier, establishing a molecular design reference for next-generation nanofiltration membranes in lithium recovery."
+      },
+      {
+        "title": "Contrasting associations of aquatic communities with hydrological and water-quality variability across temporal scales in Poyang Lake, China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242815/",
+        "pub_date": null,
+        "authors": [
+          "Song J",
+          "Ma X",
+          "Fang F",
+          "Qin F",
+          "Tian X",
+          "Gong Y",
+          "Li C",
+          "Wang X"
+        ],
+        "doi": "10.1016/j.watres.2026.127583",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242815",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Floodplain lakes are increasingly exposed to hydrological alteration and nutrient enrichment, yet their long-term ecological effects across aquatic communities remain poorly resolved. To address this gap, we assessed the relative roles of hydrology, water quality, and temporal variation in relation to aquatic communities using multi-source data from Poyang Lake spanning 1980-2024. Mean annual water level at Xingzi Station declined from 13.76 m in 1980-2002 to 12.68 m in 2003-2021 and to 11.40 m in 2022-2024. Mean annual extreme low-water duration (<8 m) increased from 3.4 days in 1980-2002 to 89.7 days in 2022-2024. Meanwhile, the lake shifted from mesotrophic toward lightly eutrophic conditions, with the comprehensive trophic level index (TLI) increasing from 42.75 to 54.39 between 1980-2002 and 2022-2024. Over the same intervals, total nitrogen (TN) rose from 0.73 to 2.05 mg L-1 and total phosphorus (TP) from 0.06 to about 0.11 mg L-1. Biological responses differed among trophic groups. Phytoplankton density was 5.8 and 31.2 times the 1980-2002 level in 2003-2021 and 2022-2024, respectively, while richness remained below the reference level. Phytoplankton composition differed most among hydrological periods (R2 = 0.172). However, its association with antecedent water level weakened after accounting for water quality and temporal variation. Zooplankton biomass was 88% lower in 2003-2021 and 98% lower in 2022-2024 than in 1980-2002, while composition differed among hydrological year types (R2 = 0.186), although year replication was limited. Benthic macroinvertebrate density and richness also declined, but composition was weakly explained by measured water-column variables. Together, these results show that long-term ecological changes in floodplain lakes are associated with hydrological alteration, nutrient enrichment, and temporal variation in trophic-specific ways, highlighting the importance of integrating hydrological and water-quality conditions with multi-trophic community monitoring."
+      },
+      {
+        "title": "Molecular transformation and persistence of dissolved organic matter across leachate ages during full-scale treatment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242812/",
+        "pub_date": null,
+        "authors": [
+          "Zhou F",
+          "Wang H",
+          "Jing Q",
+          "Su Y",
+          "Kim Y",
+          "Fujii M",
+          "Hur J",
+          "Zhan M",
+          "Xie B"
+        ],
+        "doi": "10.1016/j.watres.2026.127578",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242812",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Leachates differ in dissolved organic matter (DOM) composition and biodegradability, yet how these differences relate to DOM transformation and persistence during biological-membrane treatment remains unclear. We tracked DOM through three full-scale plants treating young (weeks), medium-age (5-10 years), and old (25-30 years) leachates using ultrahigh-resolution Fourier transform ion cyclotron resonance mass spectrometry, paired mass distance analysis, and metagenomics. Regulating-reservoir effluents showed similar bulk biodegradability but distinct molecular signatures among plants. Anaerobic-oxic (A/O) treatment produced contrasting trajectories: extensive restructuring in young leachate, concurrent turnover and retention in medium-age leachate, and persistence of oxidized and unsaturated formulas in old leachate. Despite these differences, N-containing lignin- and carboxyl-rich alicyclic molecule-like DOM was relatively enriched during biological treatment and accounted for 43.4-54.5% of formulas persisting throughout each train. Molecular reworking during A/O treatment was primarily associated with putative complex C/O and N-related transformations involving CHON and CHONS formulas, and coincided with greater metagenomic potential for aromatic-compound and nitrogen transformations. Reverse osmosis reduced dissolved organic carbon concentrations by >98.5% and selectively partitioned residual chemodiversity within each plant. Concentrates were relatively enriched in unsaturated, aromatic, and heteroatom-rich formulas, whereas the permeates exhibited distinct molecular signatures. Comparable bulk effluent quality masked divergent molecular trajectories, highlighting the need to tailor biological treatment and membrane-concentrate management to influent and residual DOM composition."
+      },
+      {
+        "title": "Assessing the relative influence of thermophysical conditions and condenser-wettability on water recovery performance of a solar still: A machine-learning approach.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242810/",
+        "pub_date": null,
+        "authors": [
+          "Datta A",
+          "Mukhopadhyay A",
+          "Mondal MS",
+          "Das C",
+          "Datta A",
+          "Ganguly R"
+        ],
+        "doi": "10.1016/j.watres.2026.127579",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242810",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Condenser-surface engineering in solar stills (SS) is typically evaluated based on the mode of condensation performance based on local heat-transfer; however, the overall performance of a solar desalination unit is measured in terms of the amount of condensate recovered as distillate. In the present study, smooth hydrophilic (HPL) glass surface, and its two wettability-tuned versions - roughened, highly hydrophilic (HHPL), and smooth, surface-functionalized hydrophobic (HPB) - are deployed as the condensers -cum SS-cover in an indoor-emulated single-basin SS at basin-water temperatures of 40-60 °C and the condenser inclinations of 25-35°. At 40 °C, HHPL surface produces approximately 13%, 3% and 60% higher yield than HPL condensers at inclinations of 25°, 30°, and 35°, respectively. At 50 °C, their yields become comparable, while at 60 °C, HPL outperforms HHPL surface by up to 35%. HPB surfaces consistently gives the lowest yield while exhibiting dropwise condensation, although increasing its inclination from 25° to 30° and then to 35° increases yield by approximately 32% and 35%, respectively, at 60 °C. Conventional solar-still correlations reproduce trends from the HPL surface (untreated-glass) but are unable to predict yield from the wettability-engineered surfaces. These findings highlight the coupled influence of wettability, condensate retention, drainage, and drip-back on collected distillate. These trends further complicate optimization, making individual parameter trends inherently heuristic and limiting identification of a universally optimal condition. To tackle this problem, five machine-learning models were evaluated using 332 experimental observations across 27 operating configurations. Over 30 random training-testing divisions (75:25), K-nearest neighbors achieved the highest average testing R² of 0.895, followed closely by random forest (0.888). Although prediction accuracy decreased when complete experimental configurations were excluded from training, all five models retained reasonably good predictive performance (R² = 0.758-0.798), with linear regression performing best. These findings demonstrate the potential of ML for predicting condensate collection under previously unseen combinations of the investigated operating conditions. Together, the experimental observations and ML predictions highlight the condition-dependent performance of wettability-engineered condensers and provide a basis for assessing condensate recovery under different combinations of thermophysical conditions, surface wettability, and condenser."
+      },
+      {
+        "title": "Revisiting the role of dissolved silicate in iron coagulation for ionic pollutant removal.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43242813/",
+        "pub_date": null,
+        "authors": [
+          "Qiu Y",
+          "Cui J",
+          "Wang X",
+          "Xin K",
+          "Li Y",
+          "Lin S",
+          "Yan W",
+          "Naohiro O",
+          "Mao X"
+        ],
+        "doi": "10.1016/j.watres.2026.127572",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43242813",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Iron hydroxides formed by the hydrolysis of iron coagulants are capable of removing diverse ionic pollutants. Although dissolved silicate is known to interact with iron hydroxides, the mechanism governing its impact on pollutant removal in iron salt-based coagulation (ISC) processes remains unclear. In this study, the role of dissolved silicate in the ISC process for the removal of ionic pollutants was systematically investigated. The results indicated that the precipitation of ferric ions and silicates could form amorphous Si-bearing iron hydroxides with a larger specific surface area and a more negatively charged state, which inhibited adsorptive removal of anionic pollutants yet enhanced that of cationic pollutants. Meanwhile, characterizations revealed that both Si-OH and Fe-O-Si bonds were present on the surface of Si-bearing iron hydroxides, and the second shell feature of Fe atoms in Si-bearing iron hydroxides was fitted with ∼1.31 Si atoms at a distance of ∼2.88 Å. In the coagulation experiments, the presence of 1-2 mM silicate in the simulated wastewater significantly inhibited the removal of both anionic and cationic pollutants. The inhibitory effect of silicate on decontamination was associated with the reduced production of separable iron flocs: electrostatic stabilization favored the persistence of Fe-Si nano-colloids and limited their further aggregation into easily settleable​ iron flocs at pH 8.5. This finding was further corroborated in real industrial wastewater matrices. Two strategies are proposed to enhance pollutant removal: 1) adding silicates after the formation of iron flocs to enhance the removal of metallic cations, and 2) adding calcium chloride into the silicate-containing wastewaters prior to the use of iron coagulants to mitigate the inhibitory effect of silicate. This study gives a mechanistic insight into the role of silicate in ISC processes, providing a theoretical basis for developing targeted coagulation strategies for industrial wastewater treatment."
+      }
+    ]
+  }
+}
