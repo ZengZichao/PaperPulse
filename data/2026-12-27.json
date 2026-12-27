@@ -1,8 +1,8 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T10:58:59.932658+00:00",
-  "total_journals": 1,
-  "total_articles": 6,
+  "generated_at": "2026-12-27T20:25:37.804928+00:00",
+  "total_journals": 2,
+  "total_articles": 7,
   "journals": {
     "Water Research": [
       {
@@ -145,6 +145,31 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Iron hydroxides formed by the hydrolysis of iron coagulants are capable of removing diverse ionic pollutants. Although dissolved silicate is known to interact with iron hydroxides, the mechanism governing its impact on pollutant removal in iron salt-based coagulation (ISC) processes remains unclear. In this study, the role of dissolved silicate in the ISC process for the removal of ionic pollutants was systematically investigated. The results indicated that the precipitation of ferric ions and silicates could form amorphous Si-bearing iron hydroxides with a larger specific surface area and a more negatively charged state, which inhibited adsorptive removal of anionic pollutants yet enhanced that of cationic pollutants. Meanwhile, characterizations revealed that both Si-OH and Fe-O-Si bonds were present on the surface of Si-bearing iron hydroxides, and the second shell feature of Fe atoms in Si-bearing iron hydroxides was fitted with ∼1.31 Si atoms at a distance of ∼2.88 Å. In the coagulation experiments, the presence of 1-2 mM silicate in the simulated wastewater significantly inhibited the removal of both anionic and cationic pollutants. The inhibitory effect of silicate on decontamination was associated with the reduced production of separable iron flocs: electrostatic stabilization favored the persistence of Fe-Si nano-colloids and limited their further aggregation into easily settleable​ iron flocs at pH 8.5. This finding was further corroborated in real industrial wastewater matrices. Two strategies are proposed to enhance pollutant removal: 1) adding silicates after the formation of iron flocs to enhance the removal of metallic cations, and 2) adding calcium chloride into the silicate-containing wastewaters prior to the use of iron coagulants to mitigate the inhibitory effect of silicate. This study gives a mechanistic insight into the role of silicate in ISC processes, providing a theoretical basis for developing targeted coagulation strategies for industrial wastewater treatment."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Cascade Dechlorination and Oxidative Mineralization of Halogenated Phenols by a Biotic-Abiotic Hybrid System.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243602/",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Fan QJ",
+          "Luo YH",
+          "Liu QY",
+          "Zhang X",
+          "Gao HJ",
+          "Wang G",
+          "Tian LJ",
+          "Liu YD",
+          "Li W"
+        ],
+        "doi": "10.1021/acs.est.6c08260",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43243602",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Halogenated phenols pose a serious threat to the ecological environment and human health due to their high toxicity, persistence, and resistance to biodegradation. Although conventional noble-metal catalyzed reduction can efficiently convert these pollutants into less toxic intermediates, complete mineralization remains difficult to achieve. In this study, an integrated reduction-oxidation system, Bio-Pd0+Fe hybrid, was constructed, consisting of biogenic palladium nanoparticles, Shewanella oneidensis MR-1, and ferric iron. Through gas-regulation strategies, including switching gas composition in batch experiments and creating a microscale H2/O2 alternating environment in the continuous-flow reactor, this system enabled a cascade reaction integrating reductive dechlorination and oxidative mineralization. Under an H2 atmosphere, 2-chlorophenol was nearly completely hydrodechlorinated to phenol within 2 h. Upon switching to the oxidative stage, a Fenton-like reaction jointly driven by microbial activity and the catalytic material was triggered, achieving nearly complete mineralization of the pollutants. The system also exhibited excellent degradation performance toward other representative halogenated pollutants and maintained stable performance over five consecutive operational cycles. Notably, the hybrid system was successfully implemented in a membrane biofilm reactor (MBfR), where continuous-flow operation enabled integrated reductive dechlorination and oxidative mineralization. This study provides a sustainable platform for the advanced treatment of halogenated organic pollutants by coupling abiotic and biotic catalytic processes."
       }
     ]
   }
