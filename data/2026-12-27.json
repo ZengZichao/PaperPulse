@@ -1,9 +1,475 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T20:25:37.804928+00:00",
-  "total_journals": 2,
-  "total_articles": 7,
+  "generated_at": "2026-12-28T12:51:19.966842+00:00",
+  "total_journals": 7,
+  "total_articles": 35,
   "journals": {
+    "Environmental Microbiology": [
+      {
+        "title": "Taxonomic Characterisation of High Arctic Biocrust Microalgae: A Comparison of Methods and Reference Databases",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70529?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Oleksandr Bren, Anastasiia Kolomiiets, Pavel Přibyl, Ekaterina Pushkareva, Lenka Procházková, Josef Elster, Burkhard Becker"
+        ],
+        "doi": "10.1111/1462-2920.70529",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      },
+      {
+        "title": "Viral Metabolic Buffering: An Energetic Perspective on Microbial Resilience",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70543?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "José L. Balcázar"
+        ],
+        "doi": "10.1111/1462-2920.70543",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Opinion",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      },
+      {
+        "title": "Research Progress on the Impact Mechanisms and Recovery Strategies of Typical Emerging Contaminants on the Anammox Process",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70539?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Yuan Yuan, Shuai‐Hao Liu, Hai‐Juan Qin, Song Yan, Hai‐Yan Guo"
+        ],
+        "doi": "10.1111/1462-2920.70539",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "Topological Reconfiguration of CRISPR/Cas14a1 Activation Modules Enables Multiplex Molecular Computation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79545?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Yifei Liu, Yangwei Liao, Wenzheng Liu, Xiaoxiang Wang, Tian Yuan, Liang Qiao, Yugang Luo, Yibo Hu, Shutao Pan, Xu Li, Feng Zhu"
+        ],
+        "doi": "10.1002/advs.79545",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Weakly Associated DNA Assemblies Create a Dynamic Catalytic Microenvironment for Enhanced Ferrocene Peroxidase‐Like Activity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79490?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Zhuang Cai, Lulu Huang, Wen Liu, Rui Gao, Bo Zhou, Jie Chen, Yun Chen, Jianbang Wang, Xiaopeng Xing, Huajie Liu"
+        ],
+        "doi": "10.1002/advs.79490",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "4D Metamorphosis: A Transformable Printing Material Platform",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79477?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Johannes Markhart, Philipp Mainik, Eva Blasco"
+        ],
+        "doi": "10.1002/advs.79477",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Targeting of CD44+ Necroptotic Microglia via a Pathology‐Driven Extracellular Vesicle‐Nanozyme Platform for Neuroinflammation Modulation After Spinal Cord Injury",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79487?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Ruitangbin Jiang, Xinlin Huang, Lei Fan, Zezheng Liu, Baojing Xu, Zhaojun He, Yuxiang Li, Changsheng Yang, Kangning Zhao, Qingchu Li, Lei Zhou, Xiaoqian Deng, Can Liu"
+        ],
+        "doi": "10.1002/advs.79487",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "sNPF Signaling Coordinates Reproduction and Starvation Metabolism through Inter‐Organ Crosstalk in a Capital‐Breeding Moth",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79471?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Qian Zhao, Lingli Wu, Huixia Li, Yaodie Cheng, Wenqi Zhang, Bowen Liu, Bei Qiu, Yibei Liu, Xu Jiang, Qiaoqiao Zhang, Mengxue Luo, Wei Sun, Xiaoli Ma, Guirong Wang"
+        ],
+        "doi": "10.1002/advs.79471",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Solar‐Driven Optical and Thermal Regulation With Scalable Photochromic Films for Sustainable Greenhouse Production",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79484?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Chunpeng Zhai, Peng Yang, Zihui Ni, Jingran Zhao, Chang Chen, Kui Lai, Yu Liang, Yuning Guo, Chenxi Wang, Hao Shen, Xinpeng Zhao, Xiaobo Yin, Lihua Shen"
+        ],
+        "doi": "10.1002/advs.79484",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Oxygen‐Vacancy Engineering in Ultrathin Metal‐Oxide Nanocoatings for Enhanced Dielectric Breakdown Strength",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79367?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Xi Lin, Haozhe Li, Xudong Wu, Ji‐hui Yang, Yachin Ivry, Daniel Q. Tan"
+        ],
+        "doi": "10.1002/advs.79367",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Breaking the Noise‐Efficiency Trade‐Off in Drone Rotor Design Through Evolutionary Bioinspired Optimization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79153?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Zixiao Wei, Anna Margaret Linn, Rhonin Huggay, Govind Satagopan, Elina Morishita, Grace X. Gu"
+        ],
+        "doi": "10.1002/advs.79153",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "NDRG1 Promotes Cetuximab Sensitivity in Colorectal Cancer by Enhancing Ferroptosis through Inhibition of USP8‐Mediated GPX4 Deubiquitination",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79373?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Yanfei Shao, Chaozhao Chen, Xueliang Zhou, Xin Yi Tan, Xiaodong Fan, Qianru Yu, Joshua Lin, Huang Zheng, Yi Yang, Buyu Deng, Yi Lu, Shuchun Li, Ling Huang, Luyang Zhang, Minhua Zheng, Jianguo Gu, Bo Feng, Jing Sun, Sen Zhang"
+        ],
+        "doi": "10.1002/advs.79373",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "VEGF‐C–Loaded, Mn2+‐Functionalized Decellularized Annulus Fibrosus Microneedles Remodel the Degenerative Disc Microenvironment and Promote Lymphatic Marker‐Associated Remodeling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79502?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Hong Liu, Zhenzhong Chen, Pengfei Li, Miaojie Fang, Zilong Li, Yiwen Xu, Yucheng Xue, Yue Lin, Ning Zhang"
+        ],
+        "doi": "10.1002/advs.79502",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "An Easy‐to‐Use Crystalline Sponge for Determining the Absolute Configuration of Organic Molecules",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79472?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Jin‐Chang Liu, Shu‐Qin Qin, Han‐Yu Wang, Bo Yuan, Jia‐Deng Yang, Ding Luo, Wei‐Ping Huang, Wei Xu, Dong‐Jing Hong, Gang Li, Ping Hu, Ren‐Wang Jiang"
+        ],
+        "doi": "10.1002/advs.79472",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Controlling Near‐Surface Chemistry in LiFePO4 Through Supercritical Continuous Hydrothermal Synthesis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79171?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Kangjae Lee, Hao Zhen, Jihong Jeong, Hyun Seung Jung, Xiuquan Zhou, Seoung‐Bum Son, Jin‐Myoung Lim, Yasuo Ito, Hanyu Hou, Jianguo Wen, Youngho Shin"
+        ],
+        "doi": "10.1002/advs.79171",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Pan‐Cancer Adaptive Immune Cell Atlas Links the Thtr‐Bm‐PC Axis to Immunotherapy Response",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79479?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Jingyi Shi, Shiqian Zhang, Yuqi Fan, Wenhui Liu, Zhaoxin Liu, Luan Wen, Yaning Liu, Jianing Li, Gengdong Chen, Yongsheng Li, Qinghua Jiang, Tingting Shao, Juan Xu"
+        ],
+        "doi": "10.1002/advs.79479",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "From Non‐Immunogenic to Immunogenic: A Hybrid Membrane‐Coated Disulfidptosis‐Inducing Nanosystem Triggers Lysosomal Rupture to Activate NLRP3 Inflammasome",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79444?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Han Gao, Zitong Gao, Chengquan Huang, Shiwen Duan, Chaoyue Sun, Shunchang Hu, Guangjun Nie, Ruifang Zhao, Gang Liu, Xiumei Jiang"
+        ],
+        "doi": "10.1002/advs.79444",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "TAF15 Inhibits Disulfidptosis in Ovarian Cancer Through FASN‐Mediated Lipid Metabolism to Sustain GLUT1 Membrane Localization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79278?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Xiao Li, Hongfei Yao, Lan Lin, Kaho Leung, Wanzhen Zhou, Yincheng Teng, Jing Chen"
+        ],
+        "doi": "10.1002/advs.79278",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "State‐of‐the‐Art Processing of 2D Materials Using Tunable Interfaces",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79227?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Bodong Wang, Quoc Huy Thi, Jiong Zhao, Thuc Hue Ly"
+        ],
+        "doi": "10.1002/advs.79227",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Multifunctional Fe2SiO4 Transition Interlayer Simultaneously Optimizes Interfacial Stability and Electromagnetic Performance in High‐Silicon Steel Soft Magnetic Composites",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79233?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Rui Wang, Jianwei Zheng, Jingwu Zheng, Ailin Xia, Zhaoyang Wu, Shenglei Che, Guangqiang Li"
+        ],
+        "doi": "10.1002/advs.79233",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "O‐GlcNAcylation of MED25/PFT1 Fine‐Tunes Arabidopsis Floral Transition Through CO‐Dependent FT Transcription",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79173?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Yangbo Chen, Zhangli Ye, Xiaopeng Li, Zijian Yang, Changyuan Li, Chunhui Song, Shuo Liu, Enjie Yu, Zongran Yang, Wei Guo, Xiaoli Zhai, Meihan Ban, Guize Wu, Wen Zhou, Hao Tian, Haiwen Zhang, Legong Li, Jing Li, Liangyu Liu"
+        ],
+        "doi": "10.1002/advs.79173",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Rapid and Noninvasive Early Detection of Lung Cancer by Integration of Machine Learning and Salivary Metabolic Fingerprints Using MS LOC Platform: A Large‐Scale Multicenter Study”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79403?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [],
+        "doi": "10.1002/advs.79403",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "Evolutionary Insights Into an Ancient Fungal Transition From Land to Sea",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70715?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Kaylee E. Christensen, Aniliese Deal, Rachel B. Brem"
+        ],
+        "doi": "10.1111/mec.70715",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
+      },
+      {
+        "title": "Amazonian Wetland Dynamics and Ecological Association Shape Discordant Phylogeographic Patterns in Semi‐Aquatic Lizards",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70717?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Manuela V. dos Santos, Romina Batista, Alexandre Aleixo, Fernando J. M. Rojas‐Runjaic, Miguel T. Rodrigues, Christine D. Bacon, Ana L. C. Prudente"
+        ],
+        "doi": "10.1111/mec.70717",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 35, Issue 24, December 2026."
+      }
+    ],
+    "Astrobiology": [
+      {
+        "title": "Biological Impact and Backward Contamination Risks of Sample Return from Mars.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243979/",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Salminen MO",
+          "Anesio AM",
+          "Bottai M",
+          "Mahnert A",
+          "Pearce N",
+          "Rettberg P",
+          "Sephton M",
+          "Schmitz N",
+          "Smith CL",
+          "Vanhomwegen J",
+          "L'Haridon J",
+          "Stephant A",
+          "Kolehmainen M",
+          "Sinibaldi S"
+        ],
+        "doi": "10.1177/15311074261519563",
+        "journal": "Astrobiology",
+        "source": "pubmed",
+        "pmid": "43243979",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The possibility to return samples from Mars raises long-standing and evolving questions with regard to backward planetary protection and the potential biological impact of extraterrestrial materials on Earth's biosphere. Although no evidence of extant life has been detected on Mars to date, samples collected by surface missions target geological environments with high potential for preserving biosignatures. As these samples might indicate extant indigenous martian life-forms, they make conservative containment strategies essential. This study reviews and updates scientific assumptions underlying biological impact assessments for Mars sample return, building on the 2012 study from the European Science Foundation's European Space Sciences Committee. The current study incorporates advances in Mars exploration, microbiology, synthetic biology, and biosafety research. It examines the plausibility of harmful biological and nonbiological agents, including dormant microorganisms, viruses, prion-like entities, and reactive chemical compounds, as well as their potential survival through the sample return journey. Natural inactivation processes during spaceflight and Earth re-entry are likely insufficient to guarantee sterilization of the returned materials. This study synthesizes current evidence and provides updated recommendations for particle size thresholds, risk assessment methodologies, and adaptive policy approaches to ensure robust protection of Earth's biosphere while enabling high-value scientific investigation of martian samples."
+      }
+    ],
+    "Journal of Ecology": [
+      {
+        "title": "The geometry of stability: Dimensional reduction reveals emergent paradoxes in multi‐species leaf biomass allocation",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70538?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Tianyu Shi, Renfei Chen, Xueying Wu, Junhao Lu, Ying Fan, Chengyi Tu"
+        ],
+        "doi": "10.1111/1365-2745.70538",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      },
+      {
+        "title": "Trait‐based insights into the mechanisms underlying temporal stability in European grasslands",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70540?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Chang Liu, Yann Hautier, Jonas Simons, Irina Tatarenko, Franz Essl, Ariel Bergamini, Jürgen Dengler, Koenraad Van Meerbeek"
+        ],
+        "doi": "10.1111/1365-2745.70540",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      },
+      {
+        "title": "Multi‐species invasion alters ecosystem multifunctionality with rising invasive plant richness and abundance",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70544?af=R",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Yi Hu, Xiao Guo, Zhenwei Xu, Jingfeng Wang, Ruiqi Sun, Mingyan Li, Karin M. Kettenring, Hana Skálová, Weihua Guo"
+        ],
+        "doi": "10.1111/1365-2745.70544",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 114, Issue 12, December 2026."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Cascade Dechlorination and Oxidative Mineralization of Halogenated Phenols by a Biotic-Abiotic Hybrid System.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243602/",
+        "pub_date": "2026-12-27",
+        "authors": [
+          "Fan QJ",
+          "Luo YH",
+          "Liu QY",
+          "Zhang X",
+          "Gao HJ",
+          "Wang G",
+          "Tian LJ",
+          "Liu YD",
+          "Li W"
+        ],
+        "doi": "10.1021/acs.est.6c08260",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43243602",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Halogenated phenols pose a serious threat to the ecological environment and human health due to their high toxicity, persistence, and resistance to biodegradation. Although conventional noble-metal catalyzed reduction can efficiently convert these pollutants into less toxic intermediates, complete mineralization remains difficult to achieve. In this study, an integrated reduction-oxidation system, Bio-Pd0+Fe hybrid, was constructed, consisting of biogenic palladium nanoparticles, Shewanella oneidensis MR-1, and ferric iron. Through gas-regulation strategies, including switching gas composition in batch experiments and creating a microscale H2/O2 alternating environment in the continuous-flow reactor, this system enabled a cascade reaction integrating reductive dechlorination and oxidative mineralization. Under an H2 atmosphere, 2-chlorophenol was nearly completely hydrodechlorinated to phenol within 2 h. Upon switching to the oxidative stage, a Fenton-like reaction jointly driven by microbial activity and the catalytic material was triggered, achieving nearly complete mineralization of the pollutants. The system also exhibited excellent degradation performance toward other representative halogenated pollutants and maintained stable performance over five consecutive operational cycles. Notably, the hybrid system was successfully implemented in a membrane biofilm reactor (MBfR), where continuous-flow operation enabled integrated reductive dechlorination and oxidative mineralization. This study provides a sustainable platform for the advanced treatment of halogenated organic pollutants by coupling abiotic and biotic catalytic processes."
+      }
+    ],
     "Water Research": [
       {
         "title": "Ecological risk prioritization and microbial associations reveal site-specific emerging-contaminant signals within conventional pollution gradients across surface- and groundwater.",
@@ -145,31 +611,6 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Iron hydroxides formed by the hydrolysis of iron coagulants are capable of removing diverse ionic pollutants. Although dissolved silicate is known to interact with iron hydroxides, the mechanism governing its impact on pollutant removal in iron salt-based coagulation (ISC) processes remains unclear. In this study, the role of dissolved silicate in the ISC process for the removal of ionic pollutants was systematically investigated. The results indicated that the precipitation of ferric ions and silicates could form amorphous Si-bearing iron hydroxides with a larger specific surface area and a more negatively charged state, which inhibited adsorptive removal of anionic pollutants yet enhanced that of cationic pollutants. Meanwhile, characterizations revealed that both Si-OH and Fe-O-Si bonds were present on the surface of Si-bearing iron hydroxides, and the second shell feature of Fe atoms in Si-bearing iron hydroxides was fitted with ∼1.31 Si atoms at a distance of ∼2.88 Å. In the coagulation experiments, the presence of 1-2 mM silicate in the simulated wastewater significantly inhibited the removal of both anionic and cationic pollutants. The inhibitory effect of silicate on decontamination was associated with the reduced production of separable iron flocs: electrostatic stabilization favored the persistence of Fe-Si nano-colloids and limited their further aggregation into easily settleable​ iron flocs at pH 8.5. This finding was further corroborated in real industrial wastewater matrices. Two strategies are proposed to enhance pollutant removal: 1) adding silicates after the formation of iron flocs to enhance the removal of metallic cations, and 2) adding calcium chloride into the silicate-containing wastewaters prior to the use of iron coagulants to mitigate the inhibitory effect of silicate. This study gives a mechanistic insight into the role of silicate in ISC processes, providing a theoretical basis for developing targeted coagulation strategies for industrial wastewater treatment."
-      }
-    ],
-    "Environmental Science & Technology": [
-      {
-        "title": "Cascade Dechlorination and Oxidative Mineralization of Halogenated Phenols by a Biotic-Abiotic Hybrid System.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43243602/",
-        "pub_date": "2026-12-27",
-        "authors": [
-          "Fan QJ",
-          "Luo YH",
-          "Liu QY",
-          "Zhang X",
-          "Gao HJ",
-          "Wang G",
-          "Tian LJ",
-          "Liu YD",
-          "Li W"
-        ],
-        "doi": "10.1021/acs.est.6c08260",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43243602",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Halogenated phenols pose a serious threat to the ecological environment and human health due to their high toxicity, persistence, and resistance to biodegradation. Although conventional noble-metal catalyzed reduction can efficiently convert these pollutants into less toxic intermediates, complete mineralization remains difficult to achieve. In this study, an integrated reduction-oxidation system, Bio-Pd0+Fe hybrid, was constructed, consisting of biogenic palladium nanoparticles, Shewanella oneidensis MR-1, and ferric iron. Through gas-regulation strategies, including switching gas composition in batch experiments and creating a microscale H2/O2 alternating environment in the continuous-flow reactor, this system enabled a cascade reaction integrating reductive dechlorination and oxidative mineralization. Under an H2 atmosphere, 2-chlorophenol was nearly completely hydrodechlorinated to phenol within 2 h. Upon switching to the oxidative stage, a Fenton-like reaction jointly driven by microbial activity and the catalytic material was triggered, achieving nearly complete mineralization of the pollutants. The system also exhibited excellent degradation performance toward other representative halogenated pollutants and maintained stable performance over five consecutive operational cycles. Notably, the hybrid system was successfully implemented in a membrane biofilm reactor (MBfR), where continuous-flow operation enabled integrated reductive dechlorination and oxidative mineralization. This study provides a sustainable platform for the advanced treatment of halogenated organic pollutants by coupling abiotic and biotic catalytic processes."
       }
     ]
   }
