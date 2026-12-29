@@ -1,9 +1,283 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T12:51:19.967583+00:00",
-  "total_journals": 3,
-  "total_articles": 9,
+  "generated_at": "2026-12-29T00:29:22.029897+00:00",
+  "total_journals": 11,
+  "total_articles": 28,
   "journals": {
+    "Water Research": [
+      {
+        "title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
+        "pub_date": null,
+        "authors": [
+          "Ji M",
+          "Rahadujjaman M",
+          "Wu S",
+          "Hua G",
+          "Ye T"
+        ],
+        "doi": "10.1016/j.watres.2026.127611",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43243698",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastics (MPs) and their released dissolved organic matter can serve as precursors of disinfection byproducts (DBPs) in water treatment. However, understanding and predicting MP-associated DBP formation remain challenging because of the substantial heterogeneity in experimental conditions across studies. Using 1244 MP-associated DBP measurements covering 36 DBP species from 27 publications, we found that extensive model refinement improved cross-validation performance but did not consistently improve predictions for unseen publications. Models systematically over- or underestimated DBP concentrations across held-out studies. We therefore developed few-shot calibration using a few measurements from each publication to correct this bias without retraining the models. Active selection based solely on experimental and chemical descriptors outperformed random selection in 76 and 73 of 80 model configurations at 2.5% and 5% calibration budgets, respectively, although this advantage diminished at higher budgets. In external validation with 64 observations from three recently published studies, a LightGBM model yielded a zero-shot R2 of 0.48, while active calibration using one DBP concentration record per study achieved an R2 of 0.90 on the remaining 61 observations. Model interpretation highlighted organic precursor availability, polymer-dependent contributions of pretreatment, and species-specific contributions of bromide to DBP formation. Scenario-based predictions illustrated potential trade-offs in controlling individual DBPs by adjusting disinfection conditions. These results demonstrate how targeted measurements can improve the predictive reliability of literature-trained models, while guiding experimental design and prioritizing analytical resources in water treatment research."
+      },
+      {
+        "title": "Micro- and macro-scale water quality changes in simulated green building premise plumbing.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243699/",
+        "pub_date": null,
+        "authors": [
+          "Hogue D",
+          "Kotta V",
+          "Ceglio D",
+          "Hamilton KA",
+          "Boyer TH"
+        ],
+        "doi": "10.1016/j.watres.2026.127489",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43243699",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Water quality degradation within premise plumbing presents potential health hazards, particularly in green commercial and institutional (CI) buildings due to increased water age and stagnation times. Low flow fixtures contribute to changes in hydrodynamic conditions through reduced water use and flow rates. The presented research used a pilot-scale pipe rig representative of CI building plumbing to explore the impacts of conditions imposed by low flow fixtures on water quality during typical use and stagnation periods. Results demonstrated that water use considerably influenced water quality renewal with a 50% reduction in water use corresponding to a 300% increase in total cell count (TCC), and an 18% reduction in free chlorine (Cl2). Reduced flow rates demonstrated greater abundance of genera containing common opportunistic pathogens during typical 8 h use periods, and changes were observed in water quality during prolonged stagnation (72 h) characterized by a 50% reduction in TCC and cellular ATP (cATP), and a 50% increase in dissolved copper concentrations. Surface characterization was conducted using scanning electron microscopy (SEM), revealing complex biofilm structures and heterogeneous surface morphology that varied by location and proximity to fittings. The results suggest flow rate could alter microbial activity, copper dissolution, and physicochemical phenomena in complex ways. The findings provide insight into how green fixtures in premise plumbing could affect water quality dynamics and highlight the need for building management strategies that balance consumer risk and water demand."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Pharmacodynamic evaluation of epithelial lining fluid exposures of meropenem, meropenem-vaborbactam, and ceftazidime-avibactam against carbapenem-resistant Enterobacter cloacae.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244931/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Lavoie T",
+          "Pogue JM",
+          "Sierra T",
+          "Daffinee K",
+          "Achour B",
+          "LaPlante KL"
+        ],
+        "doi": "10.1128/spectrum.00795-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244931",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Carbapenem-resistant Enterobacterales (CRE) are associated with high mortality rates and limited treatment options. We assessed the antibacterial activity of meropenem, meropenem-vaborbactam, and ceftazidime-avibactam humanized epithelial lining fluid (ELF) exposures against CRE. We evaluated two carbapenem-resistant Enterobacter cloacae isolates, one non-carbapenemase-producing (non-CP, AR-8) and one KPC carbapenemase-producing (CP, AR-1046), in 120 h in vitro pharmacodynamic models. Against non-CP E. cloacae (AR-8), meropenem and meropenem-vaborbactam displayed bactericidal activity at 24 h, while ceftazidime-avibactam was bacteriostatic. Over 120 h, ceftazidime-avibactam was the least active treatment, while both meropenem and meropenem-vaborbactam showed similar activity. Regrowth and minimum inhibitory concentration (MIC) shifts occurred for all agents. In CP E. cloacae (AR-1046), meropenem-vaborbactam demonstrated sustained bacteriostatic activity through 72 h and was significantly more active than meropenem or ceftazidime-avibactam (P < 0.01). Meropenem-vaborbactam was the only regimen that did not induce MIC shifts in the CP isolate. Ceftazidime-avibactam treatment with the KPC-producing isolate produced three distinct blaKPC variants within 48 h, which were also associated with collateral susceptibility to meropenem. For both CP- and non-CP isolates, meropenem-vaborbactam exhibited greater activity against E. cloacae compared to ceftazidime-avibactam (P < 0.05). These findings suggest a potentially reduced risk of treatment failure with meropenem-vaborbactam compared with ceftazidime-avibactam, based on ELF exposures. Additionally, our results indicate that extended-infusion meropenem may achieve adequate ELF concentrations sufficient to confer bactericidal activity against non-CP E. cloacae. This study highlights the importance of considering site-specific PK/PD optimization for lower respiratory tract infections when selecting treatments for CRE-associated infections. Further clinical studies are warranted to validate these in vitro results. [IMPORTANCE] Carbapenem-resistant Enterobacterales can cause serious hospital-associated infections, such as pneumonia, yet important questions remain about how antibiotics perform at concentrations clinically achievable with FDA-approved doses. We compared meropenem, meropenem-vaborbactam, and ceftazidime-avibactam against two Enterobacter cloacae strains in 120 h ex vivo experiments using estimated pulmonary antibiotic concentrations. Meropenem-vaborbactam provided the greatest and most sustained activity against the KPC-producing strain, with no new treatment-emergent resistance. In contrast, ceftazidime-avibactam resistance emerged within 2 days and involved three distinct mutations in this enzyme. Against the non-carbapenemase-producing strain, meropenem and meropenem-vaborbactam showed similar activity, although minimum inhibitory concentration values shifted across all three regimens. These findings highlight the importance of evaluating antibiotic activity and the development of resistance at the site of infection. Further studies involving additional strains are needed to determine how the differences observed in our study translate into improved outcomes in pneumonia treatment."
+      },
+      {
+        "title": "Genomic epidemiology and an expanded SXT-like element in sporadic Vibrio cholerae and Vibrio paracholerae from inland China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244923/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Li H",
+          "Xia R-Y",
+          "Wang Q-Y",
+          "Luan Y",
+          "Zhao H",
+          "Wang H",
+          "Wei X-L",
+          "Chen B-Z"
+        ],
+        "doi": "10.1128/spectrum.01483-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244923",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Non-O1/non-O139 Vibrio cholerae (NOVC) infections are reported worldwide, but genomic epidemiological data from inland non-endemic settings remain limited. We performed short-read whole-genome sequencing of 17 sporadic human-derived Vibrio isolates collected in Xi'an, an inland metropolis of northwestern China, during 2021-2025, with additional long-read sequencing of one multidrug-resistant isolate. Genome-based species delineation identified 16 isolates as NOVC and 1 as Vibrio paracholerae, a recently described sister species that may be misidentified as V. cholerae by routine phenotypic methods. The isolates were distributed across multiple branches of the core genome multilocus sequence typing (cgMLST)-based minimum spanning tree, with no dominant lineage in this collection; geographic sources and transmission routes could not be determined. The targeted Type VI secretion system core-gene set was detected in all 16 NOVC isolates, whereas detection of hcp and vgrG varied among isolates. Type III secretion system 2-associated genes were detected in 4 NOVC isolates and the V. paracholerae isolate: 2 carried all 11 targeted genes, whereas 3 carried 10 of 11. Detection of rtxA, gbpA, and nanH, as well as VPI-2 coverage, also varied. Antimicrobial resistance profiles were heterogeneous. SN25VC126 carried 13 resistance-gene types across its genome and harbored a fully resolved 112,421-bp expanded SXT-like integrative and conjugative element (ICE) integrated at the prfC locus, with two resistance-associated regions. Comparisons with two closely related Chinese food safety surveillance isolates from 2018 identified similarities in cgMLST background, available ICE backbone regions, and resistance-gene content. These relationships do not establish continuous persistence or food-to-human transmission but support integrated One Health genomic and phenotypic surveillance across clinical and food surveillance settings.IMPORTANCENon-O1/non-O139 Vibrio cholerae causes sporadic human infections worldwide, yet its genomic diversity and resistance dynamics in inland non-endemic settings are poorly understood. This study provides a comprehensive genomic analysis of 17 human-derived Vibrio isolates from Xi'an, China, including the identification of one isolate as the recently described species, Vibrio paracholerae, highlighting the value of genome-based species delineation. The isolates represented diverse lineages and showed variable profiles of virulence-associated and resistance genes. Long-read sequencing resolved a 112,421-bp expanded SXT-like integrative and conjugative element (ICE) in the multidrug-resistant isolate SN25VC126. Comparisons with two closely related Chinese food safety surveillance isolates from 2018 revealed similarities in core genome multilocus sequence typing background, available ICE backbone regions, and resistance-gene content, although continuous persistence and food-to-human transmission could not be established. These findings provide genomic data from an underrepresented inland setting and support integrated One Health surveillance of Vibrio across clinical, food, and environmental sectors."
+      },
+      {
+        "title": "Molecular characteristics of Vibrio parahaemolyticus isolated from clinical and environmental samples in Shijiazhuang, China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244912/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jia B",
+          "Dong X",
+          "Ma T",
+          "Qin L",
+          "Zhang H",
+          "Miao J",
+          "Guo Y",
+          "Xu X"
+        ],
+        "doi": "10.1128/spectrum.02261-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244912",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "A total of 95 Vibrio parahaemolyticus strains were recovered from diarrheal stool samples (48 isolates), seafood (46 isolates), and temporary aquaculture water (1 isolate) in Shijiazhuang, China, between 2013 and 2024. The serotypes, sequence types (STs), antimicrobial resistance phenotypes, resistance genes, and virulence gene profiles of these isolates were systematically analyzed. The results showed that the 95 isolates were classified into 39 STs and 28 serotypes. Clinical isolates were predominantly ST-3 (87.5%) and serotype O3:K6 (81.25%), whereas environmental isolates exhibited high genetic diversity in both STs and serotypes, including eight novel STs and one new allele (pyrC631). The overall antimicrobial resistance rate was 23.16%, with resistance mainly to colistin, ampicillin, and streptomycin, albeit at low levels. A total of 23 resistance genes were detected; environmental isolates carried a greater variety of resistance genes than clinical isolates, although some genes appeared to be \"silent.\" Regarding virulence genes, all isolates carried the thermolabile hemolysin gene (tlh, 100%). The positivity rate of the thermostable direct hemolysin gene (tdh) was significantly higher in clinical isolates (93.75%) than in environmental isolates (29.79%), and no isolate carried the tdh-related hemolysin gene (trh). Clinical isolates also carried significantly higher numbers of virulence genes associated with type III secretion system 1 (T3SS1), type III secretion system 2 (T3SS2), and its secreted effectors, and the mannose-sensitive hemagglutinin (MSHA) type IV pili, compared with environmental isolates. Phylogenetic analysis revealed that most clinical isolates clustered together, whereas a small number of clinical isolates were homologous to environmental isolates.IMPORTANCEVibrio parahaemolyticus is a common foodborne pathogen that poses a significant threat to human health. However, studies investigating the molecular characteristics of V. parahaemolyticus in inland areas of North China remain limited. Existing reports are mostly based on single-source or short-term samples and lack systematic research covering multiple years and diverse isolation sources. This study elucidates the molecular characteristics and differences in antimicrobial resistance and virulence between clinical and environmental V. parahaemolyticus isolates in the Shijiazhuang area, highlights the potential risk of infection posed by environmental isolates, and provides a scientific basis for the prevention and control of diseases caused by this pathogen, clinical antimicrobial therapy, and source tracing in the region."
+      },
+      {
+        "title": "Development of multiplex RT-ddPCR panels for viral surveillance in wastewater.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244909/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Li X",
+          "Wu J",
+          "Xi C"
+        ],
+        "doi": "10.1128/spectrum.03196-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244909",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Wastewater-based epidemiology has emerged as a valuable approach for monitoring viruses associated with infectious diseases. Droplet digital PCR (ddPCR) offers advantages over conventional qPCR by enabling absolute quantification of nucleic acids without standard curves, and with greater resistance to PCR inhibitors. However, its broader application is often constrained by the high cost of reagents and lengthy processing times. Leveraging the six-color detection capability of the Bio-Rad QX600 platform, we developed and analytically evaluated two multiplex RT-ddPCR panels for the simultaneous quantification of respiratory and enteric viruses of public health importance: influenza A virus, influenza B virus, respiratory syncytial virus, norovirus genogroups I and II, and SARS-CoV-2. The assays demonstrated analytical specificity for the tested reference materials and linearity across the evaluated dilution range, with observed analytical detection thresholds of 0.25-0.75 copies/µL of reaction mixture. Within-run and between-run coefficients of variation were below 25% at the concentrations evaluated for precision. In RNA-spiked wastewater, regression analyses restricted to observations positive by both assay formats yielded adjusted R² values of 0.695-0.880. The reported Kendall's tau coefficients ranged from 0.75 to 0.92 (P < 0.001). Using singleplex RT-ddPCR as the comparator, the relative sensitivity estimates ranged from 85.4% to 100% and relative specificity estimates from 66.7% to 87.5%. These results characterize the analytical performance of two specific multiplex RT-ddPCR panels and support their further evaluation for wastewater surveillance. Validation with naturally occurring wastewater targets, strongly unequal target concentrations, and longitudinal sampling remains necessary to establish their suitability for routine monitoring and outbreak detection.IMPORTANCEWastewater-based epidemiology is a crucial tool for monitoring community health, particularly when multiple respiratory and enteric viruses co-circulate. Conventional quantification methods are often constrained by high reagent costs, lengthy processing times, and susceptibility to environmental inhibitors. This study addresses these practical challenges by developing and validating novel six-color multiplex RT-ddPCR panels that simultaneously quantify SARS-CoV-2, influenza, respiratory syncytial virus, and noroviruses within a single reaction. By significantly reducing reagent consumption and sample volume requirements while maintaining high analytical sensitivity and accuracy, these multiplex assays provide a highly scalable and cost-effective solution for routine environmental surveillance. Implementing this high-throughput technology will enhance the capacity of public health programs to track infection dynamics rapidly and efficiently, thereby supporting timely outbreak responses and building a more resilient public health monitoring infrastructure."
+      },
+      {
+        "title": "Centralized genomic surveillance reveals temporal changes in carbapenemase gene patterns among carbapenemase-producing Enterobacterales in New South Wales, Australia, 2019-2023, and detects multi-institutional clusters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244906/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Howard-Jones AR",
+          "Partridge SR",
+          "Draper J",
+          "Martinez E",
+          "Ginn AN",
+          "Blackwell GA",
+          "Fajardo Lubián A",
+          "Chen S",
+          "Sintchenko V",
+          "Sandaradura I",
+          "Iredell JR"
+        ],
+        "doi": "10.1128/spectrum.01980-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244906",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The prevalence of carbapenemase-producing Enterobacterales (CPE) is increasing worldwide. A centralized genomic surveillance program across New South Wales, Australia, provided an opportunity for cross-institutional monitoring of emerging CPE trends. Suspected CPE from laboratories in New South Wales were referred to the state public health genomics reference laboratory for Illumina short-read whole genome sequencing. Antimicrobial resistance genes, clusters of related isolates, and in selected cases, plasmid replicons, were identified from sequence data. From 1 July 2019-1 July 2023, 1,383 CPEs were sequenced. The most common organisms carrying a carbapenemase gene were Enterobacter spp. (n = 448 isolates, 32.4%), Klebsiella spp. (n = 374, 27.0%), and Escherichia coli (n = 314, 22.7%). blaIMP-4-like (n = 970 isolates, 70.1%), blaNDM (n = 302, 21.8%), blaOXA-181-like (n = 91, 6.6%), and blaOXA-48-like genes (n = 42, 3.0%) were the most frequently detected. Some isolates carry two (n = 53) or three (n = 2) distinct carbapenemase genes. The odds of carrying a blaIMP-4-like gene increased during Australia's COVID-19 travel restriction period versus pre-COVID, then reduced, but not to pre-COVID levels. The odds of blaNDM carriage dropped significantly during COVID and, for both blaNDM and blaOXA-181-like genes, increased significantly after versus during COVID. Cross-institutional CPE clusters and spread of a distinct plasmid variant were identified. Our statewide genomic surveillance program for CPEs highlights the essential function of a statewide reference laboratory service to promptly detect and respond to cross-jurisdictional outbreaks, including plasmid clusters. Centralized genomic surveillance should be prioritized to ensure early detection of CPE clusters beyond hospital boundaries and to enable prompt public health responses to this escalating AMR threat.IMPORTANCEThe prevalence of antimicrobial resistance is escalating globally. Increasing rates of CPEs are a particular concern due to their ability to resist almost all first-line β-lactam antibiotics and carbapenems, severely limiting treatment options. Centralized genomic surveillance is essential to monitor epidemiological trends in CPEs, including cross-border introduction of resistance genes and outbreaks that span jurisdictional boundaries. This statewide surveillance program revealed escalating prevalence of blaNDM and blaOXA-181-like genes in New South Wales up to the end of the study period (2023), on a predominant blaIMP-4 background. This cross-sectional study highlights the critical role of centralized programs in unveiling multi-institutional outbreaks."
+      },
+      {
+        "title": "Lactobacillus spp. and G. vaginalis interactions with griffithsin, a candidate for topical HIV prevention.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244904/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Barnable P",
+          "Verma N",
+          "Asowata OE",
+          "Visciano ML",
+          "Aravantinou M",
+          "Bonnaire T",
+          "Angsantikul P",
+          "O'Keefe BR",
+          "Fernández Romero JA",
+          "Teleshova N"
+        ],
+        "doi": "10.1128/spectrum.02807-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244904",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Griffithsin (GRFT), an anti-viral lectin with outstanding anti-HIV-1 activity, is being developed as a topical vaginal HIV-1 pre-exposure prophylaxis (PrEP) product. Previous studies demonstrated high GRFT binding in cervicovaginal fluids from women with Lactobacillus-dominant microbiota, raising the possibility that such interactions could reduce GRFT bioavailability. To investigate this possibility, we evaluated GRFT's effects on Lactobacillus spp. and Gardnerella vaginalis growth, as well as the impact of these bacteria on GRFT's anti-HIV activity. GRFT did not inhibit the growth of any bacterial species tested. However, anti-HIV-1BaL activity of GRFT in cell-free bacterial supernatants following incubation with Lactobacillus spp. was reduced. Consistent with this finding, similar loss of GRFT activity was detected when GRFT was spiked into cell-free Lactobacillus spp. supernatants. We determined that GRFT degradation or binding to bacteria had limited contribution to the observed loss of the antiviral activity of GRFT in bacterial supernatants. Experiments using the broadly neutralizing antibody 2G12 revealed that the reduced activity was not due to bacterial products binding to gp120 glycans and competing with GRFT for viral envelope binding. The data support a mechanism whereby GRFT binds soluble products released by Lactobacillus spp. that pass through the filter, resulting in sequestration of GRFT and reduced availability to interact with HIV-1. In contrast, G. vaginalis supernatants had no effect on GRFT activity, suggesting that GRFT-containing PrEP products may be more effective in women with non-optimal vaginal microbiota. These findings support continued development of GRFT-based topical PrEP formulations and highlight the importance of evaluating microbiota-drug interactions.IMPORTANCEThe emerging evidence indicates that vaginal microbiota may alter topical HIV-1 PrEP drugs pharmacokinetics and efficacy. Therefore, we evaluated interactions of GRFT-an anti-viral lectin that is being developed as a topical HIV-1 PrEP product-with optimal and non-optimal microbiota. Following incubation with L. jensenii, L. crispatus, and G. vaginalis, GRFT was mainly detected in the cell-free supernatants indicating limited binding to the bacteria. GRFT did not affect bacterial viability. Lactobacillus spp.-derived products present in bacterial supernatants blocked the anti-HIV activity of GRFT. In contrast, G. vaginalis-derived products did not alter GRFT activity. Our data suggest that GRFT-containing PrEP products may provide better efficacy in women with predominantly non-optimal microbiota, supporting the further development of GRFT-containing topical PrEP formulations. Collectively, these findings highlight the need to study interactions between microbiota and topical prevention products that may impact PrEP efficacy."
+      },
+      {
+        "title": "The gut microbiota and metabolites are associated with moyamoya disease occurrence.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244900/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wei J",
+          "Du J",
+          "Zhang H",
+          "Li G",
+          "Wang D",
+          "Zhao P",
+          "Zhang P",
+          "Liang D",
+          "Deng L",
+          "Dun Z",
+          "Liu S"
+        ],
+        "doi": "10.1128/spectrum.03764-25",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244900",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] The intricate mechanisms through which the gut microbiota affects moyamoya disease (MMD) development remain poorly understood. In this study, we explored gut microbiota and associated metabolite changes in individuals with MMD to identify key bacterial species and molecules with putative central roles in MMD pathogenesis. α- and β-diversity indices revealed substantial disparities in microbial diversity between patients with MMD and healthy controls. Comparative bacterial abundance evaluations revealed that the relative abundance of certain gut bacterial genera, such as Bacteroides, Parabacteroides, Subdoligranulum, Enterobacter, and Lachnospiraceae, was notably altered in MMD. Metabolite enrichment analysis highlighted the caffeine metabolism pathway in MMD, particularly in relation to theobromine, paraxanthine, and 1,7-dimethyluric acid. These correlations between the microbiota, metabolites, and clinical indicators suggest that the gut microbiota and metabolites may have significant roles in MDD development and could potentially serve as diagnostic biomarkers. In particular, the Lachnospiraceae-deoxyinosine-lipid and white blood cell metabolism axis suggests a mechanism whereby the microbiota influences MDD occurrence. We also developed predictive artificial intelligence models incorporating these differential factors to assess their potential diagnostic value in MMD occurrence. Models integrating various bacterial metabolites and blood marker monocytes exhibited high discriminative power, with an area under the receiver operating characteristic curve = 99.0%. Thus, the gut microbiota and associated metabolites could act as promising therapeutic targets and diagnostic biomarkers for MMD. [IMPORTANCE] Our research has found that gut microbiota may influence immune response and lipid metabolism processes through its metabolites, leading to moyamoya disease (MMD) development. This could also become a potential target for MMD treatment and prevention. This study reveals the relationship between gut microbiota and MMD, offering new perspectives for its early diagnosis and prevention."
+      },
+      {
+        "title": "Identification of small-molecule adjuvants that enhance sensitivity of Escherichia coli to nitrofurantoin: roles of Lon and MarA.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244899/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Nandini SS",
+          "Saha P",
+          "Shri R",
+          "Sharma P",
+          "Jagdish S",
+          "John J",
+          "Rongali S",
+          "Paladhi A",
+          "Khamari B",
+          "Sen S",
+          "Bulagonda EP",
+          "Nandi D"
+        ],
+        "doi": "10.1128/spectrum.02449-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244899",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] The increasing incidence of resistance among urinary tract pathogens poses a significant threat to the continued clinical use of nitrofurantoin. In this study, we explored the molecular mechanisms underlying nitrofurantoin resistance. In our initial observation, deletion of the lon protease gene (Δlon) enhanced susceptibility to nitrofurantoin, and we identified the critical roles of Lon protease in regulating this process. Investigations revealed that the lon deletion strains showed higher amounts of marA and nfsA, which is likely to facilitate the conversion of nitrofurantoin from its pro form to its active form. Also, the Δlon strains displayed elevated amounts of reactive oxygen species (ROS), membrane alterations, and filamentation upon treatment with nitrofurantoin. These alterations were reversed upon treatment with glutathione, further confirming the role of oxidative stress. Building on these mechanistic insights, we tested whether salicylates could synergistically enhance the efficacy of nitrofurantoin by indirectly inducing marA, thereby enhancing nfsA transcription. Both sodium salicylate and acetyl salicylate (AcSal) enhanced the efficacy of nitrofurantoin and lowered the dose required to inhibit the growth of the WT strain. Checkerboard and multi-model analyses demonstrated the synergistic potential of both NaSal and AcSal in augmenting the antibacterial activity of nitrofurantoin, with the latter showing better efficacy. Importantly, this effect with AcSal was also observed in nitrofurantoin-resistant Escherichia coli clinical isolates, in which the combination reduced the effective nitrofurantoin concentration for growth inhibition. This work provides novel insights into the roles of proteolysis and transcriptional regulators in mediating antibiotic susceptibility, underscoring the role of adjuvants in enhancing the efficacy of antibiotics. [IMPORTANCE] This work explores the pivotal role of the Lon protease in regulating resistance to nitrofurantoin, an antibiotic commonly used to treat urinary tract infections. Using a combination of genetic, biochemical, and analytical techniques, we demonstrate that the absence of Lon protease enhances nitroreductase activity, an effect likely mediated through the MarA regulatory system. This mechanism advances our understanding of the microbial metabolism of nitrofurantoin. We used this knowledge to develop a combination of nitrofurantoin and acetylsalicylate to combat resistance to nitrofurantoin in laboratory and clinical isolates of Escherichia coli. This work provides novel insights into the roles of proteolysis and transcriptional regulators in mediating antibiotic susceptibility, underscoring the role of adjuvants in enhancing the efficacy of antibiotics."
+      },
+      {
+        "title": "Cross-platform validation of transcriptomic profiling reveals concordance in vaccine-induced immune responses against Francisella tularensis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244893/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "De Pascalis R",
+          "Chou C-K",
+          "Espich S",
+          "Wu WW",
+          "Elkins KL"
+        ],
+        "doi": "10.1128/spectrum.01953-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43244893",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microarray and RNA-seq are widely used platforms for measuring gene expression, yet they differ in methodology, sensitivity, and analytical depth. Microarrays rely on probe hybridization and are limited to known transcripts, whereas RNA-seq uses high-throughput sequencing to detect both known and novel transcripts with greater sensitivity and dynamic range. These differences can lead to platform-specific biases and variability in differential gene expression results. In this study, we compared microarray and RNA-seq analyses of relative gene expression by peripheral blood leukocytes from Fischer rats vaccinated with two live Francisella tularensis vaccines, LVS and ΔclpB. We applied these data to assess cross-platform concordance and validate previous findings. Both platforms revealed consistent temporal transcriptional patterns characterized by strong early innate and inflammatory responses at day 3 after vaccination, followed by progressive attenuation and suppression of immune pathways by days 10 and 24. RNA-seq identified a greater number of differentially expressed genes, reflecting its higher sensitivity. Nonetheless, a substantial overlap with microarray results was observed, particularly at early time points. Concordance declined over time, with downregulated genes showing greater reproducibility than upregulated genes. Pathway analysis further demonstrated high agreement between platforms, especially at later time points, confirming a shared biological interpretation. Importantly, both approaches consistently showed that ΔclpB induced stronger and more sustained immune responses than LVS, despite some quantitative differences. Overall, these findings demonstrate that, while microarray and RNA-seq exhibit expected technical differences, they provide similar biological insights. Taken together, this cross-platform validation supports the robustness of transcriptomic analyses in vaccine studies.IMPORTANCEThis study compared two common methods used to measure gene activity, microarray and RNA-seq, to see if they give similar results when studying immune responses to vaccines. We analyzed blood samples from rats vaccinated with two live Francisella tularensis vaccines, called LVS and ΔclpB. Both methods revealed similar overall patterns. Shortly after vaccination, gene expression patterns indicated strong activation of the immune system. Over time, responses decreased and shifted toward a more baseline state. RNA-seq detected more changes in gene activity, but many of the key findings were shared between the two approaches. Importantly, both methods consistently showed that the ΔclpB vaccine triggered stronger and longer-lasting immune responses than LVS. The results suggest that differences seen between the two vaccines are real and not due to the testing method. In addition, the study shows that both technologies provide reliable and comparable insights into how vaccines affect the immune system."
+      }
+    ],
+    "Current Biology": [
+      {
+        "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01674-X?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "M. Gorkem Ozyurt, Sarah Chiasson, Alex M. Laliberte, Filipe Nascimento, Emam Khan, William P. Mayer, Gardave S. Bhumbra, Turgay Akay, Tuan V. Bui, Marco Beato, Robert M. Brownstone, Rémi Ronzano"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Ozyurt et al. describe spinal circuits in which dI3 neurons combine excitatory inputs from multimodal sensory feedback with inhibitory efferent copies from Renshaw cells. Using manipulations of dI3 neurons and Renshaw cells, they demonstrate the role of this spinal circuit in state-dependent corrections of stumbling."
+      },
+      {
+        "title": "Climate change is progressing too quickly for Arctic plants to adapt",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01635-0?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jun Zhang, Hai-Tao Ding, Fu-Cai Xia, Huan-Wen Peng, Ran Chen, Andrey S. Erst, Xiaoqi Zhou, Robert A. Spicer, Jian Yang, Wei Wang"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Zhang et al. predict suitable habitat availability and accessibility for 574 Arctic seed plant species under four greenhouse-gas emission scenarios and show that migration alone will be insufficient for Arctic plants to keep up with rapid future warming, putting them at increasing risk of extinction."
+      }
+    ],
     "Advanced Science": [
       {
         "title": "Targeting the EBNA1‐ANXA10‐S100A4 Axis Suppresses Epithelial‐Mesenchymal Plasticity and Stemness in Nasopharyngeal Carcinoma",
@@ -96,6 +370,57 @@
         "abstract": "Advanced Science, EarlyView."
       }
     ],
+    "Trends in Microbiology": [
+      {
+        "title": "Toward long-acting live biotherapeutics",
+        "link": "https://www.cell.com/trends/microbiology/fulltext/S0966-842X(26)00349-5?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Bingnan Liu, Zhihua Liu, Wenkai Ren"
+        ],
+        "doi": null,
+        "journal": "Trends in Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Harnessing microbial persistence and therapeutic function offers opportunities for long-acting live biotherapeutics. By comparing Escherichia coli strains in neonatal and adult mice, Wu et al. revealed strain-specific responses to host developmental stage and differences in functional output, highlighting early-life ecological conditions as a platform for durable engraftment and sustained activity."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01458-3?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Huaying Fang, Lihua Jiang, Felipe da Veiga Leprevost, Ruiqi Jian, Dafni Glinos, Tuuli Lappalainen, Alexey I. Nesvizhskii, Alexander P. Reiner, GTEx Consortium, Michael P. Snyder, Hua Tang"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Protein profiling across five human tissues maps associations with age, sex, and genetic variation. The resource helps interpret genetic associations with complex traits and reveals where RNA abundance and plasma genetic signals provide incomplete proxies for protein variation in tissues."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Ecological principles of colonization shape probiotic-pathogen dynamics in plant-soil systems",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00480-4?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Hongwei Liu, Jiayu Li, Keming Yang, Jinsong Liang, Ramesha H. Jayaramaiah, Yaoyao Tong, Cong Vu, Eleonora Egidi, Haiyang Zhang, Peter B. Reich, Brajesh K. Singh"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Liu et al. show that beneficial microbe establishment in wheat depends on inoculation history, host roots, soil disturbance, resident microbes, and metabolites. R92-associated bacteria and rhizosphere-associated pentadecanoic acid establish a positive cross-kingdom relationship that supports probiotic performance, revealing how ecological context determines whether introduced microbes persist and protect plants."
+      }
+    ],
     "Genome Biology and Evolution": [
       {
         "title": "Admixture and sex-biased genetic dispersal over a broad geographic range and the evolution of killer whale diversity.",
@@ -121,44 +446,137 @@
         "abstract": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations exhibit pronounced phenotypic distinctiveness, suggesting separate alpha taxonomic status. Yet, genomic evidence reveals admixture between lineages and signatures of long-range dispersal, complicating our interpretation of population divergence. Overall diversity is relatively low, suggesting the possibility of a dynamic demographic history. We include two pairs of long-term male associates and show that while in each case they likely share the same mother, their fathers are from different distant geographical populations. This indicates some level of male-biased long-distance gene flow. At the same time, data from autosomal sequences group samples by geography and suggest wide-ranging admixture, likely at a low rate. The synthesis of these data gives us new insight into the mechanisms that have generated the complex pattern of structure seen among populations of this highly mobile species."
       }
     ],
-    "Water Research": [
+    "Genomics Proteomics & Bioinformatics": [
       {
-        "title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
-        "pub_date": null,
+        "title": "fGPB: A Graph Pangenome Browser Integrating Flow-based Visualization with Genome Annotations and Phenotypes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43245079/",
+        "pub_date": "2026-12-28",
         "authors": [
-          "Ji M",
-          "Rahadujjaman M",
-          "Wu S",
-          "Hua G",
-          "Ye T"
+          "Dong X",
+          "Xue H",
+          "Li K",
+          "Liu M",
+          "Wang W",
+          "Yu Y",
+          "Wei C"
         ],
-        "doi": "10.1016/j.watres.2026.127611",
-        "journal": "Water Research",
+        "doi": "10.1093/gpbjnl/qzag128",
+        "journal": "Genomics Proteomics & Bioinformatics",
         "source": "pubmed",
-        "pmid": "43243698",
+        "pmid": "43245079",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Microplastics (MPs) and their released dissolved organic matter can serve as precursors of disinfection byproducts (DBPs) in water treatment. However, understanding and predicting MP-associated DBP formation remain challenging because of the substantial heterogeneity in experimental conditions across studies. Using 1244 MP-associated DBP measurements covering 36 DBP species from 27 publications, we found that extensive model refinement improved cross-validation performance but did not consistently improve predictions for unseen publications. Models systematically over- or underestimated DBP concentrations across held-out studies. We therefore developed few-shot calibration using a few measurements from each publication to correct this bias without retraining the models. Active selection based solely on experimental and chemical descriptors outperformed random selection in 76 and 73 of 80 model configurations at 2.5% and 5% calibration budgets, respectively, although this advantage diminished at higher budgets. In external validation with 64 observations from three recently published studies, a LightGBM model yielded a zero-shot R2 of 0.48, while active calibration using one DBP concentration record per study achieved an R2 of 0.90 on the remaining 61 observations. Model interpretation highlighted organic precursor availability, polymer-dependent contributions of pretreatment, and species-specific contributions of bromide to DBP formation. Scenario-based predictions illustrated potential trade-offs in controlling individual DBPs by adjusting disinfection conditions. These results demonstrate how targeted measurements can improve the predictive reliability of literature-trained models, while guiding experimental design and prioritizing analytical resources in water treatment research."
+        "abstract": "A pangenome contains all genetic information of a species or population, and has been widely adopted in genomics research. Graph-based pangenome employs topological structures to encode genomic variations intuitively and accurately and is prevalent in pangenome studies. Nevertheless, current visualization methods often become visually overloaded, obscuring population‑level patterns when handling a large number of individuals. Moreover, graph-based representations require dedicated support to maintain base-level coordinate consistency across the displayed reference genome and its annotations. Here, we introduce fGPB, a flow-based graph pangenome visualization tool for effectively presenting both graph topology and population frequency. In addition, fGPB displays reference genome annotations alongside the pangenome graph, facilitating evaluation of variant impacts on gene structures in specific genomic regions. Furthermore, fGPB enables the integration and visualization of phenotypic data alongside genetic sequence nodes, providing an immediate foundation for downstream functional analyses and biological insights. Results are accessible via an interactive web interface supporting zooming and data inspection. Finally, we demonstrated fGPB using a rice graph-based pangenome constructed from 113 rice genomes and human variation data from 2504 individuals. Notably, we observed that the variable number tandem repeat exhibited a discrete stepwise distribution across the population. Integration with phenotypic data tracks further revealed a clear trend linking repeat number in multiple genes to rice phenotypes such as culm number and thousand-grain weight. This demonstrates the advantage of fGPB for genomics and related research fields. fGPB is freely available on GitHub (https://github.com/SJTU-CGM/fGPB)."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "Ten simple rules for hosting more equitable academic job interviews",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015025",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Sarah L. Sheffield",
+          "Rebecca Morris",
+          "Andrew J. Fraass",
+          "Jennifer E. Bauer",
+          "Ananya Mallik",
+          "Nicole M. Gasparini",
+          "Julie C. Libarkin",
+          "Brendan M. Anderson",
+          "James C. Lamsdell",
+          "Michele L. Cooke",
+          "Adriane R. Lam",
+          "Katherine Ryker",
+          "Joy Buongiorno",
+          "Steven J. Jaret",
+          "Elisabeth Gallant",
+          "Vashan Wright",
+          "Nour Al-muhtasib",
+          "Karena H. Nguyen",
+          "Shamindri Tennakoon",
+          "Rocío Paola Caballero-Gill",
+          "Jessica Norman Wilson",
+          "Elizabeth Hare",
+          "Christy C. Visaggi",
+          "Rebecca T. Barnes"
+        ],
+        "doi": "10.1371/journal.pcbi.1015025",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Sarah L. Sheffield, Rebecca Morris, Andrew J. Fraass, Jennifer E. Bauer, Ananya Mallik, Nicole M. Gasparini, Julie C. Libarkin, Brendan M. Anderson, James C. Lamsdell, Michele L. Cooke, Adriane R. Lam, Katherine Ryker, Joy Buongiorno, Steven J. Jaret, Elisabeth Gallant, Vashan Wright, Nour Al-muhtasib, Karena H. Nguyen, Shamindri Tennakoon, Rocío Paola Caballero-Gill, Jessica Norman Wilson, Elizabeth Hare, Christy C. Visaggi, Rebecca T. Barnes On-campus faculty interviews are widely recognized as quite time-intensive for both the candidates and the interviewing entity. Beyond being time-intensive, faculty interviews also introduce a number of inequities that negatively and unfairly impact candidates. Here, we introduce 10 rules to help those hiring bodies plan and execute faculty interviews that promote equity and positively impact both the candidates and those involved in the search. These rules were developed from a broad survey of personal experiences from people who have been involved in all parts of the hiring process at academic institutions in the United States. Within this article, we also provide example documents and checklists to help hiring bodies plan more equitable faculty interviews."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Addressing Microbial Risks from Recreational Beach Sand through Beach Sand Quality Benchmark Values.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250229/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shibata T",
+          "Monteiro S",
+          "Santos R",
+          "Brandão J",
+          "Solo-Gabriele HM"
+        ],
+        "doi": "10.1021/acs.est.6c11895",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43250229",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "To assess children's health risks associated with beach sand exposure, this study developed a quantitative microbial risk assessment (QMRA)-based framework and proposed pathogen specific benchmark values for beach sand quality. First, we evaluated and updated the World Health Organization (WHO) guidelines to better characterize children's exposure. To extend beyond fecal indicator bacteria (FIB) measures, QMRAs were conducted for human adenovirus, norovirus, Aichi virus, and enterovirus. Modeling results demonstrated that even a short period of play in beach sand can result in sand-ingestion comparable to daily soil-ingestion rates in children. Based upon ingestion estimates (95th percentile for children with pica and 50th percentile for average children) derived from the updated sand ingestion models, the study proposed a multitiered Beach Sand Quality Index (BSQI) ranging from Good (enterococci ≤ 13 CFU/g) to Unhealthy (≥334 CFU/g) to support public risk communication. Furthermore, QMRA revealed that Reference Pathogen Levels (RPLs) for viruses are extremely low (often <1 particle/g). Since it is impractical to manage a multitude of distinct RPLs, the study proposes a reference-virus benchmark based on the maximum risk curve, which takes the form of a sand advisory activated by finding one viable virus (e.g., Aichi virus) per 100 g of sand."
       },
       {
-        "title": "Micro- and macro-scale water quality changes in simulated green building premise plumbing.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43243699/",
-        "pub_date": null,
+        "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244892/",
+        "pub_date": "2026-12-28",
         "authors": [
-          "Hogue D",
-          "Kotta V",
-          "Ceglio D",
-          "Hamilton KA",
-          "Boyer TH"
+          "Hu Z",
+          "Zhou J",
+          "Wen K",
+          "Li J",
+          "Yang J",
+          "Li J",
+          "Li P",
+          "Zhang J",
+          "He Y"
         ],
-        "doi": "10.1016/j.watres.2026.127489",
-        "journal": "Water Research",
+        "doi": "10.1021/acs.est.6c10883",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43243699",
+        "pmid": "43244892",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Water quality degradation within premise plumbing presents potential health hazards, particularly in green commercial and institutional (CI) buildings due to increased water age and stagnation times. Low flow fixtures contribute to changes in hydrodynamic conditions through reduced water use and flow rates. The presented research used a pilot-scale pipe rig representative of CI building plumbing to explore the impacts of conditions imposed by low flow fixtures on water quality during typical use and stagnation periods. Results demonstrated that water use considerably influenced water quality renewal with a 50% reduction in water use corresponding to a 300% increase in total cell count (TCC), and an 18% reduction in free chlorine (Cl2). Reduced flow rates demonstrated greater abundance of genera containing common opportunistic pathogens during typical 8 h use periods, and changes were observed in water quality during prolonged stagnation (72 h) characterized by a 50% reduction in TCC and cellular ATP (cATP), and a 50% increase in dissolved copper concentrations. Surface characterization was conducted using scanning electron microscopy (SEM), revealing complex biofilm structures and heterogeneous surface morphology that varied by location and proximity to fittings. The results suggest flow rate could alter microbial activity, copper dissolution, and physicochemical phenomena in complex ways. The findings provide insight into how green fixtures in premise plumbing could affect water quality dynamics and highlight the need for building management strategies that balance consumer risk and water demand."
+        "abstract": "Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome."
+      },
+      {
+        "title": "Correction to \"Carbonate-System Perturbation by Invasive Bivalves Threatens Drinking-Water Security in Calcium-Limited Catchments\".",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244827/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Hartland A",
+          "Melchior M",
+          "Hamilton DP",
+          "Lehto NJ",
+          "Mullarney JC",
+          "Sandwell D",
+          "Robb L",
+          "Jabbari A",
+          "Lang J",
+          "Clague J",
+          "Özkundakci D",
+          "Hofstra D"
+        ],
+        "doi": "10.1021/acs.est.6c19210",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43244827",
+        "translation": null,
+        "article_type": "Published Erratum",
+        "abstract": null
       }
     ]
   }
