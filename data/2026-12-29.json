@@ -1,39 +1,1534 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T12:03:13.669231+00:00",
-  "total_journals": 2,
-  "total_articles": 6,
+  "generated_at": "2026-12-29T22:02:22.183499+00:00",
+  "total_journals": 10,
+  "total_articles": 84,
   "journals": {
-    "mLife": [
+    "eLife": [
       {
-        "title": "Engineered living materials for next‐generation electronics",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70130?af=R",
+        "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
+        "link": "https://elifesciences.org/articles/114117",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Zixin Peng, Nan Zhang, Jiao Zhang, Qiulin Wang, Guoguo Wei, Jiren Luo, Zhuojun Dai"
-        ],
-        "doi": "10.1002/mlf2.70130",
-        "journal": "mLife",
+        "authors": [],
+        "doi": null,
+        "journal": "eLife",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": "Review",
-        "abstract": "mLife, EarlyView."
+        "article_type": "Physics of Living Systems",
+        "abstract": null
       },
       {
-        "title": "A genome‐based pipeline for digital siderophore typing in Pseudomonas iron‐interaction network",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70123?af=R",
+        "title": "A retrospective analysis of 400 publications reveals patterns of irreplicability across an entire life sciences research field",
+        "link": "https://elifesciences.org/articles/108403",
         "pub_date": "2026-12-29",
         "authors": [
-          "Zeyang Qu, Yuanzhe Shao, Anxin Zhang, Lanxin Wang, Ruolin He, Luyan Z. Ma, Shaohua Gu, Zhiyuan Li"
+          "Blandine Ribotta",
+          "Bruno Lemaitre",
+          "Desiree Popelka",
+          "Estee Kurant",
+          "Fabrice PA David",
+          "Francesca Di Cara",
+          "Hannah Westlake",
+          "Haobo Jiang",
+          "Joseph Lemaitre",
+          "Li Xiaoxue",
+          "Mark Austin Hanson",
+          "Sveta Chakrabarti"
         ],
-        "doi": "10.1002/mlf2.70123",
-        "journal": "mLife",
+        "doi": null,
+        "journal": "eLife",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": "METHOD",
-        "abstract": "mLife, EarlyView."
+        "article_type": "Genetics and Genomics",
+        "abstract": "The ReproSci project is an expert assessment of the conceptual replicability of 400 papers published between 1959 and 2011 in the field of Drosophila immunity. 61% of claims were verified, while only 7% were not replicable, a replicability rate higher than previous assessments. Notably, 24% of claims had never been independently tested. Experimental validations revealed that a significant fraction of these unchallenged claims is in fact non-replicable. Claims from top-ranked institutions were more likely to be challenged, while claims published in trophy journals showed a similar, but weaker trend. In line with the reproducibility crisis narrative, the rates of both challenged and unchallenged claims increased over time, especially as the field gained popularity. Surprisingly, irreplicability rates did not decrease with experience or publication count. However, group leaders, who had prior experience as first authors in another Drosophila immunity team, had lower irreplicability rates, underscoring the importance of early career training. Finally, authors with a more exploratory, short-term engagement with the field exhibited slightly higher rates of challenged claims and a markedly higher proportion of unchallenged ones. While relying on published literature, this systematic, field-wide retrospective study offers meaningful perspective into the ongoing discussion on reproducibility in experimental life sciences."
+      },
+      {
+        "title": "Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications",
+        "link": "https://elifesciences.org/articles/108404",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Akshata Kotwal",
+          "Alexia Carboni",
+          "Asya Dolgikh",
+          "Bruno Lemaitre",
+          "Claudia Melcarne",
+          "Estee Kurant",
+          "Fabrice David",
+          "Fanny Schüpfer",
+          "Florent Masson",
+          "Francesca Di Cara",
+          "Girish S Ratnaparkhi",
+          "Guiqing Liu",
+          "Hannah Westlake",
+          "Haobo Jiang",
+          "Jean-Philippe Boquete",
+          "Kenan Krakovic",
+          "Li Xiaoxue",
+          "Liza Juravlev",
+          "Mark A Hanson",
+          "Mickael Poidevin",
+          "Nadia Pirko",
+          "Nathan Klotz",
+          "Prince Kumar Sah",
+          "Samuel Rommelaere",
+          "Shu Kondo",
+          "Sveta Chakrabarti",
+          "Thomas Esmangart de Bournonville",
+          "Tisheng Shan",
+          "Yang Wang",
+          "Yao Tian",
+          "Yizhu Mu",
+          "Zhonggeng Liu"
+        ],
+        "doi": null,
+        "journal": "eLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Genetics and Genomics",
+        "abstract": "Drosophila immunity has been the focus of intense study and has impacted other research fields, including innate immunity and agriculturally or epidemiologically relevant investigations of insect pests and vectors. We have performed a reproducibility project that analyzes the conceptual replicability of claims from articles published on Drosophila immunity before 2011. To assess replicability, we extracted claims from 400 articles on the Drosophila immune response to bacteria and fungi, and performed preliminary verification by comparing these claims to other published literature in the field. Using alternative approaches, we also experimentally tested some ‘unchallenged’ claims, with no published follow-up. The intent of this analysis was to centralize evidence on insights and findings to improve clarity for scientists that may base research programs on these data. All our data are published on a publicly available website associated with this article (https://ReproSci.epfl.ch/) that encourages community participation. This article provides a short summary of claims that were found to have contradictory evidence, which may help the community to assess past findings on Drosophila immunity and improve clarity going forward. Statistical analysis of this reproducibility study and metascience insights obtained from this approach are discussed in a companion article."
+      }
+    ],
+    "Genome Biology and Evolution": [
+      {
+        "title": "Hidden in the genomic bycatch: recovering parasite genomes and population structure from host sequencing datasets.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251674/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Campusano YJ",
+          "Lagunas-Robles G",
+          "Stevens L",
+          "Ragsdale EJ",
+          "Bracewell RR"
+        ],
+        "doi": "10.1093/gbe/evag322",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43251674",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Whole-genome sequencing projects frequently capture DNA from host-associated organisms, creating an opportunity to study parasites without targeted sampling. Insect-parasitic nematodes are widespread and often substantially reduce host fitness, yet the biology and evolutionary dynamics of most species remain poorly understood, in part because of their cryptic lifestyles and the lack of genomic resources. Contortylenchus reversus is a hemocoel-inhabiting parasitic nematode that infects Dendroctonus bark beetles, notably impacting host mobility and fecundity. During a sequencing project of a host, Dendroctonus ponderosae, we serendipitously recovered two C. reversus genome assemblies, the primary assembly yielding a 79.4 Mb genome resolved into nine linkage groups with 11,244 protein-coding genes. Synteny comparisons with the closest relatives for which complete assemblies are available reveal extensive chromosomal rearrangements and extreme loss of gene collinearity, suggesting that these insect-parasitic nematodes may have exceptionally malleable genomes. Using this genome assembly and repurposed reduced-representation genomic data from 705 D. ponderosae individuals, we investigated infection frequencies and population structure, identifying infection rates ranging from 0% to 50% across 35 geographically widespread collection sites. Population structure in C. reversus appears broadly concordant with that of its host beetle, suggesting a shared evolutionary history, while nucleotide diversity in the parasitic nematode is markedly reduced. Together, these results provide new insights into the population genetics and host associations of an ecologically important nematode and illustrate the broader potential of whole-genome sequencing of parasitized hosts to generate parasite genome assemblies and unlock population genomic information from previously published host sequencing datasets."
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "Systematic Identification of Temperature-sensitive p53 Mutations",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00455-8?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Derun Zheng, Xinle Han, Jiarui Wu, Huaxin Song, Jiaqi Wu, Kai Tan, Jingyi Cui, Fangfang Shi, Xueqin Chen, Yinping Zhao, Weili Zhao, Shujun Xiao, Min Lu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "The tumor suppressor p53 is inactivated through thousands of heterogeneous mutations. p53 temperature-sensitive (TS) mutants are the ones that regain tumor-suppressive function below physiological temperatures, making them attractive drug targets. However, the full spectrum of TS p53 mutations remains poorly defined. A single-amino-acid saturation mutagenesis library comprising 8,253 p53 variants was constructed, and functional restoration was screened at a sub-physiological temperature of 32 °C, resulting in the identification of 637 TS mutation candidates."
+      },
+      {
+        "title": "Reservoir expansion accelerates natural lake desiccation in West Asia",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00454-6?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yanan Su, Shengqian Chen, Min Feng, Yongwei Sheng, Gang Zhao, Yijie Sui, Shuai Ma, Jürg Luterbacher, Fahu Chen, Xin Li"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "West Asia, one of the world’s most water-stressed drylands, has undergone rapid reservoir expansion to buffer growing climate and water-demand pressures, yet whether this expansion is alleviating regional water stress or merely redistributing it remains unclear. Using three decades of satellite observations, we mapped 12,725 surface water bodies (>0.0036 km2) covering 32,860 km2, 94% of which are artificial, including many previously undocumented water bodies. We show that the region has undergone a rapid shift from predominantly natural to increasingly human-controlled surface water."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Integrated multi-omics analysis identifies diagnostic biomarkers for acute coronary syndrome in type 2 diabetes mellitus patients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252926/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wu H",
+          "Teng Y",
+          "Chen R",
+          "Zhao H",
+          "Guo W",
+          "Wang K",
+          "Xu H",
+          "Zhou J",
+          "Xu Y",
+          "Li Y",
+          "Zhang M"
+        ],
+        "doi": "10.1128/spectrum.00805-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252926",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biomarkers for the identification of acute coronary syndrome (ACS) risk remain inadequately investigated, particularly in patients with type 2 diabetes mellitus (T2DM), for whom timely clinical intervention may substantially enhance prognostic outcomes. The gut microbiota and serum metabolites may serve as pivotal mediators in the occurrence and progression of ACS among patients with T2DM, and whether these factors can be used for the precise discrimination of patients with T2DM complicated by ACS remains to be elucidated. Overall, 76 participants were enrolled (38 patients diagnosed with T2DM complicated by ACS and another 38 with T2DM without ACS). 16S rRNA gene sequencing combined with untargeted LC-MS metabolomics revealed a dysregulated gut-serum axis in patients with T2DM complicated by ACS. We observed enrichment of Enterococcus spp. and Butyricimonas spp., alongside lipid metabolite dysregulation-specifically upregulation of putatively annotated PC(16:0/9:0(CHO)) vs downregulation of putatively annotated cholesterol sulfate. By integrating multi-omics data and applying various feature selection methods, we subsequently identified six key biomarkers. The final constructed combined model robustly distinguished patients with T2DM complicated by ACS from those with T2DM alone (AUC = 0.983), outperforming the other single-omics models. Our study revealed that the gut microbiota and related serum metabolites serve as key mediators in the onset and progression of ACS among patients with T2DM and demonstrated their potential value as non-invasive biomarkers for discriminating current T2DM complicated by ACS status.IMPORTANCEBy integrating multi-omics approaches, we investigated characteristic alterations in gut microbiota and serum metabolites in patients with type 2 diabetes mellitus (T2DM) complicated by acute coronary syndrome (ACS) and ultimately identified six key biomarkers. These findings support discrimination of current ACS status among T2DM patients and provide new insights for dynamic clinical monitoring and individualized management of this high-risk population."
+      },
+      {
+        "title": "Soil bacteria associated with Striga hermonthica seeds stimulate host-independent germination or accelerate seed decay in vitro: candidate isolates from Ethiopian sorghum fields.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252919/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yilma G",
+          "Bekele M"
+        ],
+        "doi": "10.1128/spectrum.03336-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252919",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Striga hermonthica is among the most destructive parasitic weeds of sorghum and other cereals in sub-Saharan Africa. Its long-lived seeds form a persistent soil seed bank that conventional control rarely reaches. Biological strategies that trigger suicidal germination or accelerate seed decay could deplete this seed bank. We screened bacteria from Striga-infested Ethiopian sorghum fields for these activities. Soil and Striga capsules were collected from infested fields in Amhara, Tigray, and Oromia. Surface-sterilized, preconditioned Striga seeds buried in teabags yielded bacteria associated with germinated and decayed seeds. Isolates were screened in vitro, tested in a Petri-dish bioassay with a susceptible sorghum host, and characterized phenotypically. Of 46 isolates recovered, six (GS29, GS32, GS34, GS39, GS42, and GS45) were the most active in stimulating germination without a synthetic stimulant (14-32% of seeds; GR-24 control, 33%). All 18 isolates tested for decay increased visible seed decay relative to the control (P < 0.05); four (SD3, SD9, SD36, and SD46) caused the most (about 57-61%) and also reduced germination in the sorghum bioassay. Phenotypic tests placed decay-active isolates in one group of gram-positive, motile rods and germination-stimulating isolates in two groups of gram-negative rods; no sequence-based identification was performed. Indigenous soil bacteria include isolates that stimulate host-independent germination in vitro or accelerate visible seed decay, phenotypes that could help deplete the seed bank; however, the underlying mechanisms were not determined. Because identification was phenotypic and assays were laboratory based, these isolates are candidates requiring molecular identification, mechanistic study, and field validation, not demonstrated biocontrol agents.IMPORTANCEStriga, or witchweed, is a parasitic plant that devastates sorghum and other cereal crops across sub-Saharan Africa, threatening the food and income of millions of smallholder farmers. Its tiny seeds survive in the soil for more than a decade, out of reach of most control methods. One promising idea is to use soil microbes to make these seeds sprout when no crop is present so that they die or to make the seeds rot in the soil. Ethiopian Striga-infested fields have rarely been searched for such microbes. We isolated bacteria from Striga seeds in Ethiopian sorghum fields and found strains that triggered germination without a crop or caused seed decay in the laboratory. These strains are early-stage candidates, not proven biocontrol agents, but they offer a locally sourced starting point for developing affordable, environmentally friendly tools to reduce Striga seed banks."
+      },
+      {
+        "title": "Beyond the plastisphere: phylogenetic and biogeographic diversity of marine microorganisms with putative plastic-degradation potential.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252908/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Kong C",
+          "Elkassas SM"
+        ],
+        "doi": "10.1128/spectrum.03221-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252908",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Plastic pollution is widespread in marine environments, yet the diversity of microorganisms and enzymes that may contribute to plastic degradation remains poorly understood. To identify promising candidates for future experimental studies, we investigated marine microorganisms with proteins related to enzymes previously associated with plastic degradation. Using PlasticDB and the National Center for Biotechnology Information (NCBI) RefSeq protein database, we identified 523 distinct protein sequences from microorganisms with documented marine provenance. We then examined their evolutionary relationships, environmental origins, geographic distributions, and protein structural alignments to assess how these candidate proteins are distributed across marine microbial diversity and functional potential. Only 10.3% of the curated sequence assignments originated from plastisphere or marine-biofilm records, while most were associated with other marine environments, particularly marine hosts. These findings suggest that searches focused exclusively on plastic-associated biofilms may overlook a substantial portion of the marine microbial diversity relevant to plastic transformation. The identified proteins include candidates for direct polyester hydrolysis, as well as proteins that may contribute to oxidative chemistry or cellular protection during plastic-associated metabolism. These phylogenetic and biogeographic analyses together establish a targeted resource for the discovery and isolation of marine-derived genes with potential roles in plastic transformation, providing experimentally tractable candidates for biochemical characterization and future development of microbial and enzyme-based plastic recycling strategies. [IMPORTANCE] Experimental discovery of microbial enzymes for plastic degradation remains relatively low throughput, despite the increasing urgency of mitigating plastic pollution, particularly microplastics in the ocean. Researchers therefore need more targeted ways to identify promising microbial environmental sources, isolates, and enzymes for experimental screening. By using proteins previously associated with plastic degradation to identify related sequences from marine microorganisms, we provide a resource that connects candidate proteins with their evolutionary relationships, environmental origins, and structural similarity. This approach narrows the experimental search space and helps guide the selection of candidates for gene isolation and functional testing. We distinguish proteins with plausible roles in direct polymer transformation from those that may contribute to oxidative-stress tolerance and/or persistence in marine biofilms, allowing evaluation of different protein families using appropriate experimental approaches. Our findings provide a foundation for more targeted discovery of marine-derived enzymes and microorganisms with potential applications in plastic degradation and recycling."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Solarization Promotes Co-Release of Fine Microplastics and Organophosphorus Flame Retardants and Plasticizers from Mulch Films in Greenhouse Soils.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253065/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang J",
+          "Wu Y",
+          "Huang X",
+          "Li X",
+          "Wang Z",
+          "Gao M",
+          "Liu L",
+          "He A",
+          "Zhang P",
+          "Wang L",
+          "Yao Y",
+          "Sun H"
+        ],
+        "doi": "10.1021/acs.est.6c13359",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43253065",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Solarization is a routine agricultural practice for soil disinfestation widely applied in protected agriculture, but little is known about its impact on the behaviors of organophosphorus flame retardants and plasticizers (OPFRs) and organophosphite antioxidants (OPAs) in the solarized soils after the process of high-temperature and high-moisture conditions. This study investigated the occurrence of OPFRs in soils from 49 greenhouses used for vegetable cultivation in eastern China. Thirty-three of 42 target OPFRs and OPAs were detected, with tris(2,4-ditert-butylphenyl) phosphate (AO168═O) and aryl-OPFRs dominating, followed by alkyl- and chlorinated OPFRs. After real-scenario solarization, 24 greenhouses were revisited and the median of ∑OPFRs increased from 806 ng/g to 1246 ng/g. Particularly in mulched soils, the levels of AO168═O and multiple aryl novel organophosphorus compounds (NOPs) increased significantly, including bis(2,4-di-tert-butylphenyl) pentaerythritol diphosphate and its transformation products. This increase in OPFRs and NOPs was significantly associated with the enhanced release and enrichment of 20-100 μm microplastics, dominated by polyamide, polyethylene terephthalate, and polyethylene, which were proved to occur in local mulch films as residuals from recycled plastics. Therefore, the overlooked microplastic residuals in mulch films can be a significant source of OPFRs and NOPs to greenhouse soils and, instead of decomposing, they will accumulate over time and bring potential combined ecological and human exposure risk."
+      },
+      {
+        "title": "The Untested Arithmetic of Treaty Inventories: Lessons from the Stockholm Convention's Unintentional POP Toolkit.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252923/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Guida Y",
+          "Weber R",
+          "Zhao S",
+          "Zhang G",
+          "Rosa AH",
+          "Torres JPM"
+        ],
+        "doi": "10.1021/acs.est.6c16667",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43252923",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) are toxic byproducts of combustion and industry that cannot be banned but only controlled and reduced, so Stockholm Convention Parties prioritize and reduce them after estimating what each source releases. For these estimates, the Convention offers a UNEP Toolkit whose spreadsheets turn national activity data into releases, and although its emission factors have been reviewed for two decades, its formulas do not appear to have been sufficiently tested. When we tested them, we found 19 errors in nine official files and nine inconsistencies involving guidance. Some are large, such as a coke-making water release that is 300 000 to 30 million times too low in all editions and a brass and bronze residue that is always zero. Others depend on the language, and one artificial inventory returns totals 3-23% lower in four translations than in English. As the totals look plausible, a country could set priorities without noticing that part of its inventory had disappeared. The files can be corrected, but keeping them reliable requires the Conference of the Parties to treat its calculation tools as software, with tests, versions, and public correction logs, a standard that similar tools under other environmental treaties also deserve."
+      },
+      {
+        "title": "Nitrogen Transformation and Regulation during Advanced Oxidation Processes for Nitrogenous Organic Compounds: From Molecular Structure to Nitrogen Fate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251484/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang J",
+          "Wang Y",
+          "He CS",
+          "Zhang J",
+          "Lai B"
+        ],
+        "doi": "10.1021/acs.est.6c13146",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43251484",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrogenous organic compounds (NOCs) in industrial wastewater are of particular environmental concern because of their persistence and potentially harmful conversion. Advanced oxidation processes (AOPs) are extensively applied for NOC removal, whereas efficient organic degradation may coexist with the accumulation of inorganic nitrogen or hazardous organic nitrogen intermediates. Current studies emphasize parent-compound elimination, while nitrogen transformation remains insufficiently understood. This review establishes that nitrogen transformation during AOPs is jointly governed by NOC structures and reaction pathways. Molecular and electronic structures of NOCs define the site-specific susceptibility to activation. Different reaction pathways, including radical oxidation, nonradical oxidation, redox coupling, and oxidative polymerization, further determine initial activation modes, bond cleavage sequences, intermediate evolution, and nitrogen release, redistribution, or retention. On this basis, tailoring the competition among transformation pathways is identified as the principle underlying nitrogen product regulation, with catalyst engineering and reaction condition control evaluated as critical regulatory strategies. From a nitrogen-oriented perspective, we further examine the implications of AOP-driven nitrogen transformation for subsequent biological treatment and propose a conceptual framework for potential nitrogen recovery from NOC-rich industrial wastewater. This review provides a structure-pathway-fate insight for advancing the understanding of NOC transformation and guides the nitrogen-oriented treatment process design."
+      },
+      {
+        "title": "Mine-Asset-Resolved Assessment of Potential Eutrophication Impacts from Global Phosphate Tailings under Rising Phosphorus Demand.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43210284/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang B",
+          "Chen W",
+          "Liu X",
+          "Ouyang X",
+          "Cepeda-Kato J",
+          "Liu G",
+          "Lu X",
+          "Matsubae K"
+        ],
+        "doi": "10.1021/acs.est.6c11639",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43210284",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Rising phosphorus demand for agriculture and emerging applications is increasing phosphate concentrate production and tailings generation, potentially exacerbating long-term phosphorus release and freshwater eutrophication. However, mine-level risks and mitigation potential remain poorly quantified because existing assessments rarely integrate scale mismatch with mine-level heterogeneity in ore composition, beneficiation processes, hydroclimatic conditions, and ecological sensitivity. Here, we develop an integrated, mine-asset-level framework to quantify phosphate-tailings generation, phosphorus releases as comparative upper-bound indicators, and eutrophication impacts on freshwater fish biodiversity for hotspot screening under historical production and future phosphorus-demand pathways. During 1990-2024, producing 6.2 Gt of phosphate concentrate generated an estimated 13.0 Gt of tailings with a cumulative eutrophication impact of 0.20 PDF·yr (time-integrated potentially disappeared fraction of freshwater fish species), with the top 10 assets contributing 82% of the total impact. During 2025-2050, shifting production from depleting mines to assets with large remaining resources will increase cumulative eutrophication impacts by 60-70%, whereas mitigation-oriented reallocation under simplified practical constraints will reduce these impacts by 44-46% despite increasing cumulative tailings generation by 4-5%. These findings reveal spatial mismatches among tailings generation, phosphorus release, and ecological impacts, supporting spatially targeted tailings management and risk-informed mine life-cycle planning for a more sustainable phosphorus supply."
+      },
+      {
+        "title": "Deep-Water Oxygen Supersaturation as a Predictor of Deoxygenation Resistance in Lakes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43207375/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jane SF",
+          "Solomon CT",
+          "Jones SE"
+        ],
+        "doi": "10.1021/acs.est.6c07460",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43207375",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Lake dissolved oxygen influences biodiversity, carbon cycling, metal toxicity, drinking water quality, harmful algal blooms, and ultimately, human health. Amidst ongoing warming-associated deoxygenation, identifying deoxygenation-resistant lakes is imperative. Oxygen supersaturation deep in lakes, where oxygen loss is most consequential, could indicate resistance to oxygen depletion. Here, we analyze data from 2,869 geographically widespread lakes. We tested whether deep-water oxygen supersaturation in preceding months corresponds to elevated oxygen concentrations during often oxygen-depleted August. On average, lakes lacking June deep-water supersaturation exhibited midmetalimnetic hypoxia by August, whereas dissolved oxygen exceeded 8 mg/L when June supersaturation was present. The presence of supersaturation was associated with a 15% lower seasonal rate of midmetalimnetic oxygen depletion (P < 0.001). We conclude that the presence of deep-water supersaturation is a predictor of lakes having persistently elevated summer deep-water oxygen. Dissolved organic carbon (DOC) and nutrient content were negatively associated with the occurrence of deep-water supersaturation. The model-predicted probability of supersaturation approached 0 above 10 mg/L DOC. Lakes having deep supersaturation are uncommon (≤7%), elevating their importance for conserving oxygen-sensitive species. Our study provides a probabilistic framework that can help to guide lake conservation and management decisions in the face of ongoing deoxygenation."
+      },
+      {
+        "title": "CoSyER: A High-Throughput Data Generation Approach for Environmental Machine Learning.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43206064/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Miller JM",
+          "Cheng Z",
+          "Nair P",
+          "Wang X",
+          "Zhu K",
+          "Peng H"
+        ],
+        "doi": "10.1021/acs.est.6c11405",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43206064",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Machine learning (ML) holds great promise for chemical hazard assessment, but the lack of large, standardized datasets limits advances. We herein propose Combinatorial Synthesis for Environmental Research (CoSyER) as a high-throughput data generation approach for environmental machine learning, capable of generating hazard data for hundreds of compounds within weeks. To demonstrate proof of concept, we synthesized a mixture of ∼300 organophosphate esters (OPE) via one-pot combinatorial synthesis. The synthesized chemicals were incubated with rat liver microsomes to determine their biotransformation rates. Interpretable machine learning revealed that ether and aryl moieties enhance biotransformation, likely via oxidation. We further assessed the bioactivity of the OPEs toward seven selected human proteins and identified the constitutive androstane receptor (CAR) as a nanomolar-affinity target for OPEs, with hydrophobicity (i.e., Log Kow) as the most important feature for machine learning prediction of binding affinity. This study highlights CoSyER as a high-throughput approach for hazard assessment at the chemical class level to avoid regrettable substitutions."
+      },
+      {
+        "title": "Sea Spray Microdroplets Drive Selective Transformation of Marine Dissolved Organic Matter through Interfacial Radical Chemistry.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43206051/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zeng Y",
+          "Zhang M",
+          "Fu Q",
+          "Chen N",
+          "Wang Y",
+          "Zhou D",
+          "Fang G"
+        ],
+        "doi": "10.1021/acs.est.6c13851",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43206051",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Marine dissolved organic matter (DOM) represents a major oceanic carbon reservoir and plays a central role in marine carbon storage and cycling, yet its transformation has been mainly attributed to photochemical and microbial processes. Whether hydrodynamically generated microdroplets provide an abiotic pathway for DOM transformation remains poorly understood. This study shows that sea spray microdroplet formation spontaneously generates reactive oxygen species and drives selective DOM transformation under dark conditions. FT-ICR MS analysis revealed decreased molecular mass, aromaticity, and unsaturation, together with increased oxygenation and oxidation. Compared with simulated solar irradiation, dark microdroplet processing produced distinct and more consistent shifts in DOM oxygenation under the tested conditions. Combined evidence indicates that water-derived •OH contributes to DOM hydroxylation and oxidation and promotes carbon-centered DOM radical formation, whereas O2 participates in subsequent oxygen transfer and fragmentation through reactions involving these intermediates and O2-involved ROS. Relatively aromatic, unsaturated, and larger formulas were more readily transformed, whereas more oxygenated formulas were more likely to be retained. Repeated spraying also caused progressive CO2 accumulation, indicating partial carbon mineralization. These results identify hydrodynamically generated microdroplets as an overlooked pathway that can alter DOM molecular composition, persistence, and mineralization, with implications for aquatic carbon processing and marine carbon reservoirs."
+      },
+      {
+        "title": "Reaction-Induced Limiting Current in Asymmetric Electrolyzers with an Acidic Anolyte, Alkaline Catholyte, and a Microporous Membrane.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43204755/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Xie C",
+          "Gorski CA",
+          "Hall DM",
+          "Logan BE"
+        ],
+        "doi": "10.1021/acs.est.6c13090",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43204755",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Limiting currents arise where a migration flux mismatch at a selective interface depletes ions locally, but these are not expected with nonselective microporous membranes. Yet such membranes are increasingly used as low-resistance separators in asymmetric acid-base systems where H+ and OH- recombine at an internal reaction front. We hypothesized that this front creates a flux mismatch, producing a limiting current within a single, nonselective phase. Using current-voltage measurements with an HClO4 anolyte, a NaOH catholyte, and a microporous poly(tetrafluoroethylene) membrane, we demonstrated the evolution of a limiting-current transition. Transport simulations showed that reactive and nonreactive ions approach zero concentration at the internal reaction front, producing a self-organized V-shaped concentration profile. This depletion originated from a migration flux mismatch across the reaction front, even when bulk migration fluxes were symmetric. However, this mismatch alone does not guarantee complete depletion. Such depletion further requires the applied field to drive H+ and OH- toward the reaction front, and the bulk supporting-salt-to-acid/base concentration ratio to remain below a finite threshold determined by DH+ and DOH-. These results extend the limiting current analysis from selective material interfaces to reaction-generated intraphase transport boundaries, and distinguish flux mismatch and concentration polarization from complete depletion."
+      },
+      {
+        "title": "Particle Size-Dependent Metabolite Coronas Mitigate Nanoplastic Transport across the Blood-Brain Barrier Model via Blocked Cell Recognition.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43202874/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Qu R",
+          "Li Q",
+          "Yang H",
+          "Wu Z",
+          "Yu S",
+          "Liu R",
+          "Jiang G",
+          "Liu J"
+        ],
+        "doi": "10.1021/acs.est.6c11667",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43202874",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nanoplastics (NPs) released into human blood potentially traverse the blood-brain barrier (BBB), accumulating in the brain. Critical determinants of this traverse are the metabolite and protein coronas formed on NPs. However, the impact of these metabolite and protein coronas on the transport of variously sized NPs across the BBB and the involved receptor-mediated cell interaction remains unclear. Here, we elucidated the specific contributions of metabolite and protein coronas to the transport of polyvinyl chloride (PVC) NPs with two typical sizes (269 ± 112 nm S-PVC, 541 ± 239 nm L-PVC) across in vitro and in vivo BBB models. Multiomic analyses revealed that low-density lipoprotein receptor (LDLR) was involved in PVC NP recognition by BBB cells, regulated by particle size-dependent biomolecular coronas. Specifically, the enriched apolipoprotein B on both L-PVC and S-PVC facilitated this recognition, increasing PVC NP transport across the BBB model (by 43.2-111%). Except for protein coronas, S-PVC surfaces also formed metabolite (adenine and phenylalanine) coronas. These metabolite coronas suppressed LDLR activation and weakened its binding to S-PVC via van der Waals interactions, mitigating S-PVC transport by 43.1-43.7%, as corroborated by the animal model. These findings reveal the crucial roles of metabolite coronas in the interactions of NPs with biological barriers and provide mechanistic insights for understanding the potential risks of NPs."
+      },
+      {
+        "title": "A Self-Reinforcing Trichoderma Network for Sustainable Agriculture: From Competitive Colonization to Carbon Sequestration.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43202605/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Liu Q",
+          "Liu DF",
+          "Li S",
+          "Sun K"
+        ],
+        "doi": "10.1021/acs.est.6c14879",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43202605",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Intensive agriculture has sustained global food production but at the cost of escalating soil-borne diseases, persistent organic-inorganic contamination, and declining soil health. The fungal genus Trichoderma offers a nature-based solution, yet its full potential remains underexploited due to a fragmented understanding of how its diverse ecological functions are mechanistically integrated. Here we propose a unifying framework: that Trichoderma's agronomic efficacy emerges from a self-reinforcing, laccase-driven network coupling competitive microhabitat construction, pollutant bioremediation, and humic-like product formation. This competition-detoxification-humification nexus is hypothesized to operate through a coupled biogeochemical cycle in which antagonistic microbial stimuli trigger laccase secretion, driving reactive oxygen species generation and extracellular polymeric substance remodeling to establish a competitive niche; these same laccases oxidize organic pollutants into radical intermediates that undergo decomposition or repolymerization; and the resulting products, together with natural humic precursors, are converted into humic-like products via oxidative condensation and coupling. Accumulation of humic-like polymers can improve soil microecological stability and, in turn, enhance Trichoderma fitness and enzymatic output─potentially closing the proposed self-reinforcing feedback loop. We identify key knowledge gaps and propose a research agenda for harnessing this network to design green agroecosystems that couple in situ remediation with long-term fertility enhancement."
+      },
+      {
+        "title": "Organic Matter-Driven Fe Oxyhydroxides Transformation Contributes to PFAS Distribution in Aquifer Systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200701/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang Q",
+          "Yang Y",
+          "Wang R",
+          "Chen Q",
+          "Sun C",
+          "Du Y",
+          "Xie X",
+          "Wang Y"
+        ],
+        "doi": "10.1021/acs.est.6c09478",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43200701",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The widespread accumulation of per- and polyfluoroalkyl substances (PFAS) in aquifer systems has raised concerns regarding groundwater quality and environmental health. However, the coupled influence of organic matter (OM) and iron (oxyhydr)oxides (FeOOH) as two key geochemical drivers on PFAS behavior remains elusive. Herein, the interactions among OM, FeOOH, and PFAS in aquifer sediments were systematically investigated using UPLC-MS/MS, FT-ICR MS, and partial least-squares structural equation modeling (PLS-SEM). UPLC-MS/MS identified a total of 25 PFAS, with PLS-SEM analysis indicating that their vertical heterogeneous distribution was highly associated with total organic carbon and specific FeOOH phases rather than bulk clay minerals. FT-ICR MS results revealed that highly unsaturated and oxygen-rich organic molecules complexed with amorphous FeOOH owing to the preferential sorption. Consequently, these complexes sequestered perfluoroalkyl carboxylic acids and hydrophobic alternatives via ligand exchange. Furthermore, aliphatic OM molecules exhibited a stronger affinity for crystalline FeOOH, which provided retention sites mainly through weaker hydrogen-bonding interactions. These findings highlight the significance of interactions between OM and FeOOH in controlling PFAS distribution in subsurface environments, thus providing molecular-level constraints on the environmental fate of PFAS and developing effective remediation strategies for PFAS-contaminated aquifer systems."
+      },
+      {
+        "title": "Expanding PFAS Human Exposure Profiles via Hair Biomonitoring: Integrated Targeted and Nontargeted Approaches Characterize Previously Unreported Species.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43200631/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Hsu JF",
+          "Chang CW",
+          "Lin YX",
+          "Liao PC"
+        ],
+        "doi": "10.1021/acs.est.6c14677",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43200631",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "We developed an integrated liquid chromatography-high-resolution mass spectrometry (LC-HRMS) workflow to characterize per- and polyfluoroalkyl substances (PFAS) in pooled human hair from southern Taiwan by coupling a 40-analyte targeted panel with high-resolution nontargeted analysis. Targeted analysis confirmed 33 PFAS based on agreement with authentic standards in retention time (RT; ±0.1 min), precursor- and product-ion mass accuracy (±5 ppm), and product-ion abundance ratios (relative differences within ±50%). Of these, 22 had concentrations at or above their respective estimated limits of quantification, ranging from 1.1 to 56.9 ng/g hair. The most abundant were perfluorooctanoic acid (PFOA), 5:3 fluorotelomer carboxylic acid (5:3 FTCA), perfluorododecanoic acid (PFDoA), 7:3 FTCA, and perfluorooctanesulfonamide (PFOSA). Of the 33 confirmed PFAS, ten had not previously been reported in human hair in the literature reviewed. Five of these ten were at or above their respective estimated limits of quantification. Nontargeted analysis combining PFAS suspect screening with MS/MS-supported annotation expanded the inventory to 71 PFAS across 12 classes; 44 entries (62%) had Level 1 or Level 2 confidence, and 45 (63%) had not previously been reported in hair in the reviewed literature. This discovery-plus-quantification framework broadens hair-based PFAS exposome coverage and prioritizes candidates for standard-based validation and population surveillance."
+      },
+      {
+        "title": "Membrane Matters: Lipid Architecture Shapes Cellular Responses to Triclosan.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43199052/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Rudolphi-Szydło E",
+          "Omachel W",
+          "Wojtan G",
+          "Batys P",
+          "Binkowski ŁJ",
+          "Barbasz A"
+        ],
+        "doi": "10.1021/acs.est.6c11596",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43199052",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Triclosan (TCS) is a widely used antimicrobial compound whose toxicity has been linked to oxidative stress, mitochondrial dysfunction, and inflammatory responses; however, the factors underlying cell-specific differences in susceptibility remain poorly understood. In this study, we investigated whether membrane lipid organization contributes to differential cellular responses to TCS using human HL-60 leukemia and SK-N-SH neuroblastoma cells, complemented by Langmuir monolayer experiments and molecular dynamics simulations. TCS concentrations were selected to investigate mechanisms of cell-specific responses, particularly the role of membrane lipid composition, rather than environmentally relevant exposures. HL-60 cells exhibited substantially higher sensitivity to TCS-induced cytotoxicity than SK-N-SH cells, with an approximately 4-fold lower LD50 value. Consistent with these observations, membrane models representing HL-60 cells showed greater susceptibility to TCS-induced perturbation, whereas SK-N-SH models displayed enhanced structural stability. Simulations revealed deeper TCS insertion and more pronounced membrane reorganization in systems enriched in symmetric phosphatidylcholines (PC), while membranes characterized by greater lipid heterogeneity showed reduced perturbation. Together, the cellular, biophysical, and computational data indicate that membrane lipid organization influences TCS-membrane interactions and may contribute to differences in cellular susceptibility. These findings highlight membrane biophysical properties as an important factor in the biological effects of lipophilic environmental contaminants."
+      },
+      {
+        "title": "Marine Heatwaves Are Linked to Faster Near-Surface Deoxygenation in the Global Ocean.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198168/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Hu Y",
+          "He S",
+          "Deng P",
+          "Wu S",
+          "Du Z",
+          "Le C"
+        ],
+        "doi": "10.1021/acs.est.6c13291",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43198168",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Marine heatwaves (MHWs) are increasing across the global ocean, but their relationship with near-surface oxygen loss remains poorly constrained. Here, we combine satellite observations, biogeochemical Argo (BGC-Argo) measurements, and reanalysis products to reconstruct a global near-surface dissolved oxygen (DO) data set for 2003-2023. Direct BGC-Argo observations show lower DO during MHWs, providing observational support for the heatwave-oxygen association. The reconstructed record reveals widespread oxygen decline, with faster losses in regions exposed to stronger and more persistent heatwaves. Across sensitivity tests, deoxygenation rates in high-heatwave regions are approximately three times those in low-heatwave regions. Annual exposure-scale analyses identify heatwave duration and cumulative exposure, rather than mean intensity, as the metrics most consistently associated with oxygen loss. Structural equation modeling (SEM) identifies a strong solubility pathway, while positive nonsolubility residuals in observations and reconstructions suggest partial compensation of the solubility-related deficit. These findings indicate that MHWs are associated with enhanced background deoxygenation, heightening the near-surface oxygen risk relevant to marine ecosystem resilience, fisheries stability, and climate adaptation strategies."
+      },
+      {
+        "title": "Novel Organophosphate Esters Derived from Weston 705 Antioxidant: An Emerging Contaminant in Indoor Environments.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198032/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Liu W",
+          "Wang X",
+          "Liu Q",
+          "Ruan L",
+          "Zhu C",
+          "Li Y",
+          "Zhu Y",
+          "Gong Y",
+          "Opoku RB",
+          "Zhang X"
+        ],
+        "doi": "10.1021/acs.est.6c13500",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43198032",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Organophosphate esters (OPEs) are a group of emerging contaminants that have garnered substantial international attention. Accurate analysis of novel OPEs in indoor environments is essential. Here, through flowtube experiments and ambient exposure experiments, we find that Weston 705, a mass-produced synthetic chemical mixture which contains three organophosphite antioxidants (Weston 705-1, -2, and -3), can undergo fast ozone oxidation reactions to form novel OPEs (Weston 705 = O-1, -2, and -3), with formation yields of up to 95%. The measured heterogeneous rate constants for Weston 705 antioxidants were in the range of 3.52 × 10-15-3.92 × 10-15 cm3 molecule-1 s-1, equivalent to atmospheric lifetimes of less than 20 min. All three novel OPEs (Weston 705 = O-1, -2, and -3) were detected in the office and house dust collected from Hefei, Eastern China, with a detection frequency and median concentration of up to 100% and 3.13 × 102 ng/g, respectively. Hazard assessment results demonstrate that the three Weston 705 = O chemicals possess greater environmental persistence than most traditional OPEs. As the first report of the occurrence of Weston 705 = O in the environment, this study not only expands the scope of known OPE contaminants but also highlights the need to further investigate the novel OPEs derived from commercial antioxidants."
+      },
+      {
+        "title": "Identifying Novel Halogenated Organic Compounds in Seals from San Francisco Bay.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43198027/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Abskhroun SB",
+          "Fernando S",
+          "Holsen TM",
+          "Hopke PK",
+          "Sutton R",
+          "Miller EL",
+          "Duignan PJ",
+          "Crimmins BS"
+        ],
+        "doi": "10.1021/acs.est.6c08072",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43198027",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Persistent organic pollutants (POPs) remain a concern in San Francisco Bay (SFB) despite long-term declines in some legacy pollutant concentrations. In this study, comprehensive two-dimensional gas chromatography coupled to high-resolution mass spectrometry (GC × GC-HRMS) operated in electron impact (EI) and electron-capture negative ionization (ECNI) modes, was used to characterize halogenated organic compound (HOC) signatures in harbor seals (Phoca vitulina) from SFB and to identify potential POP transformation products (TPs). A total of 671 HOCs were detected: 213 routinely monitored legacy compounds, 347 previously reported but unmonitored compounds in marine mammals, and 111 unknowns not previously reported in marine mammals, including higher-chlorinated dichlorodiphenyltrichloroethane (DDT) homologues (Cl6-Cl9) and a group of methylthio-PCBs. The large number of unmonitored HOCs indicates that many uncharacterized HOCs are accumulating in marine food webs."
+      },
+      {
+        "title": "Fast Aminyl Radical Intramolecular Hydrogen Shift Reactions in the Atmospheric Oxidation of Amines.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43197032/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Golin Almeida T",
+          "Berg-Jensen SM",
+          "Kjaergaard HG"
+        ],
+        "doi": "10.1021/acs.est.6c14872",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43197032",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrogen-centered (aminyl) radicals are important reaction intermediates formed during the atmospheric oxidation of amines. Their atmospheric fate is thought to be dominated by bimolecular reaction channels, such as reactions with O2 or NOx. We have calculated rate coefficients for intramolecular H-shift pathways available to aminyl radicals derived from a series of primary and secondary amines, and show that these reactions also matter. We find that H-shifts with mid-to-long spans (1,5-1,8) can be fast enough to compete with bimolecular reaction channels and, potentially, dominate the atmospheric fate of the aminyl radical. This is the case for the derivative of 2-(2-aminoethoxy)ethanol (DGA), an amine employed in carbon-capture technologies. Our results indicate that such aminyl radical H-shifts should be considered in the interpretation of experimental studies on amine oxidation and included in atmospheric models assessing the environmental impact of amine emissions."
+      },
+      {
+        "title": "Correction to \"Genetic Background and Metabolic Influence on Long-Term Lithium Bioaccumulation in Mytilus Mussels and Their Hybrids\".",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43197025/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jeong H",
+          "Araújo DF",
+          "Sussarellu R",
+          "Jouini A",
+          "Payant L",
+          "Vigier N"
+        ],
+        "doi": "10.1021/acs.est.6c18554",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43197025",
+        "translation": null,
+        "article_type": "Published Erratum",
+        "abstract": null
+      },
+      {
+        "title": "Cucurbit[6]uril-Mediated Molecular Recognition Enables Selective Capture of Long-Chain PFAS in Soil and Aquatic Matrices.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196676/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Biswas R",
+          "Bak JM",
+          "Jaiswal A",
+          "Hur SH",
+          "Lee Y",
+          "Lee HI"
+        ],
+        "doi": "10.1021/acs.est.6c12564",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43196676",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Selective remediation of per- and polyfluoroalkyl substances (PFAS) remains a major challenge because existing adsorbents predominantly rely on nonspecific hydrophobic and electrostatic interactions, limiting molecular discrimination in complex environmental systems. Here, we report a supramolecular cucurbit[6]uril-functionalized poly(acrylic acid) bead (CB6-PAA) platform that enables molecularly selective PFAS recognition and removal through host-guest interactions. The covalently immobilized CB6 cavities provide selective binding domains for legacy long-chain PFAS, including perfluorooctanoic acid (PFOA) and perfluorooctanesulfonic acid (PFOS), while exhibiting negligible affinity toward short-chain analogues. This selective recognition mechanism enables an indicator displacement-based colorimetric and fluorescence sensing strategy while simultaneously facilitating efficient PFAS removal. The CB6-PAA beads exhibit adsorption capacities of 64.7 and 91.6 mg/g for PFOA and PFOS, respectively, follow Langmuir adsorption behavior, and retain high performance after repeated adsorption-desorption cycles. Importantly, the beads achieve up to 99% PFOA and 94% PFOS removal from contaminated soil and 97-99% removal from seawater and tap water despite high ionic strength and competing ions. These findings establish supramolecular host-guest recognition as a molecular design principle for selective PFAS remediation under environmentally relevant conditions."
+      },
+      {
+        "title": "UV-Aged Tire Wear Particles Alter Soybean Nitrogen Assimilation in Association with Changes in Soil C-N Status and Rhizosphere N-Cycling Potential.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43196204/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhang X",
+          "Shi R",
+          "Shi X",
+          "Wang S",
+          "Ade G",
+          "Li X",
+          "Zhao J",
+          "Du J",
+          "Wang S",
+          "Liu Y",
+          "He Y",
+          "Liu W"
+        ],
+        "doi": "10.1021/acs.est.6c09140",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43196204",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Tire wear particles (TWPs) accumulate in roadside agroecosystems, yet the influence of environmental aging on crop nitrogen (N) assimilation via rhizosphere processes remains poorly constrained. Here, soybean (Glycine max) was cultivated for 45 days in soils amended with pristine and ultraviolet (UV)-aged TWPs at graded exposure levels of 0.5-3.0% (w/w). By integrating soil C-N stoichiometry, microbial taxonomy, functional gene abundances, and plant N-assimilation traits, we assessed the potential associations among soil, microbial, and plant responses to TWP exposure. TWP exposure was associated with coordinated changes in soil C-N status and N-cycling functional gene abundances, including altered AOB-associated ammonia-oxidation potential and increased denitrification-related genetic potential, with several of these responses being more pronounced under aged-TWP treatments. At higher exposure levels, these changes were accompanied by marked alterations in root nitrate and nitrite reductase activities and GOGAT-dependent ammonium assimilation, with root NADH-GOGAT activity decreasing by 64.2% under the 3.0% aged-TWP treatment. Mechanistically, dissolved organic C may fuel denitrification, while microbial N-cycling potential and mineral-N availability may be linked to NR/NiR-mediated nitrate reduction and GS/GOGAT-mediated ammonium assimilation. These findings highlight risks posed by aged TWPs to soil-rhizosphere N-cycling potential and soybean N nutrition in roadside agroecosystems."
+      },
+      {
+        "title": "Global Secondary Organic Aerosol Enhanced by Isoprene Cloud Chemistry.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194635/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Liu X",
+          "Wang X",
+          "Liu L",
+          "Schulz C",
+          "Schneider J",
+          "Miao R",
+          "Chen Q",
+          "Hu W",
+          "Campuzano-Jost P",
+          "Jimenez JL"
+        ],
+        "doi": "10.1021/acs.est.6c09826",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43194635",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Isoprene is a dominant precursor for secondary organic aerosols (SOAs). Field measurements and laboratory studies highlight isoprene cloud chemistry as a crucial pathway for SOA formation in biogenic-rich environments. However, this process remains underrepresented in the current models. Herein, we extend the isoprene aqueous-chemistry scheme in GEOS-Chem by including OH oxidation and ammonium-catalyzed reactions in aerosol and cloudwater, along with acid-catalyzed reactions in cloudwater. Our simulations show that cloud-phase isoprene reactions potentially contribute 16% to global SOA production. In tropical forests, including isoprene cloud chemistry enhances modeled SOA concentrations by over 20% throughout the surface and free troposphere. Comparisons with aircraft observations over the Amazon and southeastern United States show that the model reproduces the overall variation of the observed OA. Isoprene cloud chemistry improves the simulated vertical distribution of isoprene epoxydiol (IEPOX)-derived SOA over the Amazon. These results identify cloud chemistry as an important contributor to the global SOA budget, especially in biogenic-emission-dominated and cloud-rich environments. Further measurements of OH oxidation in cloud droplets and better estimates of primary emissions are needed to constrain this contribution."
+      },
+      {
+        "title": "From Lab to Tap: Gradient-Guided Cascading Enables High-Flux Capacitive Deionization.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194537/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhu Y",
+          "Zhang N",
+          "Yang Q",
+          "Cao Y",
+          "Tao S",
+          "Li J",
+          "Li Y",
+          "Xu X",
+          "Liu Y",
+          "Pan L"
+        ],
+        "doi": "10.1021/acs.est.6c14888",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43194537",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Equipment-integrated point-of-use (POU) water treatment must deliver high instantaneous throughput within a constrained footprint, creating a size-flux trade-off: raising the flow rate shortens ion-electrode contact and limits how rapidly the installed treatment capacity can be mobilized, while intermittent service confines treatment and regeneration to finite operating windows. Capacitive deionization (CDI) is suited to such applications owing to its low-voltage and reagent-free operation, yet how a fixed electrode inventory should be distributed among the serial stages of a static-electrode module has received little attention. We establish a concentration-gradient-matched capacity-allocation guideline and implement it in a front-loaded cascade single-pass CDI (SP-CDI) system, allocating more capacity to the high-concentration inlet and less downstream as the hardness-ion demand declines. The optimized cascade achieved an adsorption rate of 78.4 μmol g-1 min-1 at 60 L h-1 and retained 80.29% of its initial capacity after 200 adsorption-regeneration cycles, with the enhanced performance elucidated by finite-element simulations. Scaled into an integrated 8-L device, the same rule softens municipal tap water at 120 L h-1. These results establish capacity-demand matching, rather than uniform cell replication or additional electrode material, as a transferable guideline for POU treatment and broader electrochemical separations with spatially evolving demand."
+      },
+      {
+        "title": "Diurnal Drivers of Urban New Particle Formation in Ljubljana: A Multivariate Analysis of Atmospheric Regimes and Environmental Parameters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43194529/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Vidović K",
+          "Sarang K",
+          "Herrmann H",
+          "Lavrič PD",
+          "Hočevar SB"
+        ],
+        "doi": "10.1021/acs.est.6c13756",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43194529",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "We present a multiseason study of new particle formation (NPF) and particle growth events in the urban area of Ljubljana, Slovenia, based on 190 measurement days across all four seasons, combining particle number size distributions (PNSD), air quality, and meteorological data. These events were observed in three time windows: morning, noon, and evening. Statistical analyses (GAM, PCA, and temporal percentile-overlap analysis) reveal contrasts between event and nonevent conditions and among the different event periods. Morning events are associated with traffic-influenced atmospheric conditions, consistent with their coincidence with morning traffic activity. The temporal percentile-overlap analysis further reveals relatively low overall overlap in traffic- and combustion-related pollutant concentrations (NO: ∼21% and SO2: ∼42%) between event and nonevent days, indicating differences in pollution conditions associated with morning event occurrence. Noon events occur under strong photochemical activity and a low condensation sink (CS ∼ 4.5 × 10-3 s-1). Reduced NO and PM2.5 concentrations, together with relatively low temporal overlap in O3 concentrations (∼21%), distinguish NPF from non-NPF conditions. In contrast, the H2SO4 proxy (100%) and solar radiation (∼92%) show substantial overlap between NPF and non-NPF conditions, suggesting that favorable photochemical conditions and precursor availability alone are insufficient to distinguish NPF occurrence from nonoccurrence. Evening events are associated with boundary layer dynamics and relatively higher CS (∼8.2 × 10-3 s-1), consistent with continued particle growth under changing mixing conditions. Across the investigated seasons, particle populations within the time and size ranges associated with identified NPF and particle growth events accounted for approximately 37-59% of the measured seasonal-average ultrafine particle (UFP) number concentration. These results indicate that NPF and particle growth in Ljubljana are associated with atmospheric chemistry, meteorological conditions, and transport processes, reflecting the interplay of urban emissions and atmospheric dynamics."
+      },
+      {
+        "title": "The Societal Costs of Removing Environmental Guardrails.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193470/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Nelson KL",
+          "Adriaens P",
+          "Arnold WA",
+          "Burken JG",
+          "Gray KA",
+          "Alvarez PJ",
+          "Autenrieth R",
+          "Becker JG",
+          "Bishop PL",
+          "Blaney L",
+          "Cerrato JM",
+          "Characklis GW",
+          "Childress AE",
+          "DiGiano FA",
+          "Ducoste J",
+          "Edzwald JK",
+          "Grasso D",
+          "Jackson WA",
+          "Linden KG",
+          "Logan BE",
+          "Love NG",
+          "MacKay AA",
+          "Mihelcic JR",
+          "Peters CA",
+          "Randtke SJ",
+          "Rittmann BE",
+          "Rodrigues DF",
+          "Saunders FM",
+          "Tchobanoglous G",
+          "Tobiason JE",
+          "Trotz MA",
+          "Vikesland P",
+          "Weavers LK",
+          "Wiesner MR"
+        ],
+        "doi": "10.1021/acs.est.6c15731",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43193470",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Since January 2025, the United States has rolled back environmental protections built over six decades of bipartisan governance without the scientific and economic evidence that has historically underpinned such decisions. These rollbacks do not eliminate the costs of pollution and climate risk; they shift those costs to households, communities, and taxpayers. They also erode the standards and drivers of innovation that have delivered cleaner air, safer water, and a more resilient economy. As past, current, and incoming presidents of the Association of Environmental Engineering and Science Professors (AEESP), we call for rebuilding the guardrails that made these achievements possible so that the United States can meet future challenges and be a global leader in environmental protection."
+      },
+      {
+        "title": "Ammonia as a Marine Fuel: Trapping NOx Emissions inside the Engine through Selective Noncatalytic Reduction (SNCR).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43193310/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Gao Y",
+          "Zhou X",
+          "Ni W",
+          "Dan S",
+          "Wang N",
+          "Yang W"
+        ],
+        "doi": "10.1021/acs.est.6c10886",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43193310",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ammonia is a promising carbon-free marine fuel, but NOx control remains challenging in two-stroke low-speed ammonia-fueled engines. This study explores an active in-cylinder NOx reduction strategy based on ammonia postinjection through selective noncatalytic reduction (SNCR) across different loads and bore sizes. Following model validation against experimental data, a 500 mm-bore low-speed ammonia-fueled marine engine was selected to elucidate the NOx reduction mechanism. With appropriate postinjection fraction and timing, NOx emissions decrease by approximately 60% with a small indicated thermal efficiency (ITE) penalty, mitigating the ITE-NOx trade-off associated with traditional injection timing tuning. Additionally, NOx reductions remain above 50% across the investigated loads of 50-100%. Across bore diameters of 350-950 mm, larger engines exhibit higher ITE and lower NH3 and N2O emissions but higher NOx emissions. Nevertheless, the strategy remains effective, with appropriately delayed postinjection reducing NOx emissions below the IMO Tier III limits for most configurations. Moreover, further delaying postinjection beyond the effective SNCR region allows the engine-out ANR to be flexibly adjusted toward unity, offering potential for integration with compact downstream SCR systems. These findings demonstrate a promising pathway for NOx control in ammonia-fueled marine engines, supporting the deployment of ammonia fuel in the maritime sector."
+      },
+      {
+        "title": "Illumination Enhances Agricultural Soil HONO Formation through Coupled Microbial Nitrogen Transformation and Abiotic Conversion.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190983/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang G",
+          "Zhang Y",
+          "Yang K",
+          "Wang J",
+          "Pang R",
+          "Li X",
+          "Dong W",
+          "Hu C"
+        ],
+        "doi": "10.1021/acs.est.6c18341",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190983",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Daytime nitrous acid (HONO) emissions from agricultural soils contribute to atmospheric oxidation, yet the mechanisms underlying their enhancement by illumination remain poorly understood. In particular, the potential coupling between microbial nitrogen transformation and subsequent abiotic HONO formation has received limited attention. Here, we investigated this coupling using a stepwise incubation framework. Illumination increased peak HONO emissions to 53.8 μg N kg-1, 1.7-fold those under dark conditions after nitrogen fertilization, while microbial suppression markedly diminished HONO formation. Endogenous extractable hydroxylamine (NH2OH) concentrations were higher under illumination, while direct NH2OH addition generated HONO even in autoclaved soil, with greater formation under illumination than in darkness. Together, these findings support NH2OH as a mechanistic link between microbial precursor availability and subsequent light-associated abiotic HONO formation. Catalase (CAT) treatment and electron paramagnetic resonance (EPR) measurements further supported the involvement of light-associated reactive oxygen species (ROS) chemistry. By contrast, less than 5% of supplied NO2 was converted to HONO, suggesting a limited role for this pathway under the tested conditions. Collectively, our results reveal a coupled biotic-abiotic mechanism through which illumination enhances HONO formation in fertilized agricultural soil."
+      },
+      {
+        "title": "Partitioning Anthropogenic and Natural Contributions to Global Groundwater Arsenic Distribution and Exposure.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190982/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wu R",
+          "Xin Q",
+          "Xiao K",
+          "Xiong J",
+          "Chen T",
+          "Sun Y"
+        ],
+        "doi": "10.1021/acs.est.5c16561",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190982",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Groundwater arsenic contamination poses a global health threat, driven by a combination of natural and anthropogenic factors. Here, we developed two predictive models, a comprehensive model incorporating human activities and natural factors (HA+NAT) and a natural-only model (NAT), to estimate the probability of groundwater arsenic exceeding 10 μg/L. The HA+NAT model exhibited superior performance, yielding higher predicted probabilities in approximately 52% of global land area. Both models identified well-established high-arsenic regions (e.g., the Indus Valley, Ganges-Brahmaputra Delta, and regions of Argentina), but the HA+NAT model further revealed additional high-risk areas (e.g., U.S. Midwest and Central Asia), suggesting that anthropogenic activities can amplify localized groundwater arsenic risks. SHapley Additive exPlanations (SHAP) analysis highlighted climate, topography, and edaphic variables as the dominant global controls on groundwater arsenic distribution, while human-related variables (particularly nitrogen and phosphorus fertilizer use) exerted significant impacts in agricultural regions. Population exposure analysis estimated 142 million people at high risk under the HA+NAT model, compared with 219 million under the NAT model, largely due to reduced predicted risk in South Asia. This study clarifies the spatially heterogeneous impacts of human activities on groundwater arsenic contamination and provides a quantitative framework to inform global groundwater safety and health risk mitigation."
+      },
+      {
+        "title": "Four-Year Field Evidence Reveals Divergent Dose- and Polymer-Dependent Effects of Microplastics on Soil Carbon Fluxes and Storage.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190981/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Ren Y",
+          "Zhang L",
+          "Chen X",
+          "Ren H",
+          "Han Z",
+          "Wang H",
+          "Wang P",
+          "Yang D",
+          "Fu J",
+          "Nangia V",
+          "Zhu S",
+          "Xiong Y",
+          "Liao Y",
+          "Mo F"
+        ],
+        "doi": "10.1021/acs.est.6c10917",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190981",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Long-term field evidence on how microplastics (MPs), especially biodegradable types, affect agricultural soil carbon (C) cycling remains limited. We conducted a four-year field experiment to examine how repeated annual inputs of poly(butylene adipate-co-terephthalate) (PBAT), polyethylene (PE), and polylactic acid (PLA) affect soil C fluxes and storage. MP effects on cropland C cycling depended on polymer type and exposure duration, and did not follow a monotonic dose-response. Relative to controls, MPs reduced cumulative plant-derived carbon (PDC) inputs by 0.12-0.82 Mg C ha-1, with stronger inhibition at higher rates. MPs increased cumulative growing-season CO2-C emissions by 0.44-2.36 Mg C ha-1, with PBAT and PLA exerting stronger effects than PE. Soil organic carbon (SOC) changed modestly, remaining higher under PBAT and PLA than PE. PBAT and PLA triggered larger changes in extracellular enzyme activities. Prolonged exposure elevated oxidative enzyme activities and lowered the hydrolytic-to-oxidative ratio, indicating an enhanced reliance on oxidative organic matter decomposition. Structural equation modeling confirmed polymer-specific pathways connecting PDC inputs, enzymatic activities, respiration, and SOC storage. Challenging the view that biodegradable MPs are safer substitutes, these results highlight that biodegradable polymers can accelerate soil C loss via microbial enzymatic shifts, providing field evidence for MP risk assessments in cropland ecosystems."
+      },
+      {
+        "title": "Carbon Monoxide Unexpectedly Promotes Secondary Organic Aerosol Formation of Limonene Ozonolysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190971/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yan Z",
+          "Wang Y",
+          "Liu J",
+          "Zhang Z",
+          "Liu J",
+          "Chen T",
+          "Yang B",
+          "Jiang J",
+          "Chen K",
+          "Li Z",
+          "Zhang P",
+          "He H"
+        ],
+        "doi": "10.1021/acs.est.6c10978",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190971",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Although monoterpene ozonolysis serves as a significant biogenic source of secondary organic aerosols (SOA), the combined effects of coexisting anthropogenic gaseous pollutants are not yet fully understood. In this study, the ozonolysis of limonene in the presence and absence of carbon monoxide (CO) was investigated via a 30 m3 chamber with a high-resolution time-of-flight aerosol mass spectrometer (HR-TOF-AMS) as the main analytical instrument. The results show that CO significantly enhances SOA formation from limonene ozonolysis under the experimental conditions, which differs from previous reports that CO suppresses the growth of monoterpene-derived SOA. Further molecular characterization and mechanistic exploration reveal that the interaction between CO and the produced OH plays a vital role in enhancing SOA growth. Compared to OH-involved reactions, the OH scavenging effect caused by CO greatly promotes the limonene ozonolysis processes, resulting in the direct accumulation of highly abundant C8-C10 monomeric ozonolysis products, which contain substantial organic acid species (RC(O)OH). Meanwhile, the CO + OH reaction elevates the HO2/RO2 ratio, which in turn leads to a remarkable increase in monomeric organic peroxides (ROOH). The subsequent oligomerizations between Criegee intermediates (CIs) and monomeric products (RC(O)OH and ROOH) are identified as two primary pathways that enhance dimer formation. These findings advance the mechanistic understanding of interactions between CO and SOA precursors, potentially facilitating more accurate assessments of SOA budgets."
+      },
+      {
+        "title": "Cascade Relay of High-Valent Iron-Oxo Species and Hydroxyl Radicals for Efficient Oxidation upon Self-Acidification over Pre-oxidized Iron.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190592/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Lou Z",
+          "Song G",
+          "Wang J",
+          "Zhang X",
+          "Wang D",
+          "Yang S",
+          "Xu X",
+          "Wu C",
+          "Yu J"
+        ],
+        "doi": "10.1021/acs.est.6c13875",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190592",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "While high-valent iron (Fe(IV)═O) preferentially reacts with persistent aromatic pollutants, its cooperation with •OH without external pH regulators, energy input, or staged reactors remains an open challenge. Here, we propose a cascade relay system of Fe(IV)═O and •OH autonomously programmed by the self-acidification of preoxidized zero-valent iron (poZVIbm). The system achieves ring-opening degradation of refractory aromatics, i.e., 4-chlorophenol (4-CP) and sulfamethazine (SMT). Driven by poZVIbm-induced pH adaptability (down to 4.0-4.5), the activation of 200 μM peracetic acid (PAA) initiates with the predominance of Fe(IV)═O (up to 9.5 μM at 2 min), followed by •OH accumulation (up to 54.6 μM at 60 min). This cascade relay system surpasses the benchmarked Fe(IV)═O dominance and •OH dominance in the removal of 4-CP (by 26.7% and 7.5% within 30 min, respectively) and SMT (by 14.1% and 5.2% within 20 min, respectively). The synthesis of poZVIbm is scalable, and its filler shaping is established. Continuous operation of the integrated equipment validates the engineering feasibility of poZVIbm/PAA at 500 L d-1 water treatment level. This work demonstrates an autonomous, reagent- and energy-free temporal decoupling of binary oxidants programmed by the corrosion chemistry of the material itself. It introduces a species-cascading paradigm for deep oxidation of refractory aromatics."
+      },
+      {
+        "title": "Semifield Larvicidal Efficacy and Preliminary Ecotoxicological Assessment of a Microencapsulated Curcumin Formulation under Sunlight.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43190488/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Garbuio M",
+          "Suaide CJ",
+          "Souza M",
+          "Alves Figueiredo-Godoi LM",
+          "Dias LD",
+          "Lima AR",
+          "Bagnato VS"
+        ],
+        "doi": "10.1021/acs.est.6c08825",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43190488",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Vector-borne diseases remain a major global health challenge, while conventional insecticide-based control strategies are increasingly limited by resistance and environmental concerns. Photodynamic inactivation employs light-activated photosensitizers to generate reactive oxygen species that induce oxidative damage and mortality in target organisms. Here, we evaluated the larvicidal efficacy and residual activity of a microencapsulated curcumin formulation against Aedes aegypti larvae under semifield conditions, extending previous laboratory-scale studies toward environmentally relevant conditions. Under natural sunlight in 100 L outdoor tanks, the formulation exhibited larvicidal activity, with 24 h model-estimated LC50 and LC90 values of 2.04 and 4.98 mg Cur/L, respectively, based on nominal curcumin concentrations. In the residual activity assay, a single application resulted in complete larval mortality for up to 20 days, after which mortality progressively declined, reaching 0% on day 45. In parallel, a preliminary ecotoxicological assessment was performed using zebrafish (Danio rerio), onion seeds (Allium cepa), and wax moth larvae (Galleria mellonella). Under the tested conditions, no mortality was observed in D. rerio or G. mellonella, and no statistically significant adverse effects on the evaluated phytotoxicity, cytotoxicity, genotoxicity, or mutagenicity end points were detected in A. cepa. These results support further evaluation of the formulation as a complementary photodynamic approach for Ae. aegypti control under natural sunlight and provide preliminary information on its ecotoxicological profile under the tested conditions."
+      },
+      {
+        "title": "Elemental Tracers of Residential PFAS Contamination Following the 2025 Los Angeles Wildfires.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188810/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhu Y",
+          "Rodrigo AY",
+          "Azimi P",
+          "Routhier E",
+          "Olson CI",
+          "Hu Z",
+          "Sontarp E",
+          "Kim E",
+          "Keshavarz Z",
+          "Healy H",
+          "Olivares CI",
+          "Allen JG",
+          "Thackray CP",
+          "Sunderland EM"
+        ],
+        "doi": "10.1021/acs.est.6c10397",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43188810",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are widespread in urban environments, but effects of wildland-urban interface (WUI) fires on their distribution and mobility are poorly understood. Following the 2025 Los Angeles, USA wildfires, we detected up to 46 out of 57 targeted PFAS in residential areas. Some locations exceeded residential soil screening levels for a few legacy PFAS, but guidelines are not available for most analytes. PFAS enrichment in ash relative to soil from the same households was greater in the burned zones compared to unburned regions, suggesting accelerated precursor transformation in WUI fires. Summed PFAS concentrations in ash spanned 3 orders of magnitude due to variability in one \"ultrashort\" compound (trifluoroacetic acid: TFA). TFA comprised 69-85% of the summed PFAS and reached a peak of 19,000 ng/g in ash. Samples with the highest TFA concentrations had higher organic matter content (Spearman's ρ=0.62 to 0.71), indicating incomplete (lower temperature) combustion and potential thermolysis of diverse fluoropolymers in the urban environment. By contrast, samples enriched in refractory mineral elements had the lowest TFA concentrations, indicating high combustion temperatures (>600 °C) sufficient for partial mineralization (loss) to inorganic fluoride. This study shows WUI fires may transform or mobilize diverse PFAS present in urban environments."
+      },
+      {
+        "title": "Validating the Lower Fouling Potential of Semi-closed Reverse Osmosis for Retrofitting Single-Stage Reverse Osmosis Seawater Desalination via a Module-Scale-Modeling-Guided Experimental Framework.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188809/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Xiao Y",
+          "Li D",
+          "Mo Z",
+          "Fane AG",
+          "She Q"
+        ],
+        "doi": "10.1021/acs.est.6c12650",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43188809",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Semi-closed reverse osmosis (SCRO) is an emerging low-energy and flexible desalination system. This study aims to develop a module-scale-modeling guided experimental framework to validate whether SCRO can achieve an additional advantage of lower fouling tendency, not only energy savings, when retrofitting conventional single-stage reverse osmosis (SSRO). First, a finite-difference model resolved the axial distributions of local water flux, cross-flow velocity, and feed concentration along the membrane module in SSRO and SCRO under the same system water flux and recovery. Then, the model-resolved information was used to guide the definition of the operating parameters for lab-scale fouling tests at representative locations along the membrane module. Experimental results demonstrated that SCRO consistently outperformed SSRO, delivering a more uniform flux distribution and a lower module-averaged flux decline. Mechanistic analysis revealed two fouling regimes: upstream fouling governed by water permeation flux, and downstream resistance controlled by sustained concentration exposure. SCRO's redistributed flux and cross-flow velocity suppressed upstream concentration polarization and fouling. The cyclic concentration alternation in SCRO limited the downstream resistance amplification that dominates SSRO─an advantage that flux redistribution alone could not achieve. These results demonstrate that SCRO, validated through this model-guided experimental method, offers superior fouling resilience for retrofitting conventional SSRO desalination."
+      },
+      {
+        "title": "Molecular Fingerprint-Based Toxicity Prediction for Nitrogen-Containing Heterocyclic Compounds.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188808/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Liang X",
+          "Xie Y",
+          "Peng X",
+          "Lu G",
+          "Chen D"
+        ],
+        "doi": "10.1021/acs.est.6c09132",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43188808",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Nitrogen-containing heterocyclic compounds (NHCs) and their transformation products are widely present in aquatic environments. However, risk assessments of NHCs are often restricted by insufficient reference standards for accurate identification and limited toxicity data. To address this challenge, our study developed a machine learning-driven strategy to predict the toxicity of NHCs and their transformation products based on structure-derived molecular fingerprints (for model development) and molecular fingerprints derived from high-resolution mass spectrometry (HRMS) spectra (for toxicity prediction). The model was developed based on an experimentally measured toxicity database of 108 NHCs towardVibrio fischeri, a marine bacterial species for ecotoxicity assessment. The best-performing model (referred to as NHCs-MSTox) was developed with support vector regression with a radial basis function kernel (SVR), achieving a root-mean-square error (RMSE) of 0.214 for the prediction of half-maximal effective concentrations. The applicability of NHCs-MSTox for toxicity prediction was further validated using NHCs detected in medical wastewater and transformation products of carbamazepine (CBZ) and sulfadiazine (SDZ) generated during UV/H2O2 oxidation. The coupling of structural identification and toxicity prediction enables NHCs-MSTox to become an efficient strategy that supports ecological risk assessment of unknown NHCs or their transformation products."
+      },
+      {
+        "title": "Microplastics on the Southwestern Atlantic Shelf: Hotspots and Transport along a 3000 km Latitudinal Track.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43188414/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Corradini R",
+          "Villafañe AB",
+          "Gonella FM",
+          "Bray RL",
+          "Isobe A",
+          "Menéndez MC",
+          "Rodríguez Pirani LS",
+          "Picone AL",
+          "Vitale AJ",
+          "Pozo K",
+          "Arias AH"
+        ],
+        "doi": "10.1021/acs.est.6c10848",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43188414",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastics (MPs) are widely distributed across marine ecosystems, yet the processes governing their spatial distribution and aggregation remain poorly understood, particularly in the Southwestern Atlantic Shelf (SWAS). This study is the first large-scale (∼3000 km) survey integrating continuous oceanographic observations, field measurements of MP concentrations, spatial hotspot analysis, transport modeling, and Raman spectroscopy across the Argentine Continental Shelf. A total of 4295 MPs were recorded across 38 sampling stations, with concentrations ranging from 1300 to 31,400 MPs m-3 (mean 14,600 ± 7900 MPs m-3). MP hotspots were identified in the northern sector and a coldspot in the southernmost sector. Generalized additive models revealed strong spatial structuring of MP hotspot intensity. Fibers dominated the MP assemblage, and Raman spectroscopy identified several polymers and pigment-associated particles, including polypropylene, polyethylene, and pigment violet 23. Comparison with a regional transport model revealed broad agreement between observed and predicted accumulation patterns. These results suggest that MP distribution across the SWAS is influenced not only by source inputs but also by large-scale transport pathways and retention processes operating across the continental shelf. This integrative approach provides new insights into the large-scale drivers of MP distribution across one of the largest continental shelf systems of the Southern Hemisphere."
+      },
+      {
+        "title": "Molecular Basis for Species-Specific 8:2 Fluorotelomer Alcohol Metabolism in Livestock: Divergent CYP450 Pathways Dictate Differential Metabolite Profiles.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43187566/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Chen M",
+          "Chen Z",
+          "Xu J",
+          "Liang Z",
+          "Peng C",
+          "Chen D",
+          "Xie S"
+        ],
+        "doi": "10.1021/acs.est.6c08292",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43187566",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "8:2 Fluorotelomer alcohol (8:2 FTOH), a widespread livestock per- and polyfluoroalkyl substances (PFASs), produces more persistent and toxic metabolites with marked species-specific metabolic divergence, raising potential concerns for animal welfare and human health through food chain transmission. Yet the underlying molecular basis remains incompletely understood. This study investigates the species-specific metabolism of 8:2 FTOH in swine and chickens using hepatic microsomal assays, enzyme kinetics, recombinant CYP450 isoforms, molecular docking, and site-directed mutagenesis. Our data indicate that chickens metabolize 8:2 FTOH more rapidly (2.16-fold higher intrinsic clearance) than swine, with metabolite profiles suggesting distinct pathway preferences: the chicken profile was suggestive of proposed α-oxidation, producing short-chain perfluorocarboxylic acids (PFCAs, C5-C6) and perfluorononanoic acid (PFNA, C9), whereas the swine profile was suggestive of proposed β-oxidation, yielding higher levels of intermediate metabolites and long-chain PFCAs (C7-C8). Inhibitor screening and recombinant enzyme studies suggested that CYP1A1 is the major isoform in swine, whereas CYP2C8 is in chickens. Structural analysis and mutagenesis further suggested that Arg100 in chicken CYP2C8 may form a multipoint hydrogen-bonding network with 8:2 FTOH, potentially contributing to superior substrate affinity and catalytic efficiency, and this interaction is associated with the proposed α-oxidation preference. These in vitro findings provide insights into the molecular basis for interspecies metabolic divergence and may contribute to a molecular framework for future species-specific risk assessments for fluorotelomer alcohols in different animals."
+      },
+      {
+        "title": "Beyond Solvent Selection: A Multidimensional Quantitative Assessment for Greening the Fine Chemical Industry.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43187554/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Feng C",
+          "Xiong W",
+          "Zhou X",
+          "Gao H",
+          "Wan S",
+          "Ji T",
+          "Lam CP",
+          "Tian J",
+          "Chen L"
+        ],
+        "doi": "10.1021/acs.est.6c10224",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43187554",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Organic solvents are indispensable to fine chemical manufacturing and strongly influence its environmental, health, and safety performance, making them critical targets for coordinated pollution and carbon mitigation. However, existing studies lack an integrated framework for assessing solvent-related VOCs-CO2 comitigation, industrial feasibility, and underlying mechanisms. To address these gaps, this study develops a multidimensional quantitative framework extending from solvent-level screening to product-level assessment. Applied to pharmaceutical and agrochemical manufacturing, the framework integrates a 12-indicator Intrinsic VOCs Sensitivity Index (IVSI) with life-cycle greenhouse gas emissions, process operational risks, and regulatory compliance. The key findings are as follows. (1) Diethyl ether, dichloromethane, methyl tert-butyl ether, n-butylamine, and tetrahydrofuran exhibited the highest IVSI values. (2) Priority solvents differed between sectors, and life-cycle assessment further shifted mitigation priorities. (3) Product-level assessments showed that carbon-pollution risks, process safety risks, and regulatory priorities did not necessarily vary in parallel, underscoring the need for product-specific strategies. (4) Molecular-structure analysis further showed that macrolide pharmaceuticals generally rely on solvents with high basicity and high polarity, resulting in greater contributions to product carbon footprints, whereas agrochemicals containing chlorinated aromatic structures predominantly use low-basicity solvents and exhibit more pronounced VOCs-related impacts. This framework provides a systematic basis for greener fine chemical manufacturing."
+      },
+      {
+        "title": "Coupled Heterotrophic-Autotrophic Denitrification Promotes Phosphorus Removal in Pyrite-Based Stormwater Bioretention Systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43187446/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Xu M",
+          "Zhi Y",
+          "Kong Z",
+          "Xu B",
+          "Chai H"
+        ],
+        "doi": "10.1021/acs.est.6c14516",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43187446",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Iron-mediated phosphorus (P) precipitation and adsorption onto iron (oxyhydr)oxides are important P removal pathways in iron-rich environments. However, how microbial denitrification pathways regulate these processes in stormwater bioretention systems remains poorly understood. Here we demonstrate how coupled heterotrophic-autotrophic denitrification enhances P removal in pyrite-based bioretention systems planted with Carex appressa or Chlorophytum chinense. Over 210 days, we monitored coupled P-N-S-Fe transformations, microbial communities, and functional gene abundances in three column systems. Results show that during rainfall, heterotrophic denitrification in the biochar layer, fueled by plant-derived carbon, generates alkalinity (OH-). This OH- flux, together with S2--driven autotrophic denitrification that consumes H+ in the underlying pyrite layer, promotes the formation and stability of FePO4 and Fen(OH)m·(PO4)x precipitates. During dry periods, dissimilatory sulfate reduction supplies OH- and S2-, which are subsequently oxidized during rainfall to sustain Fe-P precipitation. The Carex appressa-planted system showed superior P removal through direct plant uptake and enhanced precipitation. These findings reveal how spatially coupled heterotrophic and autotrophic denitrification regulates pH and Fe-S cycling to promote sustained P removal in pyrite-based stormwater bioretention systems."
+      },
+      {
+        "title": "Moderate Dietary Shifts as a Key Lever for Achieving Net-Zero Pork Production in China.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43185894/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhang L",
+          "Feng L",
+          "Yang Y",
+          "Zhuang M"
+        ],
+        "doi": "10.1021/acs.est.6c10669",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43185894",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Livestock systems are a major source of greenhouse gas emissions yet remain among the most difficult sectors to decarbonize due to inherent biological constraints. Existing mitigation strategies largely focus on technological improvements along the production chain, but their effectiveness is increasingly offset by demand-driven expansion. Here, we develop an integrated framework linking technological mitigation, dietary shifts, and land-based carbon removal to evaluate pathways toward carbon neutrality in China's pork system. We show that technological improvements can reduce emission intensity by up to 17.3% but are insufficient to offset projected demand growth. In contrast, dietary shifts reduce pork demand and release substantial areas of feed cropland. Repurposing this spared land for carbon sequestration via afforestation or bioenergy with carbon capture and storage (BECCS) emerges as the dominant pathway for achieving net-zero emissions. Net-zero can be achieved with dietary adoption rates ranging from 8.7 to 59.8%, depending on land-use strategies, while full adoption enables net-negative emissions reaching -513.5 Tg CO2e. These findings reveal a previously underappreciated mechanism in livestock decarbonization: demand-induced land reallocation enables large-scale carbon removal that can offset residual emissions. This \"land-for-carbon\" pathway provides a scalable strategy for transforming livestock systems from emission sources into carbon sinks, with broad implications for global food-system sustainability."
+      },
+      {
+        "title": "Nanoscale Zerovalent Iron Engineers the Rhizosphere Microenvironment for Sustainable Hydroponic Production.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43184665/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Chen L",
+          "Fan H",
+          "Cao Y",
+          "Liu X",
+          "Xue Y",
+          "Tang Y",
+          "Zhang S",
+          "Ai W",
+          "Zhang L",
+          "Mao R",
+          "Hu X",
+          "Tang C",
+          "Bian Q"
+        ],
+        "doi": "10.1021/acs.est.6c16267",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43184665",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Iron (Fe) is an essential plant micronutrient, yet conventional hydroponic iron fertilizers (FeSO4, EDTA-Fe) suffer from low bioavailability, requiring excessive application, persistent chelating agents, and uncontrolled acidification that necessitates repeated pH adjustment as well as solution replacement. Inspired by the potential of nanomaterials in addressing agricultural challenges, nanoscale zerovalent iron (nZVI) is shown to support an intervention-free hydroponic lettuce cycle by engineering a self-buffering rhizosphere microenvironment. Harnessing its core-shell structure and redox activity, nZVI stabilizes solution pH through controlled corrosion while sustaining Fe2+ release at 2-3 mg/L to match plant demand. Beyond conventional ion uptake, particles enter root vascular tissues without translocating to shoots, thereby establishing a complementary delivery pathway. Time-resolved evidence further reveals that corrosion, root exudation, and microbial succession mature into a closed tripartite feedback in which corrosion regulates pH along with Fe2+, exudates promote corrosion while feeding microbes, and plant-growth-promoting rhizobacteria become selectively enriched. These synergistic effects drive a 6.68-fold increase in iron absorption efficiency alongside 3.49-11.98-fold greater macronutrient uptake, boosting yield and quality. The regimen remains effective across crop species, with tomato cultivation extending to nearly three months, while lower fertilizer and water use offer a resource-efficient route to sustainable hydroponic production."
+      },
+      {
+        "title": "From Dry Fields to Empty Plates: Tracing Drought Exposure across European Agriculture Supply Chains.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183199/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Barre FI",
+          "Gaona J",
+          "Hertwich E",
+          "Strømman A",
+          "Moran DD"
+        ],
+        "doi": "10.1021/acs.est.6c08935",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183199",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Climate change is expected to intensify the frequency and severity of droughts across Europe, jeopardizing agricultural production and food systems. As drought severity can range widely within one country, supply chain risk modelling must capture subnational production and export specialization to accurately link drought scenarios and observations with the consumers at risk. This study does that by developing a subnational (NUTS-2) version of the national Food and Agriculture Biomass Input-Output (FABIO) model. We assess how food commodities are exposed to the 2018 Northern Europe drought, tracing drought-exposed crop production (drought conditions measured by the EUMETSAT ASCAT instruments aboard the ESA MetOp satellites) through interregional trade to final demand. We show drought events can affect distant regions, as trade redistributes risk among regions. National models can significantly mask regional differences, showing artificially homogeneous drought exposure. These findings demonstrate the importance of high-resolution trade models for identifying vulnerable supply chains and informing climate adaptation strategies in European food systems."
+      },
+      {
+        "title": "Differential Homeostatic Responses of Cyanobacteria and Algae to Acetylacetone.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183193/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Peng P",
+          "Zhou L",
+          "Yilimulati M",
+          "Xu J",
+          "Song C",
+          "Wei K",
+          "Guo Y",
+          "Chen S",
+          "Zhang S"
+        ],
+        "doi": "10.1021/acs.est.6c12510",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183193",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Selective chemical control of harmful cyanobacteria is limited by an incomplete understanding of why different phototrophs exhibit divergent responses to chemical stress. Here, we used acetylacetone (AA), a nonoxidative chemical stressor, to compare two representative cyanobacteria and one eukaryotic alga at species-specific inhibitory concentrations. All three species exhibited an early perturbation of photosynthetic energy metabolism, followed by markedly divergent cellular responses. Despite their similar cellular architecture, the bloom-forming cyanobacterium Microcystis aeruginosa failed to restore photosynthetic function and progressed toward metabolic collapse and structural disintegration, whereas the model cyanobacterium Synechocystis sp. activated adaptive remodeling and largely preserved cellular integrity. The eukaryotic alga Chlamydomonas reinhardtii exhibited greater physiological buffering, accompanied by proteostatic responses. These findings reveal distinct cellular response trajectories to chemical stress across phototrophs and suggest that differences in homeostatic responses contribute to species-specific chemical sensitivity. This understanding provides insights into the development of more ecologically selective strategies for cyanobacterial bloom control."
+      },
+      {
+        "title": "Microplastics Regulate Oxic Methane Production in Small Reservoirs via Algal Metabolism and DOM Dynamics.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183135/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhao Z",
+          "Shi Y",
+          "Kong Q",
+          "Zhao Z",
+          "Yao X",
+          "Xu C",
+          "Zhang L",
+          "Zhang J"
+        ],
+        "doi": "10.1021/acs.est.6c06483",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183135",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Algal-driven oxic methane (CH4) production (AOMP) has been increasingly recognized as a key mechanism underlying the \"methane paradox\" in freshwater environments. Small water bodies, which are widely distributed and often located in densely populated regions, are emerging as potential CH4 hotspots due to their high per-unit-area emissions and vulnerability to anthropogenic disturbances, including microplastic (MP) pollution and eutrophication. Despite the frequent co-occurrence of MPs and phytoplankton in these systems, whether and how MPs influence AOMP remains poorly understood. Here, we integrated seasonal field investigations across multiple small reservoirs with lab-scale incubation experiments. Field data revealed that CH4 supersaturation in oxic waters was related to MP abundance, algal photosynthetic activity, and dissolved organic matter (DOM) composition. Incubation of raw water coupled with 13C tracing confirmed that CH4 originated from light-dependent algal metabolism. Algal culture experiments (Microcystis aeruginosa and Chlorella sp.) showed that degradable (polylactic acid, PLA) and nondegradable (polyvinyl chloride, PVC) MPs enhanced AOMP by 29.05% to 54.64%. Mechanistically, PLA may promote sustained CH4 production by stimulating algal growth and enzymatic metabolism, whereas PVC potentially induces rapid CH4 release via oxidative stress and reactive oxygen species (ROS)-mediated degradation of intracellular and extracellular organic matter. These findings highlight the importance of small reservoirs as overlooked CH4 emission hotspots and underscore the need to account for MP pollution and its indirect effects when assessing carbon cycling and greenhouse gas emissions in freshwater ecosystems."
+      },
+      {
+        "title": "Interfacial Proton Drives Interspecies Electron Transfer for Efficient Anaerobic Digestion and Methanogenesis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183134/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Ma S",
+          "Zu J",
+          "Liao M",
+          "Sun H",
+          "Zhang H",
+          "Pei H",
+          "Yao Y",
+          "Li H",
+          "Li M",
+          "Zhang L"
+        ],
+        "doi": "10.1021/acs.est.6c10172",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183134",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Interspecies electron transfer is a cornerstone microbial process with critical applications in bioenergy, environmental remediation, and biogeochemical cycling. However, its efficiency in anaerobic digestion is significantly constrained by either the diffusive limitations of hydrogen or the high metabolic cost of direct electron transfer scenarios. Here, we introduce an interfacial proton-driven interspecies electron transfer (IPDIET) strategy that enhances material-facilitated DIET through proton regulation at the material-microbe interface. By grafting a silicate layer onto nanoscale zerovalent iron (nZVI), we create a proton-rich surface (PR-nZVI) that significantly enhances methanogenesis in both synthetic and real wastewaters. We demonstrate that the silicate layer acts as a proton capacitor, amplifying interfacial proton activity by 6.3-fold and suppressing hydrogen evolution. The silicate-modified interface facilitates cytochrome reduction, consistent with a Redox-Bohr contribution whereby protonation of groups near the heme center positively shifts its midpoint potential, enhancing the thermodynamic driving force for electron acceptance and contributing to enhanced electron transfer and methanogenesis. By establishing interfacial proton enrichment as a tunable control point, this work offers a generalizable strategy for facilitating microbial electron transfer and scalable bioenergy recovery."
+      },
+      {
+        "title": "Developmental Priming Increases Copper-Tolerance in a Model Fish Species via Epigenetic- and Microbiome-Mediated Mechanisms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183045/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Uren Webster TM",
+          "Laing LV",
+          "Onime J",
+          "Littler H",
+          "McFarling RJ",
+          "Paris JR",
+          "Fitzgerald JA",
+          "Lange A",
+          "Farbos A",
+          "Moore K",
+          "Hitchings MD",
+          "van Aerle R",
+          "Bury NR",
+          "Santos EM"
+        ],
+        "doi": "10.1021/acs.est.6c09655",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183045",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The capacity of natural populations to rapidly develop tolerance to chemical stressors is likely a key determinant of their resilience in polluted aquatic ecosystems. We examined whether early life priming enhances life-long copper-tolerance in a model fish species via developmental plasticity. Stickleback (Gasterosteus aculeatus) embryos were pre-exposed to a low, and environmentally relevant, concentration of copper (10 μg/L) during early development, reared in clean water for nine months alongside a control group, and then exposed to copper (0, 10, and 20 μg/L) for 96 h as adults. Priming markedly reduced evidence of copper-toxicity in adult gills at the transcriptional level (including reduced cellular stress response (CSR) and disruption of ion-homeostasis) and increased inducibility of the metal-binding protein, metallothionein. In parallel, we identified epigenetic and microbiome-mediated mechanisms likely contributing to this tolerance. Pre-exposure induced persistent DNA methylation changes, consistent with priming of CSR and ion-homeostasis pathways. We identified enhanced copper-tolerance in the gill microbiota of primed fish that likely also contributed to host tolerance. Together, these findings demonstrate chemically induced developmental plasticity in animals and highlight how microbiome-epigenetic responses could promote rapid and persistent resilience to pollution."
+      },
+      {
+        "title": "Atmospheric Trade-Offs of Combustible-to-Noncombustible Material Transitions in Wildfire-Prone Communities.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43183043/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Li H",
+          "Lundberg A"
+        ],
+        "doi": "10.1021/acs.est.6c06656",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43183043",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fire-resistant building codes in wildland-urban interface (WUI) regions mandate noncombustible materials that reduce fire emissions but carry higher embodied carbon from energy-intensive manufacturing. No existing framework evaluates both sides on the basis of a common basis. In this work, we develop a crossover framework that compares the embodied carbon of three reference single-family homes, spanning conventional wood frame, fire-resistant wood frame, and concrete masonry unit (CMU) construction in California, against the fire emissions avoided by each design across three damage scenarios and two combustion modes. Fire emissions are calculated for six pollutant species using published emission factors applied to structure-resolved combustible inventories supplemented by room-level indoor content estimates. We find that the fire-resistant wood-frame design carries essentially no embodied carbon penalty relative to conventional construction (218 versus 220 kg of CO2e/m2), making it atmospherically favorable at any nonzero fire probability. The CMU design carries a 76 kg CO2e/m2 penalty that is recovered only when the 50-year cumulative fire probability reaches 40% to 50%, well above the 5% to 14% typical of U.S. WUI communities. Material substitution effectively reduces CO2e and PM2.5 emissions from structure fires but provides negligible relief for HCl and HCN, which are dominated by indoor contents regardless of the structural design."
+      },
+      {
+        "title": "Polymer Bridging Drives the Enhanced Reattachment of Biofilm-Dispersed Bacteria on Poly(vinyl chloride) Surfaces.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43182786/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jing X",
+          "Wu Y",
+          "Li Z",
+          "Chen P",
+          "Lyu C",
+          "Ye L",
+          "Zhang R",
+          "Cai P",
+          "Liu Y"
+        ],
+        "doi": "10.1021/acs.est.6c07161",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43182786",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastics provide surfaces for microbial colonization and may facilitate the persistence and transport of bacterial pathogens in the environment. Although the adhesion of planktonic bacteria to microplastic surfaces has been widely studied, the attachment behavior of biofilm-derived cells, which represent the predominant microbial lifestyle, remains poorly understood. In this study, we investigated the reattachment dynamics of Pseudomonas aeruginosa PAO1 cells dispersed from biofilms through enzymatic, mechanical, and chemical treatments, using poly(vinyl chloride) (PVC) as a model plastic surface. Our results show that mechanically and chemically dispersed cells exhibit higher attachment to PVC surfaces, whereas enzymatically dispersed cells show lower surface cell densities. Quartz crystal microbalance with dissipation monitoring (QCM-D) measurements indicate that an increased interfacial contact area between bacteria and PVC surfaces enhances attachment. Atomic force microscopy (AFM) measurements reveal that stronger adhesion energy strengthens cell binding and is closely correlated with extracellular polysaccharide content. Analyses based on the extended Derjaguin-Landau-Verwey-Overbeek (EDLVO) and polymer-mediated steric models further suggest that polymer bridging is a major contributor to bacterial attachment to PVC surfaces. This interpretation is further supported by the polysaccharide-deficient mutant, which exhibited significantly lower adhesion forces and energies, consistent with its substantially reduced attachment relative to wild-type cells. These findings provide mechanistic proof-of-concept evidence for the reattachment of biofilm-dispersed cells to microplastic surfaces and highlight the potential role of extracellular biopolymers in mediating bacteria-microplastic interactions."
+      },
+      {
+        "title": "Screening of PFAS Groundwater Contamination Sources across Six European Countries Using Toxicity Weighting and Machine Learning.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43182772/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Scaggiante G",
+          "Zingaretti D",
+          "Verginelli I"
+        ],
+        "doi": "10.1021/acs.est.6c09126",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43182772",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substance (PFAS) contamination is widespread in European water bodies, yet the main sources affecting groundwater remain poorly understood. This study developed two interpretable machine-learning models, random forest (RF) and extreme gradient boosting (XGB), to screen PFAS contamination sources of concern across Belgium, Denmark, France, Germany, Italy, and the United Kingdom. The analysis combined 7303 potential PFAS sources, 261,919 groundwater measurements collected between 2014 and 2024, and data on 117 PFAS compounds from the PFAS Data Hub of the French National Centre for Scientific Research (Centre national de la recherche scientifique (CNRS)). PFAS mixture toxicity was assessed using the relative potency factor (RPF) approach. A total of 117 predictor variables, including air pollution, climate, socioeconomic, soil and land use, and contextual factors, were considered. RF showed the best performance, with an area under the receiver operating characteristic curve (AUC) of 0.943. A total of 989 unmonitored sources were classified as of concern, as the RF predicted a high probability of exceeding the 4.4 ng/L PFOA-equivalent threshold. When combined with monitored sources showing threshold exceedance, a total of 3558 potential PFAS sources of concern were identified, corresponding to 49% of all sources across the study area. Similar results were obtained when applying the criteria established by the new EU Directive 2026/805, although the RPF approach was slightly more conservative because of its broader PFAS coverage and toxicity weighting. Sources of concern were identified across all facility types and countries, suggesting that PFAS impacts are more widespread than those currently reflected by monitoring programs."
+      },
+      {
+        "title": "Dual-Sink Microplastic Capture from Complex Waters via a Transferable Chitosan/Pore-Wall Interface.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43182771/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Bi T",
+          "Chen L",
+          "Qi L",
+          "Huang J",
+          "Liu A",
+          "Chen C"
+        ],
+        "doi": "10.1021/acs.est.6c15810",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43182771",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sustained micro(nano)plastic (MNP) remediation requires efficient particle capture, resistance to secondary release, and management of the resulting solids. Here, we establish a transferable and renewable chitosan-defined pore-wall interface that enables dual-sink capture by coupling bulk flocculation and settling with pore-wall immobilization. Time-resolved mass partitioning reveals that pore-wall capture continues after bulk-floc accumulation approaches a plateau, extending clarification into sustained removal. Scaffold integration further suppresses particle remobilization by more than an order of magnitude relative to dose-matched free chitosan under the same ultrasonic challenge and lowers aqueous release of particle-associated organic contaminants. On delignified Nanowood, a deposited chitosan loading of only 1.4 mg g-1 enables total polystyrene (PS) removal capacities up to 2392.5 mg g-1 and efficiencies up to 99.8%, with effective capture also demonstrated for diverse MNPs, in real-water matrices, and under fixed-bed operation. Applying the same interface to chemically distinct porous supports increases removal capacities by up to 196-fold relative to their uncoated counterparts, extending the capture strategy beyond Nanowood. Interface renewal through ultrasonic washing and chitosan recoating sustains capture over ten reuse cycles, while recovered PS and PS-loaded biomass are converted into films and composite boards, respectively. By linking biomass valorization with sustained water purification and material recovery, this work advances an integrated approach to microplastic pollution control and resource circularity."
+      },
+      {
+        "title": "3D-Bioprinted Living Hydrogel Constructs Create Anaerobic Microniches to Enable Photobiological Hydrogen Production under Aerobic Conditions.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43180991/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Tian Z",
+          "Zhang J",
+          "Zhang M",
+          "Lan J",
+          "Yang X",
+          "Logan BE",
+          "Zhu X"
+        ],
+        "doi": "10.1021/acs.est.6c11919",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43180991",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Although purple nonsulfur bacteria present a promising approach for simultaneous wastewater treatment and photobiological hydrogen production, the hydrogen production process is constrained by the oxygen sensitivity of nitrogenase enzymes, which require strictly anaerobic conditions that are highly challenging to maintain in open wastewater treatment environments. Here, we overcame this challenge by 3D-bioprinting spatially organized living hydrogel constructs (LHCs) to decouple the internal microenvironment from bulk environmental constraints, enabling efficient anaerobic photobiological hydrogen production from real wastewater under aerobic external operating conditions. As a result, LHCs increased the hydrogen production rate 55-fold compared with liquid cultures, while maintaining robust long-term stability during operation with real wastewater. Theoretical modeling, encompassing oxygen diffusion and optical ray-tracing analyses, validated the mechanisms of localized oxygen transfer limitations and enhanced light harvesting within the engineered LHCs. Transcriptomic analyses further revealed the upregulation of nitrogenase and light-reaction genes, indicating that microenvironmental remodeling driven by physical design redirects microbial metabolic flux toward hydrogen production. Collectively, this study establishes a paradigm in which macroscopic physical design impacts microscopic metabolic states, providing a generalizable framework for overcoming the oxygen impact paradox in sustainable wastewater valorization."
+      },
+      {
+        "title": "Hybrid Artificial Intelligence Reduces Intercity Disparities in Operational Ozone Forecasting.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43180979/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhu M",
+          "Cao W",
+          "Zhang S",
+          "Ding J",
+          "Zhao Y",
+          "Wu L",
+          "Wang Z"
+        ],
+        "doi": "10.1021/acs.est.6c13062",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43180979",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Timely ozone forecasts are essential for effective urban responses to pollution episodes, yet regional forecasting systems often perform unevenly across cities. Multimodel ensembles can improve forecast robustness, but effectively exploiting heterogeneous model information remains challenging when individual models represent atmospheric evolution differently. Here we developed an adaptive hybrid artificial intelligence framework that learns a unified representation of both regional and city-specific ozone evolution. The framework dynamically integrates information from four operational chemical transport models (CTMs) across space and forecast lead times through a mixture-of-attention mechanism, with observations from 5,257 stations providing information on local ozone conditions. Applied to 72-h forecasts for 38 cities in northern China, the framework reduced regional root-mean-square error (RMSE) by 29.8% and narrowed the intercity RMSE range by 57.7% relative to the multi-CTM ensemble mean. We found that, within cities and at comparable lead times and ozone levels, the hybrid model attenuated forecast-error amplification as CTM predictions diverged, indicating enhanced robustness to CTM disagreement. Model diagnostics revealed shared regional learning with nonuniform treatment of cities: the network drew on regional chemical information encoded in distinct CTM-specific representations and wind-field information associated with regional ozone transport, while adjusting its use of recent ozone observations in a manner consistent with recurrent city-specific diurnal CTM biases. Such hybridization provides a scalable route to more reliable city-level ozone early warning that supports short-term urban adaptation."
+      },
+      {
+        "title": "Extracellular Electron Transfer Coupled with Thiosulfate Metabolism Enables Selective Lithium Leaching from Spent Lithium-Ion Battery.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43173161/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Chen W",
+          "Zhang J",
+          "Chen G",
+          "Gao H",
+          "Zhao F",
+          "Xiao Y"
+        ],
+        "doi": "10.1021/acs.est.6c14810",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43173161",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Dissimilatory metal-reducing bacteria can promote Li leaching from lithium-ion batteries through extracellular electron transfer (EET) under mild conditions, yet limited efficiency and transition-metal co-leaching hinder practical application. Here, we show that thiosulfate enhances selective Li bioleaching from spent NCM622 by S. oneidensis MR-1. After 5 days, Li leaching increased from 7.00% to 71.37%, whereas Ni, Co, and Mn leaching remained below 3.2%. Genetic analyses supported the involvement of EET pathways and thiosulfate respiration in Li release, with only 15.67% Li leaching observed in a mutant that was deficient in thiosulfate reduction. Meanwhile, the results of XPS, TOF-SIMS, and elemental mapping are consistent with the association of reduced sulfur species with transition metals. Physiological and transcriptomic analyses further revealed changes in the cellular redox state, energy metabolism, and expression of genes involved in respiratory electron transfer, which may be associated with enhanced EET activity. Under optimized conditions, Li leaching reached 96.87% with minimal transition-metal solubilization. These results support a mechanistic model involving EET-associated NCM622 transformation and sulfur-associated transition-metal retention in the solid phase, highlighting the potential of thiosulfate-assisted bioleaching for selective Li recovery and controlled metal partitioning."
+      },
+      {
+        "title": "Accounting for Uncertainty in Biodegradation Rate Constants during Persistence Assessment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43173136/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Tian R",
+          "Fenner K",
+          "Weir LM",
+          "Posselt M",
+          "McLachlan MS"
+        ],
+        "doi": "10.1021/acs.est.6c12688",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43173136",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Persistence assessment of a chemical is critical to understanding its environmental fate, exposure, and reversibility of exposure. Compared to other types of environmental degradation, biodegradation is generally recognized as the most important degradation process controlling the environmental persistence of chemicals. However, considerable spatial and temporal variability in biodegradation rates has been observed across aquatic ecosystems, which is likely to have consequences for persistence assessment. Yet, there is no systematic evaluation of the consequences of such uncertainty, especially not using environmentally relevant data. In the present study, we compiled a comprehensive dataset of 1656 biodegradation rate constants for 62 chemicals, measured in 38 modified OECD 309 tests for European and Australian aquatic ecosystems (sites), and estimated the mean log rate constant by randomly selecting sites from the dataset. The results showed that the uncertainty in the estimates of both the absolute mean log rate constants and the rank orders of individual chemicals was significantly influenced by the number of measurement sites included. Persistence classification was simulated by comparing the mean log rate constants with six different P-thresholds. The uncertainty in persistence classification decreased with increasing dataset size, whereas differences in uncertainty between threshold-based and rank-based classification approaches remained comparatively small. According to our unprecedentedly large and consistent dataset of biodegradation rate constants, testing of six sites reduced the zone of high misclassification uncertainty to ±0.3 log units around the P-threshold."
+      },
+      {
+        "title": "Initial Phase State and Chemical Characteristics of Inorganic-Organic Mixed Particles Simultaneously Affect Heterogeneous Uptake of Dimethylamine.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43172884/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Liang Y",
+          "Chen SX",
+          "Chu Y",
+          "Gen M",
+          "Chan MN",
+          "Lai D",
+          "Tian X",
+          "Chen Z",
+          "Gao Y",
+          "Chan CK",
+          "Hoi KI",
+          "Mok KM",
+          "Li YJ"
+        ],
+        "doi": "10.1021/acs.est.6c10642",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43172884",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Ambient relative humidity (RH) variations regulate particle phase state (e.g., viscosity) and chemical characteristics (e.g., acidity), whose combined effects on reactive uptake are seldom explored. Herein, we probed reactive uptake of dimethylamine (DMA) by particle types differing in viscosity and acidity, with ammonium sulfate (AS) and its mixtures with sucrose (SUC), citric acid (CA), and oxalic acid (OA), respectively. At the same RH, the observed uptake coefficients (γobs) of solid AS were ten times lower than that of its liquid counterpart, consistent with previous studies. The lowest γobs of (1.37 ± 0.03) × 10-4 for AS-OA could be attributed to gel-like formation by OA, in which an interesting phase transition was also observed at the beginning of DMA uptake. The viscosity effect was suggested to offset the acidity enhancement to some extent, not only by mixing with OA but also with CA. The nonreactive but viscous SUC also led to lower γobs due to known diffusion limitations. Our results reveal the interplay of phase state and chemical characteristics on reactive uptake, offering new insights for modeling heterogeneous reactions of aerosol particles."
+      },
+      {
+        "title": "The Detectability of Global HFC Breaches under the Kigali Amendment Using a One-Dimensional Model.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43172677/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wozniak MC",
+          "Bourguet S",
+          "Beezley C",
+          "Lickley M"
+        ],
+        "doi": "10.1021/acs.est.6c03798",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43172677",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Hydrofluorocarbons (HFCs) are synthetic compounds used as replacements for ozone-depleting chlorofluorocarbons and hydrochlorofluorocarbons. Although HFCs do not directly deplete stratospheric ozone, they are potent greenhouse gases controlled by the Kigali Amendment (KA) to the Montreal Protocol. While atmospheric inverse modeling can provide checks on country-level HFC reporting, rising emissions in regions coinciding with sparsity in the existing measurement networks calls for evaluating more globally aggregated methods. Here, we introduce a Bayesian statistical method for assessing the detectability of HFC emissions above KA-compliant levels at the global scale. We first probabilistically estimate historical global consumption and banks, atmospheric lifetimes, emission rates and mole fractions of HFC-134a, HFC-125, HFC-32, and HFC-143a using the best available prior constraints in a bottom-up emissions model linked to a 1-box atmospheric model. Uncertain parameters are then further constrained in a Bayesian framework using observationally derived mole fractions. Sampling from our posterior distributions of uncertain parameters, we project banks, emissions and global atmospheric mole fractions through 2075 for a KA-compliant consumption pathway and several scenarios of noncompliance. We evaluate the likelihood of unreported production, i.e., a breach, being detected in the future for each scenario and find the probability and timing of detection depend on the magnitude of the breach and that timely detection is not guaranteed. Across scenarios considered here, over a decade of observations may be required for confident detection, allowing for up to 13 Pg CO2-eq of production above global commitments even when a breach is detected. Our results indicate that, in our global 1-box framework, uncertainties in HFC lifetimes are the primary driver of delayed detection, followed closely by reported consumption."
+      },
+      {
+        "title": "Tunnel Blasting Generates Unexpected Organic Pollutant Emissions and Occupational Health Risks.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43170444/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wang X",
+          "Liu L",
+          "He Y",
+          "Hao Y",
+          "Chen F",
+          "He T",
+          "Liang Y",
+          "Yao Y",
+          "Wang P",
+          "Liu J"
+        ],
+        "doi": "10.1021/acs.est.6c09374",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43170444",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The widespread application of industrial explosives in infrastructure construction results in blast-induced pollutants and corresponding occupational health risks. Previous studies predominantly concentrated on single-component explosives under idealized conditions and overlooked the complexity of the multimedium environment in actual construction sites. This study conducted systematic sampling of gases, particulate matter, and soil from seven tunnel construction locations. A comprehensive methodology was subsequently developed to identify key risk components among blast-induced organic pollutants through nontargeted analysis (NTA) using gas chromatography-orbitrap mass spectrometry (GC-Orbitrap), combined with computational toxicology approaches incorporating the ToxCast database and the Toxicological Priority Index (ToxPi). Through comprehensive evaluation of toxicity effects, environmental behavior, and exposure factors, a prioritized control list of 23 organic pollutants was finally established. Based on this inventory, computational fluid dynamics (CFD) simulations were utilized to characterize pollutant dispersion patterns and evaluate emission risks across China. The annual emissions of polycyclic aromatic hydrocarbons (PAHs) and volatile organic compounds (VOCs) are estimated to be 86.3 tons and 347.8 tons, respectively. This study provides a critical theoretical foundation for accurate risk assessment and control of blast-induced pollutants, while also supporting the development of science-based operational guidelines and occupational exposure management strategies."
+      },
+      {
+        "title": "Halogen Identity Steered the Radical-Mediated Formation Pathways of Polychlorinated/Brominated Dibenzo-p-dioxins/Dibenzofurans.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43158246/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhang C",
+          "Geng X",
+          "Wang F",
+          "Liu X",
+          "Wang Y",
+          "Yuan Z",
+          "Liu X",
+          "Sun Y"
+        ],
+        "doi": "10.1021/acs.est.6c15612",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43158246",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Polybrominated dibenzo-p-dioxins/dibenzofurans (PBDD/Fs) are emerging persistent organic pollutants released as highly toxic byproducts via flue gas. Although bromine (Br) and chlorine (Cl) are believed to share similar formation pathways for PBDD/Fs and polychlorinated dibenzo-p-dioxins/dibenzofurans (PCDD/Fs), this study demonstrates that halogen characteristics fundamentally alter product selectivity. We found that 1,2,4-tribromobenzene preferentially yields PBDDs (62.5-91.2%) rather than PBDFs, while 1,2,4-trichlorobenzene favors the formation of PCDFs (72.4-83.4%) over PCDDs. This is attributed to the different reaction pathways followed by the radical intermediates during the formation of PBDD/Fs and PCDD/Fs, further supported by the observation that the relative abundances of PBDDs and PCDFs strongly depend on radical spin concentrations. Specifically, the steric hindrance of the Br substituent weakens coadsorption of the bromophenoxy radical (-0.52 eV) compared to the chlorophenoxy radical (-0.76 eV) on the catalyst surface, suppressing the carbon-carbon coupling required for PBDFs formation. Furthermore, the rate-determining step for PCDFs and PBDDs formation is kinetically more favorable than that for PBDFs and PCDDs formation, respectively. This research provides molecular-level insights into the contrasting selectivity that results in low yields of PCDDs and high yields of PBDDs by considering the halogen characteristics of Br and Cl, offering new perspectives on the formation mechanisms of PBDD/Fs and PCDD/Fs."
+      },
+      {
+        "title": "Transforming Human Settlements for Environment, Sustainability, Health, Climate Resilience, and Equity in the 21st Century: A Social-Ecological-Infrastructural-Urban Systems Science.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43145806/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Ramaswami A"
+        ],
+        "doi": "10.1021/acs.est.6c10317",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43145806",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The world's sustainable development goals include advancing resource sustainability within planetary boundaries, human health, greenhouse gas (GHG) mitigation, climate resilience, and social equity. A new interdisciplinary social-ecological-infrastructural-urban system (SEIUS) science has emerged that views human settlements and associated physical provisioning systems as a singular action arena that can simultaneously advance these multiple goals. The key provision systems that supply energy, mobility, water, food, shelter (built materials), and waste management services are dominant drivers of natural resource use, large-scale environmental degradation, and multipollutant emissions in the Anthropocene, while also being vulnerable to climate disruption impacting people and the economy at the local scale. Hence, simultaneously transforming these key physical provision systems serving human settlements offers a systemic approach to achieve pollution mitigation, resource sustainability, health, climate resilience, and social equity. This perspective seeks to (1) define the core ideas underlying the interdisciplinary SEIUS science of transforming human settlements and physical provisioning systems toward multiple societal goals; (2) identify key methodological developments of this subfield, integrating environmental science and engineering, industrial ecology, and sustainability science; and (3) explore emerging frontier research topics and associated theories/hypotheses that can mature this field from framework to science in the coming decade."
+      },
+      {
+        "title": "Rapid Conversion of Criegee-Derived Organic Peroxides into Distinct Organic Nitrogen Products via Interfacial Reaction with Amines.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43125004/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zhang X",
+          "Qiu J",
+          "Enami S",
+          "Wang X"
+        ],
+        "doi": "10.1021/acs.est.6c14146",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43125004",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Organic nitrogen (ON) compounds represent a substantial fraction of atmospheric reactive nitrogen, yet the mechanisms governing their secondary formation in the condensed phase remain poorly constrained. In this study, we investigated the interfacial reactions between terpenoid-derived organic peroxides (OPs), specifically α-acyloxyalkyl-hydroperoxides (α-AAHs) and α-alkoxyalkyl-hydroperoxides (α-AHs), with common atmospheric amines (ethylamine, dimethylamine, and propylamine) using surface-sensitive mass spectrometry and isotope labeling. Our results demonstrate that α-AAHs react rapidly with amines to form ON products via a nucleophilic addition-elimination mechanism, sharing a common pathway with α-hydroxyalkyl-hydroperoxides (α-HHs). Notably, α-AAHs exhibit even faster kinetics than α-HHs, with calculated atmospheric half-lives (τ1/2) as short as subminute at 10 ppt amine exposure. In contrast, α-AHs show relatively inert toward amines compared to α-AAHs, and their reactions with ethylamine and dimethylamine proceed via distinct formation pathways. Kinetic analysis reveals that these interfacial interactions are reaction-limited processes, unaffected by variations in interfacial solvent structure. These findings identify direct reactions of Criegee-derived OPs with amines as a potentially rapid pathway to ON formation that may complement conventional carbonyl-amine chemistry. This study highlights a previously underestimated non-negligible source of secondary organic nitrogen, which is essential for accurately assessing aerosol impacts on air quality, human health, and climate forcing."
+      },
+      {
+        "title": "Redox-Active Electrodes Enable Selective Ammonium Recovery and Reuse for Rare Earth Mining.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43124403/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "He J",
+          "Xie D",
+          "Yang S",
+          "Luo Z",
+          "Wang W",
+          "Cui C",
+          "Zhang H",
+          "Titirici MM",
+          "Waite TD",
+          "Zhang C"
+        ],
+        "doi": "10.1021/acs.est.6c11988",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43124403",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Rare earth element (REE) extraction from ion-adsorption deposits relies on ammonium (NH4+) assisted in situ leaching, yet the spent leachant is typically discarded as wastewater rather than recovered for reuse. Here, we report a redox-active electrosorption platform that selectively recovers NH4+ from REE tailings wastewater and enables its direct reuse in the leaching process, establishing a circular approach to nitrogen management. This platform employs nickel-substituted copper hexacyanoferrate as redox hosts for reversible ammonium storage. Nickel incorporation modifies the redox and ion-transport properties of CuHCF while improving framework stability. The resulting Cu0.8Ni0.2HCF redox-active electrode exhibits a high capacity of 82.6 mAh g-1, superior cycling durability (>90% retention after 30 h), and remarkable ammonium selectivity over Na+ (9.2), Ca2+ (19.3), Mg2+ (25.5), La3+ (38.5), and Y3+ (42.2). Multiscale characterizations and calculations support favorable NH4+ host-guest interactions and ion transport within the framework. The recovered ammonium is directly reused for ion-adsorption-type rare earth leaching with extraction performance comparable to fresh leachants. Life-cycle assessment and techno-economic analyses demonstrate reduced environmental footprint and favorable economic feasibility. This study established a redox-active electrosorption platform that shifts nitrogen management from a linear \"treatment-discharge\" model toward a circular \"recovery-reuse\" pathway."
+      },
+      {
+        "title": "Direct Photolysis and Photosensitized Reactions of Sulfate Ions in Aerosol Water Form Radical Oxidants, Secondary Brown Carbon, and Organosulfates.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43124033/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Petersen A",
+          "Luo Z",
+          "Wong A",
+          "Xiao R",
+          "Nguyen TB"
+        ],
+        "doi": "10.1021/acs.est.6c05704",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43124033",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sulfate aerosols are ubiquitous in Earth's atmosphere, driving air quality and climate impacts. The liquid water of sulfate aerosols can reach high ionic strength with low hydration. This special environment was recently shown to promote unexpected photochemical reactivity of sulfate anions (HSO4-, SO42-) under tropospheric radiation, potentially through the formation of sulfur-containing free radicals. Yet, knowledge of sulfate ion photochemistry is still insufficiently constrained, which hinders fundamental understanding and incorporation into computational models. This work provides direct spectroscopic evidence that the sulfate ion absorbs surface-level sunlight and ejects electrons, forming reactive sulfate radicals (SO4•-) in a concentration-dependent manner on a transient (<μs) timescale. Quantification of radical production rates at long timescales (h) was performed via radical trapping coupled with liquid chromatography-high-resolution mass spectrometry analyses. Once formed, SO4•- accelerate the oxidative processing of organic aerosol constituents, reshaping aerosol composition, size, and properties. We show that compounds emitted from biomass fires photosensitize the SO4•- production from sulfate solutions at a tested pH range of 1.6-5.5, increasing the radical formation by up to a factor of 5 compared to direct photolysis. Higher radical production was observed at lower pH. The estimated SO4•- production rates from these pathways are comparable to measured hydroxyl radical production in aerosols. This photosensitized chemistry alters the aerosol's direct and indirect climate effects through the formation of light-absorbing brown carbon (BrC) and cloud-activating organosulfates, respectively. In particular, the formation of secondary BrC transforms the negative radiative forcing of sulfate-containing aerosols to positive. These findings have important implications for aerosol oxidant budgets, sulfur-cycle reactions, and model representations of aerosol-chemistry-climate interactions."
       }
     ],
     "Advanced Science": [
@@ -96,6 +1591,170 @@
         "translation": null,
         "article_type": "Research Article",
         "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Extracellular-to-intracellular signaling by Peptostreptococcus anaerobius drives colorectal cancer stemness and chemoresistance",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00504-4?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yali Liu, Chi Chun Wong, Kai Yuan, Yating Zhang, Yinghong Lu, Xiao Ding, Mingxu Xie, Mengrui Wu, Alvin Ho-Kwan Cheung, Weikang Chen, Tianhui Li, Wei Kang, Weixun Li, Shang Cai, Xiang Gao, Chunjun Guo, Jun Yu"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Liu et al. reveal how Peptostreptococcus anaerobius reinforces stem-like properties and chemoresistance in colorectal cancer. P. anaerobius surface protein NlpC/P60 binds host receptor ANXA2 to promote bacterial invasion and disrupt ANXA2-YAP within cancer cells. Blocking the ANXA2 receptor boosts chemotherapy responses in experimental models, highlighting a promising therapeutic strategy."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015039",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Matteo Perini",
+          "Teresa K. Yamana",
+          "Jeffrey Shaman"
+        ],
+        "doi": "10.1371/journal.pcbi.1015039",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Matteo Perini, Teresa K. Yamana, Jeffrey Shaman For mathematical models of infectious disease, predictive skill depends on the fidelity and specificity of model representation of processes affecting transmission, including human mobility. We previously developed an SEIR-EAKF metapopulation model for simulation of COVID-19 throughout most of North America (Canada, Mexico and the US) that included daily work-related commuting. Here we augment this framework to include air passenger travel to better account for long-distance and international transmission dynamics. We aggregated publicly available datasets to estimate flight connections between Mexican states, U.S. states, and Canadian provinces and territories. The resulting air passenger travel matrix was used to adjust the location of infectious individuals estimated by the metapopulation model. We then implemented the model-inference system as a forecasting framework to systematically evaluate the impact of these combined mobility networks (daily commuting and air travel) on prediction of epidemic onset. The forecasting protocol was applied to synthetic outbreak experiments with different epidemiological properties and seeding locations, as well as to retrospective COVID-19 incidence data from the early pandemic. We show that combining short- and long-range mobility networks improves epidemic onset forecast skill. The specific study design, which examines the effect of commuting and air travel independently, allows direct comparison and quantification of the contributions of air passenger travel to forecast accuracy in a continental model with a commuting network that already reaches every location flights reach. Adding flights improved onset forecasts for fast-spreading strains at every seeding location, but not for slower ones; in the retrospective COVID-19 forecasts the gain was largest three to five weeks before onset and smallest zero to two weeks before onset. For this continental-scale model, the value of including air travel data therefore depends on how fast a pathogen spreads and on the lead time of the onset forecast."
+      },
+      {
+        "title": "Harnessing the power of small big data with machine learning to advance the 3Rs of animal research",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015031",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jessica A. Belser",
+          "Troy J. Kieran",
+          "Taronna R. Maines"
+        ],
+        "doi": "10.1371/journal.pcbi.1015031",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Jessica A. Belser, Troy J. Kieran, Taronna R. Maines Machine learning represents a promising but underutilized opportunity to support the 3Rs (reduction, refinement, and replacement) governing animal research. We discuss how previously conducted in vivo studies may be leveraged to both improve the rigor of past analyses and contribute to predictive models, collectively supporting best ethical practices by investigators."
+      },
+      {
+        "title": "Retinotopic scaffolding of high-level vision",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Nicholas M. Blauch",
+          "Marlene Behrmann",
+          "David C. Plaut"
+        ],
+        "doi": "10.1371/journal.pcbi.1014986",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Nicholas M. Blauch, Marlene Behrmann, David C. Plaut Functional specialization within high-level vision is reflected in the topographic organization of the ventral temporal cortex (VTC). The presence and consistent locations of small areas that respond selectively to particular visual categories – such as faces and scenes – has led to proposals of innate domain-specific modules. However, such proposals do not easily explain other aspects of an apparently multi-scale topographic organization of high-level visual features in VTC. Computational models have recently accounted for the presence of domain-selective areas and other facets of topographic organization from a basic optimization process with local topographic pressures, such as locally constrained connectivity, but fail to account for the consistent location of category-selectivity. In the current work, we extend a recent computational model to demonstrate how this consistency may emerge from wiring constraints extrinsic to VTC, focusing on the role of retinotopically organized early visual representations. After training several random initializations of the model, we find consistent global topographic organization that is similar to human VTC, with face- and scene-selectivity emerging on opposite ends of a medial-lateral gradient corresponding to eccentricity bias. As in human VTC, the eccentricity-biased topography persists across viewing sizes under sufficiently broad viewing bias distributions, suggesting that it is a learned bias for efficiently organizing representations proximal to the most useful inputs, rather than merely an explicit retinotopic code. Abolishing the retinotopic constraint abolishes topographic consistency, but not topographic organization. Our work suggests that the organization of high-level visual cortex may emerge from domain-relevant interactions between viewing biases and task demands with an innate retinotopic scaffold. More generally, we suggest that both intrinsic and extrinsic connectivity constraints interact with representation learning to produce mature cortical organization in VTC: intrinsic constraints pressure the system towards smooth organization, whereas extrinsic constraints encourage a consistent global layout."
+      }
+    ],
+    "mLife": [
+      {
+        "title": "Engineered living materials for next‐generation electronics",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70130?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zixin Peng, Nan Zhang, Jiao Zhang, Qiulin Wang, Guoguo Wei, Jiren Luo, Zhuojun Dai"
+        ],
+        "doi": "10.1002/mlf2.70130",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "mLife, EarlyView."
+      },
+      {
+        "title": "A genome‐based pipeline for digital siderophore typing in Pseudomonas iron‐interaction network",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70123?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zeyang Qu, Yuanzhe Shao, Anxin Zhang, Lanxin Wang, Ruolin He, Luyan Z. Ma, Shaohua Gu, Zhiyuan Li"
+        ],
+        "doi": "10.1002/mlf2.70123",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "METHOD",
+        "abstract": "mLife, EarlyView."
+      }
+    ],
+    "Current Biology": [
+      {
+        "title": "Rapid speciation in small populations challenges the dominance of speciation by local adaptation",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01692-1?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Pierre Veron, Anaïs Spire, Agathe Chave-Lucas, Tatiana Giraud, Hélène Morlon"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Using an integrative model of speciation, Veron et al. show that faster speciation in smaller populations is a signature speciation by neutral divergence. Analyses of genomic data from plants reveal precisely this pattern, challenging the view that speciation in nature occurs predominantly by local adaptation."
+      },
+      {
+        "title": "Dynamic focusing through retinal movements in Habronattus pyrrithrix jumping spiders",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01688-X?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Deniz Korman, Olivia K. Harris, Jackson S. Michaels, Samuel J. Clark, Kamel Fezzaa, Shubham Rathore, Elke K. Buschbeck, Emma Alexander, Nathan I. Morehouse"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Using X-ray synchrotron imaging, optics, and physical modeling, Korman et al. uncover that jumping spider principal eyes change focus when they change gaze direction, becoming near sighted when looking down, much like progressive lenses, while remaining focused at infinity when looking straight ahead, thereby improving visual acuity and likely depth perception."
+      },
+      {
+        "title": "A fundamental shift in describing Earth’s biodiversity",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01680-5?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "John J. Wiens, Carson Ballard, Joss Kamell, Miles Corliss, Xin Li"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Most of Earth’s species are likely threatened and undescribed species from tropical countries. How can they be described before they disappear? Wiens et al. show that new species are now increasingly described by researchers from these countries, reversing centuries of tradition and accelerating the race to describe Earth’s imperiled biodiversity."
+      },
+      {
+        "title": "SOSEKI proteins report polarity shaped by organ-level growth and structural cues during plant organogenesis",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01677-5?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Marcel Piepers, Blanca Jazmin Reyes-Hernández, João R.D. Ramos, Neva Bölke, Laura Schütz, Kathrin Distel, Changzheng Song, Anamarija Primc, Lotte Bald, Roeland M.H. Merks, Dolf Weijers, Alexis Maizel"
+        ],
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Piepers et al. use SOSEKI proteins as live polarity reporters during Arabidopsis lateral root formation. They show that cell polarity is not pre-patterned along the future organ axes but emerges progressively at tissue interfaces, with accumulation tuned by mechanical constraint from overlying tissues and orientation requiring intact cell-cell contacts."
       }
     ]
   }

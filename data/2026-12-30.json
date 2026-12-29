@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T22:02:22.186066+00:00",
+  "total_journals": 4,
+  "total_articles": 9,
+  "journals": {
+    "Microbiological Research": [
+      {
+        "title": "Evolution of fungal fatty acid synthases from primary to secondary metabolism is driven by gene duplication and functional diversification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250434/",
+        "pub_date": null,
+        "authors": [
+          "Guo Y",
+          "Navarro-Muñoz JC",
+          "Driessen AJM",
+          "Collemare J"
+        ],
+        "doi": "10.1016/j.micres.2026.128905",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43250434",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fatty acid synthases (FASs) are essential enzymes that catalyse the biosynthesis of fatty acids in all living organisms. In fungi, distinct FASs are implicated either in primary metabolism (PM), especially for membrane biosynthesis, or in secondary metabolism (SM) for providing fatty acyl-CoA precursors to synthesize bioactive metabolites such as aflatoxins, HC-toxin and sporothriolide. The evolutionary transition from PM to SM FAS genes and their recruitment into biosynthetic gene clusters (BGCs) have not been resolved. Here, we performed comprehensive phylogenetic and comparative genomics analyses of FASs encoded in fungal genomes, with a focus on Pezizomycotina where two distinct evolutionary lineages were observed: a conserved PM-associated clade and a taxonomically widespread, functionally heterogeneous SM-associated clade. The phylogeny and comparison of FAS structure suggest SM FASs originated from an ancestral duplication event from PM FASs. A similar event was found in the Basidiomycota Ustilago maydis in which the ustilagic acid SM FAS is a duplication of the corresponding PM FAS. Subsequent evolution of SM FAS genes is characterized by duplication events associated with extensive pathway diversification as they co-localise with different types of biosynthetic genes. We also found that duplication of PM FASs is widespread across the whole fungal kingdom. Within Pezizomycotina, more recent PM FAS gene duplications were recruited in a putative FAS inhibitor cerulenin BGC. Our findings support an evolutionary mechanism in which gene duplication and subsequent functional diversification drive fungal FAS evolution, and more generally of fungal SM biosynthetic pathways and the related diversity of natural products."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Slow-release electron donor materials for wastewater bioremediation: Release-microbial coupling, enhancement strategies, and engineering applications.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250536/",
+        "pub_date": null,
+        "authors": [
+          "Guo S",
+          "Guo M",
+          "Wei Y",
+          "Feng R",
+          "Xu Z",
+          "Feng Y",
+          "Wang C"
+        ],
+        "doi": "10.1016/j.watres.2026.127614",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43250536",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Slow-release electron donor materials (SREDMs) are key functional materials for sustained carbon/electron supply in the bioremediation of low C/N wastewater, sulfate-rich wastewater, and chlorinated hydrocarbon-contaminated sites, where donor imbalance severely restricts biological treatment efficiency. This review aims to clarify the intrinsic logical relationships among material properties, electron donor availability, microbial activity, and treatment performance. First, based on a rigorous classification that differentiates organic carbon release, direct electron transfer, and chemical reduction, it emphasizes that total release does not equal bioavailability. It then elucidates microbial cross-feeding and metabolic coupling by mapping enzymatic steps to functional genes, thereby transcending 16S rRNA correlations. Subsequently, it analyzes how strategies such as physical embedding, chemical modification, fast/slow combinations, and voltage regulation reshape release kinetics. Techno-economic analysis indicates conditional trade-offs across cost, performance, and life-cycle impacts, while highlighting the limitations of inconsistent system boundaries and data scarcity in current evaluations. Additionally, integrating engineering constraints and secondary environmental risks, it objectively evaluates the empirical studies and typical engineering cases of SREDMs. Finally, this review discusses future directions for quantitative release-consumption matching, long-term failure and secondary risk mitigation, and boundary-consistent life cycle assessment, aiming to provide theoretical references for the rational selection and precise application of SREDMs in wastewater biological treatment."
+      },
+      {
+        "title": "Coupled lattice engineering and surface modification induce multiple Kirkendall effects for reductive dechlorination in groundwater remediation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250538/",
+        "pub_date": null,
+        "authors": [
+          "Shi Y",
+          "Guo J",
+          "Gao F",
+          "Lyu H",
+          "Li X",
+          "Tang J"
+        ],
+        "doi": "10.1016/j.watres.2026.127575",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43250538",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Achieving rapid selective reductive dehalogenation for groundwater remediation using Fe0 nanomaterials remains challenging, limited by electron release from the core and electron transfer at the surface. This study developed Spost/P-nZVI by first preparing P-nZVI and then applying post-sulfidation, coupling a P-modified Fe core with a sulfur-rich shell. Spost/P-nZVI exhibited an enhanced trichloroethylene (TCE) dechlorination rate constant (kobs, TCE) and electron utilization efficiency (εe) that were 18.9 and 27.8 times higher than those of pristine nZVI, respectively. HRTEM and synchrotron radiation analysis showed that lattice P expanded the Fe core and elongated Fe-Fe bonds, whereas post-sulfidation reconstructed the shell and altered its thickness and radial nanocrack development with sulfur loading. The proposed coupling between the two modifications is examined through the further increase in core lattice spacing with the S/P ratio and the shortened S-Fe bonds upon P co-doping. DFT calculations on the P/S co-modified model showed changes in Fe-Fe bonding and the density of states, together with a modest decrease in the work function. The coupled lattice and surface modifications promote electron transfer and reactive access, contributing to improved TCE dechlorination kinetics, εe, and retention of reactivity after aqueous aging. These findings highlight the potential of sequential P incorporation and post-sulfidation for TCE reductive dechlorination in groundwater remediation."
+      },
+      {
+        "title": "Continuous catalytic deep hydrogenation for sustained water-quality risk mitigation of fluorophenol.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250537/",
+        "pub_date": null,
+        "authors": [
+          "Tong R",
+          "Feng YJ",
+          "Yang YF",
+          "Wang T",
+          "Shi QY",
+          "Zhang JF",
+          "Yan G",
+          "Long M",
+          "Zhou C",
+          "Luo YH",
+          "Ren H"
+        ],
+        "doi": "10.1016/j.watres.2026.127559",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43250537",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Catalytic hydrodefluorination (HDF) has emerged as a promising strategy for transforming recalcitrant fluorinated contaminants such as fluorophenol (FP) under mild conditions. However, whether further hydrogenation beyond HDF to aromatic-ring hydrosaturation can be achieved and sustained under long-term continuous operation, and whether such deep hydrogenation, involving sequential HDF and subsequent aromatic-ring hydrosaturation, provides additional benefits for water-quality risk mitigation, remain largely unexplored. This study developed a continuous catalytic hydrogenation system by coupling complementary Rh-Pd catalysis with membrane-mediated H2 delivery to promote deep hydrogenation under ambient conditions. Mechanistic investigations suggested that efficient H2 transfer promoted catalytic super-additivity between Rh and Pd, with Rh preferentially activating C-F and aromatic CC bonds and Pd enhancing reactive hydrogen availability. The resulting HDF of FP to phenol (Ph) followed by aromatic-ring hydrosaturation to cyclohexanone (CHN)/cyclohexanol (CHL) was stably maintained throughout 22 d of continuous operation not only in synthetic water but also in real municipal secondary effluent, with negligible catalyst leaching and deactivation. More importantly, this deep hydrogenation substantially enhanced FP-associated water-quality risk mitigation by producing less toxic and more biodegradable non-aromatic products than HDF alone. These findings identify deeper hydrogenation beyond HDF as the critical catalytic endpoint for achieving long-term water-quality risk mitigation of FP."
+      }
+    ],
+    "Molecular Phylogenetics and Evolution": [
+      {
+        "title": "Dissetangling the vine: Phylogenomics and historical biogeography of Vanilla (Orchidaceae).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250746/",
+        "pub_date": null,
+        "authors": [
+          "Damián-Parizaca A",
+          "Peréz-Escobar O",
+          "Karremans AP",
+          "Antonelli A",
+          "Janovec JP",
+          "Mitidieri-Rivera N",
+          "Fitzpatrick OJ",
+          "Barona-Colmenares AA",
+          "Wu X",
+          "Engels ME",
+          "Miranda MR",
+          "de la Cruz W",
+          "Carnevali G",
+          "Salazar G",
+          "Hágsater E",
+          "Pappas MCR",
+          "Coayla D",
+          "Tamayo-Cen I",
+          "Menchaca R",
+          "Smidt E",
+          "Lozano-Rodriguez MA",
+          "Ruiz Y",
+          "Vélez L",
+          "Garzón H",
+          "Baquero L",
+          "Iturralde G",
+          "Pérez ÁJ",
+          "Jiménez M",
+          "Oliva S",
+          "Cameron K"
+        ],
+        "doi": "10.1016/j.ympev.2026.108818",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43250746",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Renowned for its aromatic fruits and economic importance, the genus Vanilla has long posed taxonomic and phylogenetic challenges. Although recent molecular studies have provided valuable insights, a comprehensive phylogenetic framework remains lacking, and no comprehensive species tree has been proposed. In addition, the roles of incomplete lineage sorting (ILS) and hybridization in shaping Vanilla evolution remain poorly understood. Limited taxon sampling has also constrained biogeographic interpretations, particularly in the Neotropics. Here, we aim to infer a robust evolutionary framework for Vanilla, evaluate the contributions of ILS and hybridization to its evolution, and reconstruct its biogeographic history. We combined coalescent-based and supermatrix approaches using data from 349 low-copy nuclear genes and 76 plastid loci derived from the Angiosperm353 probe set. This phylogenomic framework was used to assess cyto-nuclear and gene-tree discordance and detect signals of ILS and hybridization. We then inferred the biogeographic history of Vanilla using both time-constrained and unconstrained models. Our framework, sampling 43% of the genus's diversity, resolves longstanding phylogenetic uncertainties, clarifies major clades and species-level relationships, confirms previous hypotheses, and reveals novel relationships, including the placements of Vanilla planifolia and the monospecific Vanilla subg. Gondwana. Cyto-nuclear and gene-species tree incongruences are primarily driven by ILS, particularly within the vanillin-producing clade (Vanilla subg. Vanilla), with evidence for both ancient and recent hybridization, including a natural hybrid endemic to the Yucatán Peninsula. Biogeographic analyses indicate a Guiana Shield origin for Vanilla during the Oligocene (∼30 Mya), identify the Amazonian region as a major core of diversification processes, and suggest that the Andes acted as a permeable barrier, facilitating dispersal between the Amazonian and Pacific lowlands, while Central America functioned as the principal sink for the genus. Collectively, these findings establish a robust evolutionary framework for Vanilla, providing a foundation for future taxonomic revisions, comparative trait analyses, and a deeper understanding of the historical processes shaping one of the most economically and biologically significant orchid genera."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "A traceless borane bridges asymmetric B-H insertion and [3,3]-sigmatropic rearrangement.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251330/",
+        "pub_date": null,
+        "authors": [
+          "Yang ZY",
+          "Zhang HC",
+          "Gui YY",
+          "Yu DG"
+        ],
+        "doi": "10.1016/j.scib.2026.12.040",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43251330",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Rebalancing mitochondrial iron and calcium homeostasis in acute kidney injury.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251333/",
+        "pub_date": null,
+        "authors": [
+          "Tang Z"
+        ],
+        "doi": "10.1016/j.scib.2026.12.032",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43251333",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Gate-reconfigurable vertical photodetectors enabled by field-permeable carbon nanotube array electrodes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251332/",
+        "pub_date": null,
+        "authors": [
+          "Wang Z",
+          "Wang T",
+          "Han Y",
+          "Li B",
+          "Xia M",
+          "Shen H",
+          "Li Y",
+          "Sheng X",
+          "Shi E"
+        ],
+        "doi": "10.1016/j.scib.2026.12.029",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43251332",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "South-facing glaciers melt less but lose more: a precipitation phase paradox.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251331/",
+        "pub_date": null,
+        "authors": [
+          "Liu S",
+          "Afzal MM",
+          "Yao T",
+          "Nadeem AA",
+          "Xie F",
+          "Yi L",
+          "Liu Q",
+          "Wang X",
+          "Shen Y"
+        ],
+        "doi": "10.1016/j.scib.2026.12.016",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43251331",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      }
+    ]
+  }
+}
