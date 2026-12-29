@@ -1,47 +1,234 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-29T00:29:22.029897+00:00",
-  "total_journals": 11,
-  "total_articles": 28,
+  "generated_at": "2026-12-29T12:03:13.666939+00:00",
+  "total_journals": 17,
+  "total_articles": 133,
   "journals": {
-    "Water Research": [
+    "Genome Biology and Evolution": [
       {
-        "title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
-        "pub_date": null,
+        "title": "Admixture and sex-biased genetic dispersal over a broad geographic range and the evolution of killer whale diversity.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244556/",
+        "pub_date": "2026-12-28",
         "authors": [
-          "Ji M",
-          "Rahadujjaman M",
-          "Wu S",
-          "Hua G",
-          "Ye T"
+          "Sarigol F",
+          "Welch AJ",
+          "Reisinger R",
+          "Elwen S",
+          "Tixier P",
+          "Guinet C",
+          "Lauriano G",
+          "Nico de Bruyn PJ",
+          "Hoelzel AR"
         ],
-        "doi": "10.1016/j.watres.2026.127611",
-        "journal": "Water Research",
+        "doi": "10.1093/gbe/evag315",
+        "journal": "Genome Biology and Evolution",
         "source": "pubmed",
-        "pmid": "43243698",
+        "pmid": "43244556",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Microplastics (MPs) and their released dissolved organic matter can serve as precursors of disinfection byproducts (DBPs) in water treatment. However, understanding and predicting MP-associated DBP formation remain challenging because of the substantial heterogeneity in experimental conditions across studies. Using 1244 MP-associated DBP measurements covering 36 DBP species from 27 publications, we found that extensive model refinement improved cross-validation performance but did not consistently improve predictions for unseen publications. Models systematically over- or underestimated DBP concentrations across held-out studies. We therefore developed few-shot calibration using a few measurements from each publication to correct this bias without retraining the models. Active selection based solely on experimental and chemical descriptors outperformed random selection in 76 and 73 of 80 model configurations at 2.5% and 5% calibration budgets, respectively, although this advantage diminished at higher budgets. In external validation with 64 observations from three recently published studies, a LightGBM model yielded a zero-shot R2 of 0.48, while active calibration using one DBP concentration record per study achieved an R2 of 0.90 on the remaining 61 observations. Model interpretation highlighted organic precursor availability, polymer-dependent contributions of pretreatment, and species-specific contributions of bromide to DBP formation. Scenario-based predictions illustrated potential trade-offs in controlling individual DBPs by adjusting disinfection conditions. These results demonstrate how targeted measurements can improve the predictive reliability of literature-trained models, while guiding experimental design and prioritizing analytical resources in water treatment research."
+        "abstract": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations exhibit pronounced phenotypic distinctiveness, suggesting separate alpha taxonomic status. Yet, genomic evidence reveals admixture between lineages and signatures of long-range dispersal, complicating our interpretation of population divergence. Overall diversity is relatively low, suggesting the possibility of a dynamic demographic history. We include two pairs of long-term male associates and show that while in each case they likely share the same mother, their fathers are from different distant geographical populations. This indicates some level of male-biased long-distance gene flow. At the same time, data from autosomal sequences group samples by geography and suggest wide-ranging admixture, likely at a low rate. The synthesis of these data gives us new insight into the mechanisms that have generated the complex pattern of structure seen among populations of this highly mobile species."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Addressing Microbial Risks from Recreational Beach Sand through Beach Sand Quality Benchmark Values.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250229/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shibata T",
+          "Monteiro S",
+          "Santos R",
+          "Brandão J",
+          "Solo-Gabriele HM"
+        ],
+        "doi": "10.1021/acs.est.6c11895",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43250229",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "To assess children's health risks associated with beach sand exposure, this study developed a quantitative microbial risk assessment (QMRA)-based framework and proposed pathogen specific benchmark values for beach sand quality. First, we evaluated and updated the World Health Organization (WHO) guidelines to better characterize children's exposure. To extend beyond fecal indicator bacteria (FIB) measures, QMRAs were conducted for human adenovirus, norovirus, Aichi virus, and enterovirus. Modeling results demonstrated that even a short period of play in beach sand can result in sand-ingestion comparable to daily soil-ingestion rates in children. Based upon ingestion estimates (95th percentile for children with pica and 50th percentile for average children) derived from the updated sand ingestion models, the study proposed a multitiered Beach Sand Quality Index (BSQI) ranging from Good (enterococci ≤ 13 CFU/g) to Unhealthy (≥334 CFU/g) to support public risk communication. Furthermore, QMRA revealed that Reference Pathogen Levels (RPLs) for viruses are extremely low (often <1 particle/g). Since it is impractical to manage a multitude of distinct RPLs, the study proposes a reference-virus benchmark based on the maximum risk curve, which takes the form of a sand advisory activated by finding one viable virus (e.g., Aichi virus) per 100 g of sand."
       },
       {
-        "title": "Micro- and macro-scale water quality changes in simulated green building premise plumbing.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43243699/",
-        "pub_date": null,
+        "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244892/",
+        "pub_date": "2026-12-28",
         "authors": [
-          "Hogue D",
-          "Kotta V",
-          "Ceglio D",
-          "Hamilton KA",
-          "Boyer TH"
+          "Hu Z",
+          "Zhou J",
+          "Wen K",
+          "Li J",
+          "Yang J",
+          "Li J",
+          "Li P",
+          "Zhang J",
+          "He Y"
         ],
-        "doi": "10.1016/j.watres.2026.127489",
-        "journal": "Water Research",
+        "doi": "10.1021/acs.est.6c10883",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43243699",
+        "pmid": "43244892",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Water quality degradation within premise plumbing presents potential health hazards, particularly in green commercial and institutional (CI) buildings due to increased water age and stagnation times. Low flow fixtures contribute to changes in hydrodynamic conditions through reduced water use and flow rates. The presented research used a pilot-scale pipe rig representative of CI building plumbing to explore the impacts of conditions imposed by low flow fixtures on water quality during typical use and stagnation periods. Results demonstrated that water use considerably influenced water quality renewal with a 50% reduction in water use corresponding to a 300% increase in total cell count (TCC), and an 18% reduction in free chlorine (Cl2). Reduced flow rates demonstrated greater abundance of genera containing common opportunistic pathogens during typical 8 h use periods, and changes were observed in water quality during prolonged stagnation (72 h) characterized by a 50% reduction in TCC and cellular ATP (cATP), and a 50% increase in dissolved copper concentrations. Surface characterization was conducted using scanning electron microscopy (SEM), revealing complex biofilm structures and heterogeneous surface morphology that varied by location and proximity to fittings. The results suggest flow rate could alter microbial activity, copper dissolution, and physicochemical phenomena in complex ways. The findings provide insight into how green fixtures in premise plumbing could affect water quality dynamics and highlight the need for building management strategies that balance consumer risk and water demand."
+        "abstract": "Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome."
+      },
+      {
+        "title": "Correction to \"Carbonate-System Perturbation by Invasive Bivalves Threatens Drinking-Water Security in Calcium-Limited Catchments\".",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43244827/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Hartland A",
+          "Melchior M",
+          "Hamilton DP",
+          "Lehto NJ",
+          "Mullarney JC",
+          "Sandwell D",
+          "Robb L",
+          "Jabbari A",
+          "Lang J",
+          "Clague J",
+          "Özkundakci D",
+          "Hofstra D"
+        ],
+        "doi": "10.1021/acs.est.6c19210",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43244827",
+        "translation": null,
+        "article_type": "Published Erratum",
+        "abstract": null
+      }
+    ],
+    "Global Change Biology": [
+      {
+        "title": "Socioeconomic Status and City Morphology Jointly Shape Urban Biodiversity",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71261?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Riccardo Alba, Leonardo Ancillotto, Giacomo Assandri, Paolo Audisio, Vasco Avramo, Luciano Bani, Anna Beretta, Paolo Biella, Giulia Brambilla, Claudia Bruschini, Federico Cappa, Enrico Caprio, Marco Carrieri, Rita Cervo, Alessandro Cini, Marta Dell'Ovo, Andrea De Toni, Andrea Di Giulio, Olivia Dondina, Andrea Ferrari, Giulio Gardini, Pietro Gardini, Andrea Galimberti, Diego Gil‐Tapetado, Luca Ilahiane, Marco Isaia, Pushpinder S. Jamwal, Laura Limonciello, Anna Loy, Fabio Marcolin, Valentina Mastrantonio, Vincenzo Meola, Filippo Milano, Enrico Mirone, Emiliano Mori, Valerio Orioli, Elena Piano, Anna Piquet, Carlo Polidori, Valerio Renzoni, Rosa Ranalli, Silvia Ronchi, Diego Rubolini, Danilo Russo, Valerio G. Russo, Simone Sabatelli, Pietro Tirozzi, Sandra Urbanelli, Andrea Viviano, Marzio Zapparoli, Dan Chamberlain"
+        ],
+        "doi": "10.1111/gcb.71261",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 33, Issue 1, January 2027."
+      },
+      {
+        "title": "Topography Structures Tree‐Growth Sensitivity to Climate, but Not Its Temporal Stability in Subalpine Conifer Forests",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gcb.71254?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "H. Marshall Worsham, Becky Brice, Hilary Henry, Lara M. Kueppers"
+        ],
+        "doi": "10.1111/gcb.71254",
+        "journal": "Global Change Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Global Change Biology, Volume 33, Issue 1, January 2027."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01458-3?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Huaying Fang, Lihua Jiang, Felipe da Veiga Leprevost, Ruiqi Jian, Dafni Glinos, Tuuli Lappalainen, Alexey I. Nesvizhskii, Alexander P. Reiner, GTEx Consortium, Michael P. Snyder, Hua Tang"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Protein profiling across five human tissues maps associations with age, sex, and genetic variation. The resource helps interpret genetic associations with complex traits and reveals where RNA abundance and plasma genetic signals provide incomplete proxies for protein variation in tissues."
+      }
+    ],
+    "Geobiology": [
+      {
+        "title": "A Sulfur‐Cycling Co‐Culture Alters Iron Sulfide Diagenesis and Pyritization",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/gbi.70079?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Kinga Sántha, Arnaud Duverger, Johanna Marin‐Carbonne, Jasmine S. Berg"
+        ],
+        "doi": "10.1111/gbi.70079",
+        "journal": "Geobiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Geobiology, Volume 25, Issue 1, January/February 2027."
+      }
+    ],
+    "Environmental Microbiology": [
+      {
+        "title": "State‐Dependent Microbial Interactions Organize Microbial Community Succession During Soil Development",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70531?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yaping Liu, Masayuki Ushio, Zhihua Bao, Weiyu Shi, Nobuhito Ohte, Shin Haruta, Kazuo Isobe"
+        ],
+        "doi": "10.1111/1462-2920.70531",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      }
+    ],
+    "mLife": [
+      {
+        "title": "CH4‐driven enrichments reveal reproducible microbial consortia across diverse inocula",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70121?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xiaoyu Cheng, Ziting Wei, Xiaoqi Zhou, Zemei Zheng, Jonathan M. Adams, Sascha M. B. Krause"
+        ],
+        "doi": "10.1002/mlf2.70121",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "mLife, EarlyView."
+      },
+      {
+        "title": "CAX‐4 regulates sterol homeostasis and azole resistance via dolichol‐mediated N‐glycosylation in Neurospora crassa",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70125?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shuting Ye, Pengju Yu, Mi Zhou, Xianyun Sun, Ziyu Cui, Shaojie Li, Chengcheng Hu"
+        ],
+        "doi": "10.1002/mlf2.70125",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correspondence",
+        "abstract": "mLife, EarlyView."
+      }
+    ],
+    "Trends in Microbiology": [
+      {
+        "title": "Toward long-acting live biotherapeutics",
+        "link": "https://www.cell.com/trends/microbiology/fulltext/S0966-842X(26)00349-5?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Bingnan Liu, Zhihua Liu, Wenkai Ren"
+        ],
+        "doi": null,
+        "journal": "Trends in Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Harnessing microbial persistence and therapeutic function offers opportunities for long-acting live biotherapeutics. By comparing Escherichia coli strains in neonatal and adult mice, Wu et al. revealed strain-specific responses to host developmental stage and differences in functional output, highlighting early-life ecological conditions as a platform for durable engraftment and sustained activity."
       }
     ],
     "Microbiology Spectrum": [
@@ -246,6 +433,46 @@
         "abstract": "Microarray and RNA-seq are widely used platforms for measuring gene expression, yet they differ in methodology, sensitivity, and analytical depth. Microarrays rely on probe hybridization and are limited to known transcripts, whereas RNA-seq uses high-throughput sequencing to detect both known and novel transcripts with greater sensitivity and dynamic range. These differences can lead to platform-specific biases and variability in differential gene expression results. In this study, we compared microarray and RNA-seq analyses of relative gene expression by peripheral blood leukocytes from Fischer rats vaccinated with two live Francisella tularensis vaccines, LVS and ΔclpB. We applied these data to assess cross-platform concordance and validate previous findings. Both platforms revealed consistent temporal transcriptional patterns characterized by strong early innate and inflammatory responses at day 3 after vaccination, followed by progressive attenuation and suppression of immune pathways by days 10 and 24. RNA-seq identified a greater number of differentially expressed genes, reflecting its higher sensitivity. Nonetheless, a substantial overlap with microarray results was observed, particularly at early time points. Concordance declined over time, with downregulated genes showing greater reproducibility than upregulated genes. Pathway analysis further demonstrated high agreement between platforms, especially at later time points, confirming a shared biological interpretation. Importantly, both approaches consistently showed that ΔclpB induced stronger and more sustained immune responses than LVS, despite some quantitative differences. Overall, these findings demonstrate that, while microarray and RNA-seq exhibit expected technical differences, they provide similar biological insights. Taken together, this cross-platform validation supports the robustness of transcriptomic analyses in vaccine studies.IMPORTANCEThis study compared two common methods used to measure gene activity, microarray and RNA-seq, to see if they give similar results when studying immune responses to vaccines. We analyzed blood samples from rats vaccinated with two live Francisella tularensis vaccines, called LVS and ΔclpB. Both methods revealed similar overall patterns. Shortly after vaccination, gene expression patterns indicated strong activation of the immune system. Over time, responses decreased and shifted toward a more baseline state. RNA-seq detected more changes in gene activity, but many of the key findings were shared between the two approaches. Importantly, both methods consistently showed that the ΔclpB vaccine triggered stronger and longer-lasting immune responses than LVS. The results suggest that differences seen between the two vaccines are real and not due to the testing method. In addition, the study shows that both technologies provide reliable and comparable insights into how vaccines affect the immune system."
       }
     ],
+    "Water Research": [
+      {
+        "title": "Machine learning with active few-shot calibration improves the understanding and prediction of microplastic-associated disinfection byproduct formation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243698/",
+        "pub_date": null,
+        "authors": [
+          "Ji M",
+          "Rahadujjaman M",
+          "Wu S",
+          "Hua G",
+          "Ye T"
+        ],
+        "doi": "10.1016/j.watres.2026.127611",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43243698",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastics (MPs) and their released dissolved organic matter can serve as precursors of disinfection byproducts (DBPs) in water treatment. However, understanding and predicting MP-associated DBP formation remain challenging because of the substantial heterogeneity in experimental conditions across studies. Using 1244 MP-associated DBP measurements covering 36 DBP species from 27 publications, we found that extensive model refinement improved cross-validation performance but did not consistently improve predictions for unseen publications. Models systematically over- or underestimated DBP concentrations across held-out studies. We therefore developed few-shot calibration using a few measurements from each publication to correct this bias without retraining the models. Active selection based solely on experimental and chemical descriptors outperformed random selection in 76 and 73 of 80 model configurations at 2.5% and 5% calibration budgets, respectively, although this advantage diminished at higher budgets. In external validation with 64 observations from three recently published studies, a LightGBM model yielded a zero-shot R2 of 0.48, while active calibration using one DBP concentration record per study achieved an R2 of 0.90 on the remaining 61 observations. Model interpretation highlighted organic precursor availability, polymer-dependent contributions of pretreatment, and species-specific contributions of bromide to DBP formation. Scenario-based predictions illustrated potential trade-offs in controlling individual DBPs by adjusting disinfection conditions. These results demonstrate how targeted measurements can improve the predictive reliability of literature-trained models, while guiding experimental design and prioritizing analytical resources in water treatment research."
+      },
+      {
+        "title": "Micro- and macro-scale water quality changes in simulated green building premise plumbing.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43243699/",
+        "pub_date": null,
+        "authors": [
+          "Hogue D",
+          "Kotta V",
+          "Ceglio D",
+          "Hamilton KA",
+          "Boyer TH"
+        ],
+        "doi": "10.1016/j.watres.2026.127489",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43243699",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Water quality degradation within premise plumbing presents potential health hazards, particularly in green commercial and institutional (CI) buildings due to increased water age and stagnation times. Low flow fixtures contribute to changes in hydrodynamic conditions through reduced water use and flow rates. The presented research used a pilot-scale pipe rig representative of CI building plumbing to explore the impacts of conditions imposed by low flow fixtures on water quality during typical use and stagnation periods. Results demonstrated that water use considerably influenced water quality renewal with a 50% reduction in water use corresponding to a 300% increase in total cell count (TCC), and an 18% reduction in free chlorine (Cl2). Reduced flow rates demonstrated greater abundance of genera containing common opportunistic pathogens during typical 8 h use periods, and changes were observed in water quality during prolonged stagnation (72 h) characterized by a 50% reduction in TCC and cellular ATP (cATP), and a 50% increase in dissolved copper concentrations. Surface characterization was conducted using scanning electron microscopy (SEM), revealing complex biofilm structures and heterogeneous surface morphology that varied by location and proximity to fittings. The results suggest flow rate could alter microbial activity, copper dissolution, and physicochemical phenomena in complex ways. The findings provide insight into how green fixtures in premise plumbing could affect water quality dynamics and highlight the need for building management strategies that balance consumer risk and water demand."
+      }
+    ],
     "Current Biology": [
       {
         "title": "Intrinsic spinal cord circuits compare sensory inputs and efference copies to correct for perturbations to ongoing movement",
@@ -276,6 +503,118 @@
         "translation": null,
         "article_type": null,
         "abstract": "Zhang et al. predict suitable habitat availability and accessibility for 574 Arctic seed plant species under four greenhouse-gas emission scenarios and show that migration alone will be insufficient for Arctic plants to keep up with rapid future warming, putting them at increasing risk of extinction."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "Ten simple rules for hosting more equitable academic job interviews",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015025",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Sarah L. Sheffield",
+          "Rebecca Morris",
+          "Andrew J. Fraass",
+          "Jennifer E. Bauer",
+          "Ananya Mallik",
+          "Nicole M. Gasparini",
+          "Julie C. Libarkin",
+          "Brendan M. Anderson",
+          "James C. Lamsdell",
+          "Michele L. Cooke",
+          "Adriane R. Lam",
+          "Katherine Ryker",
+          "Joy Buongiorno",
+          "Steven J. Jaret",
+          "Elisabeth Gallant",
+          "Vashan Wright",
+          "Nour Al-muhtasib",
+          "Karena H. Nguyen",
+          "Shamindri Tennakoon",
+          "Rocío Paola Caballero-Gill",
+          "Jessica Norman Wilson",
+          "Elizabeth Hare",
+          "Christy C. Visaggi",
+          "Rebecca T. Barnes"
+        ],
+        "doi": "10.1371/journal.pcbi.1015025",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Sarah L. Sheffield, Rebecca Morris, Andrew J. Fraass, Jennifer E. Bauer, Ananya Mallik, Nicole M. Gasparini, Julie C. Libarkin, Brendan M. Anderson, James C. Lamsdell, Michele L. Cooke, Adriane R. Lam, Katherine Ryker, Joy Buongiorno, Steven J. Jaret, Elisabeth Gallant, Vashan Wright, Nour Al-muhtasib, Karena H. Nguyen, Shamindri Tennakoon, Rocío Paola Caballero-Gill, Jessica Norman Wilson, Elizabeth Hare, Christy C. Visaggi, Rebecca T. Barnes On-campus faculty interviews are widely recognized as quite time-intensive for both the candidates and the interviewing entity. Beyond being time-intensive, faculty interviews also introduce a number of inequities that negatively and unfairly impact candidates. Here, we introduce 10 rules to help those hiring bodies plan and execute faculty interviews that promote equity and positively impact both the candidates and those involved in the search. These rules were developed from a broad survey of personal experiences from people who have been involved in all parts of the hiring process at academic institutions in the United States. Within this article, we also provide example documents and checklists to help hiring bodies plan more equitable faculty interviews."
+      }
+    ],
+    "Molecular Biology and Evolution": [
+      {
+        "title": "Correction to: Fatigue in Patients with Inflammatory Bowel Disease in Remission One Year After Diagnosis (the IBSEN III Study)",
+        "link": "https://academic.oup.com/ecco-jcc/article/doi/10.1093/ecco-jcc/jjag207/9288600?rss=1",
+        "pub_date": "2026-12-28",
+        "authors": [],
+        "doi": "10.1093/ecco-jcc/jjag207",
+        "journal": "Molecular Biology and Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "This is a correction to: Kristina A Holten, Tomm Bernklev, Randi Opheim, Bjørn C Olsen, Trond Espen Detlie, Vibeke Strande, Petr Ricanek, Raziye Boyar, May-Bente Bengtson, Tone B Aabrekk, Øyvind Asak, Svein Oskar Frigstad, Vendel A Kristensen, Milada Hagen, Magne Henriksen, Gert Huppertz-Hauss, Marte Lie Høivik, Lars-Petter Jelsness-Jørgensen, Fatigue in Patients with Inflammatory Bowel Disease in Remission One Year After Diagnosis (the IBSEN III Study), Journal of Crohn’s and Colitis, Volume 19, Issue 4, April 2025, jjae170, https://doi.org/10.1093/ecco-jcc/jjae170"
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "Sub-angstrom pore regulation of zeolite for programmable gas separation",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00453-4?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chenghao Liu, Guanghui Shi, Min Mao, Jiazheng Hao, Jiaxun Hu, Gensheng Lin, Zhe Lu, Zhifu Liu, Xiao Chi, Shibo Xi, Jingyue Shang, Songbai Hu, Guodong Qi, Jun Xu, Shuzhuang Sun, Xiaoxian Yang, Markus Richter, Bocheng Yu, Hui Zhou, Zhenduo Wu, Hui Zhang, Xiao Wang, Lunhua He, Tao Qi, Feng Ding, Guoping Hu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Precise regulation of pore size at the sub-angstrom scale is essential for molecular sieving of gases with similar sizes and physicochemical properties, yet remains a longstanding challenge in porous materials. Here, we report a strategy for sub-angstrom pore regulation in a zeolite based on framework charge modulation, enabling controllable spatial redistribution of extra-framework cations within the channels. This regulation enables progressive tuning of the effective pore aperture from 3.97 to 3.30 Å in mordenite, allowing highly selective size-exclusion effects among gas molecules with minimal size differences, including CHF3 (>4 Å), CH4 (3.80 Å), CO (3.69 Å), N2 (3.64 Å), CO2 (3.30 Å), and C2H2 (3.30 Å)."
+      }
+    ],
+    "Genomics Proteomics & Bioinformatics": [
+      {
+        "title": "fGPB: A Graph Pangenome Browser Integrating Flow-based Visualization with Genome Annotations and Phenotypes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43245079/",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Dong X",
+          "Xue H",
+          "Li K",
+          "Liu M",
+          "Wang W",
+          "Yu Y",
+          "Wei C"
+        ],
+        "doi": "10.1093/gpbjnl/qzag128",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43245079",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "A pangenome contains all genetic information of a species or population, and has been widely adopted in genomics research. Graph-based pangenome employs topological structures to encode genomic variations intuitively and accurately and is prevalent in pangenome studies. Nevertheless, current visualization methods often become visually overloaded, obscuring population‑level patterns when handling a large number of individuals. Moreover, graph-based representations require dedicated support to maintain base-level coordinate consistency across the displayed reference genome and its annotations. Here, we introduce fGPB, a flow-based graph pangenome visualization tool for effectively presenting both graph topology and population frequency. In addition, fGPB displays reference genome annotations alongside the pangenome graph, facilitating evaluation of variant impacts on gene structures in specific genomic regions. Furthermore, fGPB enables the integration and visualization of phenotypic data alongside genetic sequence nodes, providing an immediate foundation for downstream functional analyses and biological insights. Results are accessible via an interactive web interface supporting zooming and data inspection. Finally, we demonstrated fGPB using a rice graph-based pangenome constructed from 113 rice genomes and human variation data from 2504 individuals. Notably, we observed that the variable number tandem repeat exhibited a discrete stepwise distribution across the population. Integration with phenotypic data tracks further revealed a clear trend linking repeat number in multiple genes to rice phenotypes such as culm number and thousand-grain weight. This demonstrates the advantage of fGPB for genomics and related research fields. fGPB is freely available on GitHub (https://github.com/SJTU-CGM/fGPB)."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Ecological principles of colonization shape probiotic-pathogen dynamics in plant-soil systems",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00480-4?rss=yes",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Hongwei Liu, Jiayu Li, Keming Yang, Jinsong Liang, Ramesha H. Jayaramaiah, Yaoyao Tong, Cong Vu, Eleonora Egidi, Haiyang Zhang, Peter B. Reich, Brajesh K. Singh"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Liu et al. show that beneficial microbe establishment in wheat depends on inoculation history, host roots, soil disturbance, resident microbes, and metabolites. R92-associated bacteria and rhizosphere-associated pentadecanoic acid establish a positive cross-kingdom relationship that supports probiotic performance, revealing how ecological context determines whether introduced microbes persist and protect plants."
       }
     ],
     "Advanced Science": [
@@ -368,215 +707,1459 @@
         "translation": null,
         "article_type": "Research Article",
         "abstract": "Advanced Science, EarlyView."
-      }
-    ],
-    "Trends in Microbiology": [
-      {
-        "title": "Toward long-acting live biotherapeutics",
-        "link": "https://www.cell.com/trends/microbiology/fulltext/S0966-842X(26)00349-5?rss=yes",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Bingnan Liu, Zhihua Liu, Wenkai Ren"
-        ],
-        "doi": null,
-        "journal": "Trends in Microbiology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Harnessing microbial persistence and therapeutic function offers opportunities for long-acting live biotherapeutics. By comparing Escherichia coli strains in neonatal and adult mice, Wu et al. revealed strain-specific responses to host developmental stage and differences in functional output, highlighting early-life ecological conditions as a platform for durable engraftment and sustained activity."
-      }
-    ],
-    "Cell": [
-      {
-        "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
-        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01458-3?rss=yes",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Huaying Fang, Lihua Jiang, Felipe da Veiga Leprevost, Ruiqi Jian, Dafni Glinos, Tuuli Lappalainen, Alexey I. Nesvizhskii, Alexander P. Reiner, GTEx Consortium, Michael P. Snyder, Hua Tang"
-        ],
-        "doi": null,
-        "journal": "Cell",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Protein profiling across five human tissues maps associations with age, sex, and genetic variation. The resource helps interpret genetic associations with complex traits and reveals where RNA abundance and plasma genetic signals provide incomplete proxies for protein variation in tissues."
-      }
-    ],
-    "Cell Host & Microbe": [
-      {
-        "title": "Ecological principles of colonization shape probiotic-pathogen dynamics in plant-soil systems",
-        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00480-4?rss=yes",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Hongwei Liu, Jiayu Li, Keming Yang, Jinsong Liang, Ramesha H. Jayaramaiah, Yaoyao Tong, Cong Vu, Eleonora Egidi, Haiyang Zhang, Peter B. Reich, Brajesh K. Singh"
-        ],
-        "doi": null,
-        "journal": "Cell Host & Microbe",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Liu et al. show that beneficial microbe establishment in wheat depends on inoculation history, host roots, soil disturbance, resident microbes, and metabolites. R92-associated bacteria and rhizosphere-associated pentadecanoic acid establish a positive cross-kingdom relationship that supports probiotic performance, revealing how ecological context determines whether introduced microbes persist and protect plants."
-      }
-    ],
-    "Genome Biology and Evolution": [
-      {
-        "title": "Admixture and sex-biased genetic dispersal over a broad geographic range and the evolution of killer whale diversity.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43244556/",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Sarigol F",
-          "Welch AJ",
-          "Reisinger R",
-          "Elwen S",
-          "Tixier P",
-          "Guinet C",
-          "Lauriano G",
-          "Nico de Bruyn PJ",
-          "Hoelzel AR"
-        ],
-        "doi": "10.1093/gbe/evag315",
-        "journal": "Genome Biology and Evolution",
-        "source": "pubmed",
-        "pmid": "43244556",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Globally distributed apex predators offer a unique opportunity to explore evolutionary dynamics. Their wide-ranging movements and often complex social structures can raise questions and inform debate about population connectivity, gene flow, and the forces shaping diversity in highly mobile species. Here we investigate the ocean's top predator, the killer whale (Orcinus orca), employing mitogenomes, Y-chromosomes, and nuclear genomes from individual whales across a broad geographic range to test hypotheses about connectivity and philopatry, and their influence on population structure. Some regional killer whale populations exhibit pronounced phenotypic distinctiveness, suggesting separate alpha taxonomic status. Yet, genomic evidence reveals admixture between lineages and signatures of long-range dispersal, complicating our interpretation of population divergence. Overall diversity is relatively low, suggesting the possibility of a dynamic demographic history. We include two pairs of long-term male associates and show that while in each case they likely share the same mother, their fathers are from different distant geographical populations. This indicates some level of male-biased long-distance gene flow. At the same time, data from autosomal sequences group samples by geography and suggest wide-ranging admixture, likely at a low rate. The synthesis of these data gives us new insight into the mechanisms that have generated the complex pattern of structure seen among populations of this highly mobile species."
-      }
-    ],
-    "Genomics Proteomics & Bioinformatics": [
-      {
-        "title": "fGPB: A Graph Pangenome Browser Integrating Flow-based Visualization with Genome Annotations and Phenotypes.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43245079/",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Dong X",
-          "Xue H",
-          "Li K",
-          "Liu M",
-          "Wang W",
-          "Yu Y",
-          "Wei C"
-        ],
-        "doi": "10.1093/gpbjnl/qzag128",
-        "journal": "Genomics Proteomics & Bioinformatics",
-        "source": "pubmed",
-        "pmid": "43245079",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "A pangenome contains all genetic information of a species or population, and has been widely adopted in genomics research. Graph-based pangenome employs topological structures to encode genomic variations intuitively and accurately and is prevalent in pangenome studies. Nevertheless, current visualization methods often become visually overloaded, obscuring population‑level patterns when handling a large number of individuals. Moreover, graph-based representations require dedicated support to maintain base-level coordinate consistency across the displayed reference genome and its annotations. Here, we introduce fGPB, a flow-based graph pangenome visualization tool for effectively presenting both graph topology and population frequency. In addition, fGPB displays reference genome annotations alongside the pangenome graph, facilitating evaluation of variant impacts on gene structures in specific genomic regions. Furthermore, fGPB enables the integration and visualization of phenotypic data alongside genetic sequence nodes, providing an immediate foundation for downstream functional analyses and biological insights. Results are accessible via an interactive web interface supporting zooming and data inspection. Finally, we demonstrated fGPB using a rice graph-based pangenome constructed from 113 rice genomes and human variation data from 2504 individuals. Notably, we observed that the variable number tandem repeat exhibited a discrete stepwise distribution across the population. Integration with phenotypic data tracks further revealed a clear trend linking repeat number in multiple genes to rice phenotypes such as culm number and thousand-grain weight. This demonstrates the advantage of fGPB for genomics and related research fields. fGPB is freely available on GitHub (https://github.com/SJTU-CGM/fGPB)."
-      }
-    ],
-    "PLOS Computational Biology": [
-      {
-        "title": "Ten simple rules for hosting more equitable academic job interviews",
-        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015025",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Sarah L. Sheffield",
-          "Rebecca Morris",
-          "Andrew J. Fraass",
-          "Jennifer E. Bauer",
-          "Ananya Mallik",
-          "Nicole M. Gasparini",
-          "Julie C. Libarkin",
-          "Brendan M. Anderson",
-          "James C. Lamsdell",
-          "Michele L. Cooke",
-          "Adriane R. Lam",
-          "Katherine Ryker",
-          "Joy Buongiorno",
-          "Steven J. Jaret",
-          "Elisabeth Gallant",
-          "Vashan Wright",
-          "Nour Al-muhtasib",
-          "Karena H. Nguyen",
-          "Shamindri Tennakoon",
-          "Rocío Paola Caballero-Gill",
-          "Jessica Norman Wilson",
-          "Elizabeth Hare",
-          "Christy C. Visaggi",
-          "Rebecca T. Barnes"
-        ],
-        "doi": "10.1371/journal.pcbi.1015025",
-        "journal": "PLOS Computational Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "by Sarah L. Sheffield, Rebecca Morris, Andrew J. Fraass, Jennifer E. Bauer, Ananya Mallik, Nicole M. Gasparini, Julie C. Libarkin, Brendan M. Anderson, James C. Lamsdell, Michele L. Cooke, Adriane R. Lam, Katherine Ryker, Joy Buongiorno, Steven J. Jaret, Elisabeth Gallant, Vashan Wright, Nour Al-muhtasib, Karena H. Nguyen, Shamindri Tennakoon, Rocío Paola Caballero-Gill, Jessica Norman Wilson, Elizabeth Hare, Christy C. Visaggi, Rebecca T. Barnes On-campus faculty interviews are widely recognized as quite time-intensive for both the candidates and the interviewing entity. Beyond being time-intensive, faculty interviews also introduce a number of inequities that negatively and unfairly impact candidates. Here, we introduce 10 rules to help those hiring bodies plan and execute faculty interviews that promote equity and positively impact both the candidates and those involved in the search. These rules were developed from a broad survey of personal experiences from people who have been involved in all parts of the hiring process at academic institutions in the United States. Within this article, we also provide example documents and checklists to help hiring bodies plan more equitable faculty interviews."
-      }
-    ],
-    "Environmental Science & Technology": [
-      {
-        "title": "Addressing Microbial Risks from Recreational Beach Sand through Beach Sand Quality Benchmark Values.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43250229/",
-        "pub_date": "2026-12-28",
-        "authors": [
-          "Shibata T",
-          "Monteiro S",
-          "Santos R",
-          "Brandão J",
-          "Solo-Gabriele HM"
-        ],
-        "doi": "10.1021/acs.est.6c11895",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43250229",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "To assess children's health risks associated with beach sand exposure, this study developed a quantitative microbial risk assessment (QMRA)-based framework and proposed pathogen specific benchmark values for beach sand quality. First, we evaluated and updated the World Health Organization (WHO) guidelines to better characterize children's exposure. To extend beyond fecal indicator bacteria (FIB) measures, QMRAs were conducted for human adenovirus, norovirus, Aichi virus, and enterovirus. Modeling results demonstrated that even a short period of play in beach sand can result in sand-ingestion comparable to daily soil-ingestion rates in children. Based upon ingestion estimates (95th percentile for children with pica and 50th percentile for average children) derived from the updated sand ingestion models, the study proposed a multitiered Beach Sand Quality Index (BSQI) ranging from Good (enterococci ≤ 13 CFU/g) to Unhealthy (≥334 CFU/g) to support public risk communication. Furthermore, QMRA revealed that Reference Pathogen Levels (RPLs) for viruses are extremely low (often <1 particle/g). Since it is impractical to manage a multitude of distinct RPLs, the study proposes a reference-virus benchmark based on the maximum risk curve, which takes the form of a sand advisory activated by finding one viable virus (e.g., Aichi virus) per 100 g of sand."
       },
       {
-        "title": "Plasmid-Mediated Host Transfers Facilitate the Ecological Connectivity of Directly Inputted Antibiotic Resistance Genes in Livestock-Impacted Watersheds.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43244892/",
+        "title": "Femtosecond Label‐Free Optical Sensing of Embryo Developmental Competence Using an Endogenous NAD(P)H/Lipofuscin Ratio",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79344?af=R",
         "pub_date": "2026-12-28",
         "authors": [
-          "Hu Z",
-          "Zhou J",
-          "Wen K",
-          "Li J",
-          "Yang J",
-          "Li J",
-          "Li P",
-          "Zhang J",
-          "He Y"
+          "Yang Zeng, Tianrui Wen, Jianlang Chen, Yi Yang, Dan Huang, Xin Zhu, Bing Cai, Yanwen Xu"
         ],
-        "doi": "10.1021/acs.est.6c10883",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43244892",
+        "doi": "10.1002/advs.79344",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Natural water bodies serve as a critical conduit connecting animal antimicrobial resistance (AMR) to the wider environment, yet how livestock farming influences aquatic resistome assembly and antibiotic resistance gene (ARG) dissemination lacks deep insights. Conventional monitoring frameworks prioritizing antibiotics remain insufficient for explaining resistome dynamics. Here, through a watershed-scale metagenomic investigation on an agricultural island, we demonstrated that aquatic ARG abundance was weakly correlated with antibiotic concentrations but more strongly with fecal-associated bacterial indicators, particularly Escherichia coli (r = 0.47, P = 0.009), while nitrate provided complementary contamination evidence. A Random Forest classification model identified the characteristic ARG subtypes differentiating island water from the adjacent riverine background, which were predominantly harbored by the local livestock reservoir. Sequence-level homologous ARG-sharing events were disproportionately dominated by mobile sul cassettes (47.47%), with resistance plasmids undergoing selective enrichment and contributing to cross-habitat ARG connectivity. These broad-host-range plasmid vectors were associated with putative ARG integration into native aquatic hosts including Nitrospiraceae, with their core backbones circulating globally. Our findings show that livestock farming influences aquatic AMR primarily through discharge of fecal ARGs, while plasmid-dependent host transfers further facilitate their ecological connectivity, suggesting that effective environmental AMR control requires focusing monitoring efforts on the plasmidome."
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "Correction to \"Carbonate-System Perturbation by Invasive Bivalves Threatens Drinking-Water Security in Calcium-Limited Catchments\".",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43244827/",
+        "title": "Clinically Translatable Carcinoembryonic Antigen‐Targeted Gas Vesicles for Ultrasound Molecular Imaging of Early‐Stage Colorectal Cancer",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79108?af=R",
         "pub_date": "2026-12-28",
         "authors": [
-          "Hartland A",
-          "Melchior M",
-          "Hamilton DP",
-          "Lehto NJ",
-          "Mullarney JC",
-          "Sandwell D",
-          "Robb L",
-          "Jabbari A",
-          "Lang J",
-          "Clague J",
-          "Özkundakci D",
-          "Hofstra D"
+          "Kezhi Yu, Zhuanglin Shen, Yongsheng Hao, Yuanyuan Wang, Lin Zhong, Qingping Guo, Danni Yang, Yuping Yang, Yongquan Huang, Zhongzhen Su, Fei Yan"
         ],
-        "doi": "10.1021/acs.est.6c19210",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43244827",
+        "doi": "10.1002/advs.79108",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Published Erratum",
-        "abstract": null
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Picking Ionic Liquid for Low‐Energy CO2 Capture Process",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78819?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xiangyang Liu, Jianchun Chu, Daquan Wang, Yilin Zhang, Shaoxuan Huang, Peiji Wang, Wenlu Huang, Yongqi Liu, Xin Xu, Zhuoyang Lu, Georgios M. Kontogeorgis, Xiaodong Liang, Lingjie Meng, Jiayin Yuan, Maogang He"
+        ],
+        "doi": "10.1002/advs.78819",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "ACOT7 Deficiency in Oligodendrocytes Drives Sphingomyelin Reduction‐Induced Myelin Defects and Catatonia‐Like Behaviors in Aged Mice",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79053?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Zhenghao Li, Qi Shao, Qiang Chen, Peng Liu, Dingya Sun, Xiaoyu Shi, Manyue Ge, Xiang Chen, Yingyan Pu, Mei Zhu, Zhida Su, Li Cao, Cheng He"
+        ],
+        "doi": "10.1002/advs.79053",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Role of Phase Fluctuation in Dynamic Competition Between Charge Order and Superconductivity in Cuprates",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79030?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Mingu Kang, Pavel E. Dolgirev, Chao C. Zhang, Hoyoung Jang, Byungjune Lee, Minseok Kim, Sang‐Youn Park, Ronny Sutarto, Eugene Demler, Jae‐Hoon Park, John Y. T. Wei, Riccardo Comin"
+        ],
+        "doi": "10.1002/advs.79030",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Interstitial Matrix Cues Direct Lymphatic Capillary Formation in Granular Gels",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79338?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Angela Taglione, Daniel Montes‐Pinzón, Ellie Johandes, Salmady Ramos‐Valentín, Donghyun Paul Jeong, N. Keilany Lightsey, Ahmad Rashad, Satyajyoti Senapati, Hsueh‐Chia Chang, Donny Hanjaya‐Putra"
+        ],
+        "doi": "10.1002/advs.79338",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "EnzOracle: Distribution‐Aware Prediction of Enzyme Environmental Adaptation via a Classification‐Guided Mixture‐of‐Experts Framework",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79068?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Qi Gao, Zhongcheng Fang, Yajing Yuan, Mengyuan Jin, Heqi Sun, Zhennan Peng, Lan Yang, Jiayi Li, Dong‐Qing Wei"
+        ],
+        "doi": "10.1002/advs.79068",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Issue Information: (Adv. Sci. 72/2026)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79253?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [],
+        "doi": "10.1002/advs.79253",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "ISSUE INFORMATION",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Molecular Atlas of Key Food Odorants Reveals Mixture‐Level Organization and Enables Generative Aroma Design (Adv. Sci. 72/2026)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79249?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jingzhi Zhang, Huadong Xing, Antonella Di Pizio, Qinfei Ke, Xingran Kou, Dachuan Zhang"
+        ],
+        "doi": "10.1002/advs.79249",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "COVER PICTURE",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Age‐Related Lamin B1 Deficiency Activates SLC7A11‐Dependent Disulfidptosis to Impair Osteogenesis via Intercepting Mitochondrial Fission (Adv. Sci. 72/2026)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79250?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wenhui Yu, Qibo Li, Weihao Zhang, Guan Zheng, Junhua Chen, Yipeng Zeng, Zipeng Xiao, Zibin Chen, Ziqian Liu, Yangfeng Lin, Jiajie Lin, Zepeng Su, Zhongyu Xie"
+        ],
+        "doi": "10.1002/advs.79250",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "INSIDE FRONT COVER",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Multiband Optical Physical Unclonable Functions Based on Mixed‐Phase Multilevel Emissive Perovskites (Adv. Sci. 72/2026)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79251?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Seungbeom Park, Jiyoun Kim, Jiyoung Boo, Giho Kim, Jinsik Yoon, Junghyun Bae, Sangeun Cho, Wook Park, Dong Hyuk Park, Healin Im"
+        ],
+        "doi": "10.1002/advs.79251",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "INSIDE BACK COVER",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "CaMKIIδ Phosphorylates AUP1 to Promote Pancreatic Tissue Repair and Acinar‐to‐Ductal Metaplasia Formation via Mediating PERK‐Dependent Unfolded Protein Responses (Adv. Sci. 72/2026)",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79252?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yonghao Chen, Ziying Han, Zihan Yang, Jie Wu, Kaixin Peng, Xiuli Zhang, Bintao Qiu, Jianqiang Wu, Xiaomin Hu, Dong Wu, Li Wen"
+        ],
+        "doi": "10.1002/advs.79252",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "BACK COVER",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Molecular Landscapes of Tumor Dormancy in Gynecologic Malignancies: From Survival Mechanisms to Precision Interception",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77941?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shih‐Hsuan Cheng, Ren‐Wang Peng, Chang‐Cheng Wu, Chi‐Wen Luo, Emmanuel Naveen Raj, Zhi‐Hong Wen, Tzu‐Hung Hsiao, Chia‐Jung Li"
+        ],
+        "doi": "10.1002/advs.77941",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Toward Rational Design of Aqueous Battery Membranes Beyond the Selectivity‐Conductivity Trade‐Off",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78245?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jinkang Liu, Mingbo Xie, Zhenghao Wang, Huacun Li, Jun Xie, Pan Liu, Qingwei Wang, Xu Yan, Meiqing Shi, Liyuan Chai, Yue Luo, Zining Tang, Rui Tan, Liyuan Zhang"
+        ],
+        "doi": "10.1002/advs.78245",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Multiscale Regulation of Ru‐Based Catalysts for Upgrading Biomass‐Derived Levulinic Acid and Levulinates to γ‐Valerolactone: Mechanisms, Advances, and Challenges",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78374?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xin Ni, Cailu Xiao, Gongbing Zhou, Jingzi Zhang"
+        ],
+        "doi": "10.1002/advs.78374",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "CeO2‐Based Electrocatalysts for the Oxygen Evolution Reaction: Design, Dynamic Mechanisms, and Electrolyte Adaptability",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78316?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Zhen Cui, Ailing Song, Zirui Cui, Manman Duanmu, Zhipeng Ma, Hao Liu, Guangjie Shao, Xinyi Tan, Guoxiu Wang, Hao Tian"
+        ],
+        "doi": "10.1002/advs.78316",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Molecular Rectification: Mechanisms, Modulation Strategies, and Device Realization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78204?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Junnan Guo, Shufan Song, Wenhui Fang, Jifeng Tang, Wenhao Li, Weikang Wu, Shishen Yan, Hui Li, Lishu Zhang"
+        ],
+        "doi": "10.1002/advs.78204",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Mitochondrial Quality Control in Degenerative Musculoskeletal Diseases: Signaling Networks and Therapeutic Landscapes",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78309?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Haiyang Gao, Zhangrong Cheng, Xianglong Chen, Wenbo Wu, Wang Wu, Zimu Yu, Cao Yang, Yukun Zhang"
+        ],
+        "doi": "10.1002/advs.78309",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Symptom‐Driven Prediction of Chronic Multimorbidity with a Macro–Micro Heterogeneous Graph Neural Network",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78348?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yiheng Ye, Miaoru Han, Siqiao Tang, Zongxiang Zhang, Haichen Shen, Bingzhen Sun, Yan Zhang, Xiaodong Chu, Lijuan Deng, Chaoyang Zheng, Qingchun Huang, Kun Bao, Ronghua Zhang, Yong Wang, Fengwei Zhang, Xiaoli Chu"
+        ],
+        "doi": "10.1002/advs.78348",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Molecular Atlas of Key Food Odorants Reveals Mixture‐Level Organization and Enables Generative Aroma Design",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77740?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jingzhi Zhang, Huadong Xing, Antonella Di Pizio, Qinfei Ke, Xingran Kou, Dachuan Zhang"
+        ],
+        "doi": "10.1002/advs.77740",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Nanoscale Buried Interface Control in Silicone Hydrogels Enables a Biointerface Engineering Platform",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78148?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Po‐Hsiang Chen, Jia‐Hua Wang, Ching Chen, Shih‐Hsuan Fu, Rajan Deepan Chakravarthy, Hsin‐Chieh Lin"
+        ],
+        "doi": "10.1002/advs.78148",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Coordination‐Asymmetry‐Regulated Reconstruction of Electron‐Rich Cu Sites for pH‐Dependent Nitrate‐to‐Ammonia Electrocatalysis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78164?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shih‐Ching Huang, Yu‐Ru Lin, Hsiang‐Chun Yu, Yi‐Dong Lin, Yu‐Chiao Chang, Chun‐Kuo Peng, Yu‐Chang Lin, Wen‐Wei Wu, Hao Ming Chen, Chi‐Liang Chen, Han‐Yi Chen, Yan‐Gu Lin"
+        ],
+        "doi": "10.1002/advs.78164",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "CausalCellInfer: Prioritizing Cell‐Type‐Specific Disease Associations From Genetically Predicted Transcriptomes in Biobank Cohorts",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78197?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Liangying Yin, Yujia Shi, Ruoyu Zhang, Yong Xiang, Jinghong Qiu, Pak‐Chung Sham, Hon‐Cheong So"
+        ],
+        "doi": "10.1002/advs.78197",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "AI‐EXAFS: Physics‐Informed Prediction of EXAFS from Atomic Structure",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78226?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Javier Heras‐Domingo, Andrea Ruiz‐Ferrando, Adam H. Clark, Stephan Pollitt, Sharon Mitchell, Javier Pérez‐Ramírez, Núria López"
+        ],
+        "doi": "10.1002/advs.78226",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Controlling Epitaxial Zn Growth via Guided Laser Patterning toward High‐Performance 6Ah Aqueous Zn||I2 Batteries",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78252?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Suyeon Kim, Dongjae Kim, Youngeun Kim, Chaejeong Kim, Myunghyun Ryu, Wooyoung Jin, Hyeokjin Kwon, Kyu‐Nam Jung, Ki Jae Kim, Jong‐Won Lee, Jinhong Lee"
+        ],
+        "doi": "10.1002/advs.78252",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Disabling COMPASS Promoter Licensing Shifts HDAC‐Inhibited Gastric Cancer Toward Sustained Transcriptional Suppression During Recovery",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78255?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jintian Song, Hui Yu, Jianping Jiang, Zhihui Jiang, Zhongshi Hong, Xu Zhang, Luchuan Chen, Shenghong Wei, Yi Wang"
+        ],
+        "doi": "10.1002/advs.78255",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Improved Skills for Predicting Sub‐Seasonal to Seasonal Global Sea Surface Temperature",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78271?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Longhao Wang, Xuanze Zhang, Ruby L. Leung, Francis H. S. Chiew, Amir AghaKouchak, Kairan Ying, Yongqiang Zhang"
+        ],
+        "doi": "10.1002/advs.78271",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Long‐Lifespan Polyorganosiloxane‐Based Silicone Evaporator for High‐Efficiency Seawater Desalination",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78278?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jiaxian Zheng, Liqiang Zhang, Haoqi Ni, Shuozhen Chen, Xiangfeng Lin, Liwei Wang, Zhanhui Yuan"
+        ],
+        "doi": "10.1002/advs.78278",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Physics‐Guided Multi‐Channel Restoration for Efficient and Accurate Atomic Force Microscopy Imaging",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78289?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jaeuk Sung, Hongseok Kim, Seungjae Heo, Jin Tae Moon, Jangwoo Ko, Panithan Sriboriboon, Dong‐Gyu Lee, Sanghyun Jo, Hee Han, Jungho Ryu, Woo Lee, Jinseong Heo, Hyun‐Cheol Song, Yunseok Kim"
+        ],
+        "doi": "10.1002/advs.78289",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Targeting Cannabinoid 1 Receptor in Macrophages Alleviates Psoriatic Skin Inflammation Through the AUF1–NLRP3 Axis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78313?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Hongseo Choi, Sukyoung Han, Jinho Kim, Ji Hye Han, Eunsu Kim, Yeonjeong Heo, Minju Lee, Jooyoung Lee, Heerim You, Soyoun Lee, Su‐Hee Han, Ilrok Yoon, Sung Anjeon, Hyerim Kang, Seungyeon Ryu, Hyun‐Ji Park, Eunha Kim, Chul Hwan Bang, Ji Hyun Lee, Josephine M. Egan, Jung‐Woong Kim, Eun Kyung Lee, Wook Kim"
+        ],
+        "doi": "10.1002/advs.78313",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Atlas‐Guided CD55‐Enriched Neutrophil Extracellular Vesicles for Complement–Macrophage Modulation in Diabetic Wounds",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78320?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Tairong Cui, Jieying Li, Jibing He, Jia Wang, Yun Qian, Yilin Jin, Liuqing Yang, Zaijin Tao, Ziyun Li, Zhengsheng Chen, Wenjing Wang, Xin Ma, Jinglei Wu"
+        ],
+        "doi": "10.1002/advs.78320",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Toward Sustainable Separation and Recovery of Critical Metals From Discarded Industrial Perovskite Solar Modules",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78351?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Guang Hu, Zhaoyang Li, Shifa Zhou, Jie Qin, Sha Liang, Huabo Duan, Liang Huang, Jingping Hu, Huijie Hou, Hongjie Zhou, Ling Xu, Chao Chen, Jiang Tang, Jiakuan Yang"
+        ],
+        "doi": "10.1002/advs.78351",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Therapeutic Peptide‐Programmed Liquid‐Crystalline Topology Switching for pH‐Gated Postoperative Cancer Immunotherapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78360?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yan Yan, Bin Chen, Yanqing Wang, Yuxi Hou, Zhenlin Ma, Zini Yang, Xia Yin, Yiling Chen, Litao Huang, Menghan Cai, Xinlin Liu, Yi Zhun Zhu, Li Ye"
+        ],
+        "doi": "10.1002/advs.78360",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Multiband Optical Physical Unclonable Functions Based on Mixed‐Phase Multilevel Emissive Perovskites",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78505?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Seungbeom Park, Jiyoun Kim, Jiyoung Boo, Giho Kim, Jinsik Yoon, Junghyun Bae, Sangeun Cho, Wook Park, Dong Hyuk Park, Healin Im"
+        ],
+        "doi": "10.1002/advs.78505",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Multitask Deep Learning Model for Predicting Lymph Node Metastasis and Disease‐Free Survival From Cytology Images in Bladder Cancer: A Multicenter Study With Pan‐Cytology Validation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.76577?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Guibin Hong, Fan Jiang, Ye Xie, Xiaowei Huang, Runnan Shen, Yun Wang, Mengyi Zhu, Haoxuan Wang, Hongkun Yang, Yanxiao Nie, Zhen Lin, Rui Chen, Nengtai Ouyang, Tianxin Lin, Shaoxu Wu"
+        ],
+        "doi": "10.1002/advs.76577",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "A Micropeptide Component of the OGDH Complex Modulates ATP Production in the TCA Cycle",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77242?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xinqiang Yin, Weiyan Qi, Lifen Lin, Huilin Zheng, Guoxiang Zhao, Quan Chen, Guoqiang Shao, Yifan Wu, Jialiang Hu, Hanmei Xu"
+        ],
+        "doi": "10.1002/advs.77242",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Thickness‐Gradient Liquid Metal Connectors for Seamless Electrophysiological Sensors",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77844?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jinyoung Kim, Jaejun Lee, Christopher E. Tabor, Vladimir V. Tsukruk"
+        ],
+        "doi": "10.1002/advs.77844",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "SLC25A4high Hepatocytes Enhance Lifestyle Intervention Response in MASLD by Recruiting Eating Macrophages",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78004?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yiting Qian, Linying Lai, Yu Zhang, Yan Meng, Ziping Song, Baoyuan Huang, Guisheng Song, Bo Sun, Wenzhuo Yang"
+        ],
+        "doi": "10.1002/advs.78004",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "PBRM1 Deficiency in Microglia Leads to Excessive Neurogenesis and Autism‐Like Behaviors via the CCL5‐CCR1/5‐β‐catenin Signaling Axis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78086?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yang‐Yang Duan, Lin‐Fei Jiao, Pei‐Pei Liu, Chun‐Hui Duan, Xiao Li, Zi‐Han Zhang, Yue‐Qi Zhang, Xin‐Li Ouyang, Hong‐Zhen Du, Sha Liu, Yi Tang, Zhao‐Qian Teng, Chang‐Mei Liu"
+        ],
+        "doi": "10.1002/advs.78086",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Bridging Chemical Literature and Molecular Graphs: LLM‐Augmented Enantioselectivity Prediction for Iridium‐Catalyzed Asymmetric C–H Borylation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78094?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Zhe Wang, Baohua Zhang, Yi Isaac Yang, Yuan Yao, Yinwu Li"
+        ],
+        "doi": "10.1002/advs.78094",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Yoda1‐Functionalized Nanozymes Coordinate Piezo1 Activation and Mitochondrial Protection to Reprogram the Diabetic Osteoimmune Micromilieu and Promote Vascularized Bone Repair",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78104?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Qing‐Song Deng, Ang Wang, Ren Zhang, Xu‐Ran Li, Po‐Lin Liu, Shu‐Hang He, Zi‐Yin Han, Zhi‐Han Shen, Zhan‐Ying Wei, Chang‐Ru Zhang, Fei Wang, Helen Dawes, Jian Lu, Tong‐He Zhu, Jin‐Zhong Zhao, Shang‐Chun Guo, Shi‐Cong Tao"
+        ],
+        "doi": "10.1002/advs.78104",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Oral Astilbin Nanogels Modulate Senescence‐Associated CD4+ T Cells and Promote Treg Induction in Aged Mice with Colitis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78123?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Lei Zhao, Xinyun Zhang, Qian Ren, Xue Song, Meifang Zhao, Rongshen Wang, Haocheng Du, Yan Chen, Peigen Xu, Jiangyun Liu, Jian Zhang, Jingjing Ma"
+        ],
+        "doi": "10.1002/advs.78123",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Checkpoint‐Directed Glycoengineering Reprograms the Vascular Lumen for Siglec‐Mediated Immune Regulation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78124?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Md Mohosin Rana, Javairia F. Rahim, Aaron P. Bernstein, Peyman Malek Mohammadi Nouri, Lyann Sim, Winnie Enns, Jenice M. Dumlao, Haiming D. Luo, Irina Chafeeva, Hong‐Ming Chen, Aizhou Wang, Jiao‐Jing Wang, Edward N. Schmidt, Zheng Jenny Zhang, Marcelo Cypel, Christopher Nguan, Matthew S. Macauley, Stephen G. Withers, Jonathan C. Choy, Jayachandran N. Kizhakkedathu"
+        ],
+        "doi": "10.1002/advs.78124",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Foundation Model‐Enabled Pathology‐Informed MRI Model for Preoperative Prediction of Vessels Encapsulating Tumor Clusters in Resectable Hepatocellular Carcinoma: A Multicenter Retrospective Study",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78135?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Zhehan Shen, Wanmin Liu, Xiaoming Li, Wenjie Zou, Yiman Li, Jie Yuan, Yasen Yimit, Shihang Wang, Linhao Qu, Hui Dong, Wei Chen, Ningyang Jia, Peijun Wang"
+        ],
+        "doi": "10.1002/advs.78135",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Targeting Nupr1‐Mediated p53 Mitochondrial Sequestration Alleviates Aortic Dissection by Restoring the Gadd45b‐Dependent Survival Program",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78143?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xi Yang, Ke‐Yuan Chen, Yue Tian, Zong‐Sheng Jiang, Jian Lei, Xing‐Hui Zhuang, Jiang‐Bin Wu, Le‐Le Tang, Hao‐Yu Li, Xiao‐Hui Chen, Yue Wang, Yu‐Mei Li, Zhi‐Huang Qiu, Zi‐Wen Cai, Liang‐Wan Chen"
+        ],
+        "doi": "10.1002/advs.78143",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Oral Actinomyces Species Exposure is Associated with Anxiety‐Like Behavior, Mitochondrial Remodeling, and Altered GABAergic Pathways",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78144?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Tabinda Salman, Zhenwu Luo, Douglas Johnson, Arshad A. Noorani, Zhuang Wan, Bogdan Bordieanu, Zhi‐wei Ye, Rachel D. Penrod, Hongxu Xian, Sylvia Fitting, Peter W. Kalivas, Wei Jiang"
+        ],
+        "doi": "10.1002/advs.78144",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "FAK Mediated Coordination of Extracellular Matrix Remodeling and Cellular Mechanics Impairs Nanomedicine Delivery in Solid Tumors",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78146?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Tian Zhao, Hao Wu, Yujie Qin, Jingfei Zhu, Ye Huang, Wei Chen, Jiaxuan Yu, Xiang Qin, Shun Li, Junjie Li, Tingting Li, Yiyao Liu"
+        ],
+        "doi": "10.1002/advs.78146",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Stretchable h‐BN/TPU Fibers for Passive‐Active Dual‐Mode Thermal Management and Wearable Haptic Interfaces",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78162?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yiwei Zhou, Shanshan Long, Bo Chen, Maohua Li, Linhong Li, Yue Qin, Rongjie Yang, Hanxi Chen, Cheng‐Te Lin, Yixiang Xu, Kean How Cheah, Nan Jiang, Jinhong Yu"
+        ],
+        "doi": "10.1002/advs.78162",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Age‐Related Lamin B1 Deficiency Activates SLC7A11‐Dependent Disulfidptosis to Impair Osteogenesis via Intercepting Mitochondrial Fission",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78203?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wenhui Yu, Qibo Li, Weihao Zhang, Guan Zheng, Junhua Chen, Yipeng Zeng, Zipeng Xiao, Zibin Chen, Ziqian Liu, Yangfeng Lin, Jiajie Lin, Zepeng Su, Zhongyu Xie"
+        ],
+        "doi": "10.1002/advs.78203",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Optical Access to Dark Excitons Via Spin–Phonon Fano Interference",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78207?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Janina J. Schindler, Katja Barthelmi, Mikhail M. Glazov, Carlo Sgroi, Sven Scholz, Arne Ludwig, Andreas D. Wieck, Jörg Debus"
+        ],
+        "doi": "10.1002/advs.78207",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "A Compact and Fast Single‐Spike TTFS Encoder With Ultralow Operating Voltage for Efficient Neuromorphic Fourier Transform",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78217?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yang Wu, Qi Wei, Junfeng Zhang, Lirou Su, Ning Mao, Beibei Huang, Jiaying Chen, Dian Huang, Shengzhong Feng, Yishu Zhang, Shuai Zhong"
+        ],
+        "doi": "10.1002/advs.78217",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "CRISPR‐Scan: Cas13a Mismatch Tolerance Enabled Ultra‐Multiplexed Detection of Same‐Site Indels in Acute Myeloid Leukemia",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78229?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Linlin Bai, Bei Wang, Mingmin Shi, Dianwei Liu, Huimin Ji, Ting Wang, Ziwei Wang, Kaiming Guo, Xinyang Dou, Chunyan Qian, Fang Zhang, Yongming Wang, Hongju Mao, Rui Wang"
+        ],
+        "doi": "10.1002/advs.78229",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Loss‐Engineered Terahertz Pixelated Metasensors for Enhanced Molecular Vibrational Fingerprint Sensing",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78233?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chenglin Yang, Yuqing Cui, Donghai Han, Yushan Hou, Zhonglei Shen, Andreas Tittl, Liuyang Zhang, Ruqiang Yan, Xuefeng Chen"
+        ],
+        "doi": "10.1002/advs.78233",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Improved Deformability of Co‐Free Medium Entropy Oxides by Controlled Entropy Destabilization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78244?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chang Liu, Ke Xu, Zhongxia Shang, Yang Chen, Debargha Paul, Yinghang Liu, Jeremy Gan, Shiyu Zhou, R. Edwin García, Xinghang Zhang, Haiyan Wang"
+        ],
+        "doi": "10.1002/advs.78244",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Sub‐Second Ratiometric Fluorescence Imaging of Histamine Dynamics in Living Cells via a Supramolecular Probe",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78254?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chenming Chan, Yujie Han, Yu‐Fei Song, Chunlei Jiang, Qi‐Wei Zhang"
+        ],
+        "doi": "10.1002/advs.78254",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Targeting Macrophage STING O‐GlcNAcylation via Small‐Molecule Allosteric Modulation for Psoriasis Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78257?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Fang‐Fang Zhuo, Cheng‐Chen Hou, Wei Wang, Ya‐Xuan Zhu, Ling Li, Li‐Juan Liu, Chuan‐Jian Lu, Peng‐Fei Tu, Yang Liu, Rui‐Zhi Zhao, Ke‐Wu Zeng"
+        ],
+        "doi": "10.1002/advs.78257",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Semi‐Artificial Photosynthesis Enables Light‐Driven Biomanufacturing in Non‐Photosynthetic Bacteria",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78265?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jie Zheng, Anqi Tong, Wenxin Li, Meng Qiao, Yang Gu, Muhammad Sohail, Shan He, Sheng Yang, Xing Zhang"
+        ],
+        "doi": "10.1002/advs.78265",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Interfacial Reconstruction Enables Enhanced Thermoelectric Performance in Bismuth Telluride‐Based Alloys",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78266?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wenyi Chen, Xiao‐Lei Shi, Meng Li, Chao Zhang, Konstantin Faershteyn, Siqi Liu, Yongqi Chen, Chengjiong He, Wanyu Lyu, Jun Pei, Nanhai Li, Zhi‐Gang Chen"
+        ],
+        "doi": "10.1002/advs.78266",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Mn/Zn Bimetallic MOF‐Integrated Hydrogel Alleviates Excessive Mitochondrial Fission in BMSCs to Promote Osteoporotic Jawbone Repair",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78268?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xiayue Jin, Shengjia Ye, Yun Yuan, Xueying Yang, Jiarui Cui, Hongming Zhang, Hui Huang"
+        ],
+        "doi": "10.1002/advs.78268",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Interface Rectification via Roll‐to‐Roll Dual‐Confinement Nanocoatings for High‐Temperature Polymer Capacitors",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78275?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Ning Guo, Marina Dabaghian, Jierui Zhou, Josh N. Bodin, Chong Xiang, Fei Wang, Antigoni Konstantinou, Dingxin Wei, Yifei Wang, Chao Wu, Riccardo Casalini, Bryan Huey, Priya Vashishta, Luyi Sun, Yang Cao"
+        ],
+        "doi": "10.1002/advs.78275",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Mitochondria‐Targeting Iron–Carbon Nanozymes Combat Hepatic Ischemia–Reperfusion Injury via the Dual Mechanisms of Respiratory Chain Remodeling and Pyroptosis Inhibition With MRI Monitoring",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78277?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Qianying Du, Lian Xu, Tingting Xia, Wenli Zhang, Sijin Chen, Xiyue Rong, Ying Luo, Yi Wang, Jia Liu, Yun Liu, Haitao Ran, Dajing Guo, Jie Xu"
+        ],
+        "doi": "10.1002/advs.78277",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Intratumoral Fusogenic Outer Membrane Vesicles Enhance Antitumor Immunity Through Tumor MHC‐I Upregulation and Tumor Bacterization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78279?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xing Liu, Jiaxin Zhou, Guihong Lu, Chenjing Zhao, Weixiu Wang, Jichuan Chen, Fengqi Zhang, Fan Zhang, Hai‐Yan Xie, Weidong Nie"
+        ],
+        "doi": "10.1002/advs.78279",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Ultrasound‐Triggered piRNA Delivery Using Biomimetic Phase‐Changeable Nanoparticles for Theranostics of Myocardial Infarction",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78282?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yajun Zhang, Hongzhao Qi, Yanyan Yang, Feng Wang, Tiantian Han, Yanbei Lei, Xiaolu Li, Zhibin Wang, Hua Qu, Tao Yu, Pin Sun"
+        ],
+        "doi": "10.1002/advs.78282",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Chiral Sulfide‐Catalyzed, Water‐Regulated Enantioselective Tandem Disulfuration‐Initiated Dearomative Spirocyclization/Oxa‐Michael Addition of Alkynes",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78285?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Li‐Miao Yang, Qing‐Yun Cai, Yu‐Xuan Huo, Xue‐Qing Gong, Hui Li, Yang Ji, Zhi‐Min Chen"
+        ],
+        "doi": "10.1002/advs.78285",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Serial H&E Pathology Reveals Progression‐Associated Nuclear Size Drift as a Longitudinal Digital Readout of Bladder Cancer Evolution",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78299?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xing Liu, Zhen‐Duo Shi, Gong‐Cheng Wang, Jian‐Ming Wang, Ying Liu, Yi Gong, Xuan Lin, Di Wu, Shi‐Chao Zhuo, Han Han, Yi‐Bing Shi, Fan‐Lai Meng, Yu Zhang, Zhi‐Gang Jia, Cong‐Hui Han"
+        ],
+        "doi": "10.1002/advs.78299",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Loss of Intestinal MSTN Promotes GLP‐1 Secretion Through SGLT1 Palmitoylation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78302?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Sheng‐Zhong Han, Shuang‐Yan Chang, Zhaobo Luo, Ke Sun, Biaohu Quan, Yanqiu Lv, Zhouyan Li, Xinyue Liu, Sitong Lv, Meifu Xuan, Xiaoyufan Xu, Xue Fang, Hang Chang, Rihuan Zhang, Xi‐Jun Yin, Lin‐Hu Quan, Jin‐Dan Kang"
+        ],
+        "doi": "10.1002/advs.78302",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "PDHA1 Hyperactivation‐Mediated Glucose Metabolism Reprogramming Fuels Neutrophil NETosis and Promotes Acute Lung Injury",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78307?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yu‐Biao Liu, Wen‐Jing Zhong, Chen‐Yu Zhang, Meng‐Rui Chen, Nan‐Shi‐Yu Yang, Han‐Xi Sha, Yan‐Ling Qiu, Hui Chen, Jin‐Tong Yang, Li‐Ying Liang, Jian‐Bing Xiong, Shao‐Kun Liu, Cha‐Xiang Guan, Jia‐Xi Duan, Yong Zhou"
+        ],
+        "doi": "10.1002/advs.78307",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Tubocapsenolide A Overcomes Oxaliplatin Resistance in Colorectal Cancer by Targeting PLK1 to Impair CEP55–ESCRT‐Associated Vesicular Damage Clearance",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78310?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yueying Yang, Jing Liang, Lu Wang, Hongyan Zhang, Zhiruo Zhang, Yang Liu, Rui Zhu, Wen Xu, Shaohua Xu, Dejuan Sun, Ke Xiang, Yali Wang, Zhimin Fan, Zheng Wang, Hua Li, Lixia Chen"
+        ],
+        "doi": "10.1002/advs.78310",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "A Chiral Virus‐Like Nanoplatform That Broadly Mediates Antibiotic Delivery to the Brain for Bacterial Meningitis Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78317?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Qianqian Xu, Xuting Zheng, Huinan Tong, Ying Liu, Xiaoxi Fan, Miao Xu, Ziyan Zhang, Li Zhang, Mingyan Liu, Ting Du, Heran Li, Guojun Liu"
+        ],
+        "doi": "10.1002/advs.78317",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "A Fish MDA5 Integrates Canonical RIG‐I and MDA5 Ligand Recognition",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78318?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wenxing Li, Yuan Feng, Huazhi Chen, Jiamei Liu, Álvaro Fernández Montero, Jiangtao Gao, Jingqun Ao, Xinhua Chen"
+        ],
+        "doi": "10.1002/advs.78318",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Sacral Neural Crest‐Derived Extracellular Vesicles Promote Pelvic Ganglion Repair Through Anti‐Pyroptotic Effects Involving ANXA1–FPR2 Signaling",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78321?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Ting Yang, Wenwei Liu, Hufei Wang, Yuxin Wu, Yuanchen Ma, Xiaofeng Wang, Tianxiang Lei, Qiao Tang, Yebohao Zhou, Weiqiang Li, Andy Peng Xiang, Wu Song"
+        ],
+        "doi": "10.1002/advs.78321",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "A Fluorogenic Cysteine‐Tetrapeptide Tagging Strategy for Nonperturbative Protein Labeling and Protein–Ligand Interaction Tracking",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78324?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xiao Wang, Xingcan Pan, Yongling Ying, Ziqian Bai, Jingming Zhang, Zhuang Shao, Jialiang Qian, Hongwei Li, Ning Zhang, Fan Yang, Yuan Liu, Xing Yang"
+        ],
+        "doi": "10.1002/advs.78324",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Astrocyte‐Associated ABCA1/APOE Responses Accompany Hippocampal Lipid Remodeling and Ectopic Neuronal Accumulation During Epileptogenesis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78329?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Lu Chen, Xiao‐Rui Shi, Jia‐Yi Chen, Ying‐Ting Wang, Le Du, Yang Ni, Jun‐Min Chen, An‐Chen Guo, Qian Wu, Jian‐Ping Wu, Qun Wang"
+        ],
+        "doi": "10.1002/advs.78329",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Chrysanthemum Morifolium–Derived Nanovesicles Reduce Lactate‐Associated Histone Lactylation and Modulate Microglia‐Mediated Neuroinflammation in Sepsis‐Associated Encephalopathy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78330?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Kaiqiang Li, Xuling Luo, Xiaoting Zhang, Chengwen He, Wei Xu, Aibo Xu, Shushan Hua, Liping Wang, Liang Ma, Ke Hao, Youmin Ying, Zhen Wang"
+        ],
+        "doi": "10.1002/advs.78330",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Decoupling Stable Cyclic Deformation From Defect Accumulation in Metals",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78331?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chenjun Ye, Shaofan Ge, Tian Yang, Leyi Tang, Kang Wang, Y. Morris Wang, Jun Ding, Zan Li, Di Zhang, En (Evan) Ma"
+        ],
+        "doi": "10.1002/advs.78331",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Spatiotemporal Computational Meta‐Imager for Broadband Dual‐Layer Optical Convolution",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78340?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Mengguang Wang, Chenglong Zheng, Huaping Zang, Changwei Zhang, Huai Xia, Chang Wang, Zhenrong Zheng"
+        ],
+        "doi": "10.1002/advs.78340",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Intelligent Field‐Adaptive Electrohydrodynamic Printing for Curved Conformal Electronics",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78343?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chang Liu, Yiwen Feng, Xu Chen, Kaiwen Chen, Ran Zhang, Xiaopeng Zhang, Liujia Suo, Xiangji Chen, Zefei Li, Fengshu Wang, Ruixuan Xu, Shuaiwu Liu, Shiwen Liang, Lingjie Kong, Dazhi Wang"
+        ],
+        "doi": "10.1002/advs.78343",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Acinar‐Derived Organoids Reveal Stage‐Specific Control of Acinar Plasticity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78350?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yongfei Hou, Siyu Li, Chunying Li, Zhifan Lin, Dan He, Li Yang, Liping Fu, Qianyue Zhang, Tianping Zhou, Yao Yao, Xiaolei Yin"
+        ],
+        "doi": "10.1002/advs.78350",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "H‐Bonding‐Induced Repulsion Between Small Groups Toward a Highly Puckered Benzene",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78352?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chaofeng Zhao, Qi Sun, Ning Ding, Xiaoting Ren, Jinxuan He, Shenghua Li, Siping Pang"
+        ],
+        "doi": "10.1002/advs.78352",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "To Be or Not to Be Eutectic: Anomalous Glass Forming Ability Governed by Melt Structural Complexity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78359?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Wei Chen, Xuerui Wei, Chengzhe Wang, Zhichao Lu, Fan Zhang, Yan Huang, Yibo Zhang, Liang Wang, Saichao Cao, Chunyin Zhou, Ke Yang, Zhendong Fu, Jinkui Zhao, Dongbai Sun, Fanqiang Meng, Zhou Zhou, Xun‐li Wang, Weihua Wang, Dong Ma"
+        ],
+        "doi": "10.1002/advs.78359",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Hepatocyte CBX2 Safeguards Hepatic Lipid Homeostasis by Elevating Ca2+‐CaMKK2‐AMPK Signaling to Counter MASLD",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78372?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xiang Wei, Li Lin, Xiuyun Wang, Hui Du, Menglong Zhang, Kechao Tang, Han Gao, Xinrui Xie, Jingya Gao, Xu Wang, Zhenglin Wang, Siwei Huang, Lei Zhang, Fang Gu, Gong‐Hong Wei, Yinliang Qi, Wei Chen, Yongsheng Chang, Huabing Zhang"
+        ],
+        "doi": "10.1002/advs.78372",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Pyrolyzed Photoresist as a Continuous‐Tone Mask for Grayscale Lithography",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78394?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Tielyr D. Creason, Gavin C. Gee, Zachary T. Piontkowski, Toai Ton‐That, Robert Reyna, Edward R. Arata, Mason Risley, Jacob D. Boissiere, Bryan Kaehr, D. Bruce Burckel"
+        ],
+        "doi": "10.1002/advs.78394",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Pyruvate Kinase M2‐Mediated H3K9 Lactylation and XBP1 Signaling Positive Feedback Loop Facilitates CD4+ T Cell Spinal Recruitment and Central Sensitization in Rheumatoid Arthritis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78397?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yuepeng Jiang, Xiaoxuan Zhao, Xiao Ma, Mengjia Zheng, Junjun Wen, Yujie Li, Yue Wu, Yun Zhang, Jie Yu, Charles R. Ashby Jr, Chengping Wen"
+        ],
+        "doi": "10.1002/advs.78397",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "CaMKIIδ Phosphorylates AUP1 to Promote Pancreatic Tissue Repair and Acinar‐to‐Ductal Metaplasia Formation via Mediating PERK‐Dependent Unfolded Protein Responses",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78425?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yonghao Chen, Ziying Han, Zihan Yang, Jie Wu, Kaixin Peng, Xiuli Zhang, Bintao Qiu, Jianqiang Wu, Xiaomin Hu, Dong Wu, Li Wen"
+        ],
+        "doi": "10.1002/advs.78425",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Unlocking the Full Potential of Jumping Condensation on Microstructured Surfaces",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78273?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Mariia S. Kiseleva, Tytti Kärki, Mika Latikka, Parham Koochak, Sakari Lepikko, Maja Vuckovac, Tomi Koskinen, Ramesh Raju, Ville P. Jokinen, Jiazheng Liu, Nenad Miljkovic, Jaakko V. I. Timonen, Ilkka Tittonen, Robin H. A. Ras"
+        ],
+        "doi": "10.1002/advs.78273",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Activation‐Induced Turbostratic Ordering in pDCPD‐Derived Hard Carbon Enables Stable Carbonate‐Based Sodium‐Ion Storage",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78311?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "David Schuster, Glen J. Smales, Max Schmallegger, Julian M Rosalie, Konstantin Kraushaar, Andreas Lißner, Julia Bohdal, Pia Winter, Bernd Fuchsbichler, Stefan Koller, Sebastijan Kovačič, Christian Slugovc"
+        ],
+        "doi": "10.1002/advs.78311",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Highly‐Time‐Resolved Measurements of Tryptophan's Distribution and Homeostatic Regulation in Live, Intact Animals",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77595?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Yuyang Wu, Chelsea N. Brown, Zeki Duman, Rose Mery Bakestani, Carl M. Kirkpatrick, Joao Hespanha, Tod Kippin, Kevin W. Plaxco"
+        ],
+        "doi": "10.1002/advs.77595",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Neuron‐Derived Vesicular circMagi1 Restrains Vascular Repair After Ischemic Stroke by Promoting TRIM65‐Mediated ANXA2 Degradation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77808?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Youkun Bi, Qun Liu, Baohua Zou, Wenyuan Wang, Xinlong Qiao, Lin Gao, Chaoxu Miao, Ningning Huang, Shuqing Tang, Rui Guo, Changqing Zeng, Ce Jia, Yuanchao Xue, Xuejun Guo, Jianjun Chen, Huiwen Wang, Guangju Ji"
+        ],
+        "doi": "10.1002/advs.77808",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Molecular Signatures of HIV‐Induced Neuroinflammation and Neurodegeneration in Human Cerebral Organoids: Identification of Therapeutic Targets for NeuroHIV",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77954?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Karthick Chennakesavan, Malaroviyam Samikkannu, Shreyan Gupta, Olasunkanmi Israel Tayo, Arpan Acharya, James J. Cai, Siddappa N. Byrareddy, Thangavel Samikkannu"
+        ],
+        "doi": "10.1002/advs.77954",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "qcGEM: A Graph‐Based Molecular Representation With Quantum Chemistry Awareness",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.77997?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Haoyu Wang, Ziyan Zhang, Swee Hong Ng, Haipeng Gong"
+        ],
+        "doi": "10.1002/advs.77997",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Uniaxial Strain‐Driven Ferroelastic Domain Tuning in LaAlO3${\\rm LaAlO}_3$",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78098?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Matthias Roeper, Robin Buschbeck, Jakob Wetzel, Tobias Ritschel, Anna‐Lena Hofmann, Vladyslav Kovtunovych, Mike N. Pionteck, Javier Taboada‐Gutiérrez, Alexey B. Kuzmenko, Martina Basini, Vivek Unikandanunni, Iuliia Kiseleva, Jochen Geck, Susanne C. Kehr, Maximilian Lederer, Simone Sanna, Lukas M. Eng, Samuel D. Seddon"
+        ],
+        "doi": "10.1002/advs.78098",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Development of Versatile Nanoparticle System for Efficient Drug Delivery into Pulmonary Endothelium",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78292?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Afzaal N. Mohammed, Zicheng Deng, Arnab Misra, Marcus Orzabal, Ananya Kondapally, Enhong Li, Jonathan Do, Ying‐Wei Lan, Fatemeh Kohram, Hunter Blackburn, Andreas Damianos, Tanya V. Kalin, Vladimir V. Kalinichenko"
+        ],
+        "doi": "10.1002/advs.78292",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Thioredoxin‐2 Alleviates Osteoporosis by Restraining FOXO3a Nuclear Translocation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78304?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Chi Zhan, Zhaocai Zhou, Yue Ding, Rong Lian, Xinyu Li, Xintong Zhang, Jie Cao, Zhonghui Tang, Zhengmei Lin, Zhi Song, Feng He"
+        ],
+        "doi": "10.1002/advs.78304",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "HECTD1 Directs HIF‐1α to Facilitate Intestinal Inflammation and Carcinogenesis via Promoting Th17 Differentiation and Glycolysis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78339?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Shuiyu Xu, Qiaoqiao Han, Feixiang Wang, Yuerong Zhang, Haoran Feng, Kun Liu, Tao Zhang, Yiqing Shi, Fang Xiu Luo, Fei Yuan, Xuesong Zhao, Qiang Zou, Xiaoyan Yu, Haiyan Huang, Ren Zhao"
+        ],
+        "doi": "10.1002/advs.78339",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "AKAP1 Protects Retinal Ganglion Cells and Preserves Vision by Improving Mitochondrial and Synaptic Health in Glaucomatous Neurodegeneration",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78349?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Tonking Bastola, Keun‐Young Kim, Ziyao Shen, Guy A. Perkins, Muna Poudel, Yoonjin Lim, Hyejeong Choi, Soo‐Ho Choi, Mark H. Ellisman, Robert N. Weinreb, Won‐Kyu Ju"
+        ],
+        "doi": "10.1002/advs.78349",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Gut Microbiota‐Derived Indole‐3‐Acetaldehyde Contributes to the Disease‐Alleviating Effects of Kurarinone in Experimental Autoimmune Encephalomyelitis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78358?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Xinyan Han, Jiaqi Ding, Zonghao Pan, Weitai He, Xue Kang, Cong Zhao, Yi Li, Di Wu, Hongzeng Li, Kaixi Ren, Jiaji Lin, Jun Guo"
+        ],
+        "doi": "10.1002/advs.78358",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
+      },
+      {
+        "title": "Poloxamer‐Enabled Thermoresponsive Biobased Controlled‐Release Fertilizer for On‐Demand Nutrient Delivery",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78371?af=R",
+        "pub_date": "2026-12-28",
+        "authors": [
+          "Jiahui Liu, Junyin Li, Ziyao Li, Xiangjie Zhao, Fengyan Fang, Yan Liu, Songyuan Wang, Boning Su, Yuanyuan Yao, Bin Gao, Shugang Zhang, Yuechao Yang"
+        ],
+        "doi": "10.1002/advs.78371",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, Volume 13, Issue 72, 28 December 2026."
       }
     ]
   }

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:03:13.669231+00:00",
+  "total_journals": 2,
+  "total_articles": 6,
+  "journals": {
+    "mLife": [
+      {
+        "title": "Engineered living materials for next‐generation electronics",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70130?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zixin Peng, Nan Zhang, Jiao Zhang, Qiulin Wang, Guoguo Wei, Jiren Luo, Zhuojun Dai"
+        ],
+        "doi": "10.1002/mlf2.70130",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "mLife, EarlyView."
+      },
+      {
+        "title": "A genome‐based pipeline for digital siderophore typing in Pseudomonas iron‐interaction network",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70123?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zeyang Qu, Yuanzhe Shao, Anxin Zhang, Lanxin Wang, Ruolin He, Luyan Z. Ma, Shaohua Gu, Zhiyuan Li"
+        ],
+        "doi": "10.1002/mlf2.70123",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "METHOD",
+        "abstract": "mLife, EarlyView."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "SPARKLE NMR Spectroscopy: High‐Resolution Targeted Compound Detection From Complex Samples and Adverse Magnetic Field Conditions",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79437?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yinping Cui, Chengda Huang, Lina Wang, Jiaming Xu, Hanmin Li, Zhe Zhan, Xiaozhen Feng, Haolin Zhan, Yuqing Huang, Zhong Chen"
+        ],
+        "doi": "10.1002/advs.79437",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "In Situ Ion‐Exchange‐Mediated Nucleation Enables Chemically Tethered LiFePO4 Nanowires with Robust Cycling Stability and Improved Rate Kinetics",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79345?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Cheng Wang, Shuo Hao, Jiapeng Han, Leilai Shao, Yulan Tian, Wei Fu, Zirui Qiao, Huaqiang Cao, Zhenpeng Xu, Zhihan Hong"
+        ],
+        "doi": "10.1002/advs.79345",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Mechanistic Framework for Predicting the Biodegradation of Zinc Implants",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79357?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Henaka Ariyarathna, Xuan Yang, Aijun Huang, Yunlong Tang, Yuman Zhu"
+        ],
+        "doi": "10.1002/advs.79357",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Cell‐Dense Bioink Design for Xolography: Coupling Refractive Index‐Matching with Increased Photoreactivity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79296?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Aiste Balciunaite, Sebastian Inacker, Asia Badolato, Erik Brauer, Niklas Felix König, Lucíola Vasconcelos Lima, Grace Rachel Humphreys, Claudiadele Polinari, Samuel Palato, Pablo Paniagua Hernandez, Miriam Filippi, Stefan Hecht, Robert K. Katzschmann"
+        ],
+        "doi": "10.1002/advs.79296",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ]
+  }
+}
