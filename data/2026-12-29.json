@@ -1,9 +1,141 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T22:02:22.183499+00:00",
-  "total_journals": 10,
-  "total_articles": 84,
+  "generated_at": "2026-12-30T11:36:54.334912+00:00",
+  "total_journals": 15,
+  "total_articles": 122,
   "journals": {
+    "Genome Biology and Evolution": [
+      {
+        "title": "Hidden in the genomic bycatch: recovering parasite genomes and population structure from host sequencing datasets.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43251674/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Campusano YJ",
+          "Lagunas-Robles G",
+          "Stevens L",
+          "Ragsdale EJ",
+          "Bracewell RR"
+        ],
+        "doi": "10.1093/gbe/evag322",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43251674",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Whole-genome sequencing projects frequently capture DNA from host-associated organisms, creating an opportunity to study parasites without targeted sampling. Insect-parasitic nematodes are widespread and often substantially reduce host fitness, yet the biology and evolutionary dynamics of most species remain poorly understood, in part because of their cryptic lifestyles and the lack of genomic resources. Contortylenchus reversus is a hemocoel-inhabiting parasitic nematode that infects Dendroctonus bark beetles, notably impacting host mobility and fecundity. During a sequencing project of a host, Dendroctonus ponderosae, we serendipitously recovered two C. reversus genome assemblies, the primary assembly yielding a 79.4 Mb genome resolved into nine linkage groups with 11,244 protein-coding genes. Synteny comparisons with the closest relatives for which complete assemblies are available reveal extensive chromosomal rearrangements and extreme loss of gene collinearity, suggesting that these insect-parasitic nematodes may have exceptionally malleable genomes. Using this genome assembly and repurposed reduced-representation genomic data from 705 D. ponderosae individuals, we investigated infection frequencies and population structure, identifying infection rates ranging from 0% to 50% across 35 geographically widespread collection sites. Population structure in C. reversus appears broadly concordant with that of its host beetle, suggesting a shared evolutionary history, while nucleotide diversity in the parasitic nematode is markedly reduced. Together, these results provide new insights into the population genetics and host associations of an ecologically important nematode and illustrate the broader potential of whole-genome sequencing of parasitized hosts to generate parasite genome assemblies and unlock population genomic information from previously published host sequencing datasets."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Extracellular-to-intracellular signaling by Peptostreptococcus anaerobius drives colorectal cancer stemness and chemoresistance",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00504-4?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yali Liu, Chi Chun Wong, Kai Yuan, Yating Zhang, Yinghong Lu, Xiao Ding, Mingxu Xie, Mengrui Wu, Alvin Ho-Kwan Cheung, Weikang Chen, Tianhui Li, Wei Kang, Weixun Li, Shang Cai, Xiang Gao, Chunjun Guo, Jun Yu"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Liu et al. reveal how Peptostreptococcus anaerobius reinforces stem-like properties and chemoresistance in colorectal cancer. P. anaerobius surface protein NlpC/P60 binds host receptor ANXA2 to promote bacterial invasion and disrupt ANXA2-YAP within cancer cells. Blocking the ANXA2 receptor boosts chemotherapy responses in experimental models, highlighting a promising therapeutic strategy."
+      },
+      {
+        "title": "Slowed gut motility reshapes microbial carbohydrate use and promotes Bacteroides-driven hydrogen production to counteract hypomotility",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00503-2?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yiming Zhao, Chunyan Li, Zhen Wang, Hao Chen, Yaxuan Meng, Qianqian Yang, Lihui Kou, Ziya Wang, Xinxin Pang, Xiang Gao, Jing Huang, Zheng Yu"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Zhao et al. show that slowed intestinal transit alters the gut carbohydrate environment, favoring mucus-feeding Bacteroides. These bacteria increase hydrogen production, which promotes intestinal contractions and helps counteract sluggish transit. This study reveals a compensatory feedback loop through which gut microbes adapt to and influence host physiology."
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "Systematic Identification of Temperature-sensitive p53 Mutations",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00455-8?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Derun Zheng, Xinle Han, Jiarui Wu, Huaxin Song, Jiaqi Wu, Kai Tan, Jingyi Cui, Fangfang Shi, Xueqin Chen, Yinping Zhao, Weili Zhao, Shujun Xiao, Min Lu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "The tumor suppressor p53 is inactivated through thousands of heterogeneous mutations. p53 temperature-sensitive (TS) mutants are the ones that regain tumor-suppressive function below physiological temperatures, making them attractive drug targets. However, the full spectrum of TS p53 mutations remains poorly defined. A single-amino-acid saturation mutagenesis library comprising 8,253 p53 variants was constructed, and functional restoration was screened at a sub-physiological temperature of 32 °C, resulting in the identification of 637 TS mutation candidates."
+      },
+      {
+        "title": "Reservoir expansion accelerates natural lake desiccation in West Asia",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00454-6?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yanan Su, Shengqian Chen, Min Feng, Yongwei Sheng, Gang Zhao, Yijie Sui, Shuai Ma, Jürg Luterbacher, Fahu Chen, Xin Li"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "West Asia, one of the world’s most water-stressed drylands, has undergone rapid reservoir expansion to buffer growing climate and water-demand pressures, yet whether this expansion is alleviating regional water stress or merely redistributing it remains unclear. Using three decades of satellite observations, we mapped 12,725 surface water bodies (>0.0036 km2) covering 32,860 km2, 94% of which are artificial, including many previously undocumented water bodies. We show that the region has undergone a rapid shift from predominantly natural to increasingly human-controlled surface water."
+      },
+      {
+        "title": "The indication paradox of left atrial appendage closure: lessons from CLOSURE-AF and CHAMPION-AF",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00478-9?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jiang-Shan Tan, Xingzhe Tan, Yanmin Yang, Lu Hua, Zhigang Fu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": null
+      },
+      {
+        "title": "A spatial-molecular pathway for precision management of meningioma-mimicking spinal FET::CREB fusion-positive tumors",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00450-9?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yichen Jiang, Derong Xu, Chuanli Zhou"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": null
+      }
+    ],
+    "Functional Ecology": [
+      {
+        "title": "Roots and hyphae contribute differently to soil organic carbon stabilization across aggregate fractions in an ectomycorrhizal‐dominated forest",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70526?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Xiaohu Wang, Yutian Wu, Wenqiang Zhao, Jia Liu, Qiuhong Feng, Huajun Yin"
+        ],
+        "doi": "10.1111/1365-2435.70526",
+        "journal": "Functional Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Functional Ecology, EarlyView."
+      }
+    ],
     "eLife": [
       {
         "title": "Correction: Mechanical instability and interfacial energy drive biofilm morphogenesis",
@@ -91,116 +223,178 @@
         "abstract": "Drosophila immunity has been the focus of intense study and has impacted other research fields, including innate immunity and agriculturally or epidemiologically relevant investigations of insect pests and vectors. We have performed a reproducibility project that analyzes the conceptual replicability of claims from articles published on Drosophila immunity before 2011. To assess replicability, we extracted claims from 400 articles on the Drosophila immune response to bacteria and fungi, and performed preliminary verification by comparing these claims to other published literature in the field. Using alternative approaches, we also experimentally tested some ‘unchallenged’ claims, with no published follow-up. The intent of this analysis was to centralize evidence on insights and findings to improve clarity for scientists that may base research programs on these data. All our data are published on a publicly available website associated with this article (https://ReproSci.epfl.ch/) that encourages community participation. This article provides a short summary of claims that were found to have contradictory evidence, which may help the community to assess past findings on Drosophila immunity and improve clarity going forward. Statistical analysis of this reproducibility study and metascience insights obtained from this approach are discussed in a companion article."
       }
     ],
-    "Genome Biology and Evolution": [
+    "mLife": [
       {
-        "title": "Hidden in the genomic bycatch: recovering parasite genomes and population structure from host sequencing datasets.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43251674/",
+        "title": "Engineered living materials for next‐generation electronics",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70130?af=R",
         "pub_date": "2026-12-29",
         "authors": [
-          "Campusano YJ",
-          "Lagunas-Robles G",
-          "Stevens L",
-          "Ragsdale EJ",
-          "Bracewell RR"
+          "Zixin Peng, Nan Zhang, Jiao Zhang, Qiulin Wang, Guoguo Wei, Jiren Luo, Zhuojun Dai"
         ],
-        "doi": "10.1093/gbe/evag322",
-        "journal": "Genome Biology and Evolution",
-        "source": "pubmed",
-        "pmid": "43251674",
+        "doi": "10.1002/mlf2.70130",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Whole-genome sequencing projects frequently capture DNA from host-associated organisms, creating an opportunity to study parasites without targeted sampling. Insect-parasitic nematodes are widespread and often substantially reduce host fitness, yet the biology and evolutionary dynamics of most species remain poorly understood, in part because of their cryptic lifestyles and the lack of genomic resources. Contortylenchus reversus is a hemocoel-inhabiting parasitic nematode that infects Dendroctonus bark beetles, notably impacting host mobility and fecundity. During a sequencing project of a host, Dendroctonus ponderosae, we serendipitously recovered two C. reversus genome assemblies, the primary assembly yielding a 79.4 Mb genome resolved into nine linkage groups with 11,244 protein-coding genes. Synteny comparisons with the closest relatives for which complete assemblies are available reveal extensive chromosomal rearrangements and extreme loss of gene collinearity, suggesting that these insect-parasitic nematodes may have exceptionally malleable genomes. Using this genome assembly and repurposed reduced-representation genomic data from 705 D. ponderosae individuals, we investigated infection frequencies and population structure, identifying infection rates ranging from 0% to 50% across 35 geographically widespread collection sites. Population structure in C. reversus appears broadly concordant with that of its host beetle, suggesting a shared evolutionary history, while nucleotide diversity in the parasitic nematode is markedly reduced. Together, these results provide new insights into the population genetics and host associations of an ecologically important nematode and illustrate the broader potential of whole-genome sequencing of parasitized hosts to generate parasite genome assemblies and unlock population genomic information from previously published host sequencing datasets."
+        "article_type": "Review",
+        "abstract": "mLife, EarlyView."
+      },
+      {
+        "title": "A genome‐based pipeline for digital siderophore typing in Pseudomonas iron‐interaction network",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70123?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Zeyang Qu, Yuanzhe Shao, Anxin Zhang, Lanxin Wang, Ruolin He, Luyan Z. Ma, Shaohua Gu, Zhiyuan Li"
+        ],
+        "doi": "10.1002/mlf2.70123",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "METHOD",
+        "abstract": "mLife, EarlyView."
       }
     ],
-    "The Innovation": [
+    "Molecular Phylogenetics and Evolution": [
       {
-        "title": "Systematic Identification of Temperature-sensitive p53 Mutations",
-        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00455-8?rss=yes",
+        "title": "ProtFinder: An efficient machine learning framework for protein model selection on real data.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254124/",
         "pub_date": "2026-12-29",
         "authors": [
-          "Derun Zheng, Xinle Han, Jiarui Wu, Huaxin Song, Jiaqi Wu, Kai Tan, Jingyi Cui, Fangfang Shi, Xueqin Chen, Yinping Zhao, Weili Zhao, Shujun Xiao, Min Lu"
+          "Tinh NH",
+          "Dong Y",
+          "Ly-Trong N",
+          "Vinh LS",
+          "Minh BQ"
+        ],
+        "doi": "10.1016/j.ympev.2026.108820",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43254124",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Model selection is a fundamental step in phylogenetic analysis that determines the best-fit model of sequence evolution for a given multiple sequence alignment. Popular methods, such as ModelFinder, rely on statistical information criteria, including the Bayesian Information Criterion (BIC) and Akaike Information Criterion (AIC), but are computationally expensive, and the use of information criteria has been the subject of ongoing discussion. Recently, machine learning has emerged as a promising approach to phylogenetic model selection for nucleotide and protein sequences. ModelDetector is currently the only machine learning-based method for amino acid substitution model selection. However, its training exclusively on simulated data limits its performance on real datasets, and it does not support rate heterogeneity across sites (RHAS) models. To address these limitations, we introduce ProtFinder, an efficient machine learning framework for protein model selection that predicts amino acid substitution models, RHAS models, and amino acid frequency models. To improve performance on real datasets, ProtFinder employs a three-stage transfer learning strategy: (1) pre-training on large-scale simulated data, (2) joint training on simulated and real data, and (3) fine-tuning on real data. Experimental results show that ProtFinder outperformed ModelDetector in amino acid substitution model selection and achieved accuracy comparable to the maximum-likelihood method ModelFinder on medium and large MSAs. ProtFinder slightly outperformed ModelFinder in RHAS model selection and substantially outperformed it in amino acid frequency model determination. Notably, ProtFinder is up to 1,400 times faster than ModelFinder in inference time, making it particularly suitable for medium and large-scale phylogenetic analyses."
+      },
+      {
+        "title": "Phylogenomics and phylotranscriptomics reveal the evolutionary complexity of Aucuba (Garryaceae).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254123/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Fan Z",
+          "Lan Y",
+          "Li J",
+          "Lin Z",
+          "Wang Z",
+          "Zeng L",
+          "Huang Q",
+          "Tong Y"
+        ],
+        "doi": "10.1016/j.ympev.2026.108819",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43254123",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aucuba Thunb. (Garryaceae), a small genus comprising 10 species and 13 varieties, is native to East Asia andexhibits its highest species diversity in China. Although its phylogenetic placement within Garryales is now well established, the monophyly of the genus remains uncertain, and its infrageneric classification and species boundaries are still poorly resolved. In this study, we evaluated the monophyly of Aucuba using three molecular markers, including ITS and trnL and trnL-trnF, with 12 closely related outgroup taxa. Phylogenetic analyses based on the ITS dataset, the combined chloroplast dataset (trnL and trnL-trnF), and the combined nuclear-chloroplast dataset consistently supported the monophyly of both Aucuba and Garrya. Furthermore, we reconstructed the phylogeny of Aucuba using 79 common chloroplast protein-coding sequences and 1,067 orthologous nuclear genes from 10 species and 11 varieties. Both datasets consistently resolved this genus into two major clades, with Clade II further divided into three subclades in the orthologous nuclear phylogenomic dataset. Additionally, we detected extensive cyto-nuclear discordance and conflicting signals among nuclear genes. To investigate the causes of discordance, we integrated coalescent simulations, quartet analyses and tests for gene flow. Our results indicate that gene flow plays a significant role in driving cyto-nuclear discordance, whereas discordance among nuclear genes stems from the combined effects of incomplete lineage sorting (ILS) and gene flow. Additionally, KS distribution analyses and phylogenetic reconciliation indicate that no additional whole-genome duplication event occurred during the diversification of Aucuba. These findings provide a phylogenetic framework for future taxonomic revisions and contribute to a better understanding of the evolutionary history of this genus."
+      }
+    ],
+    "Genome Research": [
+      {
+        "title": "Diversity and genomic organization of non-B DNA motifs in haplotype-resolved human genome assemblies.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254615/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Turco A",
+          "Boev N",
+          "Kumar S"
+        ],
+        "doi": "10.1101/gr.282171.126",
+        "journal": "Genome Research",
+        "source": "pubmed",
+        "pmid": "43254615",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Long-read sequencing and telomere-to-telomere genome assemblies now enable the exploration of previously inaccessible repetitive and structurally complex regions of the human genome. Using 130 haplotype-resolved genome assemblies from 65 individuals across diverse populations, we systematically analyze six major classes of non-B DNA motifs. By evaluating their biophysical stability, we distinguish structurally stable motifs from those forming unstable secondary structures and map their distribution across individuals and genomic contexts. Our work reveals significant variation at the population level in both motif abundance and predicted structural stability, uncovering previously unrecognized diversity in non-B DNA landscapes. Non-B DNA motifs show notable, structure-specific enrichment within highly repetitive and evolutionarily dynamic regions that remain largely unresolved in short-read-based genomes, including centromeres, segmental duplications, structural variant breakpoints, and mobile element insertions. Our findings provide a refined view of the potential secondary-structure organization within repetitive regions of the human genome and highlight structural stability as a key factor shaping the distribution of non-B DNA motifs in regions linked to genome instability, evolution, and human variation."
+      },
+      {
+        "title": "Single-cell analyses reveal conserved yet heterogeneous endoreplication-resistant domains in polyploid trophoblast giant cells.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254614/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Poonperm R",
+          "Yamamoto A",
+          "Kuriya K",
+          "Takebayashi SI"
+        ],
+        "doi": "10.1101/gr.283118.126",
+        "journal": "Genome Research",
+        "source": "pubmed",
+        "pmid": "43254614",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Endoreplication, the replication of DNA without cell division, generates polyploidy in specialized cell types. In mouse trophoblast giant cells (TGCs), however, certain genomic regions, known as underrepresented (UR) domains, resist endoreplication. Nevertheless, how these domains form remains poorly understood. Here, we apply single-cell Repli-seq to polyploid TGCs to map genome-wide copy-number variation at single-cell resolution. We find that canonical UR (cUR) domains are highly conserved across individual TGCs. Using single-cell data, we identify additional candidate UR domains, termed putative (pUR) and intermediate (iUR), which are largely obscured in bulk analyses. The degree of under-replication varies among cells, with the most resistant regions located within the inner parts of UR domains. Single-cell multi-omics of in vitro differentiated TGC-like cells further reveals substantial cell-to-cell heterogeneity in UR domain formation, which is not necessarily coupled with differentiation status or the level of genome amplification. All UR domain classes share heterochromatic features and overlap with regions that replicate latest across cell types. We also identify additional candidate amplified regions containing clusters of highly expressed genes. Together, our findings reveal the heterogeneous landscape of endoreplication-resistant domains and suggest that chromatin state and nuclear organization contribute to endoreplication resistance in TGCs."
+      }
+    ],
+    "Current Biology": [
+      {
+        "title": "Rapid speciation in small populations challenges the dominance of speciation by local adaptation",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01692-1?rss=yes",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Pierre Veron, Anaïs Spire, Agathe Chave-Lucas, Tatiana Giraud, Hélène Morlon"
         ],
         "doi": null,
-        "journal": "The Innovation",
+        "journal": "Current Biology",
         "source": "rss",
         "pmid": null,
         "translation": null,
         "article_type": null,
-        "abstract": "The tumor suppressor p53 is inactivated through thousands of heterogeneous mutations. p53 temperature-sensitive (TS) mutants are the ones that regain tumor-suppressive function below physiological temperatures, making them attractive drug targets. However, the full spectrum of TS p53 mutations remains poorly defined. A single-amino-acid saturation mutagenesis library comprising 8,253 p53 variants was constructed, and functional restoration was screened at a sub-physiological temperature of 32 °C, resulting in the identification of 637 TS mutation candidates."
+        "abstract": "Using an integrative model of speciation, Veron et al. show that faster speciation in smaller populations is a signature speciation by neutral divergence. Analyses of genomic data from plants reveal precisely this pattern, challenging the view that speciation in nature occurs predominantly by local adaptation."
       },
       {
-        "title": "Reservoir expansion accelerates natural lake desiccation in West Asia",
-        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00454-6?rss=yes",
+        "title": "Dynamic focusing through retinal movements in Habronattus pyrrithrix jumping spiders",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01688-X?rss=yes",
         "pub_date": "2026-12-29",
         "authors": [
-          "Yanan Su, Shengqian Chen, Min Feng, Yongwei Sheng, Gang Zhao, Yijie Sui, Shuai Ma, Jürg Luterbacher, Fahu Chen, Xin Li"
+          "Deniz Korman, Olivia K. Harris, Jackson S. Michaels, Samuel J. Clark, Kamel Fezzaa, Shubham Rathore, Elke K. Buschbeck, Emma Alexander, Nathan I. Morehouse"
         ],
         "doi": null,
-        "journal": "The Innovation",
+        "journal": "Current Biology",
         "source": "rss",
         "pmid": null,
         "translation": null,
         "article_type": null,
-        "abstract": "West Asia, one of the world’s most water-stressed drylands, has undergone rapid reservoir expansion to buffer growing climate and water-demand pressures, yet whether this expansion is alleviating regional water stress or merely redistributing it remains unclear. Using three decades of satellite observations, we mapped 12,725 surface water bodies (>0.0036 km2) covering 32,860 km2, 94% of which are artificial, including many previously undocumented water bodies. We show that the region has undergone a rapid shift from predominantly natural to increasingly human-controlled surface water."
-      }
-    ],
-    "Microbiology Spectrum": [
-      {
-        "title": "Integrated multi-omics analysis identifies diagnostic biomarkers for acute coronary syndrome in type 2 diabetes mellitus patients.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43252926/",
-        "pub_date": "2026-12-29",
-        "authors": [
-          "Wu H",
-          "Teng Y",
-          "Chen R",
-          "Zhao H",
-          "Guo W",
-          "Wang K",
-          "Xu H",
-          "Zhou J",
-          "Xu Y",
-          "Li Y",
-          "Zhang M"
-        ],
-        "doi": "10.1128/spectrum.00805-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43252926",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Biomarkers for the identification of acute coronary syndrome (ACS) risk remain inadequately investigated, particularly in patients with type 2 diabetes mellitus (T2DM), for whom timely clinical intervention may substantially enhance prognostic outcomes. The gut microbiota and serum metabolites may serve as pivotal mediators in the occurrence and progression of ACS among patients with T2DM, and whether these factors can be used for the precise discrimination of patients with T2DM complicated by ACS remains to be elucidated. Overall, 76 participants were enrolled (38 patients diagnosed with T2DM complicated by ACS and another 38 with T2DM without ACS). 16S rRNA gene sequencing combined with untargeted LC-MS metabolomics revealed a dysregulated gut-serum axis in patients with T2DM complicated by ACS. We observed enrichment of Enterococcus spp. and Butyricimonas spp., alongside lipid metabolite dysregulation-specifically upregulation of putatively annotated PC(16:0/9:0(CHO)) vs downregulation of putatively annotated cholesterol sulfate. By integrating multi-omics data and applying various feature selection methods, we subsequently identified six key biomarkers. The final constructed combined model robustly distinguished patients with T2DM complicated by ACS from those with T2DM alone (AUC = 0.983), outperforming the other single-omics models. Our study revealed that the gut microbiota and related serum metabolites serve as key mediators in the onset and progression of ACS among patients with T2DM and demonstrated their potential value as non-invasive biomarkers for discriminating current T2DM complicated by ACS status.IMPORTANCEBy integrating multi-omics approaches, we investigated characteristic alterations in gut microbiota and serum metabolites in patients with type 2 diabetes mellitus (T2DM) complicated by acute coronary syndrome (ACS) and ultimately identified six key biomarkers. These findings support discrimination of current ACS status among T2DM patients and provide new insights for dynamic clinical monitoring and individualized management of this high-risk population."
+        "abstract": "Using X-ray synchrotron imaging, optics, and physical modeling, Korman et al. uncover that jumping spider principal eyes change focus when they change gaze direction, becoming near sighted when looking down, much like progressive lenses, while remaining focused at infinity when looking straight ahead, thereby improving visual acuity and likely depth perception."
       },
       {
-        "title": "Soil bacteria associated with Striga hermonthica seeds stimulate host-independent germination or accelerate seed decay in vitro: candidate isolates from Ethiopian sorghum fields.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43252919/",
+        "title": "A fundamental shift in describing Earth’s biodiversity",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01680-5?rss=yes",
         "pub_date": "2026-12-29",
         "authors": [
-          "Yilma G",
-          "Bekele M"
+          "John J. Wiens, Carson Ballard, Joss Kamell, Miles Corliss, Xin Li"
         ],
-        "doi": "10.1128/spectrum.03336-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43252919",
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Striga hermonthica is among the most destructive parasitic weeds of sorghum and other cereals in sub-Saharan Africa. Its long-lived seeds form a persistent soil seed bank that conventional control rarely reaches. Biological strategies that trigger suicidal germination or accelerate seed decay could deplete this seed bank. We screened bacteria from Striga-infested Ethiopian sorghum fields for these activities. Soil and Striga capsules were collected from infested fields in Amhara, Tigray, and Oromia. Surface-sterilized, preconditioned Striga seeds buried in teabags yielded bacteria associated with germinated and decayed seeds. Isolates were screened in vitro, tested in a Petri-dish bioassay with a susceptible sorghum host, and characterized phenotypically. Of 46 isolates recovered, six (GS29, GS32, GS34, GS39, GS42, and GS45) were the most active in stimulating germination without a synthetic stimulant (14-32% of seeds; GR-24 control, 33%). All 18 isolates tested for decay increased visible seed decay relative to the control (P < 0.05); four (SD3, SD9, SD36, and SD46) caused the most (about 57-61%) and also reduced germination in the sorghum bioassay. Phenotypic tests placed decay-active isolates in one group of gram-positive, motile rods and germination-stimulating isolates in two groups of gram-negative rods; no sequence-based identification was performed. Indigenous soil bacteria include isolates that stimulate host-independent germination in vitro or accelerate visible seed decay, phenotypes that could help deplete the seed bank; however, the underlying mechanisms were not determined. Because identification was phenotypic and assays were laboratory based, these isolates are candidates requiring molecular identification, mechanistic study, and field validation, not demonstrated biocontrol agents.IMPORTANCEStriga, or witchweed, is a parasitic plant that devastates sorghum and other cereal crops across sub-Saharan Africa, threatening the food and income of millions of smallholder farmers. Its tiny seeds survive in the soil for more than a decade, out of reach of most control methods. One promising idea is to use soil microbes to make these seeds sprout when no crop is present so that they die or to make the seeds rot in the soil. Ethiopian Striga-infested fields have rarely been searched for such microbes. We isolated bacteria from Striga seeds in Ethiopian sorghum fields and found strains that triggered germination without a crop or caused seed decay in the laboratory. These strains are early-stage candidates, not proven biocontrol agents, but they offer a locally sourced starting point for developing affordable, environmentally friendly tools to reduce Striga seed banks."
+        "article_type": null,
+        "abstract": "Most of Earth’s species are likely threatened and undescribed species from tropical countries. How can they be described before they disappear? Wiens et al. show that new species are now increasingly described by researchers from these countries, reversing centuries of tradition and accelerating the race to describe Earth’s imperiled biodiversity."
       },
       {
-        "title": "Beyond the plastisphere: phylogenetic and biogeographic diversity of marine microorganisms with putative plastic-degradation potential.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43252908/",
+        "title": "SOSEKI proteins report polarity shaped by organ-level growth and structural cues during plant organogenesis",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01677-5?rss=yes",
         "pub_date": "2026-12-29",
         "authors": [
-          "Kong C",
-          "Elkassas SM"
+          "Marcel Piepers, Blanca Jazmin Reyes-Hernández, João R.D. Ramos, Neva Bölke, Laura Schütz, Kathrin Distel, Changzheng Song, Anamarija Primc, Lotte Bald, Roeland M.H. Merks, Dolf Weijers, Alexis Maizel"
         ],
-        "doi": "10.1128/spectrum.03221-26",
-        "journal": "Microbiology Spectrum",
-        "source": "pubmed",
-        "pmid": "43252908",
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "[UNLABELLED] Plastic pollution is widespread in marine environments, yet the diversity of microorganisms and enzymes that may contribute to plastic degradation remains poorly understood. To identify promising candidates for future experimental studies, we investigated marine microorganisms with proteins related to enzymes previously associated with plastic degradation. Using PlasticDB and the National Center for Biotechnology Information (NCBI) RefSeq protein database, we identified 523 distinct protein sequences from microorganisms with documented marine provenance. We then examined their evolutionary relationships, environmental origins, geographic distributions, and protein structural alignments to assess how these candidate proteins are distributed across marine microbial diversity and functional potential. Only 10.3% of the curated sequence assignments originated from plastisphere or marine-biofilm records, while most were associated with other marine environments, particularly marine hosts. These findings suggest that searches focused exclusively on plastic-associated biofilms may overlook a substantial portion of the marine microbial diversity relevant to plastic transformation. The identified proteins include candidates for direct polyester hydrolysis, as well as proteins that may contribute to oxidative chemistry or cellular protection during plastic-associated metabolism. These phylogenetic and biogeographic analyses together establish a targeted resource for the discovery and isolation of marine-derived genes with potential roles in plastic transformation, providing experimentally tractable candidates for biochemical characterization and future development of microbial and enzyme-based plastic recycling strategies. [IMPORTANCE] Experimental discovery of microbial enzymes for plastic degradation remains relatively low throughput, despite the increasing urgency of mitigating plastic pollution, particularly microplastics in the ocean. Researchers therefore need more targeted ways to identify promising microbial environmental sources, isolates, and enzymes for experimental screening. By using proteins previously associated with plastic degradation to identify related sequences from marine microorganisms, we provide a resource that connects candidate proteins with their evolutionary relationships, environmental origins, and structural similarity. This approach narrows the experimental search space and helps guide the selection of candidates for gene isolation and functional testing. We distinguish proteins with plausible roles in direct polymer transformation from those that may contribute to oxidative-stress tolerance and/or persistence in marine biofilms, allowing evaluation of different protein families using appropriate experimental approaches. Our findings provide a foundation for more targeted discovery of marine-derived enzymes and microorganisms with potential applications in plastic degradation and recycling."
+        "article_type": null,
+        "abstract": "Piepers et al. use SOSEKI proteins as live polarity reporters during Arabidopsis lateral root formation. They show that cell polarity is not pre-patterned along the future organ axes but emerges progressively at tissue interfaces, with accumulation tuned by mechanical constraint from overlying tissues and orientation requiring intact cell-cell contacts."
       }
     ],
     "Environmental Science & Technology": [
@@ -1529,6 +1723,206 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Sulfate aerosols are ubiquitous in Earth's atmosphere, driving air quality and climate impacts. The liquid water of sulfate aerosols can reach high ionic strength with low hydration. This special environment was recently shown to promote unexpected photochemical reactivity of sulfate anions (HSO4-, SO42-) under tropospheric radiation, potentially through the formation of sulfur-containing free radicals. Yet, knowledge of sulfate ion photochemistry is still insufficiently constrained, which hinders fundamental understanding and incorporation into computational models. This work provides direct spectroscopic evidence that the sulfate ion absorbs surface-level sunlight and ejects electrons, forming reactive sulfate radicals (SO4•-) in a concentration-dependent manner on a transient (<μs) timescale. Quantification of radical production rates at long timescales (h) was performed via radical trapping coupled with liquid chromatography-high-resolution mass spectrometry analyses. Once formed, SO4•- accelerate the oxidative processing of organic aerosol constituents, reshaping aerosol composition, size, and properties. We show that compounds emitted from biomass fires photosensitize the SO4•- production from sulfate solutions at a tested pH range of 1.6-5.5, increasing the radical formation by up to a factor of 5 compared to direct photolysis. Higher radical production was observed at lower pH. The estimated SO4•- production rates from these pathways are comparable to measured hydroxyl radical production in aerosols. This photosensitized chemistry alters the aerosol's direct and indirect climate effects through the formation of light-absorbing brown carbon (BrC) and cloud-activating organosulfates, respectively. In particular, the formation of secondary BrC transforms the negative radiative forcing of sulfate-containing aerosols to positive. These findings have important implications for aerosol oxidant budgets, sulfur-cycle reactions, and model representations of aerosol-chemistry-climate interactions."
+      },
+      {
+        "title": "Dose-Response Metabolomics Reveals Sensitive Molecular Perturbations of Gestational 6:2 Cl-PFESA Exposure: Evidence from Rats and Human Populations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253209/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yao J",
+          "Mo Z",
+          "Yan S",
+          "Li X",
+          "Pei J",
+          "Du X",
+          "Gu S",
+          "Guo F",
+          "Chen Z",
+          "Mao G",
+          "Wang C",
+          "Wang X",
+          "Lou X",
+          "Li F",
+          "Fang M"
+        ],
+        "doi": "10.1021/acs.est.6c11804",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43253209",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The compound 6:2 chlorinated polyfluorinated ether sulfonate (6:2 Cl-PFESA), a widely used alternative to perfluorooctanesulfonate (PFOS), has raised concern due to its widespread occurrence and potential developmental toxicity. Growing evidence suggests that 6:2 Cl-PFESA can disrupt metabolic homeostasis, yet its dose-dependent metabolic effects during gestation remain poorly understood. Here, we combined untargeted metabolomics with dose-response modeling to characterize systemic metabolic perturbations and identify sensitive molecular responses in pregnant rats exposed to 6:2 Cl-PFESA. Global profiling revealed broad metabolomic disruption, with amino acid-related metabolites being the most prominently affected class. Dose-response modeling identified several metabolites, including 1-methylnicotinamide, nudifloramide, and cinnamic acid, with clear concentration-dependent trajectories. The lowest internal benchmark dose lower confidence limit (BMDL) was 6.13 ng/mL for γ-glutamyl-2-aminobutyrate. Sensitive metabolites converged on pathways related to amino acid utilization, glutathione-dependent redox regulation, and nicotinamide-mediated metabolic adaptation. Human cohort analyses showed directional concordance for homostachydrine and similarity in the response pattern for γ-glutamyl-2-aminobutyrate, providing limited cross-species support. An exploratory comparison with human exposure distributions revealed substantial regional variation in the proportion of participants whose 6:2 Cl-PFESA concentrations exceeded the rat-derived molecular BMDL, ranging from 0% to approximately 20%. These findings indicate that gestational 6:2 Cl-PFESA exposure induces coordinated metabolic reprogramming and establish dose-response metabolomics as a useful approach for identifying sensitive biomarkers and deriving molecular points of departure of emerging PFAS."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015039",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Matteo Perini",
+          "Teresa K. Yamana",
+          "Jeffrey Shaman"
+        ],
+        "doi": "10.1371/journal.pcbi.1015039",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Matteo Perini, Teresa K. Yamana, Jeffrey Shaman For mathematical models of infectious disease, predictive skill depends on the fidelity and specificity of model representation of processes affecting transmission, including human mobility. We previously developed an SEIR-EAKF metapopulation model for simulation of COVID-19 throughout most of North America (Canada, Mexico and the US) that included daily work-related commuting. Here we augment this framework to include air passenger travel to better account for long-distance and international transmission dynamics. We aggregated publicly available datasets to estimate flight connections between Mexican states, U.S. states, and Canadian provinces and territories. The resulting air passenger travel matrix was used to adjust the location of infectious individuals estimated by the metapopulation model. We then implemented the model-inference system as a forecasting framework to systematically evaluate the impact of these combined mobility networks (daily commuting and air travel) on prediction of epidemic onset. The forecasting protocol was applied to synthetic outbreak experiments with different epidemiological properties and seeding locations, as well as to retrospective COVID-19 incidence data from the early pandemic. We show that combining short- and long-range mobility networks improves epidemic onset forecast skill. The specific study design, which examines the effect of commuting and air travel independently, allows direct comparison and quantification of the contributions of air passenger travel to forecast accuracy in a continental model with a commuting network that already reaches every location flights reach. Adding flights improved onset forecasts for fast-spreading strains at every seeding location, but not for slower ones; in the retrospective COVID-19 forecasts the gain was largest three to five weeks before onset and smallest zero to two weeks before onset. For this continental-scale model, the value of including air travel data therefore depends on how fast a pathogen spreads and on the lead time of the onset forecast."
+      },
+      {
+        "title": "Harnessing the power of small big data with machine learning to advance the 3Rs of animal research",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015031",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jessica A. Belser",
+          "Troy J. Kieran",
+          "Taronna R. Maines"
+        ],
+        "doi": "10.1371/journal.pcbi.1015031",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Jessica A. Belser, Troy J. Kieran, Taronna R. Maines Machine learning represents a promising but underutilized opportunity to support the 3Rs (reduction, refinement, and replacement) governing animal research. We discuss how previously conducted in vivo studies may be leveraged to both improve the rigor of past analyses and contribute to predictive models, collectively supporting best ethical practices by investigators."
+      },
+      {
+        "title": "Retinotopic scaffolding of high-level vision",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Nicholas M. Blauch",
+          "Marlene Behrmann",
+          "David C. Plaut"
+        ],
+        "doi": "10.1371/journal.pcbi.1014986",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Nicholas M. Blauch, Marlene Behrmann, David C. Plaut Functional specialization within high-level vision is reflected in the topographic organization of the ventral temporal cortex (VTC). The presence and consistent locations of small areas that respond selectively to particular visual categories – such as faces and scenes – has led to proposals of innate domain-specific modules. However, such proposals do not easily explain other aspects of an apparently multi-scale topographic organization of high-level visual features in VTC. Computational models have recently accounted for the presence of domain-selective areas and other facets of topographic organization from a basic optimization process with local topographic pressures, such as locally constrained connectivity, but fail to account for the consistent location of category-selectivity. In the current work, we extend a recent computational model to demonstrate how this consistency may emerge from wiring constraints extrinsic to VTC, focusing on the role of retinotopically organized early visual representations. After training several random initializations of the model, we find consistent global topographic organization that is similar to human VTC, with face- and scene-selectivity emerging on opposite ends of a medial-lateral gradient corresponding to eccentricity bias. As in human VTC, the eccentricity-biased topography persists across viewing sizes under sufficiently broad viewing bias distributions, suggesting that it is a learned bias for efficiently organizing representations proximal to the most useful inputs, rather than merely an explicit retinotopic code. Abolishing the retinotopic constraint abolishes topographic consistency, but not topographic organization. Our work suggests that the organization of high-level visual cortex may emerge from domain-relevant interactions between viewing biases and task demands with an innate retinotopic scaffold. More generally, we suggest that both intrinsic and extrinsic connectivity constraints interact with representation learning to produce mature cortical organization in VTC: intrinsic constraints pressure the system towards smooth organization, whereas extrinsic constraints encourage a consistent global layout."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Integrated multi-omics analysis identifies diagnostic biomarkers for acute coronary syndrome in type 2 diabetes mellitus patients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252926/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Wu H",
+          "Teng Y",
+          "Chen R",
+          "Zhao H",
+          "Guo W",
+          "Wang K",
+          "Xu H",
+          "Zhou J",
+          "Xu Y",
+          "Li Y",
+          "Zhang M"
+        ],
+        "doi": "10.1128/spectrum.00805-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252926",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biomarkers for the identification of acute coronary syndrome (ACS) risk remain inadequately investigated, particularly in patients with type 2 diabetes mellitus (T2DM), for whom timely clinical intervention may substantially enhance prognostic outcomes. The gut microbiota and serum metabolites may serve as pivotal mediators in the occurrence and progression of ACS among patients with T2DM, and whether these factors can be used for the precise discrimination of patients with T2DM complicated by ACS remains to be elucidated. Overall, 76 participants were enrolled (38 patients diagnosed with T2DM complicated by ACS and another 38 with T2DM without ACS). 16S rRNA gene sequencing combined with untargeted LC-MS metabolomics revealed a dysregulated gut-serum axis in patients with T2DM complicated by ACS. We observed enrichment of Enterococcus spp. and Butyricimonas spp., alongside lipid metabolite dysregulation-specifically upregulation of putatively annotated PC(16:0/9:0(CHO)) vs downregulation of putatively annotated cholesterol sulfate. By integrating multi-omics data and applying various feature selection methods, we subsequently identified six key biomarkers. The final constructed combined model robustly distinguished patients with T2DM complicated by ACS from those with T2DM alone (AUC = 0.983), outperforming the other single-omics models. Our study revealed that the gut microbiota and related serum metabolites serve as key mediators in the onset and progression of ACS among patients with T2DM and demonstrated their potential value as non-invasive biomarkers for discriminating current T2DM complicated by ACS status.IMPORTANCEBy integrating multi-omics approaches, we investigated characteristic alterations in gut microbiota and serum metabolites in patients with type 2 diabetes mellitus (T2DM) complicated by acute coronary syndrome (ACS) and ultimately identified six key biomarkers. These findings support discrimination of current ACS status among T2DM patients and provide new insights for dynamic clinical monitoring and individualized management of this high-risk population."
+      },
+      {
+        "title": "Soil bacteria associated with Striga hermonthica seeds stimulate host-independent germination or accelerate seed decay in vitro: candidate isolates from Ethiopian sorghum fields.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252919/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Yilma G",
+          "Bekele M"
+        ],
+        "doi": "10.1128/spectrum.03336-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252919",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Striga hermonthica is among the most destructive parasitic weeds of sorghum and other cereals in sub-Saharan Africa. Its long-lived seeds form a persistent soil seed bank that conventional control rarely reaches. Biological strategies that trigger suicidal germination or accelerate seed decay could deplete this seed bank. We screened bacteria from Striga-infested Ethiopian sorghum fields for these activities. Soil and Striga capsules were collected from infested fields in Amhara, Tigray, and Oromia. Surface-sterilized, preconditioned Striga seeds buried in teabags yielded bacteria associated with germinated and decayed seeds. Isolates were screened in vitro, tested in a Petri-dish bioassay with a susceptible sorghum host, and characterized phenotypically. Of 46 isolates recovered, six (GS29, GS32, GS34, GS39, GS42, and GS45) were the most active in stimulating germination without a synthetic stimulant (14-32% of seeds; GR-24 control, 33%). All 18 isolates tested for decay increased visible seed decay relative to the control (P < 0.05); four (SD3, SD9, SD36, and SD46) caused the most (about 57-61%) and also reduced germination in the sorghum bioassay. Phenotypic tests placed decay-active isolates in one group of gram-positive, motile rods and germination-stimulating isolates in two groups of gram-negative rods; no sequence-based identification was performed. Indigenous soil bacteria include isolates that stimulate host-independent germination in vitro or accelerate visible seed decay, phenotypes that could help deplete the seed bank; however, the underlying mechanisms were not determined. Because identification was phenotypic and assays were laboratory based, these isolates are candidates requiring molecular identification, mechanistic study, and field validation, not demonstrated biocontrol agents.IMPORTANCEStriga, or witchweed, is a parasitic plant that devastates sorghum and other cereal crops across sub-Saharan Africa, threatening the food and income of millions of smallholder farmers. Its tiny seeds survive in the soil for more than a decade, out of reach of most control methods. One promising idea is to use soil microbes to make these seeds sprout when no crop is present so that they die or to make the seeds rot in the soil. Ethiopian Striga-infested fields have rarely been searched for such microbes. We isolated bacteria from Striga seeds in Ethiopian sorghum fields and found strains that triggered germination without a crop or caused seed decay in the laboratory. These strains are early-stage candidates, not proven biocontrol agents, but they offer a locally sourced starting point for developing affordable, environmentally friendly tools to reduce Striga seed banks."
+      },
+      {
+        "title": "Beyond the plastisphere: phylogenetic and biogeographic diversity of marine microorganisms with putative plastic-degradation potential.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43252908/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Kong C",
+          "Elkassas SM"
+        ],
+        "doi": "10.1128/spectrum.03221-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43252908",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Plastic pollution is widespread in marine environments, yet the diversity of microorganisms and enzymes that may contribute to plastic degradation remains poorly understood. To identify promising candidates for future experimental studies, we investigated marine microorganisms with proteins related to enzymes previously associated with plastic degradation. Using PlasticDB and the National Center for Biotechnology Information (NCBI) RefSeq protein database, we identified 523 distinct protein sequences from microorganisms with documented marine provenance. We then examined their evolutionary relationships, environmental origins, geographic distributions, and protein structural alignments to assess how these candidate proteins are distributed across marine microbial diversity and functional potential. Only 10.3% of the curated sequence assignments originated from plastisphere or marine-biofilm records, while most were associated with other marine environments, particularly marine hosts. These findings suggest that searches focused exclusively on plastic-associated biofilms may overlook a substantial portion of the marine microbial diversity relevant to plastic transformation. The identified proteins include candidates for direct polyester hydrolysis, as well as proteins that may contribute to oxidative chemistry or cellular protection during plastic-associated metabolism. These phylogenetic and biogeographic analyses together establish a targeted resource for the discovery and isolation of marine-derived genes with potential roles in plastic transformation, providing experimentally tractable candidates for biochemical characterization and future development of microbial and enzyme-based plastic recycling strategies. [IMPORTANCE] Experimental discovery of microbial enzymes for plastic degradation remains relatively low throughput, despite the increasing urgency of mitigating plastic pollution, particularly microplastics in the ocean. Researchers therefore need more targeted ways to identify promising microbial environmental sources, isolates, and enzymes for experimental screening. By using proteins previously associated with plastic degradation to identify related sequences from marine microorganisms, we provide a resource that connects candidate proteins with their evolutionary relationships, environmental origins, and structural similarity. This approach narrows the experimental search space and helps guide the selection of candidates for gene isolation and functional testing. We distinguish proteins with plausible roles in direct polymer transformation from those that may contribute to oxidative-stress tolerance and/or persistence in marine biofilms, allowing evaluation of different protein families using appropriate experimental approaches. Our findings provide a foundation for more targeted discovery of marine-derived enzymes and microorganisms with potential applications in plastic degradation and recycling."
+      }
+    ],
+    "Genomics Proteomics & Bioinformatics": [
+      {
+        "title": "Integrative Genomics Links Structural Variation to Regulatory Divergence Between Zebrafish Strains.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254756/",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Guo X",
+          "Li X",
+          "Shi D",
+          "Wang Q",
+          "Ji X",
+          "Jiang H",
+          "Zhang B",
+          "Li J",
+          "Liu T",
+          "Fang L",
+          "Yang H"
+        ],
+        "doi": "10.1093/gpbjnl/qzag130",
+        "journal": "Genomics Proteomics & Bioinformatics",
+        "source": "pubmed",
+        "pmid": "43254756",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Genomic differences among zebrafish laboratory strains can complicate the interpretation of gene function and regulation. We generated chromosome-scale de novo assemblies of the Tübingen (TU_YL) and AB (AB_YL) strains by integrating Oxford Nanopore long reads, linked reads, and Hi-C, with Bionano optical maps providing complementary long-range support. Benchmarked against GRCz11, the assemblies span 1.386 and 1.418 Gb and contain 63.23 and 163.31 Mb of sequence not covered by GRCz11, respectively. PCR and Sanger sequencing supported representative gap closures, while PacBio Iso-seq data supported recovered exons and chromosome-end gene models. Direct comparison of TU_YL and AB_YL identified 165,039 structural variants. Integrating these assemblies with adult tissue transcriptomes and histone-mark profiles revealed associations between structural variation, transcript architecture, and gene expression regulation. Many structural variant-associated differences in active chromatin signals occurred in distal intergenic regions. Notably, we identified a deletion spanning part of the lamp1b promoter region in AB zebrafish, which is associated with higher testicular lamp1b expression in AB than in the Tübingen strain. CRISPR/Cas9-mediated deletion of the corresponding region in Tübingen embryos increased lamp1b expression, and promoter-reporter assays further supported a repressive role for this sequence. Taken together, these findings highlight the contribution of structural variation to regulatory divergence and provide a genomic framework for strain-aware functional studies in zebrafish."
+      }
+    ],
+    "Molecular Ecology": [
+      {
+        "title": "Genomic Evidence for Mitonuclear Incompatibilities in a Natural Avian Hybrid Zone",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70702?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Lauren Doellinger, Stephanie A. Blain, Kira E. Delmore"
+        ],
+        "doi": "10.1111/mec.70702",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Original Article",
+        "abstract": "Molecular Ecology, Volume 36, Issue 1, January 2027."
+      },
+      {
+        "title": "Editorial 2027",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/mec.70716?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Loren H. Rieseberg, Benjamin Sibbett, Joanna Freeland, Angel G. Rivera‐Colón"
+        ],
+        "doi": "10.1111/mec.70716",
+        "journal": "Molecular Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Editorial",
+        "abstract": "Molecular Ecology, Volume 36, Issue 1, January 2027."
       }
     ],
     "Advanced Science": [
@@ -1591,170 +1985,374 @@
         "translation": null,
         "article_type": "Research Article",
         "abstract": "Advanced Science, EarlyView."
-      }
-    ],
-    "Cell Host & Microbe": [
-      {
-        "title": "Extracellular-to-intracellular signaling by Peptostreptococcus anaerobius drives colorectal cancer stemness and chemoresistance",
-        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00504-4?rss=yes",
-        "pub_date": "2026-12-29",
-        "authors": [
-          "Yali Liu, Chi Chun Wong, Kai Yuan, Yating Zhang, Yinghong Lu, Xiao Ding, Mingxu Xie, Mengrui Wu, Alvin Ho-Kwan Cheung, Weikang Chen, Tianhui Li, Wei Kang, Weixun Li, Shang Cai, Xiang Gao, Chunjun Guo, Jun Yu"
-        ],
-        "doi": null,
-        "journal": "Cell Host & Microbe",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Liu et al. reveal how Peptostreptococcus anaerobius reinforces stem-like properties and chemoresistance in colorectal cancer. P. anaerobius surface protein NlpC/P60 binds host receptor ANXA2 to promote bacterial invasion and disrupt ANXA2-YAP within cancer cells. Blocking the ANXA2 receptor boosts chemotherapy responses in experimental models, highlighting a promising therapeutic strategy."
-      }
-    ],
-    "PLOS Computational Biology": [
-      {
-        "title": "Air travel and commuting data improve epidemic onset forecasts of fast-spreading pathogens in a continental scale model",
-        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015039",
-        "pub_date": "2026-12-29",
-        "authors": [
-          "Matteo Perini",
-          "Teresa K. Yamana",
-          "Jeffrey Shaman"
-        ],
-        "doi": "10.1371/journal.pcbi.1015039",
-        "journal": "PLOS Computational Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "by Matteo Perini, Teresa K. Yamana, Jeffrey Shaman For mathematical models of infectious disease, predictive skill depends on the fidelity and specificity of model representation of processes affecting transmission, including human mobility. We previously developed an SEIR-EAKF metapopulation model for simulation of COVID-19 throughout most of North America (Canada, Mexico and the US) that included daily work-related commuting. Here we augment this framework to include air passenger travel to better account for long-distance and international transmission dynamics. We aggregated publicly available datasets to estimate flight connections between Mexican states, U.S. states, and Canadian provinces and territories. The resulting air passenger travel matrix was used to adjust the location of infectious individuals estimated by the metapopulation model. We then implemented the model-inference system as a forecasting framework to systematically evaluate the impact of these combined mobility networks (daily commuting and air travel) on prediction of epidemic onset. The forecasting protocol was applied to synthetic outbreak experiments with different epidemiological properties and seeding locations, as well as to retrospective COVID-19 incidence data from the early pandemic. We show that combining short- and long-range mobility networks improves epidemic onset forecast skill. The specific study design, which examines the effect of commuting and air travel independently, allows direct comparison and quantification of the contributions of air passenger travel to forecast accuracy in a continental model with a commuting network that already reaches every location flights reach. Adding flights improved onset forecasts for fast-spreading strains at every seeding location, but not for slower ones; in the retrospective COVID-19 forecasts the gain was largest three to five weeks before onset and smallest zero to two weeks before onset. For this continental-scale model, the value of including air travel data therefore depends on how fast a pathogen spreads and on the lead time of the onset forecast."
       },
       {
-        "title": "Harnessing the power of small big data with machine learning to advance the 3Rs of animal research",
-        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015031",
+        "title": "Correction to “Dual‐Physical‐Field Nanocatalysis: Injectable Hydrogel Enables Piezo‐Photothermal Synergy for Breast Cancer Therapy”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79261?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Jessica A. Belser",
-          "Troy J. Kieran",
-          "Taronna R. Maines"
-        ],
-        "doi": "10.1371/journal.pcbi.1015031",
-        "journal": "PLOS Computational Biology",
+        "authors": [],
+        "doi": "10.1002/advs.79261",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "by Jessica A. Belser, Troy J. Kieran, Taronna R. Maines Machine learning represents a promising but underutilized opportunity to support the 3Rs (reduction, refinement, and replacement) governing animal research. We discuss how previously conducted in vivo studies may be leveraged to both improve the rigor of past analyses and contribute to predictive models, collectively supporting best ethical practices by investigators."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "Retinotopic scaffolding of high-level vision",
-        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014986",
+        "title": "Correction to “Scavenging ROS to Alleviate Acute Liver Injury by ZnO‐NiO@COOH”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78153?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Nicholas M. Blauch",
-          "Marlene Behrmann",
-          "David C. Plaut"
-        ],
-        "doi": "10.1371/journal.pcbi.1014986",
-        "journal": "PLOS Computational Biology",
+        "authors": [],
+        "doi": "10.1002/advs.78153",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "by Nicholas M. Blauch, Marlene Behrmann, David C. Plaut Functional specialization within high-level vision is reflected in the topographic organization of the ventral temporal cortex (VTC). The presence and consistent locations of small areas that respond selectively to particular visual categories – such as faces and scenes – has led to proposals of innate domain-specific modules. However, such proposals do not easily explain other aspects of an apparently multi-scale topographic organization of high-level visual features in VTC. Computational models have recently accounted for the presence of domain-selective areas and other facets of topographic organization from a basic optimization process with local topographic pressures, such as locally constrained connectivity, but fail to account for the consistent location of category-selectivity. In the current work, we extend a recent computational model to demonstrate how this consistency may emerge from wiring constraints extrinsic to VTC, focusing on the role of retinotopically organized early visual representations. After training several random initializations of the model, we find consistent global topographic organization that is similar to human VTC, with face- and scene-selectivity emerging on opposite ends of a medial-lateral gradient corresponding to eccentricity bias. As in human VTC, the eccentricity-biased topography persists across viewing sizes under sufficiently broad viewing bias distributions, suggesting that it is a learned bias for efficiently organizing representations proximal to the most useful inputs, rather than merely an explicit retinotopic code. Abolishing the retinotopic constraint abolishes topographic consistency, but not topographic organization. Our work suggests that the organization of high-level visual cortex may emerge from domain-relevant interactions between viewing biases and task demands with an innate retinotopic scaffold. More generally, we suggest that both intrinsic and extrinsic connectivity constraints interact with representation learning to produce mature cortical organization in VTC: intrinsic constraints pressure the system towards smooth organization, whereas extrinsic constraints encourage a consistent global layout."
-      }
-    ],
-    "mLife": [
-      {
-        "title": "Engineered living materials for next‐generation electronics",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70130?af=R",
-        "pub_date": "2026-12-29",
-        "authors": [
-          "Zixin Peng, Nan Zhang, Jiao Zhang, Qiulin Wang, Guoguo Wei, Jiren Luo, Zhuojun Dai"
-        ],
-        "doi": "10.1002/mlf2.70130",
-        "journal": "mLife",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "mLife, EarlyView."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "A genome‐based pipeline for digital siderophore typing in Pseudomonas iron‐interaction network",
-        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70123?af=R",
+        "title": "Correction to “CEBPG‐Mediated Palmitic Acid Adaptation of Cancer‐Associated Fibroblasts Drives Metastasis of Oral Squamous Cell Carcinoma”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79470?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Zeyang Qu, Yuanzhe Shao, Anxin Zhang, Lanxin Wang, Ruolin He, Luyan Z. Ma, Shaohua Gu, Zhiyuan Li"
-        ],
-        "doi": "10.1002/mlf2.70123",
-        "journal": "mLife",
+        "authors": [],
+        "doi": "10.1002/advs.79470",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": "METHOD",
-        "abstract": "mLife, EarlyView."
-      }
-    ],
-    "Current Biology": [
-      {
-        "title": "Rapid speciation in small populations challenges the dominance of speciation by local adaptation",
-        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01692-1?rss=yes",
-        "pub_date": "2026-12-29",
-        "authors": [
-          "Pierre Veron, Anaïs Spire, Agathe Chave-Lucas, Tatiana Giraud, Hélène Morlon"
-        ],
-        "doi": null,
-        "journal": "Current Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Using an integrative model of speciation, Veron et al. show that faster speciation in smaller populations is a signature speciation by neutral divergence. Analyses of genomic data from plants reveal precisely this pattern, challenging the view that speciation in nature occurs predominantly by local adaptation."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "Dynamic focusing through retinal movements in Habronattus pyrrithrix jumping spiders",
-        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01688-X?rss=yes",
+        "title": "Correction to “Macrophage Dab1 Links Early Hypoxia to Adaptive Angiogenesis to Drive Peripheral Nerve Repair”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79564?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Deniz Korman, Olivia K. Harris, Jackson S. Michaels, Samuel J. Clark, Kamel Fezzaa, Shubham Rathore, Elke K. Buschbeck, Emma Alexander, Nathan I. Morehouse"
-        ],
-        "doi": null,
-        "journal": "Current Biology",
+        "authors": [],
+        "doi": "10.1002/advs.79564",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "Using X-ray synchrotron imaging, optics, and physical modeling, Korman et al. uncover that jumping spider principal eyes change focus when they change gaze direction, becoming near sighted when looking down, much like progressive lenses, while remaining focused at infinity when looking straight ahead, thereby improving visual acuity and likely depth perception."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "A fundamental shift in describing Earth’s biodiversity",
-        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01680-5?rss=yes",
+        "title": "Correction to “Genetically Engineered Hematopoietic Stem Cells Deliver TGF‐β Inhibitor to Enhance Bone Metastases Immunotherapy”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79260?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "John J. Wiens, Carson Ballard, Joss Kamell, Miles Corliss, Xin Li"
-        ],
-        "doi": null,
-        "journal": "Current Biology",
+        "authors": [],
+        "doi": "10.1002/advs.79260",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "Most of Earth’s species are likely threatened and undescribed species from tropical countries. How can they be described before they disappear? Wiens et al. show that new species are now increasingly described by researchers from these countries, reversing centuries of tradition and accelerating the race to describe Earth’s imperiled biodiversity."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
       },
       {
-        "title": "SOSEKI proteins report polarity shaped by organ-level growth and structural cues during plant organogenesis",
-        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01677-5?rss=yes",
+        "title": "Correction to “Inhibition of IGFBP4 in Granulosa Cells Improves Reproductive Performance and Maintains Fertility With Age via YAP Signaling”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79559?af=R",
         "pub_date": "2026-12-29",
-        "authors": [
-          "Marcel Piepers, Blanca Jazmin Reyes-Hernández, João R.D. Ramos, Neva Bölke, Laura Schütz, Kathrin Distel, Changzheng Song, Anamarija Primc, Lotte Bald, Roeland M.H. Merks, Dolf Weijers, Alexis Maizel"
-        ],
-        "doi": null,
-        "journal": "Current Biology",
+        "authors": [],
+        "doi": "10.1002/advs.79559",
+        "journal": "Advanced Science",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": null,
-        "abstract": "Piepers et al. use SOSEKI proteins as live polarity reporters during Arabidopsis lateral root formation. They show that cell polarity is not pre-patterned along the future organ axes but emerges progressively at tissue interfaces, with accumulation tuned by mechanical constraint from overlying tissues and orientation requiring intact cell-cell contacts."
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Intelligent Carbon Dots with Switchable Photo‐Activated Oxidase‐Mimicking Activity and pH Responsive Antioxidant Activity Adaptive to the Wound Microenvironment for Selective Antibacterial Therapy”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79110?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [],
+        "doi": "10.1002/advs.79110",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Versatile Hydrogel Dressing With Skin Adaptiveness and Mild Photothermal Antibacterial Activity for Methicillin‐Resistant Staphylococcus Aureus‐Infected Dynamic Wound Healing”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78045?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [],
+        "doi": "10.1002/advs.78045",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Transformation of Black Phosphorus through Lattice Reconstruction for NIR‐II‐Responsive Cancer Therapy”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78056?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [],
+        "doi": "10.1002/advs.78056",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Bending‐Resistant Intimate 3D Graphene–Metal Heterojunctions for Highly Sensitive and Robust Flexible Sensors”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78116?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [],
+        "doi": "10.1002/advs.78116",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Advanced Biomaterials for Cell‐Specific Modulation and Restore of Cancer Immunotherapy”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78194?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [],
+        "doi": "10.1002/advs.78194",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "CD276‐Targeted CAR‐M Therapy Remodels Tumor Immunity and Potentiates Antigen‐Matched Vaccination",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79539?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Fei Zhu, Wenjing Tang, Nan Sun, Bowen Lu, Guijuan Ji, Yanyan Zheng, Zijin Wan, Shanshan Liu, Meng Wang, Lin Fang, Huizhong Li, Lijun Mao, Gang Wang, Dafei Chai"
+        ],
+        "doi": "10.1002/advs.79539",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Vilazodone Derivative V01 Exerts Antitumor Activity and Promotes Antitumor Immunity Through HTR1A and ECM29",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79520?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Simeng Liu, Hefen Sun, Yi Wu, Mengxin Li, Qiqi Liu, Xuan Li, Gaoge Peng, Wucheng Zhu, Mingang He, Ye Du, Yifeng Hou, Dong Song, Wei Jin"
+        ],
+        "doi": "10.1002/advs.79520",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "TRIM28 Modulates FOXA1 SUMOylation and Metabolic Adaptation Associated with Enzalutamide Resistance in Castration‐Resistant Prostate Cancer",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79401?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Xiangpeng Zhan, Hao Wan, Tao Chen, Weiting Xie, Yunqiang Xiong, Hongji Hu, Situ Xiong, Sheng Li, Xiaoqiang Liu, Ju Guo, Ru Chen, Songhui Xu, Bin Fu"
+        ],
+        "doi": "10.1002/advs.79401",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Wearable Ferroptosis‐Photodynamic Microneedle‐Integrated Electroluminescent Device for Home‐Based Tumor Therapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79519?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Huilan Zhuang, Xin Hu, Sijie Shao, Yahui Zhou, Jiasong Lin, Jiayu Sun, Yuanchun Chen, Jinying Zhu, Hai Cai, Xuemei Zeng, Yang Liu, Shuangqian Yan, Xu Qian"
+        ],
+        "doi": "10.1002/advs.79519",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ginseng‐Derived Carbon Dot‐Based Cerium Nanozymes Alleviate Chemotherapy‐Induced Neuropathic Pain by Targeting the Microglial Senescence‐Ferroptosis Positive Feedback Loop",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79467?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Miao Zhao, Yike Liu, Chuyin Chen, Jiahao Chen, Yanping Yang, Bing Li, Chenglong Yu, Ruijin Li, Yu Cao, Yuzong Yang, Lu Li, Xianping Wu, Jun Zhou"
+        ],
+        "doi": "10.1002/advs.79467",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A GAPDH‐RPL13A Translational Checkpoint Suppresses MRE11 and Contributes to Intestinal Anastomotic Leakage",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79505?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Ziwei Zeng, Shiwei Feng, Weiwei Shi, Jinhua Deng, Chi Zhou, Shujuan Li, Wenxin Li, Liang Kang, Huashan Liu"
+        ],
+        "doi": "10.1002/advs.79505",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Selenite Serves as a Versatile Proxy for Investigating Inorganic Phosphorus Homeostasis and Signaling in Plants",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79501?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Qianqian Zhang, Xueqing Wang, Dagang Tian, Jia Wang, Tian Zhou, Xi Chen, Rongrong Su, Tianjie Li, Long Wang, Meina Guo, Keke Yi, Wenyuan Ruan"
+        ],
+        "doi": "10.1002/advs.79501",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Interpretable Multi‐View Deep Learning Revealed Transferable m6A Alteration Signatures and Novel m6A Regulators During Virus Infection",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79540?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jiahui Yao, Yiyu Wu, Xin Ge, Shaofeng Lin, Yuecheng Wu, Yuxin Zhang, Jiacheng Lin, Yuxuan Dong, Jiongming Ma, Jia Meng, Daiyun Huang, Kunqi Chen"
+        ],
+        "doi": "10.1002/advs.79540",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Bioorthogonal Fluorogenic Recording of Cell–Cell Contacts Through Covalent Interfacial Locking",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79504?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Di Ma, Lijun Deng, Rui Liu, Rongjin Fan, Haiying Ran, Hanwen Rao, Wenxuan Cao, Shengli Niu, Rong Zeng, Qin Ouyang, Ying Wan"
+        ],
+        "doi": "10.1002/advs.79504",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Interfacial Vacancy‐Electron Coupling Drives Unidirectional Reactive Oxygen Species Catalysis in CeO2/Al2O3 Heterojunctions for Antibacterial Activity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79496?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Ting Wang, Yongjie Wang, Wenqi Tang, Jianbo Ma, Yueyang Xu, Fenggang Bian, Tao Liu, Yao Xie, Changdong Tu, Jiachen Lin, Chaopeng Fu, Fangyuan Gu, Guangyu Chu, Jiao Zhang"
+        ],
+        "doi": "10.1002/advs.79496",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Alkali‐Ion Uptake Modulates Electronic Structure and Redox Reactivity in Mixed‐Valence Open Frameworks",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79555?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Siou‐Wei Liang, Jing‐Yan Wu, Cheng‐Hung Luo, Yen‐Hsi Lin, Yu‐Chi Huang, Chun‐Yen Yang, Yu‐Ting Tai, Yu‐Jing Huang, Chih‐Wen Pao, Hong‐Kang Tian, Chia‐Jui Yen, Chen‐Sheng Yeh"
+        ],
+        "doi": "10.1002/advs.79555",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Dual Cytoplasmic and Nuclear IFIT3 Functions Coordinate RIG‐I‐Dependent Innate Immune Activation and Cell Death to Combat Influenza Virus Infection",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79549?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Tingjuan Deng, Jianan Xu, Chenhe Lu, Chaoliang Yao, Hui Chen, JianXia Zhang, Yan Yan, Jiyong Zhou"
+        ],
+        "doi": "10.1002/advs.79549",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "PatentChemist: Learning Medicinal Chemists’ Design Moves from Patent Data",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79551?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Haomiao Wu, Yang Zang, Wen Jiang, Ruibin Liu, Junnan Wang, Xuejun Zhang, De‐Xin Kong"
+        ],
+        "doi": "10.1002/advs.79551",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Esterase‐Activated Cell‐Permeable NAD+ Probe Enables Live‐Cell Imaging of ADP‐Ribosylation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78931?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Emilie A. Aghajani, Lea‐Sophie Frings, Karina Kwapiszewska, Benoit Dehapiot, Jaroslaw Michalski, Emma Lintfert, Robin N. Kohler, Andreas Marx, Florian Stengel, Renata Kasprzyk"
+        ],
+        "doi": "10.1002/advs.78931",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Piezocatalytic Electron‐Shuttling Microsphere for Ferroptosis‐Like Bacterial Eradication and Bone Regeneration",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78911?af=R",
+        "pub_date": "2026-12-29",
+        "authors": [
+          "Jiaju Ma, Xingzhi Jing, Kexin Wen, Fei Chen, Fei Jia, Fushuai Peng, Wenchao Xu, Zhihao Xu, Zhenghao Xie, Tianbao Ning, Cheng Liu, Jun Dong, Ziliang Dong, Xiaoyang Liu, Tao Li"
+        ],
+        "doi": "10.1002/advs.78911",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
       }
     ]
   }

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T22:02:22.186066+00:00",
+  "generated_at": "2026-12-30T11:36:54.337582+00:00",
   "total_journals": 4,
-  "total_articles": 9,
+  "total_articles": 20,
   "journals": {
     "Microbiological Research": [
       {
@@ -22,6 +22,27 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Fatty acid synthases (FASs) are essential enzymes that catalyse the biosynthesis of fatty acids in all living organisms. In fungi, distinct FASs are implicated either in primary metabolism (PM), especially for membrane biosynthesis, or in secondary metabolism (SM) for providing fatty acyl-CoA precursors to synthesize bioactive metabolites such as aflatoxins, HC-toxin and sporothriolide. The evolutionary transition from PM to SM FAS genes and their recruitment into biosynthetic gene clusters (BGCs) have not been resolved. Here, we performed comprehensive phylogenetic and comparative genomics analyses of FASs encoded in fungal genomes, with a focus on Pezizomycotina where two distinct evolutionary lineages were observed: a conserved PM-associated clade and a taxonomically widespread, functionally heterogeneous SM-associated clade. The phylogeny and comparison of FAS structure suggest SM FASs originated from an ancestral duplication event from PM FASs. A similar event was found in the Basidiomycota Ustilago maydis in which the ustilagic acid SM FAS is a duplication of the corresponding PM FAS. Subsequent evolution of SM FAS genes is characterized by duplication events associated with extensive pathway diversification as they co-localise with different types of biosynthetic genes. We also found that duplication of PM FASs is widespread across the whole fungal kingdom. Within Pezizomycotina, more recent PM FAS gene duplications were recruited in a putative FAS inhibitor cerulenin BGC. Our findings support an evolutionary mechanism in which gene duplication and subsequent functional diversification drive fungal FAS evolution, and more generally of fungal SM biosynthetic pathways and the related diversity of natural products."
+      },
+      {
+        "title": "Rhizosphere metabolome-microbiome interactions provide insights into the ecological mechanisms underlying variation in quality-related compounds in Aconitum tanguticum.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253876/",
+        "pub_date": null,
+        "authors": [
+          "Li X",
+          "Xu F",
+          "Yang X",
+          "Banma C",
+          "Yuan F",
+          "Chen Y",
+          "Zhou G"
+        ],
+        "doi": "10.1016/j.micres.2026.128913",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43253876",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Quality differences in medicinal plants are often closely associated with environmental conditions across production regions; however, the rhizosphere ecological mechanisms underlying compounds related to quality differences in A. tanguticum, an endangered medicinal plant endemic to the Qinghai-Tibet Plateau, remain unclear. In this study, samples were collected from 45 natural distribution sites across the Qinghai-Tibet Plateau. By integrating root endophytic and rhizosphere soil bacterial/fungal microbiomes, untargeted rhizosphere metabolomics, soil physicochemical properties, plant phenotypes and UPLC-based bioactive compound profiling, we investigated the ecological mechanisms underlying quality differences in A. tanguticum between the QH and SC_XZ production regions. The results showed that root-associated microbial communities, rhizosphere metabolic profiles and bioactive compound accumulation differed markedly between the two regions. Further analyses identified region-associated microbial taxa, including Flavobacterium hydatis, Thelephora ganbajun, Mrakia blollopis and Hyphomicrobium, as well as key differential metabolites, including cysteine, pantoate, 5-(2-hydroxyethyl)-4-methylthiazole and 7-methylthioheptyl glucosinolate, which distinguished the rhizosphere metabolic states of the two regions. Integrated network and structural equation modelling analyses suggested that the QH region was characterised by more active amino acid, sulfur-containing and cofactor-related rhizosphere metabolic features, which were associated with microbial taxa related to nitrogen cycling, organic matter utilisation, and adaptation to the rhizosphere environment, as well as with hordenine accumulation. By contrast, the SC_XZ region showed more pronounced secondary metabolic features associated with defence or stress responses. Overall, this study establishes a framework of associations among regional environmental conditions, rhizosphere soil metabolic features, root microorganisms, and compounds related to quality. These findings provide candidate ecological markers and a theoretical basis for evaluating production regions, investigating the mechanisms underlying medicinal quality, and conserving endangered Tibetan medicinal plant resources."
       }
     ],
     "Water Research": [
@@ -90,6 +111,172 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Catalytic hydrodefluorination (HDF) has emerged as a promising strategy for transforming recalcitrant fluorinated contaminants such as fluorophenol (FP) under mild conditions. However, whether further hydrogenation beyond HDF to aromatic-ring hydrosaturation can be achieved and sustained under long-term continuous operation, and whether such deep hydrogenation, involving sequential HDF and subsequent aromatic-ring hydrosaturation, provides additional benefits for water-quality risk mitigation, remain largely unexplored. This study developed a continuous catalytic hydrogenation system by coupling complementary Rh-Pd catalysis with membrane-mediated H2 delivery to promote deep hydrogenation under ambient conditions. Mechanistic investigations suggested that efficient H2 transfer promoted catalytic super-additivity between Rh and Pd, with Rh preferentially activating C-F and aromatic CC bonds and Pd enhancing reactive hydrogen availability. The resulting HDF of FP to phenol (Ph) followed by aromatic-ring hydrosaturation to cyclohexanone (CHN)/cyclohexanol (CHL) was stably maintained throughout 22 d of continuous operation not only in synthetic water but also in real municipal secondary effluent, with negligible catalyst leaching and deactivation. More importantly, this deep hydrogenation substantially enhanced FP-associated water-quality risk mitigation by producing less toxic and more biodegradable non-aromatic products than HDF alone. These findings identify deeper hydrogenation beyond HDF as the critical catalytic endpoint for achieving long-term water-quality risk mitigation of FP."
+      },
+      {
+        "title": "Limited impacts of membrane fouling on salt/NOM selectivity of loose nanofiltration membranes for drinking water treatment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253782/",
+        "pub_date": null,
+        "authors": [
+          "Guo HY",
+          "Jin Y",
+          "Zhou Y",
+          "Liu J",
+          "Kang Y",
+          "Huang F",
+          "Wang XM",
+          "Liu S"
+        ],
+        "doi": "10.1016/j.watres.2026.127620",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253782",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Loose nanofiltration (LNF) membranes show great potential for drinking water treatment by removing natural organic matter (NOM) while retaining essential inorganic ions. However, membrane fouling could take place and its impacts on rejection selectivity remain poorly understood. In this study, four LNF membranes were selected to filter natural surface water to elucidate the fouling mechanisms and the potential influence of fouling on rejection selectivity. The results showed that membrane surface roughness exhibited more significant correlation with fouling severity than membrane surface charge and hydrophilicity, while membrane pore size could play a comparably important role. The membrane with a surface roughness of ∼12.3 nm only exhibited a substantial decline in specific water flux. In addition, membranes with relatively large membrane pores experimenced reductions in effective pore size during progressive fouling, in addition to the initial sharp decrease of specific water flux when filtration just commenced. Nevertheless, membrane fouling had minor impacts on the rejection of both NOM and inorganic ions, which were substantially smaller than its impact on specific water flux. For some membranes, fouling could result in a slight increase in NOM rejection and increase or decrease in the rejections of monovalent ions. This limited impact can be attributed to the substantial modification of membrane surface charges by solute adsorption during the early filtration stage, after which little changes in membrane surface charges could occur even after continued fouling, as well as the offsetting effects of multiple transport mechanisms. These findings provide valuable insights for the selection and optimization of LNF membranes for high-quality drinking water production."
+      },
+      {
+        "title": "Dual-hydrogel-integrated wood evaporator for efficient oily seawater purification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253779/",
+        "pub_date": null,
+        "authors": [
+          "Xu W",
+          "Li B",
+          "Jiang Y",
+          "Chen D",
+          "Liu J",
+          "Wang L",
+          "Bao M",
+          "Wang Z",
+          "Li Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127612",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253779",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Interfacial solar evaporation holds great potential for the remediation of oily seawater, yet simultaneously achieving rapid evaporation, salt tolerance, and durable anti-oil-fouling performance remains challenging. Herein, a dual-hydrogel modified delignified balsa wood evaporator (DHW) is fabricated by first impregnating the aligned wood channels with sodium alginate and casting and polymerizing an acrylamide/sodium alginate hydrogel containing CNTs-COOH as a photothermal filler on the top surface, followed by Ca2+ crosslinking of the sodium alginate within the wood channels. This fabrication strategy forms a bilayer hierarchical architecture in which the photothermal hydrogel layer remains free of Ca2+ crosslinking, while the crosslinked wood channels moderately regulate water transport. The regulated polymer-water interactions give rise to an apparent reduction in the effective vaporization energy barrier for water escape during evaporation. Under 1 sun irradiation, the DHW achieves an evaporation rate of 3.39 kg m-2 h-1 in pure water and 3.08 kg m-2 h-1 in 10 wt.% NaCl solution. It maintains stable operation for a cumulative 50 h without salt crystallization, demonstrating excellent salt tolerance. Meanwhile, the DHW exhibits robust anti-oil-fouling performance, achieving >99% feed-to-condensate concentration reduction for various oil-in-water emulsions and retaining stable performance under acidic and alkaline conditions. These features enable effective purification of complex oily saline water, highlighting the practical potential of the DHW for sustainable water treatment."
+      },
+      {
+        "title": "A hybrid spatio-temporal graph neural network framework for predicting land subsidence using multi-temporal Sentinel-1 InSAR and hydro-climatic drivers.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253784/",
+        "pub_date": null,
+        "authors": [
+          "Manafiazar A",
+          "Khamehchiyan M",
+          "Nikudel M",
+          "Sharifikia M"
+        ],
+        "doi": "10.1016/j.watres.2026.127591",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253784",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Land subsidence (LS) in alluvial plains reflects coupled groundwater, climatic, and subsurface controls. This study develops a hybrid spatio-temporal graph neural network (ST-GNN) to forecast monthly LS displacement increments for 2025 in the southwestern Tehran Plain, Iran. A time series from 272 Sentinel-1A acquisitions (2014-2024) was processed using SBAS-InSAR and integrated with historical groundwater and hydro-climatic data. The study area was represented by 44 Thiessen polygons linked through a spatial graph; graph convolution and dilated temporal convolution were used to learn spatial dependencies and temporal patterns. Using inputs available through December 2024, the model generated twelve monthly forecasts for January-December 2025 without future environmental inputs. SBAS-InSAR analysis showed persistent subsidence, mainly in the central and southern plain, with a mean annual deformation rate of approximately 22 cm/year and a maximum of 27.94 cm/year in 2015-2016. Predicted annual cumulative displacement ranged from 2.3 to 19.98 cm, with higher values concentrated in the central and eastern sectors. Comparison with 35,429 paired SBAS-InSAR samples yielded R² = 0.743, Pearson's r = 0.862, RMSE = 7.49 cm, and MAE = 7.18 cm, modestly outperforming ST-GCN (R² = 0.712). Field observations of cracking, differential settlement, and infrastructure disturbance were spatially consistent with high-deformation areas. Cross-sectional analyses indicated spatially variable associations with groundwater fluctuations and effective clay thickness, highlighting the combined influence of groundwater dynamics and subsurface compressibility. The framework offers a regional forecasting approach, although transferability and fine-scale performance require further validation."
+      },
+      {
+        "title": "Effects of varying storage times and temperatures on the quality of stormwater samples: Physico-chemical parameters, Cu, Pb and Zn.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253780/",
+        "pub_date": null,
+        "authors": [
+          "Nishimwe H",
+          "Müller A",
+          "Broekhuizen I",
+          "Taneez M",
+          "Lundy L",
+          "Österlund H",
+          "Viklander M"
+        ],
+        "doi": "10.1016/j.watres.2026.127599",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253780",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Methods for handling stormwater samples must preserve sample quality for reliable results, yet the lack of stormwater-specific standard methods leads to variable practices. To inform storage protocols, samples from six runoff events across five catchments were monitored at room (+18 °C), fridge (+4 °C), and freezer (-18 °C) temperatures for 32 days. Overall, each parameter responded differently to storage conditions. pH decreased at +18 °C and +4 °C (down to -0.86±0.1 units), more slowly at +4 °C, but increased after freezing (up to 0.52±0.07 units), irrespective of storage time. Turbidity gradually decreased at +18 °C and +4 °C (down to -85±4%; -83±3%), whereas freezing caused significant decreases (down to -86±3%) independent of storage time. TSS changed minimally at +18 °C and +4 °C; but tended to increase after freezing (up to 17±9%; 18±18%; 31±4%), with no storage-time effect. EC and Na remained stable under all conditions (up to 7 ± 2%; 17±9%). TOC and DOC were more stable at -18 °C. Significant changes occurred in five of six samples for both parameters at +18 °C, five and four, respectively, at +4 °C, and two for both parameters at -18 °C. Dissolved and truly dissolved Cu and Zn generally increased fastest at +18 °C. Significant changes in dissolved Cu and Zn occurred in five samples at +18 °C, five and four at +4 °C, and three and four, respectively, at -18 °C. Corresponding changes for truly dissolved phases were less significant though the magnitudes of changes were larger. Total Cu, Zn and Pb remained stable for the 32 days at +18 °C and +4 °C, while freezing/thawing affected metals in all phases irrespective of storage time. Stormwater samples for pH/turbidity measurements can be stored in fridge up to two days. For TOC/DOC, samples should be stored in freezer, and in fridge for dissolved metal analysis."
+      },
+      {
+        "title": "Catalytic oxidation of dissolved Mn(II) by a peroxymonosulfate-driven MnO(x)-coated zeolite filter: Efficient oxidant utilization and interfacial electron transfer.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253777/",
+        "pub_date": null,
+        "authors": [
+          "Xue LX",
+          "Huang ZS",
+          "Li Y",
+          "Zhao XN",
+          "Wang JX",
+          "Wang D",
+          "Wang L",
+          "Liu YL",
+          "Ren NQ",
+          "Ma J"
+        ],
+        "doi": "10.1016/j.watres.2026.127576",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253777",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Dissolved manganese (Mn) removal remains a challenge in drinking water treatment plants. Radical-dominated peroxymonosulfate (PMS) systems often require excessive dosages due to non-selective oxidation, risking sulfate accumulation and solution pH decrease. Herein, we developed a PMS-driven MnOx-coated zeolite (MOCZ) catalytic filtration system, which achieved instantaneous and sustained effective Mn(II) removal from spiked water (1.0 to < 0.1 mg/L) over 50 days of continuous filtration, with an equimolar PMS dosage (18.2 μM). The system demonstrated robust performance across pH 6.0-8.0 and exhibited resistance to common water matrix interference (e.g., HCO3- and humic acid). Notably, elevating the PMS:Mn(II) molar ratio to 1.67:1 enabled deep Mn removal (< 0.01 mg/L), mitigating the risk of Mn accumulation in distribution networks. Its practical feasibility was further validated in real Songhua River water, with efficient Mn(II) removal and limited formation (< 1 μg/L) of disinfection by-products (e.g., trihalomethanes and haloacetic acids). Surface hydroxyl groups on the active MnOx coating were identified as the primary adsorption sites via X-ray photoelectron spectroscopy and Fourier-transform infrared spectroscopy. Furthermore, in-situ Raman spectroscopy suggested the formation of a surface-activated PMS-like intermediate (PMS*), supporting a proposed nonradical interfacial electron-transfer pathway for the oxidation of adsorbed Mn(II) into insoluble MnOx. Driven by the continuous in-situ regeneration of the MnOx coating, the system achieves long-term Mn(II) removal with efficient oxidant utilization and robust resistance to complex water matrices, demonstrating its promising viability for practical drinking water treatment."
+      },
+      {
+        "title": "Pollutant fate in solar-driven interfacial evaporation for wastewater treatment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253781/",
+        "pub_date": null,
+        "authors": [
+          "Lin J",
+          "Wang J",
+          "Hegazy MBZ",
+          "Ding B",
+          "Zuo Q",
+          "Yamauchi Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127571",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253781",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Solar-driven interfacial evaporation (SDIE) can recover water from contaminated feeds, yet low contaminant concentrations in the condensate reveal little about what remains in the system. This review examines how selective transport, adsorption and catalytic reactions redistribute or transform pollutants during evaporation. We compare evidence for volatile and semivolatile organics, dyes, metals, oily emulsions, micro- and nanoplastics, antibiotics and selected per- and polyfluoroalkyl substances. The comparison distinguishes contaminant exclusion from capture, chemical transformation, mineralization and recovery of usable products. It also identifies two recurring limitations. Changes in liquid volume complicate estimates of adsorption and reaction, and evaporation measurements often lack a corresponding measurement of water collection. We show how compartment-specific mass balances and paired measurements of water quantity and quality can address these limitations. Reported examples also illustrate how pollutant breakthrough can precede a decline in water production. Translating these findings to complex wastewater will require tests with representative mixtures, sustained collection under changing conditions and explicit accounting for the contaminants released during cleaning, regeneration and residual-stream treatment."
+      },
+      {
+        "title": "Electrical stimulation reshapes dissolved organic matter turnover during anaerobic digestion.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253778/",
+        "pub_date": null,
+        "authors": [
+          "Zhou B",
+          "Zheng J",
+          "Mao W",
+          "Wang X",
+          "Wu Z",
+          "Wang Z"
+        ],
+        "doi": "10.1016/j.watres.2026.127584",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253778",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mild electrical stimulation enhances methane recovery from waste activated sludge, yet how a small direct electrochemical contribution translates into substantially greater conversion of endogenous organic carbon remains unclear. Here, electrical stimulation increased volatile solids removal by 17.3% and methane yield by 23.2%, whereas theoretical direct electrochemical methanogenesis accounted for only 3.9% ± 0.2% of total methane production. Time-resolved high-resolution mass spectrometry and molecular transformation-network analysis revealed convergence in the molecular traits of dissolved organic matter (DOM) and increased indices of inferred molecular synthesis and decomposition. The estimated Gibbs free energy change associated with decomposition decreased from 2.92 kJ mol-1 C to 2.25 kJ mol-1 C, with lower values for transformations involving aromatic, unsaturated, and lignin/carboxyl-rich alicyclic molecules (CRAM)-like precursors. Microbial co-occurrence analysis revealed greater network cohesion and reduced vulnerability under electrical stimulation. Path modeling further linked microbial network organization and predicted functional profiles with DOM transformation thermodynamics. These findings highlight the influence of electrical stimulation on the turnover of recalcitrant DOM, extending our understanding of its role in anaerobic digestion from modulating electron flow to shaping microbial carbon conversion."
+      },
+      {
+        "title": "Hybrid models to capture missing processes in water systems: Which architecture to choose?",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253783/",
+        "pub_date": null,
+        "authors": [
+          "Wenk F",
+          "Albert C",
+          "Morgenroth E",
+          "Froemelt A"
+        ],
+        "doi": "10.1016/j.watres.2026.127517",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43253783",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Hybrid modelling, the combination of data-driven and mechanistic models, is a promising technique for modelling water resource recovery facilities (WRRFs) allowing the integration of unknown or hardly known processes with established mechanistic models. The combination can be made using delta and serial architectures as well as universal differential equations. While hybrid models of all types have been developed, it remains unclear how the architectures compare and what the benefits and limitations of each one are. To address this, we used long-term operational data from a full-scale WRRF to build hybrid models of each architecture for the same problem of capturing a process. This provided a realistic setting to systematically compare the models to each other and to an established mechanistic model, revealing different use-cases for the architectures: Delta and serial architectures are faster to develop and provide good predictions, making them ideal for improving model accuracy for plant operation and digital twins. The universal differential equation is harder to build but allows for better interpretation, which renders it more promising to extend process knowledge. However, the well-calibrated mechanistic model, extended by established understanding, excels the hybrid models in accuracy and is also easier to interpret. This highlights the strength of purely mechanistic models in modelling known processes and indicates the value of mechanistic parts in hybrid models. Establishing these use-cases provides guidance on how to choose a hybrid model architecture and is an important step towards good modelling practice for hybrid models."
       }
     ],
     "Molecular Phylogenetics and Evolution": [
@@ -214,6 +401,41 @@
         "journal": "Science Bulletin",
         "source": "pubmed",
         "pmid": "43251331",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Chirality-boosting electrocatalytic ammonia synthesis on copper bromide clusters.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254653/",
+        "pub_date": null,
+        "authors": [
+          "Chen H",
+          "Huang J",
+          "Zheng SJ",
+          "Zhang MM",
+          "Cai J",
+          "Zang SQ"
+        ],
+        "doi": "10.1016/j.scib.2026.12.028",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43254653",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Mapping the neurobiological diversity of ADHD: from symptom-based classification to developmental trajectories.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43254652/",
+        "pub_date": null,
+        "authors": [
+          "Khalil R"
+        ],
+        "doi": "10.1016/j.scib.2026.12.020",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43254652",
         "translation": null,
         "article_type": "Journal Article",
         "abstract": null
