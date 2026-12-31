@@ -1,80 +1,9 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T21:50:56.764013+00:00",
-  "total_journals": 12,
-  "total_articles": 31,
+  "generated_at": "2026-12-31T11:58:26.594330+00:00",
+  "total_journals": 16,
+  "total_articles": 35,
   "journals": {
-    "Cell": [
-      {
-        "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis",
-        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01454-6?rss=yes",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Jack Humphrey, Ali Oku, Marta Byrska-Bishop, Anna O. Basile, Uday S. Evani, André Corvelo, Alex Tokolyi, Kailash BP, Aline Réal, Yebin Kim, Marielle L. Bond, Wayne E. Clarke, Rui Fu, Heather Geiger, Sei Chang, Tatsuhiko Naito, Beomjin Jang, Rajeeva Musunuri, Winston H. Dredge, Rashid Al-Abri, Benjamin N. Hoover, Dina Manaa, Jaime McClintock, Faith P. Singh, Maria H. Pedersen, Alexi Runnels, Nadia Propp, Samantha Fennessey, Hong-Hee Won, Michael C. Zody, Giuseppe Narzisi, Nicolas Robine, Tuuli Lappalainen, Delphine Fagegaltier, Gamze Gürsoy, David A. Knowles, Towfique Raj, NYGC ALS Consortium, Matthew B. Harms, Hemali Phatnani"
-        ],
-        "doi": null,
-        "journal": "Cell",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "The NYGC ALS Consortium resource pairs whole-genome sequencing from 4,746 donors with postmortem tissue RNA sequencing across 8 brain and spinal cord regions. The openly shared dataset reveals tissue-specific disease signatures and links genetic variants to gene regulation, providing a foundation for ALS research."
-      }
-    ],
-    "PLOS Computational Biology": [
-      {
-        "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
-        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015026",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Hua Fan",
-          "Sixuan Wang",
-          "Guanghua Zhou",
-          "Quanhong Liu",
-          "Yang Zhou",
-          "Shuilin Jin"
-        ],
-        "doi": "10.1371/journal.pcbi.1015026",
-        "journal": "PLOS Computational Biology",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "by Hua Fan, Sixuan Wang, Guanghua Zhou, Quanhong Liu, Yang Zhou, Shuilin Jin Single-cell RNA sequencing (scRNA-seq) enables high-resolution dissection of cellular heterogeneity by capturing transcriptomic variation at the level of individual cells, facilitating the systematic identification of diverse cell types, states, and transitional phenotypes. However, tissue dissociation inherently disrupts spatial context, making it impossible to analyze cellular organization and microenvironment structure. Emerging spatial transcriptomics (ST) technologies introduce positional information, yet many platforms still face practical trade-offs between gene throughput and spatial resolution. These limitations motivate computational strategies that integrate dissociated scRNA-seq data with ST references to infer spatial coordinates for individual cells. Reconstructing cellular spatial organization from dissociated scRNA-seq data via integration with ST data remains a critical computational challenge. Here, we present SPIC, a deep learning framework designed to recover spatial context of single cells within scRNA-seq datasets. SPIC leverages Riemannian geometry and algebraic topology to construct a shared nonlinear manifold for integrating scRNA-seq and ST data, followed by a position prediction neural network that directly infers precise spatial coordinates from the learned low-dimensional embeddings. Systematic benchmarking across simulated and real-world datasets indicates that SPIC outperforms state-of-the-art methods in reconstruction accuracy and robustness. Notably, SPIC effectively preserves complex cross-modal geometric structures, enabling the reliable recovery of tissue architecture and the deciphering of spatially organized cellular states."
-      }
-    ],
-    "Cell Genomics": [
-      {
-        "title": "Rapid DNA repair suppresses meiotic crossovers in transcriptionally marked genes",
-        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00350-2?rss=yes",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Callum Henfrey, Emily Print, Gang Zhang, Robert Hinch, Isabella Maudlin, Daniela Moralli, Benjamin Davies, Peter Donnelly, Anjali Gupta Hinch"
-        ],
-        "doi": null,
-        "journal": "Cell Genomics",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Henfrey et al. uncover two modes of meiotic DNA break repair that differ in the lifespan of repair intermediates. Breaks within a conserved set of transcriptionally marked genes are rapidly repaired and strongly biased away from crossover formation, revealing a link between gene regulation and repair fate across mammals."
-      },
-      {
-        "title": "An atlas of expressed transcripts in the prenatal and postnatal human cortex",
-        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00324-1?rss=yes",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Rosemary A. Bamford, Szi Kay Leung, V. Kartik Chundru, Timothy S. Hall, Aaron R. Jeffries, Jonathan P. Davies, Barry Chioza, Alice Franklin, Eleanor Hendy, Darren M. Soanes, Xinmu Chen, Andrew McQuillin, Nicholas Bass, APEX Consortium, Youth-GEMs Consortium, Emma Walker, Paul O’Neill, Ehsan Pishva, Emma L. Dempster, Eilis Hannon, Caroline F. Wright, Jonathan Mill"
-        ],
-        "doi": null,
-        "journal": "Cell Genomics",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Bamford and colleagues use long-read sequencing to map transcript diversity in the human cortex. They identify thousands of previously unannotated transcripts, including conserved potential coding sequences harboring variants in individuals with neurodevelopmental disorders, providing a resource for interpreting genetic variation in brain disease."
-      }
-    ],
     "eLife": [
       {
         "title": "Social identity matters in mentoring",
@@ -127,6 +56,23 @@
         "translation": null,
         "article_type": "Plant Biology",
         "abstract": "While mentorship is widely recognized as a critical mechanism for supporting racially minoritized trainees in STEM, mentoring relationships can inadvertently reinforce rather than disrupt existing racial inequities. Academic societies, which hold unique influence over disciplinary norms, are particularly well positioned to address this issue. The NSF-funded Rooting Out Oppression Together and Sharing Our Outcomes Transparently (ROOT&SHOOT) Research Coordination Network, comprised of six major plant science societies, organized a working group of plant scientists across career stages, subdisciplines, and identities to address these challenges. Here, we present the process and product of that work: the Social Identity Matters in Mentoring program (SIMI Mentoring), a free, online, cohort-based course designed to cultivate culturally responsive mentoring practices in the plant sciences. The seven-module curriculum includes self-reflection activities, realistic case studies, and facilitated group discussions that support mentors at all stages in critically examining their mentoring practices. In addition to the curriculum, we provide materials necessary for training facilitators. We offer this program not only as a practical resource but as a model for disciplinary societies seeking to mobilize their members to advance equity."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01454-6?rss=yes",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Jack Humphrey, Ali Oku, Marta Byrska-Bishop, Anna O. Basile, Uday S. Evani, André Corvelo, Alex Tokolyi, Kailash BP, Aline Réal, Yebin Kim, Marielle L. Bond, Wayne E. Clarke, Rui Fu, Heather Geiger, Sei Chang, Tatsuhiko Naito, Beomjin Jang, Rajeeva Musunuri, Winston H. Dredge, Rashid Al-Abri, Benjamin N. Hoover, Dina Manaa, Jaime McClintock, Faith P. Singh, Maria H. Pedersen, Alexi Runnels, Nadia Propp, Samantha Fennessey, Hong-Hee Won, Michael C. Zody, Giuseppe Narzisi, Nicolas Robine, Tuuli Lappalainen, Delphine Fagegaltier, Gamze Gürsoy, David A. Knowles, Towfique Raj, NYGC ALS Consortium, Matthew B. Harms, Hemali Phatnani"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "The NYGC ALS Consortium resource pairs whole-genome sequencing from 4,746 donors with postmortem tissue RNA sequencing across 8 brain and spinal cord regions. The openly shared dataset reveals tissue-specific disease signatures and links genetic variants to gene regulation, providing a foundation for ALS research."
       }
     ],
     "Microbiology Spectrum": [
@@ -187,111 +133,160 @@
         "abstract": "Huanglongbing (HLB) is the most devastating citrus disease worldwide, with no curative treatment currently available. It is caused by the phloem-limited and uncultured bacterium Candidatus Liberibacter asiaticus (CLas) that is transmitted by the Asian citrus psyllid, Diaphorina citri. The emergency use of medically relevant antibiotics provides only transient mitigation of symptoms and raises concerns regarding resistance development and ecological impacts, underscoring the need for alternative or complementary control strategies. Fatty acids can modulate bacterial physiology and potentiate antimicrobial activity in diverse bacterial systems. The antimicrobial and adjuvant effects of fatty acids, however, have not been investigated in the context of HLB. We investigated a branched-chain fatty acid that functions as a diffusible signal factor (DSF) in the citrus-associated pathogen Xylella fastidiosa subsp. pauca, 12-methyltetradecanoic acid (C₁₅H₃₀O₂). This study investigated the antimicrobial and adjuvant activities of this DSF in the context of HLB using Liberibacter crescens as a surrogate. DSF reduced bacterial growth in a concentration-dependent manner, with higher concentrations producing greater growth inhibition. Membrane integrity assays indicated that the compound caused partial permeabilization of the bacterial membrane. Notably, DSF enhanced the inhibitory activity of several antimicrobial compounds with distinct modes of action, including protein synthesis inhibitors, a membrane-active lipopeptide, and an iron-chelating compound. Collectively, these findings indicate that the antimicrobial adjuvant activity of this molecule is associated with increased membrane permeability. In the context of HLB, DSF and related fatty acids may represent promising adjuvants that can be used to enhance the efficacy of antimicrobial compounds, potentially enabling the use of lower antibiotic concentrations.IMPORTANCEImproving the efficacy of antimicrobial strategies while reducing their ecological impacts and the risk of bacterial resistance development remains a challenge in the management of HLB. In this study, we demonstrate that the fatty acid 12-methyltetradecanoic acid, a diffusible signal factor (DSF) produced by the citrus-associated pathogen X. fastidiosa subsp. pauca, functions as a modulator of bacterial physiology that enhances the activity of antibiotics against Liberibacter species. These findings highlight the potential of adjuvants for HLB management by potentiating the effects of existing antimicrobials. Through potential effects on membrane-associated processes, DSF may enhance antimicrobial efficacy, potentially enabling the use of lower antimicrobial concentrations and supporting more sustainable disease management strategies."
       }
     ],
-    "FEMS Microbiology Ecology": [
+    "Cell Genomics": [
       {
-        "title": "From Northwest Passage shores to molecular pathways: Comparative transcriptomic responses of a novel Arctic marine fuel-degrading Flavobacterium sp.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43256992/",
+        "title": "Rapid DNA repair suppresses meiotic crossovers in transcriptionally marked genes",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00350-2?rss=yes",
         "pub_date": "2026-12-30",
         "authors": [
-          "Freyria NJ",
-          "Lirette AO",
-          "Greer CW",
-          "Whyte LG"
+          "Callum Henfrey, Emily Print, Gang Zhang, Robert Hinch, Isabella Maudlin, Daniela Moralli, Benjamin Davies, Peter Donnelly, Anjali Gupta Hinch"
         ],
-        "doi": "10.1093/femsec/fiag145",
-        "journal": "FEMS Microbiology Ecology",
-        "source": "pubmed",
-        "pmid": "43256992",
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Sea-ice decline is increasing Arctic shipping activity and elevating the risk of marine fuel spills in remote ecosystems where extreme cold and remoteness limit cleanup options. Microbial biodegradation represents the primary natural attenuation process, yet the metabolic strategies of abundant polar taxa remain poorly understood, particularly those lacking canonical degradation genes. We investigated the response of Flavobacterium sp. strain R2B_3I, a psychrotolerant isolate from high Arctic beach sediments (Resolute Bay, Nunavut, Canada), during three-month incubations with ultra-low sulfur fuel oil at 4°C. Transcriptomic analyses revealed coordinated upregulation of diverse non-canonical oxidoreductases, fatty acid transporters, β-oxidation pathways, and stress response systems, including membrane remodeling, cold-shock, and oxidative stress defenses. Notably, hydrocarbon transformation occurred without induction of alkB-type alkane hydroxylases, suggesting the involvement of alternative dynamic regulation of gene clusters associated with the degradation of complex petroleum mixtures under environmentally relevant conditions. Given the ecological prominence of Flavobacterium in Arctic marine microbial communities, such non-canonical pathways may contribute to hydrocarbon turnover in cold environments. More broadly, these findings suggest that reliance on canonical functional markers alone may underestimate the metabolic diversity underlying oil degradation in marine microbial communities."
-      }
-    ],
-    "Microbiological Research": [
-      {
-        "title": "Evolution of fungal fatty acid synthases from primary to secondary metabolism is driven by gene duplication and functional diversification.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43250434/",
-        "pub_date": null,
-        "authors": [
-          "Guo Y",
-          "Navarro-Muñoz JC",
-          "Driessen AJM",
-          "Collemare J"
-        ],
-        "doi": "10.1016/j.micres.2026.128905",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43250434",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Fatty acid synthases (FASs) are essential enzymes that catalyse the biosynthesis of fatty acids in all living organisms. In fungi, distinct FASs are implicated either in primary metabolism (PM), especially for membrane biosynthesis, or in secondary metabolism (SM) for providing fatty acyl-CoA precursors to synthesize bioactive metabolites such as aflatoxins, HC-toxin and sporothriolide. The evolutionary transition from PM to SM FAS genes and their recruitment into biosynthetic gene clusters (BGCs) have not been resolved. Here, we performed comprehensive phylogenetic and comparative genomics analyses of FASs encoded in fungal genomes, with a focus on Pezizomycotina where two distinct evolutionary lineages were observed: a conserved PM-associated clade and a taxonomically widespread, functionally heterogeneous SM-associated clade. The phylogeny and comparison of FAS structure suggest SM FASs originated from an ancestral duplication event from PM FASs. A similar event was found in the Basidiomycota Ustilago maydis in which the ustilagic acid SM FAS is a duplication of the corresponding PM FAS. Subsequent evolution of SM FAS genes is characterized by duplication events associated with extensive pathway diversification as they co-localise with different types of biosynthetic genes. We also found that duplication of PM FASs is widespread across the whole fungal kingdom. Within Pezizomycotina, more recent PM FAS gene duplications were recruited in a putative FAS inhibitor cerulenin BGC. Our findings support an evolutionary mechanism in which gene duplication and subsequent functional diversification drive fungal FAS evolution, and more generally of fungal SM biosynthetic pathways and the related diversity of natural products."
+        "article_type": null,
+        "abstract": "Henfrey et al. uncover two modes of meiotic DNA break repair that differ in the lifespan of repair intermediates. Breaks within a conserved set of transcriptionally marked genes are rapidly repaired and strongly biased away from crossover formation, revealing a link between gene regulation and repair fate across mammals."
       },
       {
-        "title": "Rhizosphere metabolome-microbiome interactions provide insights into the ecological mechanisms underlying variation in quality-related compounds in Aconitum tanguticum.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43253876/",
-        "pub_date": null,
+        "title": "An atlas of expressed transcripts in the prenatal and postnatal human cortex",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00324-1?rss=yes",
+        "pub_date": "2026-12-30",
         "authors": [
-          "Li X",
-          "Xu F",
-          "Yang X",
-          "Banma C",
-          "Yuan F",
-          "Chen Y",
-          "Zhou G"
+          "Rosemary A. Bamford, Szi Kay Leung, V. Kartik Chundru, Timothy S. Hall, Aaron R. Jeffries, Jonathan P. Davies, Barry Chioza, Alice Franklin, Eleanor Hendy, Darren M. Soanes, Xinmu Chen, Andrew McQuillin, Nicholas Bass, APEX Consortium, Youth-GEMs Consortium, Emma Walker, Paul O’Neill, Ehsan Pishva, Emma L. Dempster, Eilis Hannon, Caroline F. Wright, Jonathan Mill"
         ],
-        "doi": "10.1016/j.micres.2026.128913",
-        "journal": "Microbiological Research",
-        "source": "pubmed",
-        "pmid": "43253876",
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Quality differences in medicinal plants are often closely associated with environmental conditions across production regions; however, the rhizosphere ecological mechanisms underlying compounds related to quality differences in A. tanguticum, an endangered medicinal plant endemic to the Qinghai-Tibet Plateau, remain unclear. In this study, samples were collected from 45 natural distribution sites across the Qinghai-Tibet Plateau. By integrating root endophytic and rhizosphere soil bacterial/fungal microbiomes, untargeted rhizosphere metabolomics, soil physicochemical properties, plant phenotypes and UPLC-based bioactive compound profiling, we investigated the ecological mechanisms underlying quality differences in A. tanguticum between the QH and SC_XZ production regions. The results showed that root-associated microbial communities, rhizosphere metabolic profiles and bioactive compound accumulation differed markedly between the two regions. Further analyses identified region-associated microbial taxa, including Flavobacterium hydatis, Thelephora ganbajun, Mrakia blollopis and Hyphomicrobium, as well as key differential metabolites, including cysteine, pantoate, 5-(2-hydroxyethyl)-4-methylthiazole and 7-methylthioheptyl glucosinolate, which distinguished the rhizosphere metabolic states of the two regions. Integrated network and structural equation modelling analyses suggested that the QH region was characterised by more active amino acid, sulfur-containing and cofactor-related rhizosphere metabolic features, which were associated with microbial taxa related to nitrogen cycling, organic matter utilisation, and adaptation to the rhizosphere environment, as well as with hordenine accumulation. By contrast, the SC_XZ region showed more pronounced secondary metabolic features associated with defence or stress responses. Overall, this study establishes a framework of associations among regional environmental conditions, rhizosphere soil metabolic features, root microorganisms, and compounds related to quality. These findings provide candidate ecological markers and a theoretical basis for evaluating production regions, investigating the mechanisms underlying medicinal quality, and conserving endangered Tibetan medicinal plant resources."
+        "article_type": null,
+        "abstract": "Bamford and colleagues use long-read sequencing to map transcript diversity in the human cortex. They identify thousands of previously unannotated transcripts, including conserved potential coding sequences harboring variants in individuals with neurodevelopmental disorders, providing a resource for interpreting genetic variation in brain disease."
       }
     ],
-    "Molecular Phylogenetics and Evolution": [
+    "The Innovation": [
       {
-        "title": "Dissetangling the vine: Phylogenomics and historical biogeography of Vanilla (Orchidaceae).",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43250746/",
-        "pub_date": null,
+        "title": "Indoor Priority Hypothesis: From Evidence Mapping to Exposure-Oriented Indoor Air Governance",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00479-0?rss=yes",
+        "pub_date": "2026-12-30",
         "authors": [
-          "Damián-Parizaca A",
-          "Peréz-Escobar O",
-          "Karremans AP",
-          "Antonelli A",
-          "Janovec JP",
-          "Mitidieri-Rivera N",
-          "Fitzpatrick OJ",
-          "Barona-Colmenares AA",
-          "Wu X",
-          "Engels ME",
-          "Miranda MR",
-          "de la Cruz W",
-          "Carnevali G",
-          "Salazar G",
-          "Hágsater E",
-          "Pappas MCR",
-          "Coayla D",
-          "Tamayo-Cen I",
-          "Menchaca R",
-          "Smidt E",
-          "Lozano-Rodriguez MA",
-          "Ruiz Y",
-          "Vélez L",
-          "Garzón H",
-          "Baquero L",
-          "Iturralde G",
-          "Pérez ÁJ",
-          "Jiménez M",
-          "Oliva S",
-          "Cameron K"
+          "Jian Sun, Xinyi Niu, Xuan Tian, Jiaer Yang, Lu Li, Zhiwen Chen, Jin Wang, Kin Fai Ho, Frank S.C. Lee, Yu Huang, Zhenxing Shen, Lidia Morawska, Junji Cao"
         ],
-        "doi": "10.1016/j.ympev.2026.108818",
-        "journal": "Molecular Phylogenetics and Evolution",
-        "source": "pubmed",
-        "pmid": "43250746",
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Renowned for its aromatic fruits and economic importance, the genus Vanilla has long posed taxonomic and phylogenetic challenges. Although recent molecular studies have provided valuable insights, a comprehensive phylogenetic framework remains lacking, and no comprehensive species tree has been proposed. In addition, the roles of incomplete lineage sorting (ILS) and hybridization in shaping Vanilla evolution remain poorly understood. Limited taxon sampling has also constrained biogeographic interpretations, particularly in the Neotropics. Here, we aim to infer a robust evolutionary framework for Vanilla, evaluate the contributions of ILS and hybridization to its evolution, and reconstruct its biogeographic history. We combined coalescent-based and supermatrix approaches using data from 349 low-copy nuclear genes and 76 plastid loci derived from the Angiosperm353 probe set. This phylogenomic framework was used to assess cyto-nuclear and gene-tree discordance and detect signals of ILS and hybridization. We then inferred the biogeographic history of Vanilla using both time-constrained and unconstrained models. Our framework, sampling 43% of the genus's diversity, resolves longstanding phylogenetic uncertainties, clarifies major clades and species-level relationships, confirms previous hypotheses, and reveals novel relationships, including the placements of Vanilla planifolia and the monospecific Vanilla subg. Gondwana. Cyto-nuclear and gene-species tree incongruences are primarily driven by ILS, particularly within the vanillin-producing clade (Vanilla subg. Vanilla), with evidence for both ancient and recent hybridization, including a natural hybrid endemic to the Yucatán Peninsula. Biogeographic analyses indicate a Guiana Shield origin for Vanilla during the Oligocene (∼30 Mya), identify the Amazonian region as a major core of diversification processes, and suggest that the Andes acted as a permeable barrier, facilitating dispersal between the Amazonian and Pacific lowlands, while Central America functioned as the principal sink for the genus. Collectively, these findings establish a robust evolutionary framework for Vanilla, providing a foundation for future taxonomic revisions, comparative trait analyses, and a deeper understanding of the historical processes shaping one of the most economically and biologically significant orchid genera."
+        "article_type": null,
+        "abstract": "Outdoor air monitoring is central to pollution control, but it does not directly characterize pollutant concentrations inside occupied buildings. We used the Indoor Priority Hypothesis (IPH) to ask when indoor assessment should complement ambient monitoring. AI-assisted extraction with human verification mapped evidence from 2,192 studies. Among PM2.5 records with information on indoor sources, indoor concentrations exceeded outdoor levels in 88.6% of records with reported sources and 37.0% without."
+      }
+    ],
+    "Environmental Microbiology": [
+      {
+        "title": "Gene Expression in Rhizobium leguminosarum From Rhizosphere to Mature Nitrogen‐Fixing Bacteroids",
+        "link": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70534?af=R",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Clare R. Cocker, Javier Pardo‐Diaz, Beatriz Jorrin, Isidro Abreu Sanchez, Raphael Ledermann, Alison K. East, Philip S. Poole"
+        ],
+        "doi": "10.1111/1462-2920.70534",
+        "journal": "Environmental Microbiology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Environmental Microbiology, Volume 29, Issue 1, January 2027."
+      }
+    ],
+    "mLife": [
+      {
+        "title": "Phage therapy in China: Current status, challenges, and future directions",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70127?af=R",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Ziqiang Liu, Yan Huang, Jieqiong Zhang, Hewen Deng, Jianwen Feng, Ruyue Gao, Haojie Ge, Xin Tan, Yingfei Ma"
+        ],
+        "doi": "10.1002/mlf2.70127",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Perspective",
+        "abstract": "mLife, EarlyView."
+      }
+    ],
+    "Advanced Science": [
+      {
+        "title": "A Geometry‐Dependent hPIV‐3 Inactivation on Nanostructured Acrylic Surfaces: Reply to Comment on “Designing Scalable Mechano‐Virucidal Nanostructured Acrylic Surfaces for Enhanced Viral Inactivation”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79262?af=R",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Samson W. L. Mah, Denver P. Linklater, Vassil Tzanov, Chaitali Dekiwadia, Sergey Rubanov, Phuc H. Le, Laleh Tafakori, Ranya Simons, Graeme Moad, Soichiro Saita, Takashi Yanagishita, Hideki Masuda, Vladimir Baulin, Natalie A. Borg, Elena P. Ivanova"
+        ],
+        "doi": "10.1002/advs.79262",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correspondence",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Ecology Letters": [
+      {
+        "title": "Dynamic Changes in Community Composition and Rank Abundance Distributions Revealed With a Demographic Neutral Model",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/ele.70509?af=R",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Werner Ulrich, Nicholas J. Gotelli, Anne E. Magurran"
+        ],
+        "doi": "10.1111/ele.70509",
+        "journal": "Ecology Letters",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Letter",
+        "abstract": "Ecology Letters, Volume 30, Issue 1, January 2027."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015026",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Hua Fan",
+          "Sixuan Wang",
+          "Guanghua Zhou",
+          "Quanhong Liu",
+          "Yang Zhou",
+          "Shuilin Jin"
+        ],
+        "doi": "10.1371/journal.pcbi.1015026",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Hua Fan, Sixuan Wang, Guanghua Zhou, Quanhong Liu, Yang Zhou, Shuilin Jin Single-cell RNA sequencing (scRNA-seq) enables high-resolution dissection of cellular heterogeneity by capturing transcriptomic variation at the level of individual cells, facilitating the systematic identification of diverse cell types, states, and transitional phenotypes. However, tissue dissociation inherently disrupts spatial context, making it impossible to analyze cellular organization and microenvironment structure. Emerging spatial transcriptomics (ST) technologies introduce positional information, yet many platforms still face practical trade-offs between gene throughput and spatial resolution. These limitations motivate computational strategies that integrate dissociated scRNA-seq data with ST references to infer spatial coordinates for individual cells. Reconstructing cellular spatial organization from dissociated scRNA-seq data via integration with ST data remains a critical computational challenge. Here, we present SPIC, a deep learning framework designed to recover spatial context of single cells within scRNA-seq datasets. SPIC leverages Riemannian geometry and algebraic topology to construct a shared nonlinear manifold for integrating scRNA-seq and ST data, followed by a position prediction neural network that directly infers precise spatial coordinates from the learned low-dimensional embeddings. Systematic benchmarking across simulated and real-world datasets indicates that SPIC outperforms state-of-the-art methods in reconstruction accuracy and robustness. Notably, SPIC effectively preserves complex cross-modal geometric structures, enabling the reliable recovery of tissue architecture and the deciphering of spatially organized cellular states."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00509-3?rss=yes",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Léonard Dubois, Perle Guarino-Vignon, Alexandre Chaussard, Julien Kirchgesner, Nathalie Rolhion, Laura Creusot, Loic Brot, Anne Bourrier, Isabelle Nion-Larmurier, Cecilia Landman, Paul McLellan, Nathan Grellier, Laurent Beaugerie, Chaysavanh Manichanh, Mireia Valles-Colomer, Nicola Segata, Philippe Seksik, Harry Sokol"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Dubois, Guarino-Vignon, et al. show that the gut microbiome in inflammatory bowel disease is not one altered state but varies with disease type, flares, surgery, and treatment. Resolving bacterial strains reveals further differences within single species, and microbial profiles predict relapse, pointing toward more tailored microbiome-based approaches."
       }
     ],
     "Water Research": [
@@ -528,40 +523,6 @@
         "abstract": "Hybrid modelling, the combination of data-driven and mechanistic models, is a promising technique for modelling water resource recovery facilities (WRRFs) allowing the integration of unknown or hardly known processes with established mechanistic models. The combination can be made using delta and serial architectures as well as universal differential equations. While hybrid models of all types have been developed, it remains unclear how the architectures compare and what the benefits and limitations of each one are. To address this, we used long-term operational data from a full-scale WRRF to build hybrid models of each architecture for the same problem of capturing a process. This provided a realistic setting to systematically compare the models to each other and to an established mechanistic model, revealing different use-cases for the architectures: Delta and serial architectures are faster to develop and provide good predictions, making them ideal for improving model accuracy for plant operation and digital twins. The universal differential equation is harder to build but allows for better interpretation, which renders it more promising to extend process knowledge. However, the well-calibrated mechanistic model, extended by established understanding, excels the hybrid models in accuracy and is also easier to interpret. This highlights the strength of purely mechanistic models in modelling known processes and indicates the value of mechanistic parts in hybrid models. Establishing these use-cases provides guidance on how to choose a hybrid model architecture and is an important step towards good modelling practice for hybrid models."
       }
     ],
-    "Cell Host & Microbe": [
-      {
-        "title": "High-resolution metagenomic profiling identifies microbial determinants of inflammatory bowel disease heterogeneity",
-        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00509-3?rss=yes",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Léonard Dubois, Perle Guarino-Vignon, Alexandre Chaussard, Julien Kirchgesner, Nathalie Rolhion, Laura Creusot, Loic Brot, Anne Bourrier, Isabelle Nion-Larmurier, Cecilia Landman, Paul McLellan, Nathan Grellier, Laurent Beaugerie, Chaysavanh Manichanh, Mireia Valles-Colomer, Nicola Segata, Philippe Seksik, Harry Sokol"
-        ],
-        "doi": null,
-        "journal": "Cell Host & Microbe",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Dubois, Guarino-Vignon, et al. show that the gut microbiome in inflammatory bowel disease is not one altered state but varies with disease type, flares, surgery, and treatment. Resolving bacterial strains reveals further differences within single species, and microbial profiles predict relapse, pointing toward more tailored microbiome-based approaches."
-      }
-    ],
-    "The Innovation": [
-      {
-        "title": "Indoor Priority Hypothesis: From Evidence Mapping to Exposure-Oriented Indoor Air Governance",
-        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00479-0?rss=yes",
-        "pub_date": "2026-12-30",
-        "authors": [
-          "Jian Sun, Xinyi Niu, Xuan Tian, Jiaer Yang, Lu Li, Zhiwen Chen, Jin Wang, Kin Fai Ho, Frank S.C. Lee, Yu Huang, Zhenxing Shen, Lidia Morawska, Junji Cao"
-        ],
-        "doi": null,
-        "journal": "The Innovation",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": null,
-        "abstract": "Outdoor air monitoring is central to pollution control, but it does not directly characterize pollutant concentrations inside occupied buildings. We used the Indoor Priority Hypothesis (IPH) to ask when indoor assessment should complement ambient monitoring. AI-assisted extraction with human verification mapped evidence from 2,192 studies. Among PM2.5 records with information on indoor sources, indoor concentrations exceeded outdoor levels in 88.6% of records with reported sources and 37.0% without."
-      }
-    ],
     "Science Bulletin": [
       {
         "title": "A traceless borane bridges asymmetric B-H insertion and [3,3]-sigmatropic rearrangement.",
@@ -676,6 +637,113 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": null
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Evolution of fungal fatty acid synthases from primary to secondary metabolism is driven by gene duplication and functional diversification.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250434/",
+        "pub_date": null,
+        "authors": [
+          "Guo Y",
+          "Navarro-Muñoz JC",
+          "Driessen AJM",
+          "Collemare J"
+        ],
+        "doi": "10.1016/j.micres.2026.128905",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43250434",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fatty acid synthases (FASs) are essential enzymes that catalyse the biosynthesis of fatty acids in all living organisms. In fungi, distinct FASs are implicated either in primary metabolism (PM), especially for membrane biosynthesis, or in secondary metabolism (SM) for providing fatty acyl-CoA precursors to synthesize bioactive metabolites such as aflatoxins, HC-toxin and sporothriolide. The evolutionary transition from PM to SM FAS genes and their recruitment into biosynthetic gene clusters (BGCs) have not been resolved. Here, we performed comprehensive phylogenetic and comparative genomics analyses of FASs encoded in fungal genomes, with a focus on Pezizomycotina where two distinct evolutionary lineages were observed: a conserved PM-associated clade and a taxonomically widespread, functionally heterogeneous SM-associated clade. The phylogeny and comparison of FAS structure suggest SM FASs originated from an ancestral duplication event from PM FASs. A similar event was found in the Basidiomycota Ustilago maydis in which the ustilagic acid SM FAS is a duplication of the corresponding PM FAS. Subsequent evolution of SM FAS genes is characterized by duplication events associated with extensive pathway diversification as they co-localise with different types of biosynthetic genes. We also found that duplication of PM FASs is widespread across the whole fungal kingdom. Within Pezizomycotina, more recent PM FAS gene duplications were recruited in a putative FAS inhibitor cerulenin BGC. Our findings support an evolutionary mechanism in which gene duplication and subsequent functional diversification drive fungal FAS evolution, and more generally of fungal SM biosynthetic pathways and the related diversity of natural products."
+      },
+      {
+        "title": "Rhizosphere metabolome-microbiome interactions provide insights into the ecological mechanisms underlying variation in quality-related compounds in Aconitum tanguticum.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43253876/",
+        "pub_date": null,
+        "authors": [
+          "Li X",
+          "Xu F",
+          "Yang X",
+          "Banma C",
+          "Yuan F",
+          "Chen Y",
+          "Zhou G"
+        ],
+        "doi": "10.1016/j.micres.2026.128913",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43253876",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Quality differences in medicinal plants are often closely associated with environmental conditions across production regions; however, the rhizosphere ecological mechanisms underlying compounds related to quality differences in A. tanguticum, an endangered medicinal plant endemic to the Qinghai-Tibet Plateau, remain unclear. In this study, samples were collected from 45 natural distribution sites across the Qinghai-Tibet Plateau. By integrating root endophytic and rhizosphere soil bacterial/fungal microbiomes, untargeted rhizosphere metabolomics, soil physicochemical properties, plant phenotypes and UPLC-based bioactive compound profiling, we investigated the ecological mechanisms underlying quality differences in A. tanguticum between the QH and SC_XZ production regions. The results showed that root-associated microbial communities, rhizosphere metabolic profiles and bioactive compound accumulation differed markedly between the two regions. Further analyses identified region-associated microbial taxa, including Flavobacterium hydatis, Thelephora ganbajun, Mrakia blollopis and Hyphomicrobium, as well as key differential metabolites, including cysteine, pantoate, 5-(2-hydroxyethyl)-4-methylthiazole and 7-methylthioheptyl glucosinolate, which distinguished the rhizosphere metabolic states of the two regions. Integrated network and structural equation modelling analyses suggested that the QH region was characterised by more active amino acid, sulfur-containing and cofactor-related rhizosphere metabolic features, which were associated with microbial taxa related to nitrogen cycling, organic matter utilisation, and adaptation to the rhizosphere environment, as well as with hordenine accumulation. By contrast, the SC_XZ region showed more pronounced secondary metabolic features associated with defence or stress responses. Overall, this study establishes a framework of associations among regional environmental conditions, rhizosphere soil metabolic features, root microorganisms, and compounds related to quality. These findings provide candidate ecological markers and a theoretical basis for evaluating production regions, investigating the mechanisms underlying medicinal quality, and conserving endangered Tibetan medicinal plant resources."
+      }
+    ],
+    "Molecular Phylogenetics and Evolution": [
+      {
+        "title": "Dissetangling the vine: Phylogenomics and historical biogeography of Vanilla (Orchidaceae).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43250746/",
+        "pub_date": null,
+        "authors": [
+          "Damián-Parizaca A",
+          "Peréz-Escobar O",
+          "Karremans AP",
+          "Antonelli A",
+          "Janovec JP",
+          "Mitidieri-Rivera N",
+          "Fitzpatrick OJ",
+          "Barona-Colmenares AA",
+          "Wu X",
+          "Engels ME",
+          "Miranda MR",
+          "de la Cruz W",
+          "Carnevali G",
+          "Salazar G",
+          "Hágsater E",
+          "Pappas MCR",
+          "Coayla D",
+          "Tamayo-Cen I",
+          "Menchaca R",
+          "Smidt E",
+          "Lozano-Rodriguez MA",
+          "Ruiz Y",
+          "Vélez L",
+          "Garzón H",
+          "Baquero L",
+          "Iturralde G",
+          "Pérez ÁJ",
+          "Jiménez M",
+          "Oliva S",
+          "Cameron K"
+        ],
+        "doi": "10.1016/j.ympev.2026.108818",
+        "journal": "Molecular Phylogenetics and Evolution",
+        "source": "pubmed",
+        "pmid": "43250746",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Renowned for its aromatic fruits and economic importance, the genus Vanilla has long posed taxonomic and phylogenetic challenges. Although recent molecular studies have provided valuable insights, a comprehensive phylogenetic framework remains lacking, and no comprehensive species tree has been proposed. In addition, the roles of incomplete lineage sorting (ILS) and hybridization in shaping Vanilla evolution remain poorly understood. Limited taxon sampling has also constrained biogeographic interpretations, particularly in the Neotropics. Here, we aim to infer a robust evolutionary framework for Vanilla, evaluate the contributions of ILS and hybridization to its evolution, and reconstruct its biogeographic history. We combined coalescent-based and supermatrix approaches using data from 349 low-copy nuclear genes and 76 plastid loci derived from the Angiosperm353 probe set. This phylogenomic framework was used to assess cyto-nuclear and gene-tree discordance and detect signals of ILS and hybridization. We then inferred the biogeographic history of Vanilla using both time-constrained and unconstrained models. Our framework, sampling 43% of the genus's diversity, resolves longstanding phylogenetic uncertainties, clarifies major clades and species-level relationships, confirms previous hypotheses, and reveals novel relationships, including the placements of Vanilla planifolia and the monospecific Vanilla subg. Gondwana. Cyto-nuclear and gene-species tree incongruences are primarily driven by ILS, particularly within the vanillin-producing clade (Vanilla subg. Vanilla), with evidence for both ancient and recent hybridization, including a natural hybrid endemic to the Yucatán Peninsula. Biogeographic analyses indicate a Guiana Shield origin for Vanilla during the Oligocene (∼30 Mya), identify the Amazonian region as a major core of diversification processes, and suggest that the Andes acted as a permeable barrier, facilitating dispersal between the Amazonian and Pacific lowlands, while Central America functioned as the principal sink for the genus. Collectively, these findings establish a robust evolutionary framework for Vanilla, providing a foundation for future taxonomic revisions, comparative trait analyses, and a deeper understanding of the historical processes shaping one of the most economically and biologically significant orchid genera."
+      }
+    ],
+    "FEMS Microbiology Ecology": [
+      {
+        "title": "From Northwest Passage shores to molecular pathways: Comparative transcriptomic responses of a novel Arctic marine fuel-degrading Flavobacterium sp.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43256992/",
+        "pub_date": "2026-12-30",
+        "authors": [
+          "Freyria NJ",
+          "Lirette AO",
+          "Greer CW",
+          "Whyte LG"
+        ],
+        "doi": "10.1093/femsec/fiag145",
+        "journal": "FEMS Microbiology Ecology",
+        "source": "pubmed",
+        "pmid": "43256992",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Sea-ice decline is increasing Arctic shipping activity and elevating the risk of marine fuel spills in remote ecosystems where extreme cold and remoteness limit cleanup options. Microbial biodegradation represents the primary natural attenuation process, yet the metabolic strategies of abundant polar taxa remain poorly understood, particularly those lacking canonical degradation genes. We investigated the response of Flavobacterium sp. strain R2B_3I, a psychrotolerant isolate from high Arctic beach sediments (Resolute Bay, Nunavut, Canada), during three-month incubations with ultra-low sulfur fuel oil at 4°C. Transcriptomic analyses revealed coordinated upregulation of diverse non-canonical oxidoreductases, fatty acid transporters, β-oxidation pathways, and stress response systems, including membrane remodeling, cold-shock, and oxidative stress defenses. Notably, hydrocarbon transformation occurred without induction of alkB-type alkane hydroxylases, suggesting the involvement of alternative dynamic regulation of gene clusters associated with the degradation of complex petroleum mixtures under environmentally relevant conditions. Given the ecological prominence of Flavobacterium in Arctic marine microbial communities, such non-canonical pathways may contribute to hydrocarbon turnover in cold environments. More broadly, these findings suggest that reliance on canonical functional markers alone may underestimate the metabolic diversity underlying oil degradation in marine microbial communities."
       }
     ]
   }

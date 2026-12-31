@@ -1,0 +1,558 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:58:26.595478+00:00",
+  "total_journals": 5,
+  "total_articles": 27,
+  "journals": {
+    "Advanced Science": [
+      {
+        "title": "Coupled Electronic and Interfacial Regulation in NiP@CoFeZr LDH for Durable and Chloride‐Resistant Seawater Splitting",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79514?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jihyeon Kim, Aruchamy Gowrisankar, Vishal P. Bhandigare, Sourabh S. Chougule, Nimisha Baby, Myeongjin Kim, Hyeonjin Kim, Jun Hui Park, Byung‐Kwon Kim, Kyungsoon Park"
+        ],
+        "doi": "10.1002/advs.79514",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single‐Cell Multi‐Omics",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79576?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lin Lyu, Xia Wang, Da Ke, Renyang Tong, Wenyan Yang, Guyu Xie, Lin Wei, Wenhua Liu, Weixu Wang, Xingwen Da, Ronghong Li, Taiwei Chen, Zuoqiang Wang, Bingchun Pu, Mingze Sun, Yifan Chen, Yichao Zhao, Lei Chen, Jun Pu"
+        ],
+        "doi": "10.1002/advs.79576",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "DJ‐1 K41 Lactylation Controls PINK1 Stability and Cardiac Mitophagy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79550?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Song Liu, Shengwei Fang, Lingqi Meng, Zhenting Jiang, Kang He, He‐ping Chen"
+        ],
+        "doi": "10.1002/advs.79550",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Miniature Cas12f Base Editing Toolkit for Broad‐Window and Multiplexed Mutagenesis in Microbial Chassis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79558?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yifan Peng, Shuaili Chen, Yu Zhao, Jingwen Zhou, Guocheng Du, Jian Chen, Guoqiang Zhang"
+        ],
+        "doi": "10.1002/advs.79558",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "HSV‐1 Employs a Temporal Biphasic RAP80 Ubiquitination Switch to Coordinate Viral Replication and Antiviral Defense",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79495?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jie Wang, Yujing Deng, Dongyue Zhu, Chao Wang, Yi Chi, Zijin Qiao, Yulin Li, Siru Zhou, Fan Liu, Yuxin Shi, Yonglu Tian, Wenbo Zeng, Minhua Luo, Chunfu Zheng, Dong Xing, Xiaofeng Zheng"
+        ],
+        "doi": "10.1002/advs.79495",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Electrochemical Fabrication of Halide Perovskite Thin Films: Mechanistic Insights Into Morphology Control and Hydrogen Evolution",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79507?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Amogh K. Ravi, Brijesh K. Patel, Tharangattu N. Narayanan, Pabitra K. Nayak"
+        ],
+        "doi": "10.1002/advs.79507",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ni‐Assisted Polycondensation Engineering of Carbon Nitride Toward Efficient Hydrogen Generation and Utilization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79526?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ruiran Guo, Denny Gunawan, Barton Arkhurst, Hanlin Lin, Haotian Wen, Louis Oppong‐Antwi, Yue Jiang, Ghazaleh Bahman Rokh, Yansong Wang, Robert John Patterson, Chun‐Ming Wu, Maxim Avdeev, Shery L. Y. Chang, Sammy Lap Ip Chan"
+        ],
+        "doi": "10.1002/advs.79526",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Waveform‐Based Artificial Intelligence for Hemorrhage Assessment and Autonomous Resuscitation Management in Swine",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79488?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jose M. Gonzalez, Lawrence Holland, Ryan Ortiz, Saul J. Vega, Sofia I. Hernandez Torres, Jayla M. Johnson, Danielle Akler, Evan Ross, Eric J. Snider"
+        ],
+        "doi": "10.1002/advs.79488",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Simulated Microgravity (SMG) Triggers Regenerative and Reduces Senescence‐Associated Markers in Tissue‐Resident Stem Cells via a MYO7B‐Regulated FAK/ERK1/2–PI3K/Akt Signaling Cascade",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79386?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Choon‐Mi Lee, Eun‐kyung Min, Soo‐Rim Kim, Kun‐Hee Na, Chan Hum Park, Jun Young Heo, YunJae Jung, In‐Sun Hong"
+        ],
+        "doi": "10.1002/advs.79386",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Nanoporous Cu2O@Cu‐Co‐Cr‐Si for Highly Efficient Electrochemical Nitrate Reduction to Ammonia",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79518?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Wen Jiang, Shuang‐Qin Chen, Xiaochan Wu, Chaoqun Pei, Zhen Peng, Mingyuan Yu, Xindong Zhu, Qichao Lu, Hailong Peng, Cheng Zhan, Ruohan Yu, Tao Feng, Erjun Kan, Si Lan"
+        ],
+        "doi": "10.1002/advs.79518",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ye J",
+          "Wu T",
+          "Chen W",
+          "Zhang H",
+          "Li J",
+          "Weng S",
+          "Zhu M",
+          "Lin Z",
+          "Li X",
+          "Yuan X",
+          "Hong X",
+          "Zheng J",
+          "Huang Z",
+          "Tang J"
+        ],
+        "doi": "10.1021/acs.est.6c10278",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43259385",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Free-living amoebae as overlooked Trojan horse reservoirs of pathogens in drinking water: Enhanced recovery by an optimized isolation workflow.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258273/",
+        "pub_date": null,
+        "authors": [
+          "Zhang M",
+          "Li G",
+          "Rao J",
+          "Zheng Y",
+          "Liu C",
+          "Zhang W",
+          "Ye C"
+        ],
+        "doi": "10.1016/j.watres.2026.127616",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258273",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biological surveillance of drinking water has largely overlooked free-living amoebae (FLA), yet these protists can act as 'Trojan horses' that internalize pathogens within amoebal cells and, where formed, disinfectant-resistant cysts. However, community profiling of FLA and associated bacteria in tap water does not distinguish intracellular from extracellular bacterial signals. Here, we developed a protocol comprising two steps. We first remove extracellular bacteria chemically (5 mM EDTA + 1 mg/mL lysozyme) without compromising amoebal integrity, then disrupt amoebal cells chemically and mechanically (1% Triton X-100 + aspiration and dispensing) to release membrane-intact intracellular bacteria. The protocol was validated on both a model amoeba (D. discoideum QS9) and mixed FLA from tap water, with key parameters tuned per system. Applied to amoebal fractions from drinking water, metagenomics of the recovered intracellular bacteria revealed Pseudomonadota dominance (75.41-89.53%) and 50 genera containing potentially pathogenic species (14.64-28.17%), including eight genera associated with human disease (e.g., Acinetobacter). Ratios of mean relative abundance between recovered intracellular fractions and paired tap water samples reached 68-fold for Acinetobacter (9/9 pairs) and 53-fold for Ralstonia (8/9 pairs). Legionella was not enriched (0.17-fold), indicating that enrichment in the recovered intracellular community varied among genera. Furthermore, a Risk Index based on virulence weights (RI = ∑aᵢ×vᵢ) ranked the recovered intracellular community above paired tap water in all nine sample pairs, with Acinetobacter and Ralstonia contributing 80.8% of the index. This workflow addresses limitations in recovering intracellular bacteria from amoebae and supports the assessment of potential risks in drinking water."
+      },
+      {
+        "title": "Evaluating cyanobacterial bloom management in Lake Taihu: Contrasting satellite and biological indicators during engineering deployment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258272/",
+        "pub_date": null,
+        "authors": [
+          "Song T",
+          "Song K",
+          "Zhang H",
+          "Xu Y",
+          "Shen F",
+          "Zhu B",
+          "Cheng D",
+          "Liu G"
+        ],
+        "doi": "10.1016/j.watres.2026.127622",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258272",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Attributing local changes in cyanobacterial surface blooms to engineering interventions remains difficult in large shallow lakes, where environmental variability and hydrodynamic transport can generate similar patterns. We combined five years (2021-2025) of Geostationary Ocean Color Imager-II (GOCI-II) observations with engineering deployment histories, field monitoring, and hydrometeorological records to examine bloom trajectories during the expansion of an interception-barrier and deep-well pressurization system in northern Lake Taihu. Surface-bloom frequency was estimated from valid satellite acquisitions using a spectral classifier evaluated against 1538 visually interpreted samples across different acquisition times and optical conditions (precision = 0.974, recall = 0.992, F1-score = 0.983). Following widespread low bloom occurrence in 2023, bloom occurrence increased in western and central Taihu in 2024 but remained low in the north. Hourly patch tracking revealed a modest but significant directional association between apparent bloom displacement and wind, suggesting wind-associated redistribution. The principal pattern of regional divergence persisted across alternative frequency metrics and the examined masking scenarios. Near-surface Microcystis abundance in northern Taihu declined by 90.6% and 81.1% in 2024 and 2025, respectively, relative to 2021. Chlorophyll a concentrations declined in northern Taihu and its biological reference regions (western and central Taihu), without a corresponding northern-specific reduction. Environment-adjusted northern-reference contrasts in log(1 + bloom frequency) were -0.30 (95% confidence interval [CI]: -1.35 to 0.76) during major expansion and -0.38 (-1.56 to 0.80) during supplementary expansion. Both confidence intervals included zero. Regional bloom divergence coincided with engineering deployment, but the independent contribution of the intervention remains unresolved. The contrasting satellite and field observations underscore the importance of distinguishing surface accumulation from cyanobacterial abundance and bulk pigment concentration when assessing bloom-control measures in large shallow lakes."
+      },
+      {
+        "title": "Multi-decadal reorganization of stream macroinvertebrate communities in response to thermal and land-use gradients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258277/",
+        "pub_date": null,
+        "authors": [
+          "Tian C",
+          "Alahuhta J",
+          "Du X",
+          "Xin W",
+          "Gao J",
+          "Zhou X",
+          "García-Girón J"
+        ],
+        "doi": "10.1016/j.watres.2026.127598",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258277",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Freshwater ecosystems are facing unprecedented biodiversity loss, yet comprehensive and broad-scale assessments of long-term reconfiguration of macroinvertebrate communities remain limited in the face of environmental change. We analyzed a multi-decadal (1993-2019) biomonitoring dataset of aquatic macroinvertebrates spanning the conterminous United States, integrating information on stream temperature, land use, and functional traits to evaluate community dynamics and their responses to thermal regimes and land-use intensity. Macroinvertebrate communities exhibited continuous reorganization over decadal timescales, characterized by declining density alongside overall increases in taxonomic and functional diversity. Across environmental gradients, warmer stream temperature regimes and greater land-use intensity were associated with higher density but lower taxonomic and functional diversity, reflecting selective environmental filtering of community composition and functional traits. Furthermore, land-use intensity significantly modulated long-term diversity differences between cold and warm streams, leading to convergence or divergence across different dimensions of biodiversity. In particular, under high land-use intensity, differences in taxonomic richness between cold and warm streams increased over time, whereas differences in functional richness gradually decreased, indicating a degree of decoupling between the long-term responses of taxonomic and functional diversity. These findings highlight the importance of assessing long-term biodiversity changes across multiple dimensions and underscore the urgent need to mitigate anthropogenic disturbances and prevent further freshwater biodiversity degradation in the context of global environmental change."
+      },
+      {
+        "title": "Near-complete mineralization of perfluoroalkyl carboxylic acids via electro-reduction/electro-oxidation: understanding the role of atomic hydrogen.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258276/",
+        "pub_date": null,
+        "authors": [
+          "Solís JJC",
+          "Cheung HYM",
+          "Man JHK",
+          "Wu Q",
+          "Lo IMC"
+        ],
+        "doi": "10.1016/j.watres.2026.127581",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258276",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are an emerging, highly persistent class of pollutants. Electrochemical methods have shown great potential to address PFAS pollution, yet they are limited by sluggish electron transfer (ET) required to cleave the exceptionally strong C-F bonds. To overcome this bottleneck, a sequential electrochemical reduction/oxidation (ER/EO) framework was employed in a divided H-cell to achieve comprehensive mineralization of perfluorocarboxylic acids (PFCAs). This multi-stage setup achieved superior defluorination and mineralization compared to a conventional single-cell configuration. First, the ER process uses a palladium nanosheet-coated copper foam cathode to generate atomic hydrogen (H*), which drives hydrodefluorination. This converts PFCAs into more reactive, hydrogenated intermediates, thereby lowering their kinetic barriers for subsequent mineralization via EO over a boron-doped diamond anode. Mechanistic investigations and theoretical insights revealed a distinct redox synergy: H* cleaves the C-F bond via a homolytic fluorine abstraction reaction, followed by an ET that facilitates hydrogenation. Remarkably, sequential ER/EO in an H-cell achieved >98% defluorination and near-complete mineralization of a 1 ppm PFCA mixture within 6 h. Overall, this work clarifies the molecular mechanisms of PFCA defluorination and provides a promising proof-of-concept for sustainable electrochemical treatment."
+      },
+      {
+        "title": "Flux balance identifies the overall reduction, yet gene-specific enrichment of beta-lactam resistance genes in staged sewage treatment plants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258275/",
+        "pub_date": null,
+        "authors": [
+          "Dechesne A",
+          "Su Z",
+          "Nesme J",
+          "Li L",
+          "Sørensen SJ",
+          "Smets BF"
+        ],
+        "doi": "10.1016/j.watres.2026.127595",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258275",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Whereas sewage treatment plants (STPs) receive significant loads of antibiotic resistance genes (ARGs), we lack comprehensive estimates of the degree by which STPs prevent the environmental dissemination of ARGs as function of plant design and operation. Here, we established a flux balance for 69 ARGs coding for beta-lactam resistance (e.g., extended-spectrum beta-lactamases and carbapenemases) in three Scandinavian municipal STPs with staged biological treatment units, enabled by a comprehensive sampling effort targeting both liquid and solid flows in, out, and within the units and using high-throughput qPCR for ARG quantification. We observed a significant load of ARGs in the plant influents, with several exceeding 1 × 10-3 copies per 16S rRNA gene copy (e.g., blaPSE, blaCphA, cifA). For these abundant genes, and for the majority of the ARGs, flux balance estimates indicate the generality of substantial within-plant decline. There were, however, a few instances of genes (e.g., blaSPM-45, blaKPC) had biomass-normalized enrichment and released at higher flux than the plant inflows. Mobile genetic elements and microbial community structure exhibited dominant influence on ARG dynamics in liquid and solid phase respectively. We further identified methanol fed post-denitrification microbiomes exhibited elevated relative abundances of selected ARGs, and increased ARG fluxes across these units were partly associated with increased biomass fluxes. In conclusion, STPs relying on sequential microbiomes can affect ARG fate differently than completely mixed activated sludge based STPs."
+      },
+      {
+        "title": "Experimental investigation and coupled modeling of solute transport between dead-end pipes and main pipes in water distribution systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258274/",
+        "pub_date": null,
+        "authors": [
+          "Chen J",
+          "Gao J",
+          "Wang W",
+          "Hu S",
+          "Yang D",
+          "Qi S",
+          "Yu J",
+          "Li Y",
+          "Duan B",
+          "Li H"
+        ],
+        "doi": "10.1016/j.watres.2026.127590",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258274",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Existing water quality models for water distribution systems (WDSs) cannot simulate the mass transfer of contaminants between dead-end pipes (DEPs) and connected flowing mains, thereby limiting the quantitative assessment of contaminant impacts from DEPs. To address this limitation, a pilot-scale experimental system was established to investigate solute transport from DEPs under varying hydraulic and water quality conditions. A coupled dead-end pipe-main pipe water quality model was developed by incorporating a mass-transfer term into the conventional advection-dispersion-reaction framework and subsequently solved numerically. Model parameters were calibrated using a genetic algorithm, their relationships with hydraulic and geometric variables were established through exponential regression, and computational fluid dynamics (CFD) simulations were conducted to elucidate transport mechanisms. Solute concentrations within DEPs initially remained nearly constant before undergoing exponential decay. In the main pipe downstream of the DEP junction, concentrations rapidly increased to a peak and then gradually declined, with peak values decreasing with distance. Complete cross-sectional mixing was achieved approximately 80 pipe diameters downstream of the dead-end junction. The proposed model reproduced the observed concentration dynamics, with relative errors below 7% and 5% for measured and theoretical solute masses, respectively. Exponential regression captured the relationships between model parameters and hydraulic and geometric variables (R² > 0.96). CFD simulations revealed advection-dominated solute transport and progressive cross-sectional mixing in the main pipe. The proposed framework explicitly accounts for DEP-main pipe interactions and provides a basis for improving water quality simulations and assessing water quality risks associated with dead-end pipes in WDSs."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Spatial immunoregulation via cell-state programming and direct architectural intervention.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259052/",
+        "pub_date": null,
+        "authors": [
+          "Guo Y",
+          "Shi J",
+          "Hu P"
+        ],
+        "doi": "10.1016/j.scib.2026.12.052",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259052",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "A new medical-inspired framework for ecosystem health diagnosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259057/",
+        "pub_date": null,
+        "authors": [
+          "Dong J",
+          "Fang L",
+          "Hou P",
+          "Zhang X",
+          "Ren S",
+          "Ning J",
+          "Li Z",
+          "Wang Q"
+        ],
+        "doi": "10.1016/j.scib.2026.12.041",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259057",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "A small-molecule lycorine derivative reveals Na(+)/K(+)-ATPase α3 as an anti-obesity target.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259051/",
+        "pub_date": null,
+        "authors": [
+          "Zhang H",
+          "Zhou Y",
+          "Chen D",
+          "Zhang Y",
+          "Jin F",
+          "Wang S",
+          "Chen Z",
+          "Li C",
+          "Chang B",
+          "Zeng R",
+          "Li J",
+          "Song X",
+          "Chen Y",
+          "Hao X",
+          "Li L"
+        ],
+        "doi": "10.1016/j.scib.2026.12.036",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259051",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Integrative microbiome-metabolome analysis identifies a Phocaeicola-MTA link associated with mitochondrial injury in heart failure.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259055/",
+        "pub_date": null,
+        "authors": [
+          "Gao S",
+          "Yang M",
+          "Sun X",
+          "Lu Y",
+          "Qian Y",
+          "Wang H",
+          "Chen T",
+          "Yang Z",
+          "Du Z",
+          "Ouyang Y",
+          "Weng H",
+          "Yu B",
+          "Wang Y",
+          "Li C",
+          "Wang W"
+        ],
+        "doi": "10.1016/j.scib.2026.12.025",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259055",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "When dust reaches the unprepared: forecasting extremes in a warming climate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259054/",
+        "pub_date": null,
+        "authors": [
+          "Huang J"
+        ],
+        "doi": "10.1016/j.scib.2026.12.026",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259054",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Organic Lewis acidic molten salt etching enables in situ synthesis of sulfide-decorated MXenes for stable electromagnetic shielding.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259056/",
+        "pub_date": null,
+        "authors": [
+          "Jiang Z",
+          "Yu X",
+          "Wang F",
+          "Tian F",
+          "Tan Y",
+          "Yang B",
+          "Pang Z",
+          "Li G",
+          "Xu Q",
+          "Hsu HY",
+          "Hu S",
+          "Ji L",
+          "Liu G",
+          "Lu X",
+          "Zou X"
+        ],
+        "doi": "10.1016/j.scib.2026.12.024",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259056",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Trop2-targeted PET/CT with (68)Ga-MY6349 in craniopharyngioma: a prospective feasibility study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259053/",
+        "pub_date": null,
+        "authors": [
+          "Song Y",
+          "Zhou X",
+          "Xiang J",
+          "Xie H",
+          "Gao H",
+          "Zhao Y",
+          "Lu P",
+          "Tang J",
+          "Liu Y",
+          "Wang L",
+          "Chen L",
+          "Chang Q",
+          "Gui S",
+          "Zhu Z",
+          "Wang F",
+          "Li D"
+        ],
+        "doi": "10.1016/j.scib.2026.12.021",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259053",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Atomic-scale regulation of asymmetric Ga-O-Ru Lewis acid pair sites for sustainable acidic water oxidation electrolysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259058/",
+        "pub_date": null,
+        "authors": [
+          "Ji Q",
+          "Li C",
+          "Li Y",
+          "Zhang X",
+          "Wang H",
+          "Zhao S",
+          "Sun M",
+          "Ma J",
+          "Tang B",
+          "Xu H",
+          "Wang L",
+          "Jin Z"
+        ],
+        "doi": "10.1016/j.scib.2026.12.013",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259058",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Proton exchange membrane water electrolysis (PEMWE) for \"green hydrogen\" production is hindered by the instability of acidic oxygen evolution reaction (OER) catalysts at the anode, particularly due to the structural collapse caused by the excessive participation of lattice oxygen. Here, inspired by theoretical simulations, we report a novel Lewis acid gradient strategy via p-block gallium (Ga) doping in RuO2 to construct atomic-scale asymmetric Ga-O-Ru Lewis acid pair sites (LAPSs), achieving simultaneous enhancement of catalytic activity and stability. The synthesized Ga-RuO2 LAPSs catalyst exhibits superior OER activity (218 mV overpotential at 10 mA cm-2) and durability (600 h stability) in 0.5 mol L-1 H2SO4. In PEMWE, it achieves a current density of 1 A cm-2 at a low cell voltage of 1.66 V, while maintaining stable operation for over 1100 h at 200 mA cm-2 and over 800 h at 500 mA cm-2, highlighting its great potential for practical applications. Experimental and computational analyses demonstrate that the electronic bridge effect of atomic-level Ga-O-Ru LAPSs, characterized by reduced Ga valence and elevated Ru valence, effectively modulates the Ru electrophilicity and enhances the intrinsic catalytic activity. Meanwhile, Ga-O p-p coupling and the gradient Lewis acid pair effect effectively suppress lattice oxygen oxidation, driving the OER pathway toward a more stable oxide pathway mechanism (OPM) and preventing the over-oxidation of Ru under high OER potentials. This work elucidates OPM activation via asymmetric LAPSs, offering a blueprint for durable acidic OER electrocatalysts."
+      },
+      {
+        "title": "Deciphering the cation vacancy site chemistry in spinel ZnMn(2)O(4) for aqueous ammonium-ion batteries.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259059/",
+        "pub_date": null,
+        "authors": [
+          "Lu YX",
+          "Lu M",
+          "Xiao K",
+          "Liu ZQ"
+        ],
+        "doi": "10.1016/j.scib.2026.11.054",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259059",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The spinel structure is a promising cathode candidate for aqueous ammonium-ion batteries because of its three-dimensional diffusion networks and flexible valence tunability. However, how the intrinsic differences between tetrahedral and octahedral sites in coordination symmetry and charge compensation behavior affect NH4+ storage remains unclear. Here, we selectively construct cation vacancies at tetrahedral Zn sites and octahedral Mn sites in ZnMn2O4 via electrochemical extraction. Electrochemical tests reveal that Zn-site vacancies create electron-rich regions that strongly adsorb NH4+ through enhanced electrostatic interactions, promoting capacity to 173 mAh g-1 but anchoring the ion in the lattice and severely restricting rate performance. In contrast, Mn-site vacancies induce local lattice relaxation that expands the migration channels and lowers the diffusion barrier, enabling stable capacity at high rates as evidenced by 72.9% retention from 0.5 to 5 A g-1, albeit with reduced absolute capacity (∼90 mAh g-1) due to the loss of partial Mn redox centers. The result shows that the effect of cation vacancies on NH4+ storage in spinel is determined more by the crystallographic site of the vacancy than by its concentration alone, offering insight into how local structural modulation governs ion transport within the spinel lattice."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Post-translational modifications in bacterial antimicrobial resistance: Mechanisms, crosstalk, and outcomes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258414/",
+        "pub_date": null,
+        "authors": [
+          "Zhou B",
+          "Tan L",
+          "Liang Q",
+          "Zhou Y",
+          "Rao X",
+          "Yang Y"
+        ],
+        "doi": "10.1016/j.micres.2026.128910",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43258414",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Bacterial antimicrobial resistance (AMR) represents one of the most formidable threats to global public health. Although genetic variations constitute the core basis of bacterial resistance, accumulating evidence indicates discordance between resistance genotypes and phenotypes, highlighting the substantial contribution of non-genetic regulatory mechanisms. Protein post-translational modifications (PTMs) enable rapid and reversible regulation of protein function without altering genomic sequences, serving as a critical adaptive strategy for bacteria under antibiotic stress. In this review, we systematically summarize the characteristics and major categories of bacterial PTMs, with particular focus on phosphorylation, acetylation, glycosylation, and novel lysine acylations, and discuss their functional roles in regulating antibiotic resistance, tolerance, and persistence. PTMs modulate bacterial survival under antimicrobial stress mainly through five convergent modes: reducing membrane permeability, activating efflux pumps, modifying antibiotic targets, inactivating antibiotics, and promoting biofilm and persister-cell formation. Furthermore, PTM crosstalk, in which distinct modifications at the same residue may compete or act synergistically, adds another layer of complexity to resistance outcomes. Notably, PTM-mediated regulation is tightly coupled to cellular metabolism, because many modification donors are metabolic intermediates. Overall, elucidating PTM-based regulatory mechanisms offers new insights into the resistance network and highlights the potential of PTM-targeted modulation to reverse resistance phenotypes and resensitize bacteria to antibiotics."
+      }
+    ]
+  }
+}
