@@ -1,318 +1,88 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T11:58:26.595478+00:00",
-  "total_journals": 5,
-  "total_articles": 27,
+  "generated_at": "2026-12-31T21:44:51.195498+00:00",
+  "total_journals": 12,
+  "total_articles": 52,
   "journals": {
-    "Advanced Science": [
+    "The Innovation": [
       {
-        "title": "Coupled Electronic and Interfacial Regulation in NiP@CoFeZr LDH for Durable and Chloride‐Resistant Seawater Splitting",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79514?af=R",
+        "title": "A superhydrophobic cement-based building coating with large-scalable passive radiative cooling",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00480-7?rss=yes",
         "pub_date": "2026-12-31",
         "authors": [
-          "Jihyeon Kim, Aruchamy Gowrisankar, Vishal P. Bhandigare, Sourabh S. Chougule, Nimisha Baby, Myeongjin Kim, Hyeonjin Kim, Jun Hui Park, Byung‐Kwon Kim, Kyungsoon Park"
+          "Xiang Zhao, Huai-Bin Yang, Bin Zhao, Hua Tu, Zi-Meng Han, Yu-Xiang Zhao, Xiao-Qing Zheng, Gang Pei, Qing-Fang Guan, Shu-Hong Yu"
         ],
-        "doi": "10.1002/advs.79514",
-        "journal": "Advanced Science",
+        "doi": null,
+        "journal": "The Innovation",
         "source": "rss",
         "pmid": null,
         "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single‐Cell Multi‐Omics",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79576?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Lin Lyu, Xia Wang, Da Ke, Renyang Tong, Wenyan Yang, Guyu Xie, Lin Wei, Wenhua Liu, Weixu Wang, Xingwen Da, Ronghong Li, Taiwei Chen, Zuoqiang Wang, Bingchun Pu, Mingze Sun, Yifan Chen, Yichao Zhao, Lei Chen, Jun Pu"
-        ],
-        "doi": "10.1002/advs.79576",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "DJ‐1 K41 Lactylation Controls PINK1 Stability and Cardiac Mitophagy",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79550?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Song Liu, Shengwei Fang, Lingqi Meng, Zhenting Jiang, Kang He, He‐ping Chen"
-        ],
-        "doi": "10.1002/advs.79550",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Miniature Cas12f Base Editing Toolkit for Broad‐Window and Multiplexed Mutagenesis in Microbial Chassis",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79558?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Yifan Peng, Shuaili Chen, Yu Zhao, Jingwen Zhou, Guocheng Du, Jian Chen, Guoqiang Zhang"
-        ],
-        "doi": "10.1002/advs.79558",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "HSV‐1 Employs a Temporal Biphasic RAP80 Ubiquitination Switch to Coordinate Viral Replication and Antiviral Defense",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79495?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Jie Wang, Yujing Deng, Dongyue Zhu, Chao Wang, Yi Chi, Zijin Qiao, Yulin Li, Siru Zhou, Fan Liu, Yuxin Shi, Yonglu Tian, Wenbo Zeng, Minhua Luo, Chunfu Zheng, Dong Xing, Xiaofeng Zheng"
-        ],
-        "doi": "10.1002/advs.79495",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Electrochemical Fabrication of Halide Perovskite Thin Films: Mechanistic Insights Into Morphology Control and Hydrogen Evolution",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79507?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Amogh K. Ravi, Brijesh K. Patel, Tharangattu N. Narayanan, Pabitra K. Nayak"
-        ],
-        "doi": "10.1002/advs.79507",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Ni‐Assisted Polycondensation Engineering of Carbon Nitride Toward Efficient Hydrogen Generation and Utilization",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79526?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Ruiran Guo, Denny Gunawan, Barton Arkhurst, Hanlin Lin, Haotian Wen, Louis Oppong‐Antwi, Yue Jiang, Ghazaleh Bahman Rokh, Yansong Wang, Robert John Patterson, Chun‐Ming Wu, Maxim Avdeev, Shery L. Y. Chang, Sammy Lap Ip Chan"
-        ],
-        "doi": "10.1002/advs.79526",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Waveform‐Based Artificial Intelligence for Hemorrhage Assessment and Autonomous Resuscitation Management in Swine",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79488?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Jose M. Gonzalez, Lawrence Holland, Ryan Ortiz, Saul J. Vega, Sofia I. Hernandez Torres, Jayla M. Johnson, Danielle Akler, Evan Ross, Eric J. Snider"
-        ],
-        "doi": "10.1002/advs.79488",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Simulated Microgravity (SMG) Triggers Regenerative and Reduces Senescence‐Associated Markers in Tissue‐Resident Stem Cells via a MYO7B‐Regulated FAK/ERK1/2–PI3K/Akt Signaling Cascade",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79386?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Choon‐Mi Lee, Eun‐kyung Min, Soo‐Rim Kim, Kun‐Hee Na, Chan Hum Park, Jun Young Heo, YunJae Jung, In‐Sun Hong"
-        ],
-        "doi": "10.1002/advs.79386",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
-      },
-      {
-        "title": "Nanoporous Cu2O@Cu‐Co‐Cr‐Si for Highly Efficient Electrochemical Nitrate Reduction to Ammonia",
-        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79518?af=R",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Wen Jiang, Shuang‐Qin Chen, Xiaochan Wu, Chaoqun Pei, Zhen Peng, Mingyuan Yu, Xindong Zhu, Qichao Lu, Hailong Peng, Cheng Zhan, Ruohan Yu, Tao Feng, Erjun Kan, Si Lan"
-        ],
-        "doi": "10.1002/advs.79518",
-        "journal": "Advanced Science",
-        "source": "rss",
-        "pmid": null,
-        "translation": null,
-        "article_type": "Research Article",
-        "abstract": "Advanced Science, EarlyView."
+        "article_type": null,
+        "abstract": "Passive daytime radiative cooling materials can reduce the increasing energy demand and carbon footprint for building cooling based on solar reflection and thermal radiation through the atmospheric infrared transparency window to the cold universe. However, when considering the availability of radiative cooling materials in buildings, significant challenges remain in sufficiently versatile fabrication, cost-effectiveness, and environmental stability. Here, we developed a new lightweight and superhydrophobic cement-based coating with high thermal emissivity (∼0.97) and high solar reflectance (>0.91) by creating a rough surface using randomly dispersed glass bubbles to increase the carbonation of hydration products due to expanded exposure to external carbon dioxide, enabling superior cooling performance."
       }
     ],
-    "Environmental Science & Technology": [
+    "Cell Genomics": [
       {
-        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
+        "title": "Global landscape of human kinase motifs in viral proteomes",
+        "link": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00343-5?rss=yes",
         "pub_date": "2026-12-31",
         "authors": [
-          "Ye J",
-          "Wu T",
-          "Chen W",
-          "Zhang H",
-          "Li J",
-          "Weng S",
-          "Zhu M",
-          "Lin Z",
-          "Li X",
-          "Yuan X",
-          "Hong X",
-          "Zheng J",
-          "Huang Z",
-          "Tang J"
+          "Kareem Alba, Declan M. Winters, Evan T. Wynn, Sara K. Makanani, Prashant Kaushal, Yennifer Delgado, Valerie J. Vandersall, Immy A. Ashley, Shipra Sharma, Sophie F. Blanc, Erin Kim, Tomer M. Yaron-Barir, Jared L. Johnson, Justin Selby, Min Hur, Jocelyn J. Ni, Jasmine Nguyen, Matthew Lawson, Sophie Lin, Marc H. Brent, Elaine Z. Yip, Ahmad Kassem, Amberin Rahman, Charles O. Olwal, Nandita R. Garud, James Wohlschlegel, Oliver I. Fregoso, Ting-Ting Wu, Melody M.H. Li, Mehdi Bouhaddou"
         ],
-        "doi": "10.1021/acs.est.6c10278",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43259385",
+        "doi": null,
+        "journal": "Cell Genomics",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice."
+        "article_type": null,
+        "abstract": "Alba et al. scanned 1,426 viral proteomes and found an enrichment of stress and inflammation kinase motifs, especially at surface-exposed sites under positive selection. MAP kinase inhibition reduced Sindbis virus protein phosphorylation, and mutating these sites impaired replication, reframing viruses as biosensors of host signaling to tune replication."
       }
     ],
-    "Water Research": [
+    "Current Biology": [
       {
-        "title": "Free-living amoebae as overlooked Trojan horse reservoirs of pathogens in drinking water: Enhanced recovery by an optimized isolation workflow.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258273/",
-        "pub_date": null,
+        "title": "Periaqueductal gray neurotensin neurons drive both positive reinforcement and defensive behavior",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01698-2?rss=yes",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Zhang M",
-          "Li G",
-          "Rao J",
-          "Zheng Y",
-          "Liu C",
-          "Zhang W",
-          "Ye C"
+          "Grace O. Davis, Siyi Ma, McKenna Kernan, Dustin Sumarli, Mary C. Loveless, Kyle W. Schroeder, Su G. Cho, Zainab Nasir, Micaela V. Ruiz, Marta E. Soden"
         ],
-        "doi": "10.1016/j.watres.2026.127616",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258273",
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Biological surveillance of drinking water has largely overlooked free-living amoebae (FLA), yet these protists can act as 'Trojan horses' that internalize pathogens within amoebal cells and, where formed, disinfectant-resistant cysts. However, community profiling of FLA and associated bacteria in tap water does not distinguish intracellular from extracellular bacterial signals. Here, we developed a protocol comprising two steps. We first remove extracellular bacteria chemically (5 mM EDTA + 1 mg/mL lysozyme) without compromising amoebal integrity, then disrupt amoebal cells chemically and mechanically (1% Triton X-100 + aspiration and dispensing) to release membrane-intact intracellular bacteria. The protocol was validated on both a model amoeba (D. discoideum QS9) and mixed FLA from tap water, with key parameters tuned per system. Applied to amoebal fractions from drinking water, metagenomics of the recovered intracellular bacteria revealed Pseudomonadota dominance (75.41-89.53%) and 50 genera containing potentially pathogenic species (14.64-28.17%), including eight genera associated with human disease (e.g., Acinetobacter). Ratios of mean relative abundance between recovered intracellular fractions and paired tap water samples reached 68-fold for Acinetobacter (9/9 pairs) and 53-fold for Ralstonia (8/9 pairs). Legionella was not enriched (0.17-fold), indicating that enrichment in the recovered intracellular community varied among genera. Furthermore, a Risk Index based on virulence weights (RI = ∑aᵢ×vᵢ) ranked the recovered intracellular community above paired tap water in all nine sample pairs, with Acinetobacter and Ralstonia contributing 80.8% of the index. This workflow addresses limitations in recovering intracellular bacteria from amoebae and supports the assessment of potential risks in drinking water."
+        "article_type": null,
+        "abstract": "Davis et al. identify a population of VTA-projecting PAG neurotensin neurons. These neurons are activated in response to threat and inhibited when an animal reaches a shelter. Stimulation drives defensive responding and is simultaneously reinforcing in a dopamine-dependent manner, with dopamine activation likely signaling threat salience and promoting defensive action."
       },
       {
-        "title": "Evaluating cyanobacterial bloom management in Lake Taihu: Contrasting satellite and biological indicators during engineering deployment.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258272/",
-        "pub_date": null,
+        "title": "Global patterns of natural selection inferred using ancient DNA",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01691-X?rss=yes",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Song T",
-          "Song K",
-          "Zhang H",
-          "Xu Y",
-          "Shen F",
-          "Zhu B",
-          "Cheng D",
-          "Liu G"
+          "Laura L. Colbran, Jonathan Terhorst, Iain Mathieson"
         ],
-        "doi": "10.1016/j.watres.2026.127622",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258272",
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Attributing local changes in cyanobacterial surface blooms to engineering interventions remains difficult in large shallow lakes, where environmental variability and hydrodynamic transport can generate similar patterns. We combined five years (2021-2025) of Geostationary Ocean Color Imager-II (GOCI-II) observations with engineering deployment histories, field monitoring, and hydrometeorological records to examine bloom trajectories during the expansion of an interception-barrier and deep-well pressurization system in northern Lake Taihu. Surface-bloom frequency was estimated from valid satellite acquisitions using a spectral classifier evaluated against 1538 visually interpreted samples across different acquisition times and optical conditions (precision = 0.974, recall = 0.992, F1-score = 0.983). Following widespread low bloom occurrence in 2023, bloom occurrence increased in western and central Taihu in 2024 but remained low in the north. Hourly patch tracking revealed a modest but significant directional association between apparent bloom displacement and wind, suggesting wind-associated redistribution. The principal pattern of regional divergence persisted across alternative frequency metrics and the examined masking scenarios. Near-surface Microcystis abundance in northern Taihu declined by 90.6% and 81.1% in 2024 and 2025, respectively, relative to 2021. Chlorophyll a concentrations declined in northern Taihu and its biological reference regions (western and central Taihu), without a corresponding northern-specific reduction. Environment-adjusted northern-reference contrasts in log(1 + bloom frequency) were -0.30 (95% confidence interval [CI]: -1.35 to 0.76) during major expansion and -0.38 (-1.56 to 0.80) during supplementary expansion. Both confidence intervals included zero. Regional bloom divergence coincided with engineering deployment, but the independent contribution of the intervention remains unresolved. The contrasting satellite and field observations underscore the importance of distinguishing surface accumulation from cyanobacterial abundance and bulk pigment concentration when assessing bloom-control measures in large shallow lakes."
+        "article_type": null,
+        "abstract": "Colbran et al. develop new methods for detecting selection while accounting for demography and apply them to ancient and present-day human populations around the world. Many signals of selection are shared across populations, influencing metabolic and immune genes and inflammatory and autoimmune traits."
       },
       {
-        "title": "Multi-decadal reorganization of stream macroinvertebrate communities in response to thermal and land-use gradients.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258277/",
-        "pub_date": null,
+        "title": "LIN-15B senses leaked mitochondrial DNA to activate protective mitochondria-to-nucleus signaling and support longevity",
+        "link": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01678-7?rss=yes",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Tian C",
-          "Alahuhta J",
-          "Du X",
-          "Xin W",
-          "Gao J",
-          "Zhou X",
-          "García-Girón J"
+          "Yung Wu, Hongyun Tang"
         ],
-        "doi": "10.1016/j.watres.2026.127598",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258277",
+        "doi": null,
+        "journal": "Current Biology",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Freshwater ecosystems are facing unprecedented biodiversity loss, yet comprehensive and broad-scale assessments of long-term reconfiguration of macroinvertebrate communities remain limited in the face of environmental change. We analyzed a multi-decadal (1993-2019) biomonitoring dataset of aquatic macroinvertebrates spanning the conterminous United States, integrating information on stream temperature, land use, and functional traits to evaluate community dynamics and their responses to thermal regimes and land-use intensity. Macroinvertebrate communities exhibited continuous reorganization over decadal timescales, characterized by declining density alongside overall increases in taxonomic and functional diversity. Across environmental gradients, warmer stream temperature regimes and greater land-use intensity were associated with higher density but lower taxonomic and functional diversity, reflecting selective environmental filtering of community composition and functional traits. Furthermore, land-use intensity significantly modulated long-term diversity differences between cold and warm streams, leading to convergence or divergence across different dimensions of biodiversity. In particular, under high land-use intensity, differences in taxonomic richness between cold and warm streams increased over time, whereas differences in functional richness gradually decreased, indicating a degree of decoupling between the long-term responses of taxonomic and functional diversity. These findings highlight the importance of assessing long-term biodiversity changes across multiple dimensions and underscore the urgent need to mitigate anthropogenic disturbances and prevent further freshwater biodiversity degradation in the context of global environmental change."
-      },
-      {
-        "title": "Near-complete mineralization of perfluoroalkyl carboxylic acids via electro-reduction/electro-oxidation: understanding the role of atomic hydrogen.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258276/",
-        "pub_date": null,
-        "authors": [
-          "Solís JJC",
-          "Cheung HYM",
-          "Man JHK",
-          "Wu Q",
-          "Lo IMC"
-        ],
-        "doi": "10.1016/j.watres.2026.127581",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258276",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are an emerging, highly persistent class of pollutants. Electrochemical methods have shown great potential to address PFAS pollution, yet they are limited by sluggish electron transfer (ET) required to cleave the exceptionally strong C-F bonds. To overcome this bottleneck, a sequential electrochemical reduction/oxidation (ER/EO) framework was employed in a divided H-cell to achieve comprehensive mineralization of perfluorocarboxylic acids (PFCAs). This multi-stage setup achieved superior defluorination and mineralization compared to a conventional single-cell configuration. First, the ER process uses a palladium nanosheet-coated copper foam cathode to generate atomic hydrogen (H*), which drives hydrodefluorination. This converts PFCAs into more reactive, hydrogenated intermediates, thereby lowering their kinetic barriers for subsequent mineralization via EO over a boron-doped diamond anode. Mechanistic investigations and theoretical insights revealed a distinct redox synergy: H* cleaves the C-F bond via a homolytic fluorine abstraction reaction, followed by an ET that facilitates hydrogenation. Remarkably, sequential ER/EO in an H-cell achieved >98% defluorination and near-complete mineralization of a 1 ppm PFCA mixture within 6 h. Overall, this work clarifies the molecular mechanisms of PFCA defluorination and provides a promising proof-of-concept for sustainable electrochemical treatment."
-      },
-      {
-        "title": "Flux balance identifies the overall reduction, yet gene-specific enrichment of beta-lactam resistance genes in staged sewage treatment plants.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258275/",
-        "pub_date": null,
-        "authors": [
-          "Dechesne A",
-          "Su Z",
-          "Nesme J",
-          "Li L",
-          "Sørensen SJ",
-          "Smets BF"
-        ],
-        "doi": "10.1016/j.watres.2026.127595",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258275",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Whereas sewage treatment plants (STPs) receive significant loads of antibiotic resistance genes (ARGs), we lack comprehensive estimates of the degree by which STPs prevent the environmental dissemination of ARGs as function of plant design and operation. Here, we established a flux balance for 69 ARGs coding for beta-lactam resistance (e.g., extended-spectrum beta-lactamases and carbapenemases) in three Scandinavian municipal STPs with staged biological treatment units, enabled by a comprehensive sampling effort targeting both liquid and solid flows in, out, and within the units and using high-throughput qPCR for ARG quantification. We observed a significant load of ARGs in the plant influents, with several exceeding 1 × 10-3 copies per 16S rRNA gene copy (e.g., blaPSE, blaCphA, cifA). For these abundant genes, and for the majority of the ARGs, flux balance estimates indicate the generality of substantial within-plant decline. There were, however, a few instances of genes (e.g., blaSPM-45, blaKPC) had biomass-normalized enrichment and released at higher flux than the plant inflows. Mobile genetic elements and microbial community structure exhibited dominant influence on ARG dynamics in liquid and solid phase respectively. We further identified methanol fed post-denitrification microbiomes exhibited elevated relative abundances of selected ARGs, and increased ARG fluxes across these units were partly associated with increased biomass fluxes. In conclusion, STPs relying on sequential microbiomes can affect ARG fate differently than completely mixed activated sludge based STPs."
-      },
-      {
-        "title": "Experimental investigation and coupled modeling of solute transport between dead-end pipes and main pipes in water distribution systems.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258274/",
-        "pub_date": null,
-        "authors": [
-          "Chen J",
-          "Gao J",
-          "Wang W",
-          "Hu S",
-          "Yang D",
-          "Qi S",
-          "Yu J",
-          "Li Y",
-          "Duan B",
-          "Li H"
-        ],
-        "doi": "10.1016/j.watres.2026.127590",
-        "journal": "Water Research",
-        "source": "pubmed",
-        "pmid": "43258274",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Existing water quality models for water distribution systems (WDSs) cannot simulate the mass transfer of contaminants between dead-end pipes (DEPs) and connected flowing mains, thereby limiting the quantitative assessment of contaminant impacts from DEPs. To address this limitation, a pilot-scale experimental system was established to investigate solute transport from DEPs under varying hydraulic and water quality conditions. A coupled dead-end pipe-main pipe water quality model was developed by incorporating a mass-transfer term into the conventional advection-dispersion-reaction framework and subsequently solved numerically. Model parameters were calibrated using a genetic algorithm, their relationships with hydraulic and geometric variables were established through exponential regression, and computational fluid dynamics (CFD) simulations were conducted to elucidate transport mechanisms. Solute concentrations within DEPs initially remained nearly constant before undergoing exponential decay. In the main pipe downstream of the DEP junction, concentrations rapidly increased to a peak and then gradually declined, with peak values decreasing with distance. Complete cross-sectional mixing was achieved approximately 80 pipe diameters downstream of the dead-end junction. The proposed model reproduced the observed concentration dynamics, with relative errors below 7% and 5% for measured and theoretical solute masses, respectively. Exponential regression captured the relationships between model parameters and hydraulic and geometric variables (R² > 0.96). CFD simulations revealed advection-dominated solute transport and progressive cross-sectional mixing in the main pipe. The proposed framework explicitly accounts for DEP-main pipe interactions and provides a basis for improving water quality simulations and assessing water quality risks associated with dead-end pipes in WDSs."
+        "article_type": null,
+        "abstract": "Wu et al. identify LIN-15B as a sensor of leaked mitochondrial DNA that activates a protective mitochondria-to-nucleus response in C. elegans. This pathway is activated during aging and is required for normal lifespan, revealing a function of leaked mtDNA as a pro-longevity signal."
       }
     ],
     "Science Bulletin": [
@@ -532,6 +302,517 @@
         "abstract": "The spinel structure is a promising cathode candidate for aqueous ammonium-ion batteries because of its three-dimensional diffusion networks and flexible valence tunability. However, how the intrinsic differences between tetrahedral and octahedral sites in coordination symmetry and charge compensation behavior affect NH4+ storage remains unclear. Here, we selectively construct cation vacancies at tetrahedral Zn sites and octahedral Mn sites in ZnMn2O4 via electrochemical extraction. Electrochemical tests reveal that Zn-site vacancies create electron-rich regions that strongly adsorb NH4+ through enhanced electrostatic interactions, promoting capacity to 173 mAh g-1 but anchoring the ion in the lattice and severely restricting rate performance. In contrast, Mn-site vacancies induce local lattice relaxation that expands the migration channels and lowers the diffusion barrier, enabling stable capacity at high rates as evidenced by 72.9% retention from 0.5 to 5 A g-1, albeit with reduced absolute capacity (∼90 mAh g-1) due to the loss of partial Mn redox centers. The result shows that the effect of cation vacancies on NH4+ storage in spinel is determined more by the crystallographic site of the vacancy than by its concentration alone, offering insight into how local structural modulation governs ion transport within the spinel lattice."
       }
     ],
+    "Advanced Science": [
+      {
+        "title": "Coupled Electronic and Interfacial Regulation in NiP@CoFeZr LDH for Durable and Chloride‐Resistant Seawater Splitting",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79514?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jihyeon Kim, Aruchamy Gowrisankar, Vishal P. Bhandigare, Sourabh S. Chougule, Nimisha Baby, Myeongjin Kim, Hyeonjin Kim, Jun Hui Park, Byung‐Kwon Kim, Kyungsoon Park"
+        ],
+        "doi": "10.1002/advs.79514",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single‐Cell Multi‐Omics",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79576?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lin Lyu, Xia Wang, Da Ke, Renyang Tong, Wenyan Yang, Guyu Xie, Lin Wei, Wenhua Liu, Weixu Wang, Xingwen Da, Ronghong Li, Taiwei Chen, Zuoqiang Wang, Bingchun Pu, Mingze Sun, Yifan Chen, Yichao Zhao, Lei Chen, Jun Pu"
+        ],
+        "doi": "10.1002/advs.79576",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "DJ‐1 K41 Lactylation Controls PINK1 Stability and Cardiac Mitophagy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79550?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Song Liu, Shengwei Fang, Lingqi Meng, Zhenting Jiang, Kang He, He‐ping Chen"
+        ],
+        "doi": "10.1002/advs.79550",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Miniature Cas12f Base Editing Toolkit for Broad‐Window and Multiplexed Mutagenesis in Microbial Chassis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79558?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yifan Peng, Shuaili Chen, Yu Zhao, Jingwen Zhou, Guocheng Du, Jian Chen, Guoqiang Zhang"
+        ],
+        "doi": "10.1002/advs.79558",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "HSV‐1 Employs a Temporal Biphasic RAP80 Ubiquitination Switch to Coordinate Viral Replication and Antiviral Defense",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79495?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jie Wang, Yujing Deng, Dongyue Zhu, Chao Wang, Yi Chi, Zijin Qiao, Yulin Li, Siru Zhou, Fan Liu, Yuxin Shi, Yonglu Tian, Wenbo Zeng, Minhua Luo, Chunfu Zheng, Dong Xing, Xiaofeng Zheng"
+        ],
+        "doi": "10.1002/advs.79495",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Electrochemical Fabrication of Halide Perovskite Thin Films: Mechanistic Insights Into Morphology Control and Hydrogen Evolution",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79507?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Amogh K. Ravi, Brijesh K. Patel, Tharangattu N. Narayanan, Pabitra K. Nayak"
+        ],
+        "doi": "10.1002/advs.79507",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ni‐Assisted Polycondensation Engineering of Carbon Nitride Toward Efficient Hydrogen Generation and Utilization",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79526?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ruiran Guo, Denny Gunawan, Barton Arkhurst, Hanlin Lin, Haotian Wen, Louis Oppong‐Antwi, Yue Jiang, Ghazaleh Bahman Rokh, Yansong Wang, Robert John Patterson, Chun‐Ming Wu, Maxim Avdeev, Shery L. Y. Chang, Sammy Lap Ip Chan"
+        ],
+        "doi": "10.1002/advs.79526",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Waveform‐Based Artificial Intelligence for Hemorrhage Assessment and Autonomous Resuscitation Management in Swine",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79488?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jose M. Gonzalez, Lawrence Holland, Ryan Ortiz, Saul J. Vega, Sofia I. Hernandez Torres, Jayla M. Johnson, Danielle Akler, Evan Ross, Eric J. Snider"
+        ],
+        "doi": "10.1002/advs.79488",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Simulated Microgravity (SMG) Triggers Regenerative and Reduces Senescence‐Associated Markers in Tissue‐Resident Stem Cells via a MYO7B‐Regulated FAK/ERK1/2–PI3K/Akt Signaling Cascade",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79386?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Choon‐Mi Lee, Eun‐kyung Min, Soo‐Rim Kim, Kun‐Hee Na, Chan Hum Park, Jun Young Heo, YunJae Jung, In‐Sun Hong"
+        ],
+        "doi": "10.1002/advs.79386",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Nanoporous Cu2O@Cu‐Co‐Cr‐Si for Highly Efficient Electrochemical Nitrate Reduction to Ammonia",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79518?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Wen Jiang, Shuang‐Qin Chen, Xiaochan Wu, Chaoqun Pei, Zhen Peng, Mingyuan Yu, Xindong Zhu, Qichao Lu, Hailong Peng, Cheng Zhan, Ruohan Yu, Tao Feng, Erjun Kan, Si Lan"
+        ],
+        "doi": "10.1002/advs.79518",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Microbiology Spectrum": [
+      {
+        "title": "Ultrafast microfluidic real-time PCR for direct detection of Escherichia coli and fluoroquinolone-resistant ST131 from urine samples.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262008/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Tohyama M",
+          "Sato T",
+          "Tsuyuki Y",
+          "Sato Y",
+          "Nirasawa S",
+          "Yoshida K",
+          "Toyting-Hiraishi J",
+          "Tsukamoto N",
+          "Suzuki A",
+          "Yamamoto S",
+          "Ogasawara N",
+          "Yokota S-i",
+          "Takahashi S",
+          "Horiuchi M"
+        ],
+        "doi": "10.1128/spectrum.02965-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43262008",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Urinary tract infections (UTIs) are common bacterial infections worldwide, and the diagnostic delay imposed by conventional urine culture (24-72 h) frequently leads to empirical antibiotic prescribing. Escherichia coli is the predominant uropathogen, and the globally disseminated ST131 lineage is strongly associated with fluoroquinolone resistance and extended-spectrum β-lactamase production. Here we developed an ultrafast microfluidic on-chip real-time PCR assay capable of detecting E. coli and the ST131 lineage directly from urine specimens. Primer sets targeting uidA (E. coli) and mntH (ST131) were combined with melting-curve analysis to discriminate non-specific amplicons. Analytical performance was evaluated using a collection of 95 fluoroquinolone-resistant E. coli isolates, 34 non-E. coli isolates, and 587 clinical urine specimens. The assay completed 40 thermal cycles within approximately 15 min. Ct values correlated linearly with bacterial load (R² ≥0.98; PCR efficiencies, 101.4%-107.9%), with a limit of detection of 6.6 × 103 CFU/mL per reaction for E. coli target. Using bacterial isolates, sensitivity and specificity were 100% and 100% for E. coli and 100% and 98.8% for ST131. The positive predictive value (PPV) and negative predictive value (NPV) were 100%/100% for E. coli and 98.0%/100% for ST131. In blinded testing of 479 clinical urine specimens, sensitivity, specificity, PPV, and NPV were 96.1%, 97.4%, 81.7%, and 99.5% for E. coli and 100%, 99.2%, 66.7%, and 100% for ST131, respectively. This 15-min, extraction-free workflow provides a practical point-of-care molecular diagnostic that could shorten the time to pathogen identification and inform earlier, more appropriate antibiotic selection in UTI management. [IMPORTANCE] Rapid identification of uropathogens is important for the timely diagnosis and management of urinary tract infections. This study demonstrates the potential of a microfluidic real-time PCR system for the rapid detection of Escherichia coli and its clinically important lineage ST131 directly from urine specimens. The assay provides results in approximately 15 min, offering a potential rapid screening approach that could support clinical decision-making and facilitate the timely identification of antimicrobial-resistant uropathogens."
+      },
+      {
+        "title": "Susceptibility of Klebsiella pneumoniae clinical isolates in biofilms to antibiotics and assessment of secondary drug effects.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262001/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Burmistrova DA",
+          "Gultiaeva NA",
+          "Danilova KV",
+          "Kravtsov IN",
+          "Solovyev AI",
+          "Kartashova AV",
+          "Voronina OL",
+          "Kunda MS",
+          "Ryzhova NN",
+          "Ermolova EI",
+          "Mazorchuk PV",
+          "Ryzhova KA",
+          "Davydova LA",
+          "Baturova VY",
+          "Gutnikov AI",
+          "Kolesnikova IV",
+          "Shelkovnikova OV",
+          "Romanova YM",
+          "Tsarenko SV",
+          "Gintsburg AL",
+          "Logunov DY"
+        ],
+        "doi": "10.1128/spectrum.01800-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43262001",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biofilms pose a significant challenge to antimicrobial therapy. Bacteria in biofilms differ from their planktonic counterparts in their altered metabolism, collective behavior, the protective role of the extracellular matrix, and diversified microbial subpopulations. These attributes significantly influence the bioavailability and activity of antibiotics. The presence of bacterial aggregates during acute infections expands the problem to many other conditions previously not discussed in the biofilm context. Klebsiella pneumoniae is a leading cause of life-threatening hospital-acquired infections and is included in the WHO Bacterial Priority Pathogens List due to increasing antimicrobial resistance. The combination of antimicrobial resistance and the ability to form biofilms severely limits the efficacy of antibiotic treatments. In this study, we investigated the in vitro susceptibility of mature biofilms to 13 antimicrobials of K. pneumoniae clinical isolates from a single hospital. The resistance profiles of the local clinical isolates were consistent with the global epidemiology of K. pneumoniae. Antibiotic action on mature biofilms was assessed using two surrogate assays (biomass and metabolic activity measurements), with a screening endpoint of a 50% reduction in biomass or metabolic activity. Defined data were brought into relation with susceptibility breakpoints and plasma ([Formula: see text]). Colistin sulfate, tigecycline, cephalosporins, and the combination of imipenem with cilastatin were the most potent biomass-reducing agents, while suppression of metabolic activity was barely achievable. Only tigecycline and colistin sulfate were able to reduce both biomass and metabolism in more than half of sensitive isolates. Moreover, we observed a notable increase in metabolic activity upon exposure to sub-active concentrations of antibiotics. Finally, our data broach the subject of antibiotic prioritization with respect to biofilm tolerance.IMPORTANCEThis study addresses the critical gap between standard antibiotic susceptibility testing and the tolerance of biofilms and microbial aggregates during infections caused by K. pneumoniae. By systematically evaluating mature biofilms from a significant number of clinical isolates, we demonstrate that colistin and tigecycline show potent activity against both biofilm biomass and metabolic activity, whereas cephalosporins primarily reduce biomass without effectively suppressing bacterial metabolism, and other drugs have only weak effects on biofilms at clinically achievable concentrations. Furthermore, the preliminary finding that, at some concentrations, an antibiotic can increase the metabolic activity of biofilms highlights a potential risk factor for therapy failure and resistance development. Our findings contribute to the evidence base necessary for the broader discussion on prioritizing existing antibiotics within the limited armamentarium against biofilm-forming K. pneumoniae."
+      },
+      {
+        "title": "Real-world diagnostic yield and clinical performance of the tongue-swab-based TB-EASY assay for pulmonary tuberculosis: a retrospective evaluation in sputum-producing and sputum-scarce patients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261938/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zheng H",
+          "Tan X",
+          "Ma Y",
+          "Lei J",
+          "Liang R",
+          "Lin Y",
+          "Wu X",
+          "Li A",
+          "Xu Y",
+          "Mao X",
+          "Li X",
+          "Xia H",
+          "Zhang X",
+          "Feng Y",
+          "Li J"
+        ],
+        "doi": "10.1128/spectrum.03114-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261938",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pulmonary tuberculosis diagnosis depends on sputum, limiting confirmation when adequate specimens are unavailable. We evaluated tongue-swab real-time PCR in sputum-producing and sputum-scarce patients. We screened 604 consecutive inpatients and included 401 aged ≥15 years with suspected pulmonary tuberculosis. In the sputum cohort (n = 270), we assessed performance against a microbiological reference standard (MRS), defined by positive sputum Xpert and/or culture for the Mycobacterium tuberculosis complex. In the sputum-scarce cohort (n = 131), we assessed positivity and agreement with clinical diagnosis. Diagnostic yield was compared with sputum Xpert in 287 patients: 156 with paired tests, and 131 without adequate sputum. The 401 patients comprised 270 sputum-producing and 131 sputum-scarce patients. Tongue-swab testing was positive in 60/270 (22.2%) and 16/131 (12.2%), respectively, or 76/401 (19.0%) overall. Against MRS, sensitivity was 83.1% (95% CI, 72.2-90.3) and specificity was 97.1% (93.8-98.7). Positivity increased with bacillary load. In the sputum-scarce cohort, 16/94 clinically diagnosed tuberculosis patients and 0/37 with alternative diagnoses were positive. In the 287-patient yield comparison, tongue-swab testing detected 54 cases versus 42 by sputum Xpert (18.8% versus 14.6%; difference, 4.2 percentage points; 95% CI, 0.7-7.6; P = 0.019). Tongue-swab real-time PCR showed good diagnostic performance in sputum-producing patients and expanded molecular testing coverage in sputum-scarce patients. Its higher population-level yield supports complementary use alongside sputum Xpert.IMPORTANCEPulmonary tuberculosis diagnosis still relies heavily on sputum, yet many patients cannot provide an adequate sample, limiting access to rapid microbiological testing. Tongue swabs offer a simple and easily obtained alternative specimen. In this real-world study, tongue-swab real-time PCR performed well in patients who could provide sputum and also enabled molecular testing in patients with scarce or unobtainable sputum. By expanding testing access to patients unable to provide adequate sputum, tongue-swab testing increased the overall diagnostic yield compared with routine sputum Xpert testing. These findings support tongue swabs as a practical complementary specimen for pulmonary tuberculosis diagnosis, particularly when sputum collection is difficult or not possible. Incorporating tongue-swab testing into diagnostic pathways may provide a valuable complementary approach to sputum-based testing and expand access to molecular tuberculosis diagnosis."
+      },
+      {
+        "title": "The guanidine fungicide dodine potentiates functionally diverse fungicides in phytopathogenic fungi.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261937/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Laflamme B",
+          "Blackman C",
+          "Loranger MEW",
+          "Yoshioka K",
+          "Subramaniam R",
+          "Robbins N",
+          "Cowen LE"
+        ],
+        "doi": "10.1128/spectrum.03304-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261937",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Fungicide combinations are widely used to improve crop protection against fungal pathogens. However, the determinants that govern positive fungicide interactions, and the extent to which these interactions are conserved across fungal phytopathogens, remain poorly understood. Here, we performed an in vitro fungicide combination screen against two plant-pathogenic fungi, Fusarium graminearum and Botrytis cinerea, and identified dodine as a potentiator of diverse fungicides in both species. Although dodine has been previously suggested to disrupt biological membranes, we observed that its activity against both pathogens was associated with mitochondrial dysfunction, rather than solely attributed to generalized plasma membrane perturbation. Moreover, combining dodine with functionally distinct fungicides limited the virulence of F. graminearum and B. cinerea in distinct models of plant infection. Overall, this work highlights the potential of dodine as an adjuvant for improving fungicide activity to manage agricultural diseases.IMPORTANCEFungal diseases cause substantial losses in agriculture, and controlling these diseases can be challenging, as individual fungicides often do not provide sufficient protection. The simultaneous application of two antifungals with distinct targets is commonly used in agricultural settings to improve fungicide efficacy against devastating plant-pathogenic fungi, and reduce the emergence of resistance. In this study, we investigated the effects of fungicide combinations in two fungal pathogens of plants, Fusarium graminearum and Botrytis cinerea, to identify combinations with activity against either pathogen. Remarkably, we observed that one fungicide, dodine, was compatible with most other fungicides against both organisms. We further found that dodine disrupts mitochondrial function in these fungi and that adding dodine improved the effectiveness of other fungicides in plant infection models. Overall, this study highlights dodine as a broad-spectrum potentiator of fungicides, with implications for treating diseases associated with two of the most devastating plant-pathogenic fungal species."
+      },
+      {
+        "title": "Seasonal, environmental, and developmental factors shape resistome dynamics and CAZyme functional adaptation in the gut microbiome of Northern pike (Esox lucius).",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261926/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zheng Y",
+          "Yang Y",
+          "Wu X",
+          "Feng H",
+          "Wang Z",
+          "Wu R",
+          "Zhang J"
+        ],
+        "doi": "10.1128/spectrum.01593-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261926",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Antibiotic resistance genes (ARGs) and carbohydrate-active enzymes (CAZymes) are critical functional components of the gut microbiota, playing pivotal roles in mediating microbial environmental adaptation and host nutritional metabolism, respectively. However, how these functional features of the gut microbiome vary with multiple factors in Esox lucius remains poorly understood. Metagenomic sequencing was employed to elucidate the dynamics of gut microbiota, ARGs, and CAZymes in E. lucius under seasonal, environmental, and developmental factors. Our results showed that multidrug and tetracycline ARGs were found to dominate across all groups. ATP-binding cassette-mediated ARGs were enriched in autumn, whereas wild fish carried higher abundances of environment-related ARGs, and cultured fish possessed more competition-related ARGs. Juveniles exhibited higher ARG diversity but lower evenness than adults. For CAZymes, autumn was significantly associated with enhanced chitin-degradation capacity, while cultured and wild fish differed in CAZyme composition but exhibited similar carbohydrate-degradation functions. Additionally, mannan-related CAZymes were enriched in juveniles. Correlation analysis further revealed that spring-enriched opportunistic pathogens, including Cloacibacterium and Aliarcobacter, were positively correlated with specific ARGs and sulfur-containing amino acid metabolism, whereas autumn-enriched probiotics, including Butyrivibrio and Bacillus, were negatively correlated with ARGs. Moreover, pathogens enriched in cultured fish, including Pseudomonas and Ehrlichia, were positively correlated with ARGs and immune pathways, whereas wild-enriched Exiguobacterium was positively correlated with microbial metabolism and biosynthesis of amino acids. Furthermore, juvenile-enriched probiotics were positively correlated with biotin and thiamine metabolism and negatively correlated with inflammatory pathways. Overall, these findings demonstrate high plasticity of the gut microecosystem in E. lucius and provide a foundation for aquaculture management strategies to maintain health and reduce potential ARG-associated risks. [IMPORTANCE] The gut microbiome is essential for fish health, significantly contributing to environmental adaptation, disease resistance, and nutrient digestion. Metagenomic sequencing was employed to explore how seasonal variation, living environments, and host developmental stages shape the functional gene profiles of the gut microbiota in Esox lucius, specifically focusing on antibiotic resistance genes and carbohydrate-active enzymes. It was found that the gut microecosystem is highly adaptable yet maintains a core set of conserved functions, continuously shifting its metabolic functions to cope with varied seasonal diets, habitat resource availability, and ontogenetic demands. Furthermore, wild and cultured fish displayed distinctly different resistome and metabolic profiles, revealing the impact of anthropogenic disturbances on E. lucius, which is vital for both modern aquaculture and wildlife conservation. Our study provides a scientific foundation for developing targeted probiotics, managing antibiotic abuse, protecting natural ecosystems, and promoting ecologically sustainable fish farming practices."
+      },
+      {
+        "title": "Osmium tetroxide fixation facilitates analysis of the phase-separation nature of bacterial cells.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261919/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Miller LA",
+          "Kuzminov A"
+        ],
+        "doi": "10.1128/spectrum.02845-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261919",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The current model of bacterial nucleoid envisions a bottle-brush structure around the central scaffold, with DNA loops dispersed into the whole cell volume, significantly mixed with ribosomes to facilitate gene expression. This model enjoys broad experimental support, including transmission electron microscopy (TEM) images of bacterial cells after the standard aldehyde fixation. The idea of the bacterial chromosome extensively mixed with the cytoplasm is further validated by the currently favored cryofixation, which emphasizes intact bacterial envelopes filled with homogeneous cytoplasm lacking obvious macropatterns. Remarkably, this \"dispersed\" paradigm of bacterial nucleoid completely ignores another significant set of observations: that the nucleoid in growing cells phase-separates from the surrounding RNA/protein-containing phase, the riboid, to form compact \"DNA-plasms.\" Among the evidence are images of bacterial cells fixed with osmium tetroxide, the original fixator for TEM studies of bacteria. We revived the osmium tetroxide fixation procedure and optimized it for visualization of the internal nucleoid structure in Escherichia coli. The patterns of DNA-plasms in growing E. coli are consistent with the nucleoid cavity being a toroid/ellipsoid, organized around the ribosome mill, surrounded by transcription factories, and filled with DNA fibers that assume patterns similar to other known pure-DNA phases in vivo.IMPORTANCEThe current paradigm of bacterial cell structure envisions a single-phase cytoplasm housing the nucleoid (bacterial chromosome) structured as a rosette of multiple loops, extensively mixed with ribosomes. This model has broad experimental support, but it does ignore another set of results demonstrating that, in growing bacterial cells, the nucleoid forms a phase separate from the surrounding ribosome-containing phase, the riboid. We revived the original bacterial cell fixation protocol that preserves the nucleoid-riboid phase separation and optimized it to explore the nucleoid internal structure and its interactions with the surrounding riboid. The two-phase composition of the bacterial cell cytoplasm makes it a veritable information-action conveyor illustrating the DNA→RNA→protein central dogma of molecular biology."
+      },
+      {
+        "title": "Alterations in alpha-ketoglutarate metabolism modulate the growth and metabolic profiles of Toxoplasma gondii.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261918/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zeng A",
+          "Ma H",
+          "Nie Y",
+          "Zhang Y",
+          "Kang M",
+          "Sun Y",
+          "Li J"
+        ],
+        "doi": "10.1128/spectrum.02373-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261918",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Toxoplasma gondii is an obligate intracellular parasite with a wide host range that can cause toxoplasmosis, a disease of significant clinical and zoonotic importance worldwide. T. gondii uses both glucose and glutamine as energy sources, but when glucose is scarce, it specifically upregulates glutamine catabolism. This process converts glutamine to glutamate, which then enters the tricarboxylic acid (TCA) cycle via either α-ketoglutarate (α-KG) or the γ-aminobutyric acid (γ-GABA) shunt. Here, we found that α-KG is a critical molecule within a flexible metabolic pathway, enabling T. gondii to survive under diverse nutritional conditions and in various hosts. The studies showed that alterations in α-KG metabolism could modulate parasite proliferation and virulence by increasing the parasite's energy metabolism and upregulating related genes. The knockout experiments targeting genes encoding enzymes responsible for α-KG production, including aspartate amiificantly inhibited growth in thnotransferase (AspAT), alanine aminotransferase (AlaAT), and glutamate dehydrogenase (GDH), demonstrated that parasite growth is suppressed when these genes are deleted, while supplementation with α-KG restores growth. Although no single enzyme is essential, each contributes to optimal parasite growth. Our study indicates that compensation between the glutamine-α-KG pathway and the GABA pathway may be superior to other pathways, with AspAT playing a more prominent role than GDH or AlaAT. Notably, α-KG maintains T. gondii growth under carbon source-limited conditions and alters the parasite's growth in different host cells. Additionally, the evidence suggests that after α-KG treatment, the observed increase in parasite proliferation and virulence on the host side is likely due to host metabolism being remodeled by α-KG, while in the cellular environment, the parasite's α-KG varies with cell type, and α-KG levels in host cells exhibit a trend of initial decline followed by accumulation. This study indicates that α-KG-centered metabolic flexibility may complement T. gondii growth and virulence, although within certain limits. This suggests that targeting this metabolic pathway could provide insights for developing new therapeutic strategies for toxoplasmosis.IMPORTANCEToxoplasma gondii's remarkable adaptability to diverse host environments is driven by its metabolic plasticity, yet the key regulatory nodes governing this process remain incompletely understood. Our research reveals that α-ketoglutarate (α-KG), a key metabolite, serves as a carbon source to sustain growth when glucose or glutamine is deprived, with α-KG levels varying significantly depending on host cell type. Alterations in α-KG metabolism modulate the growth and metabolic profiles of T. gondii, resulting in changes in virulence and host adaptation. Moreover, the compensation between the glutamine-α-KG pathway and the γ-aminobutyric acid pathway may be superior to other pathways, with aspartate aminotransferase playing a more prominent role than glutamate dehydrogenase or alanine aminotransferase. The metabolic versatility of T. gondii is maintained across diverse host environments. These findings underscore that α-KG metabolism may be both a critical vulnerability and a key mechanism underlying Toxoplasma's ability to adapt to changing environments."
+      },
+      {
+        "title": "Pre-analytical apolipoprotein H-based pathogen capture for bloodstream infection: a prospective clinical study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261916/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lucarz E",
+          "Thibal C",
+          "Bourdiol L",
+          "Jang J",
+          "Bang H",
+          "Ehrlich GD",
+          "Kwon S",
+          "Veas F",
+          "Stefas I"
+        ],
+        "doi": "10.1128/spectrum.03145-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261916",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] The diagnosis of bloodstream infections (BSIs) remains challenging because of low pathogen burden, host-derived inhibitors, and prior antimicrobial exposure. We prospectively evaluated an apolipoprotein H-based microbial capture assay (mApoH-CA) designed to concentrate microorganisms from whole blood before downstream identification. In this single-center study, 301 patients with suspected BSIs provided 307 evaluable samples. Five milliliters of whole blood was processed by mApoH-CA followed by culture and, in a selected subset, polymerase chain reaction (PCR) coupled with Nanopore sequencing. Diagnostic performance was assessed using standard-of-care blood culture (SoC-BC) as the primary reference, with secondary clinical adjudication of discordant findings. Thirty-seven samples were classified as SoC-proven BSIs. mApoH-CA detected microorganisms in all 37 samples, yielding a sample-level sensitivity of 100.0% (37/37; 95% CI, 90.6-100.0) and organism-concordant detection in 36/37 cases (97.3%; 95% CI, 86.2-99.5). The SoC-BC-referenced negative predictive value (NPV) was 100.0% (200/200; 95% CI, 98.1-100.0), and specificity was 74.1%. After secondary clinical adjudication, apparent specificity was 83.0%. mApoH-CA also supported the detection of polymicrobial infections and identified additional microorganisms in SoC-BC-negative samples classified as Probable or Possible BSIs, although these findings were not considered microbiologically confirmed bloodstream infections. Analytical experiments demonstrated the capture and recovery of Gram-positive bacteria, Gram-negative bacteria, and yeasts at low microbial concentrations. These findings support mApoH-CA as a complementary pre-analytical enrichment strategy. Further optimization, multicenter validation, and workflow studies are required before routine clinical implementation. [IMPORTANCE] Bloodstream infections require rapid microbiological diagnosis, yet conventional blood culture may fail to detect microorganisms when pathogen concentrations are low or antimicrobial treatment has already begun. Molecular methods can not only accelerate identification but also face challenges when microbial material is scarce in whole blood. We evaluated an apolipoprotein H-based microbial capture assay (mApoH-CA) that concentrates bacteria and yeasts before culture or molecular detection. In this prospective clinical study, mApoH-CA detected microorganisms in all samples with bloodstream infection confirmed by standard-of-care blood culture. It also detected additional microorganisms in blood culture-negative samples, some of which were supported by other microbiological or clinical findings, although they were not considered confirmed bloodstream infections. These findings support mApoH-CA as a complementary enrichment strategy rather than a replacement for blood culture. Multicenter validation, improved specificity and contamination control, and workflow studies are needed to determine its role in routine microbiology laboratories."
+      },
+      {
+        "title": "Escherichia coli phage Polydectes is a Tlsvirus targeting FhuA instead of TolC as the host receptor.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261915/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Keller AP",
+          "Shaidullina A",
+          "Harms A"
+        ],
+        "doi": "10.1128/spectrum.02060-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261915",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "For bacteriophages infecting enterobacteria, host range is primarily determined by their recognition of specific receptors on the hosts' cell surfaces. Small siphoviruses in the family Drexlerviridae characteristically use a central tail fiber featuring a dedicated receptor-binding protein (RBP) to engage one of several outer-membrane proteins as a terminal host receptor. Phages of the Tlsvirus genus within this family had so far been thought to be exceptional for lacking a separate RBP. Instead, these phages were described to carry an extended central tail fiber with a distal receptor-binding domain (RBD) targeting the TolC drug efflux channel. However, here we report the isolation and characterization of Polydectes, a new Tlsvirus phage that targets the FhuA porin instead of TolC. Congruently, its bona fide RBP locus resembles that of FhuA-targeting Drexlerviridae such as T1 rather than other TolC-targeting phages in the Tlsvirus genus. This work expands the known receptor usage within the Tlsvirus genus and highlights the modularity of bacteriophage host recognition.IMPORTANCEBacteriophages that infect Escherichia coli and related bacteria initiate the infection process by binding to specific receptors on the bacterial surface, which strongly influences the range of strains each phage can attack. Bacteria can escape phage predation by evolving to lose or mutate these receptors. This can be exploited for \"phage steering,\" where phages are chosen to force pathogens to abandon surface features that contribute to virulence or antibiotic resistance. Phages in the Tlsvirus genus were thought to consistently target TolC, an outer-membrane channel involved in multidrug efflux and therefore an attractive target for phage steering. Here we describe a new Tlsvirus phage, Polydectes, that breaks this pattern by using the FhuA porin rather than TolC as its essential host receptor. This finding highlights the modularity and flexibility of phage receptor recognition, improving our ability to predict phage host range and to select or engineer phages for antibacterial therapy."
+      },
+      {
+        "title": "Methylene blue for MRSA nasal decolonization, including mupirocin-resistant strains: a rat model study supported by in vitro investigations.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43261912/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Birgin H",
+          "Gazel D",
+          "Sağlam M"
+        ],
+        "doi": "10.1128/spectrum.02190-26",
+        "journal": "Microbiology Spectrum",
+        "source": "pubmed",
+        "pmid": "43261912",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "[UNLABELLED] Nasal carriage of methicillin-resistant Staphylococcus aureus (MRSA) contributes to healthcare-associated infections. Increasing mupirocin resistance necessitates alternative decolonization agents. In this study, we evaluated antibacterial activity and nasal decolonization efficacy of methylene blue (MB) alone and in combination with mupirocin. Minimum inhibitory concentrations (MICs) and minimum bactericidal concentrations (MBCs) of MB and mupirocin were determined by broth microdilution in 66 clinical MRSA isolates and ATCC 43300. Drug interactions were assessed by checkerboard assays and MB-associated changes in mupirocin inhibition zones by disk diffusion and dose-response modeling. Nasal decolonization was evaluated in rat models colonized with ATCC 43300 and high-level mupirocin-resistant MRSA, using MB at different concentrations, mupirocin, and their combination. MB MICs ranged from 16 to 512 µg/mL (MIC₉₀, 64 µg/mL). MBC/MIC ratios ≤4 occurred in 44/66 (66.7%) isolates for MB vs 18/66 (27.3%) for mupirocin. MB increased mupirocin inhibition zones dose dependently, including in resistant isolates, supported by locally weighted scatterplot smoothing and mixed-effects modeling. Checkerboard assays showed no synergy in two of four high-level mupirocin-resistant isolates. In vivo, MB monotherapy at 10,000 µg/mL achieved complete nasal decolonization in both models and was significantly superior to control treatment. Combination therapy and lower MB doses resulted in high decolonization rates but did not consistently reach statistical significance. MB exhibited antimicrobial activity against MRSA in vitro and enhanced the inhibitory effect of mupirocin. High-dose MB monotherapy achieved complete nasal decolonization in both experimental MRSA models. These findings support further evaluation of MB as a low-cost, repurposed alternative agent for MRSA nasal decolonization. [IMPORTANCE] Methicillin-resistant Staphylococcus aureus (MRSA) nasal carriage is an important source of infections in healthcare settings. Mupirocin is commonly used for nasal decolonization, but increasing resistance threatens its effectiveness. This study investigates methylene blue, a widely available compound, as a potential alternative for eliminating MRSA nasal carriage, including strains resistant to mupirocin. Laboratory experiments demonstrated that methylene blue has direct antibacterial activity against MRSA, while animal experiments showed that higher concentrations could successfully eliminate nasal colonization. Unlike previous studies involving photodynamic therapy, these effects were observed without light activation. Given its low cost, widespread availability, and repurposing potential, methylene blue may represent a promising alternative agent for MRSA decolonization, particularly in settings where mupirocin resistance limits treatment effectiveness."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Free-living amoebae as overlooked Trojan horse reservoirs of pathogens in drinking water: Enhanced recovery by an optimized isolation workflow.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258273/",
+        "pub_date": null,
+        "authors": [
+          "Zhang M",
+          "Li G",
+          "Rao J",
+          "Zheng Y",
+          "Liu C",
+          "Zhang W",
+          "Ye C"
+        ],
+        "doi": "10.1016/j.watres.2026.127616",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258273",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Biological surveillance of drinking water has largely overlooked free-living amoebae (FLA), yet these protists can act as 'Trojan horses' that internalize pathogens within amoebal cells and, where formed, disinfectant-resistant cysts. However, community profiling of FLA and associated bacteria in tap water does not distinguish intracellular from extracellular bacterial signals. Here, we developed a protocol comprising two steps. We first remove extracellular bacteria chemically (5 mM EDTA + 1 mg/mL lysozyme) without compromising amoebal integrity, then disrupt amoebal cells chemically and mechanically (1% Triton X-100 + aspiration and dispensing) to release membrane-intact intracellular bacteria. The protocol was validated on both a model amoeba (D. discoideum QS9) and mixed FLA from tap water, with key parameters tuned per system. Applied to amoebal fractions from drinking water, metagenomics of the recovered intracellular bacteria revealed Pseudomonadota dominance (75.41-89.53%) and 50 genera containing potentially pathogenic species (14.64-28.17%), including eight genera associated with human disease (e.g., Acinetobacter). Ratios of mean relative abundance between recovered intracellular fractions and paired tap water samples reached 68-fold for Acinetobacter (9/9 pairs) and 53-fold for Ralstonia (8/9 pairs). Legionella was not enriched (0.17-fold), indicating that enrichment in the recovered intracellular community varied among genera. Furthermore, a Risk Index based on virulence weights (RI = ∑aᵢ×vᵢ) ranked the recovered intracellular community above paired tap water in all nine sample pairs, with Acinetobacter and Ralstonia contributing 80.8% of the index. This workflow addresses limitations in recovering intracellular bacteria from amoebae and supports the assessment of potential risks in drinking water."
+      },
+      {
+        "title": "Evaluating cyanobacterial bloom management in Lake Taihu: Contrasting satellite and biological indicators during engineering deployment.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258272/",
+        "pub_date": null,
+        "authors": [
+          "Song T",
+          "Song K",
+          "Zhang H",
+          "Xu Y",
+          "Shen F",
+          "Zhu B",
+          "Cheng D",
+          "Liu G"
+        ],
+        "doi": "10.1016/j.watres.2026.127622",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258272",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Attributing local changes in cyanobacterial surface blooms to engineering interventions remains difficult in large shallow lakes, where environmental variability and hydrodynamic transport can generate similar patterns. We combined five years (2021-2025) of Geostationary Ocean Color Imager-II (GOCI-II) observations with engineering deployment histories, field monitoring, and hydrometeorological records to examine bloom trajectories during the expansion of an interception-barrier and deep-well pressurization system in northern Lake Taihu. Surface-bloom frequency was estimated from valid satellite acquisitions using a spectral classifier evaluated against 1538 visually interpreted samples across different acquisition times and optical conditions (precision = 0.974, recall = 0.992, F1-score = 0.983). Following widespread low bloom occurrence in 2023, bloom occurrence increased in western and central Taihu in 2024 but remained low in the north. Hourly patch tracking revealed a modest but significant directional association between apparent bloom displacement and wind, suggesting wind-associated redistribution. The principal pattern of regional divergence persisted across alternative frequency metrics and the examined masking scenarios. Near-surface Microcystis abundance in northern Taihu declined by 90.6% and 81.1% in 2024 and 2025, respectively, relative to 2021. Chlorophyll a concentrations declined in northern Taihu and its biological reference regions (western and central Taihu), without a corresponding northern-specific reduction. Environment-adjusted northern-reference contrasts in log(1 + bloom frequency) were -0.30 (95% confidence interval [CI]: -1.35 to 0.76) during major expansion and -0.38 (-1.56 to 0.80) during supplementary expansion. Both confidence intervals included zero. Regional bloom divergence coincided with engineering deployment, but the independent contribution of the intervention remains unresolved. The contrasting satellite and field observations underscore the importance of distinguishing surface accumulation from cyanobacterial abundance and bulk pigment concentration when assessing bloom-control measures in large shallow lakes."
+      },
+      {
+        "title": "Multi-decadal reorganization of stream macroinvertebrate communities in response to thermal and land-use gradients.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258277/",
+        "pub_date": null,
+        "authors": [
+          "Tian C",
+          "Alahuhta J",
+          "Du X",
+          "Xin W",
+          "Gao J",
+          "Zhou X",
+          "García-Girón J"
+        ],
+        "doi": "10.1016/j.watres.2026.127598",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258277",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Freshwater ecosystems are facing unprecedented biodiversity loss, yet comprehensive and broad-scale assessments of long-term reconfiguration of macroinvertebrate communities remain limited in the face of environmental change. We analyzed a multi-decadal (1993-2019) biomonitoring dataset of aquatic macroinvertebrates spanning the conterminous United States, integrating information on stream temperature, land use, and functional traits to evaluate community dynamics and their responses to thermal regimes and land-use intensity. Macroinvertebrate communities exhibited continuous reorganization over decadal timescales, characterized by declining density alongside overall increases in taxonomic and functional diversity. Across environmental gradients, warmer stream temperature regimes and greater land-use intensity were associated with higher density but lower taxonomic and functional diversity, reflecting selective environmental filtering of community composition and functional traits. Furthermore, land-use intensity significantly modulated long-term diversity differences between cold and warm streams, leading to convergence or divergence across different dimensions of biodiversity. In particular, under high land-use intensity, differences in taxonomic richness between cold and warm streams increased over time, whereas differences in functional richness gradually decreased, indicating a degree of decoupling between the long-term responses of taxonomic and functional diversity. These findings highlight the importance of assessing long-term biodiversity changes across multiple dimensions and underscore the urgent need to mitigate anthropogenic disturbances and prevent further freshwater biodiversity degradation in the context of global environmental change."
+      },
+      {
+        "title": "Near-complete mineralization of perfluoroalkyl carboxylic acids via electro-reduction/electro-oxidation: understanding the role of atomic hydrogen.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258276/",
+        "pub_date": null,
+        "authors": [
+          "Solís JJC",
+          "Cheung HYM",
+          "Man JHK",
+          "Wu Q",
+          "Lo IMC"
+        ],
+        "doi": "10.1016/j.watres.2026.127581",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258276",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Per- and polyfluoroalkyl substances (PFAS) are an emerging, highly persistent class of pollutants. Electrochemical methods have shown great potential to address PFAS pollution, yet they are limited by sluggish electron transfer (ET) required to cleave the exceptionally strong C-F bonds. To overcome this bottleneck, a sequential electrochemical reduction/oxidation (ER/EO) framework was employed in a divided H-cell to achieve comprehensive mineralization of perfluorocarboxylic acids (PFCAs). This multi-stage setup achieved superior defluorination and mineralization compared to a conventional single-cell configuration. First, the ER process uses a palladium nanosheet-coated copper foam cathode to generate atomic hydrogen (H*), which drives hydrodefluorination. This converts PFCAs into more reactive, hydrogenated intermediates, thereby lowering their kinetic barriers for subsequent mineralization via EO over a boron-doped diamond anode. Mechanistic investigations and theoretical insights revealed a distinct redox synergy: H* cleaves the C-F bond via a homolytic fluorine abstraction reaction, followed by an ET that facilitates hydrogenation. Remarkably, sequential ER/EO in an H-cell achieved >98% defluorination and near-complete mineralization of a 1 ppm PFCA mixture within 6 h. Overall, this work clarifies the molecular mechanisms of PFCA defluorination and provides a promising proof-of-concept for sustainable electrochemical treatment."
+      },
+      {
+        "title": "Flux balance identifies the overall reduction, yet gene-specific enrichment of beta-lactam resistance genes in staged sewage treatment plants.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258275/",
+        "pub_date": null,
+        "authors": [
+          "Dechesne A",
+          "Su Z",
+          "Nesme J",
+          "Li L",
+          "Sørensen SJ",
+          "Smets BF"
+        ],
+        "doi": "10.1016/j.watres.2026.127595",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258275",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Whereas sewage treatment plants (STPs) receive significant loads of antibiotic resistance genes (ARGs), we lack comprehensive estimates of the degree by which STPs prevent the environmental dissemination of ARGs as function of plant design and operation. Here, we established a flux balance for 69 ARGs coding for beta-lactam resistance (e.g., extended-spectrum beta-lactamases and carbapenemases) in three Scandinavian municipal STPs with staged biological treatment units, enabled by a comprehensive sampling effort targeting both liquid and solid flows in, out, and within the units and using high-throughput qPCR for ARG quantification. We observed a significant load of ARGs in the plant influents, with several exceeding 1 × 10-3 copies per 16S rRNA gene copy (e.g., blaPSE, blaCphA, cifA). For these abundant genes, and for the majority of the ARGs, flux balance estimates indicate the generality of substantial within-plant decline. There were, however, a few instances of genes (e.g., blaSPM-45, blaKPC) had biomass-normalized enrichment and released at higher flux than the plant inflows. Mobile genetic elements and microbial community structure exhibited dominant influence on ARG dynamics in liquid and solid phase respectively. We further identified methanol fed post-denitrification microbiomes exhibited elevated relative abundances of selected ARGs, and increased ARG fluxes across these units were partly associated with increased biomass fluxes. In conclusion, STPs relying on sequential microbiomes can affect ARG fate differently than completely mixed activated sludge based STPs."
+      },
+      {
+        "title": "Experimental investigation and coupled modeling of solute transport between dead-end pipes and main pipes in water distribution systems.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258274/",
+        "pub_date": null,
+        "authors": [
+          "Chen J",
+          "Gao J",
+          "Wang W",
+          "Hu S",
+          "Yang D",
+          "Qi S",
+          "Yu J",
+          "Li Y",
+          "Duan B",
+          "Li H"
+        ],
+        "doi": "10.1016/j.watres.2026.127590",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43258274",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Existing water quality models for water distribution systems (WDSs) cannot simulate the mass transfer of contaminants between dead-end pipes (DEPs) and connected flowing mains, thereby limiting the quantitative assessment of contaminant impacts from DEPs. To address this limitation, a pilot-scale experimental system was established to investigate solute transport from DEPs under varying hydraulic and water quality conditions. A coupled dead-end pipe-main pipe water quality model was developed by incorporating a mass-transfer term into the conventional advection-dispersion-reaction framework and subsequently solved numerically. Model parameters were calibrated using a genetic algorithm, their relationships with hydraulic and geometric variables were established through exponential regression, and computational fluid dynamics (CFD) simulations were conducted to elucidate transport mechanisms. Solute concentrations within DEPs initially remained nearly constant before undergoing exponential decay. In the main pipe downstream of the DEP junction, concentrations rapidly increased to a peak and then gradually declined, with peak values decreasing with distance. Complete cross-sectional mixing was achieved approximately 80 pipe diameters downstream of the dead-end junction. The proposed model reproduced the observed concentration dynamics, with relative errors below 7% and 5% for measured and theoretical solute masses, respectively. Exponential regression captured the relationships between model parameters and hydraulic and geometric variables (R² > 0.96). CFD simulations revealed advection-dominated solute transport and progressive cross-sectional mixing in the main pipe. The proposed framework explicitly accounts for DEP-main pipe interactions and provides a basis for improving water quality simulations and assessing water quality risks associated with dead-end pipes in WDSs."
+      }
+    ],
     "Microbiological Research": [
       {
         "title": "Post-translational modifications in bacterial antimicrobial resistance: Mechanisms, crosstalk, and outcomes.",
@@ -552,6 +833,210 @@
         "translation": null,
         "article_type": "Review",
         "abstract": "Bacterial antimicrobial resistance (AMR) represents one of the most formidable threats to global public health. Although genetic variations constitute the core basis of bacterial resistance, accumulating evidence indicates discordance between resistance genotypes and phenotypes, highlighting the substantial contribution of non-genetic regulatory mechanisms. Protein post-translational modifications (PTMs) enable rapid and reversible regulation of protein function without altering genomic sequences, serving as a critical adaptive strategy for bacteria under antibiotic stress. In this review, we systematically summarize the characteristics and major categories of bacterial PTMs, with particular focus on phosphorylation, acetylation, glycosylation, and novel lysine acylations, and discuss their functional roles in regulating antibiotic resistance, tolerance, and persistence. PTMs modulate bacterial survival under antimicrobial stress mainly through five convergent modes: reducing membrane permeability, activating efflux pumps, modifying antibiotic targets, inactivating antibiotics, and promoting biofilm and persister-cell formation. Furthermore, PTM crosstalk, in which distinct modifications at the same residue may compete or act synergistically, adds another layer of complexity to resistance outcomes. Notably, PTM-mediated regulation is tightly coupled to cellular metabolism, because many modification donors are metabolic intermediates. Overall, elucidating PTM-based regulatory mechanisms offers new insights into the resistance network and highlights the potential of PTM-targeted modulation to reverse resistance phenotypes and resensitize bacteria to antibiotics."
+      }
+    ],
+    "Environmental Science & Technology": [
+      {
+        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ye J",
+          "Wu T",
+          "Chen W",
+          "Zhang H",
+          "Li J",
+          "Weng S",
+          "Zhu M",
+          "Lin Z",
+          "Li X",
+          "Yuan X",
+          "Hong X",
+          "Zheng J",
+          "Huang Z",
+          "Tang J"
+        ],
+        "doi": "10.1021/acs.est.6c10278",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43259385",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Gut microbiota drives pancreatic injury through dendritic cell migration",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00507-X?rss=yes",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Tianqi Lu, Guanqun Li, Can Zhang, Jiafu Wu, Rui Bai, Yuhua Chen, Yuhang Sui, Yan Luo, Binru Zhang, Yiqin Song, Liwei Liu, Shuo Feng, Zehua Zhong, Zhihan Miao, Yongwei Wang, Hongtao Tan, Hua Chen, Rui Kong, Xuewei Bai, Le Li, Bei Sun"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Tianqi Lu et al. show that gut Corynebacterium striatum is carried by dendritic cells to the pancreas in severe acute pancreatitis, where it activates inflammatory macrophages. Its metabolite isovaleric acid promotes this migration. Blocking this route reduces disease, suggesting new biomarkers and treatments."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "Activation of the human sweet taste receptor by a sweet protein",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6?rss=yes",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zhengyuan Lu, Zhang Juen, Andrew N. Chang, Jakub N. Kubina, Anthony W.P. Fitzpatrick, Charles S. Zuker"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Cryo-EM structures capture the human sweet receptor from its resting state to the fully active complex bound to a sweetener and a heterotrimeric G protein. A structure with thaumatin reveals that this large sweet protein binds at sites far from the sweetener pocket yet hijacks the receptor’s own activation logic."
+      }
+    ],
+    "PLOS Computational Biology": [
+      {
+        "title": "Inferring a novel insecticide resistance metric and exposure variability in mosquito bioassays across Africa",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015048",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Adrian Denz",
+          "Mara D. Kont",
+          "Antoine Sanou",
+          "Thomas S. Churcher",
+          "Ben Lambert"
+        ],
+        "doi": "10.1371/journal.pcbi.1015048",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Adrian Denz, Mara D. Kont, Antoine Sanou, Thomas S. Churcher, Ben Lambert Malaria claims approximately 500,000 lives each year, and insecticide-treated nets (ITNs), which kill mosquitoes that transmit the disease, remain the most effective intervention. However, resistance to pyrethroids, the primary insecticide class used in ITNs, has risen dramatically in Africa, making it difficult to assess the current public health impact of pyrethroid-ITNs. Past work has modelled the relation between pyrethroid susceptibility measured in discriminating-dose susceptibility bioassays and ITN effectiveness in experimental hut trials. Here, we introduce a new predictive approach that accounts for heterogeneity in insecticide resistance within wild mosquito populations, for example, due to genetic variability, by incorporating data from newly recommended intensity-dose susceptibility bioassays. We fit our mathematical model to a comprehensive data set that combines discriminating dose bioassays from all over Africa, intensity dose bioassays from Burkina Faso, and concurrent experimental hut trials. Our analysis estimates location- and insecticide-specific variation in resistance heterogeneity in Burkina Faso and quantifies differences in insecticide exposure in bioassays and experimental huts. By providing a mechanistic understanding of these experimental data, our approach could be integrated into malaria transmission models to account for the public health impact of insecticide resistance detected by surveillance programmes."
+      },
+      {
+        "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015045",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Davide Cortinovis",
+          "Martin N. Hebart",
+          "Stefania Bracci"
+        ],
+        "doi": "10.1371/journal.pcbi.1015045",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Davide Cortinovis, Martin N. Hebart, Stefania Bracci Occipitotemporal cortex (OTC) contains multiple regions that respond preferentially to the same category. Yet, regions selective for the same category may differ in their functional profile depending on their cortical location. Prior work suggests these functionally similar areas may serve different computational roles, motivating a systematic comparison of their broader response profiles beyond their shared category preference. Here, we collected densely sampled fMRI data from three participants scanned across six sessions, and combine image-level analyses with artificial neural network (ANN)-based encoding models to characterize the functional profiles of body-, hand-, and tool-selective areas in ventral and lateral OTC. Category-specific encoding models accurately predicted held-out images within the fMRI stimulus set, and generated predictions for millions of novel images. The highest-ranked images confirmed each region’s expected category preference. Critically, direct comparison between models of regions selective for the same category revealed systematic differences associated with their cortical location (lateral vs. ventral OTC) or hemispheric lateralization (left vs. right), consistent with previously reported functional distinctions. Specifically, the lateral OTC tool model was tuned to canonical tools and handheld manipulable objects, whereas its ventral counterpart showed broader tuning to inanimate objects. Similarly, the left lateral OTC hand model showed relatively stronger predicted responses to end-effector objects whereas the right lateral OTC hand model favoured whole-bodies. These findings show that areas sharing the same functional label (e.g., “hand selective”) can differ in their relative category preference, and that ANN-based encoding models can characterize those differences at a scale unobtainable with conventional designs."
+      },
+      {
+        "title": "Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015043",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Xinyu Wang",
+          "Dacheng Liu",
+          "Jiaxuan Li",
+          "Xiangru Qi",
+          "Yuanming Ouyang"
+        ],
+        "doi": "10.1371/journal.pcbi.1015043",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Xinyu Wang, Dacheng Liu, Jiaxuan Li, Xiangru Qi, Yuanming Ouyang Synovial fibrosis contributes to pain and stiffness in knee osteoarthritis. Cross-sectional abundance alone cannot indicate which fibroblast state warrants experimental priority. We asked whether inherited disease risk can prioritize fibroblast states across public single-cell datasets. Our protocol tests gene-architecture-adjusted heritability enrichment across independent atlases and genome-wide association studies alongside prevalence, spatial, temporal and perturbation data. Applied to knee osteoarthritis, it prioritized a PRG4 + SOX5 + ITGB8 + PCSK6 + state, called the activator state as a working label. Among 13 discovery states it ranked first for FinnGen knee-osteoarthritis heritability, exploratory P = 0.010, within-atlas FDR = 0.14. That single-cluster estimate attenuated under gene-length and gene-density matching. Across 27 core readout-by-atlas-by-study tests and 140 primary and conditional tests in total, no continuous readout survived study-wide multiplicity correction. Exploratory enrichment persisted in two independent atlases through length-neutral family or cluster-free program readouts, P = 0.008 to 0.027, while single-cluster readouts were null. In discrete competitive gene-set tests adjusted for gene length, SNP density, fibroblast expression and metabolic genetics, a 230-gene intersection shared by both independent atlases remained enriched. It reached P = 0.020 in FinnGen and P = 0.046 in Boer 2021. Comparable type-2 diabetes enrichment in one independent atlas leaves disease specificity open and compatible with a broader fibroblast activation or metabolic program. Anchor co-expression was 3.5-fold higher across 17 diseased than 14 control donors and 3.7-fold higher in osteoarthritic than healthy knees within one study. Co-expression inference nominated elevated FN1, FGF10 and class-3 semaphorin signalling toward POSTN+ myofibroblasts. Across ten hip spatial sections, density adjustment removed overall activator-myofibroblast co-localization and placed the state in the PRG4 + lining, leaving stage-dependent differences preliminary. These functional, spatial and trajectory findings are correlative and do not establish causality, temporal order or necessity, defining a reproducible candidate for experimental testing."
+      },
+      {
+        "title": "circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015042",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zheng Wang",
+          "Lian Liu",
+          "Xiujuan Lei"
+        ],
+        "doi": "10.1371/journal.pcbi.1015042",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Zheng Wang, Lian Liu, Xiujuan Lei Internal ribosome entry sites (IRESs) are key elements for cap-independent translation of circular RNAs (circRNAs), which can also be initiated through N6-methyladenosine (m6A)-mediated mechanisms. However, position-wise localization of IRES elements remains a major computational challenge. Most existing IRES predictors perform fragment-level classification and do not produce prediction profiles at nucleotide resolution. To address this limitation, we present circIRESMap, a deep learning framework for nucleotide-resolution IRES prediction in circRNAs. The model integrates one-dimensional convolutional feature extraction with a dual-branch architecture. One branch uses a distance-aware multi-scale retention module to model local positional relationships, while the other branch uses a bidirectional gated recurrent unit to capture broader sequential context. To mitigate severe class imbalance, a partition-based ensemble strategy is adopted. Nucleotide-wise probabilities are further converted into continuous candidate IRES regions by circular Gaussian smoothing and dual-threshold hysteresis binarization. Evaluation on independent test sets demonstrates that the proposed framework produces nucleotide-resolution prediction profiles and candidate IRES regions that are consistent with curated annotations, and may support downstream experimental investigation of circRNA translation."
+      },
+      {
+        "title": "Correction: Deciphering chromatin architecture and dynamics in Plasmodium falciparum using the nucDetective pipeline",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015040",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "The PLOS Computational Biology Staff"
+        ],
+        "doi": "10.1371/journal.pcbi.1015040",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by The PLOS Computational Biology Staff"
+      },
+      {
+        "title": "Metabolites form a globally connected chemical network across protein families",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015037",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jeffrey Skolnick",
+          "Bharath Srinivasan"
+        ],
+        "doi": "10.1371/journal.pcbi.1015037",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Jeffrey Skolnick, Bharath Srinivasan Shared metabolite binding could connect otherwise unrelated protein families across the structural record. Mapping 989,058 BioLiP2 sites to ECOD groups showed that a prespecified 40-member ancient-reference set connects all 6,798 associated ECOD F-groups, while the complete ligand network places 9,787 of 9,833 qualifying F-groups in one giant component. After stringent filtering, 32 ancient-reference metabolites connected 3,135 families and exhibited 29.35-fold greater mean breadth than the non-ancient comparison set. This enrichment persisted in controls for structural sampling and molecular size and in a post-2020 split of protein structures. Degree-preserving null models also produced near-complete connectivity, indicating that global reach follows readily from the observed degree distributions. Sampling-matched non-ancient sets sometimes achieved comparable aggregate coverage. Targeted removal of eight ancient-referenced metabolites reduced the giant component to 49.4% of its initial family count. The result identifies extensive, selective chemical reuse and candidate Entabolons (metabolically coupled proteins) for experimental tests, without establishing evolutionary age as its cause or coordinated behavior in a cell."
+      },
+      {
+        "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015035",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Camille Godin",
+          "Jean-Philippe Thivierge"
+        ],
+        "doi": "10.1371/journal.pcbi.1015035",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Camille Godin, Jean-Philippe Thivierge A central challenge in neuroscience is to explain how cortical circuits maintain stable responses to external inputs while preserving the rich, internally generated variability that underlies flexible behavior. Homeostatic plasticity (HP) is a widely studied mechanism that stabilizes firing rates by adjusting synaptic strengths toward target setpoints. However, conventional formulations treat these setpoints independently across neurons and therefore do not account for the low-dimensional structure consistently observed in population activity, where a small number of latent modes captures most of the variance. Here, we introduce a population-level extension of HP in which firing-rate setpoints are constrained to lie within a shared low-dimensional subspace. As in standard HP, we remain agnostic to the biological origin of these setpoints; instead, we isolate the dynamical consequences of imposing structure on them, without additional mechanistic assumptions. Using recurrent network models, we show that this constraint is sufficient to generate low-dimensional structure in synaptic connectivity, stabilize network responses under strong input, and preserve internally generated variability under weak drive. Strikingly, the dimensionality of the setpoint subspace controls the computational regime of the network, governing a transition between irregular dynamics dominated by intrinsic fluctuations and stable dynamics capable of preserving transient stimulus-dependent ordering. This framework yields experimentally testable predictions linking connectivity structure, population dynamics, and variability suppression. Overall, low-rank HP provides a biologically motivated mechanism for regulating recurrent networks while shaping both connectivity and synaptic stability, showing that structuring homeostatic setpoints offers a route to balancing stability and flexibility in cortical circuits."
+      },
+      {
+        "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+        "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014988",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Taixing Qiu",
+          "Senyu Tang",
+          "Jiaqi Deng",
+          "Jijun Tang",
+          "Xiaoyi Liu"
+        ],
+        "doi": "10.1371/journal.pcbi.1014988",
+        "journal": "PLOS Computational Biology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "by Taixing Qiu, Senyu Tang, Jiaqi Deng, Jijun Tang, Xiaoyi Liu Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data. To address this, we propose CancerText, a multimodal hypergraph-enhanced framework for cancer subtype prediction via semantic representation learning, which integrates mRNA, miRNA, DNA methylation, and copy number variation into a unified representation. Omics features are encoded as contextualized textual sequences to enable the modeling of cross-modal dependencies, while patient-specific graphs and hypergraphs are simultaneously constructed to model both pairwise relationships and higher-order correlations. Specifically, the hypergraph framework is further equipped with an adaptive gating mechanism to weight multimodal contributions dynamically. Extensive experiments on breast cancer benchmarks demonstrate that CancerText outperforms the evaluated state-of-the-art methods, notably achieving a 12.44% relative improvement in Macro F1 score for four-class subtyping while maintaining stable performance across multiple evaluation metrics, even in challenging binary tasks involving highly similar subtypes. These results highlight the robustness and effectiveness of CancerText in capturing complex molecular heterogeneity for reliable cancer subtyping."
       }
     ]
   }
