@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T12:14:54.490538+00:00",
-  "total_journals": 3,
-  "total_articles": 20,
+  "generated_at": "2027-01-01T21:59:33.546943+00:00",
+  "total_journals": 5,
+  "total_articles": 85,
   "journals": {
     "Microbiological Research": [
       {
@@ -136,6 +136,73 @@
         "translation": null,
         "article_type": "Journal Article",
         "abstract": "Epitranscriptomic modifications on RNA, particularly adenine methylation, are now appreciated for their ability to regulate both cellular and viral RNA function. However, the role of N1-methyladenosine (m1A) in viral replication remains elusive. Here, our findings reveal that m1A modification of human immunodeficiency virus type 1 (HIV-1) RNA promotes viral replication by enhancing Gag expression and evading innate immune responses. Mechanistically, m1A methylation at A1291 within the HIV-1 Gag gene regulates viral RNA stability and translation via binding with YTHDF1. Furthermore, m1A modification functions as a molecular signature to evade innate immunity by impairing the viral sensing mediated by retinoic acid-inducible gene-I (RIG-I) and weakening the antiviral responses dependent on type I interferon (IFN-I). Targeting m1A via the methyltransferase inhibitor thiram or by using the dm1ACRISPR system markedly suppresses HIV-1 replication. Our findings unveil an essential function for m1A in promoting HIV-1 replication by coordinated regulation of viral RNA and suppression of antiviral immunity, offering novel avenues for drug development targeting epitranscriptomic pathways in viral infections."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Physics-guided deep learning reveals overestimation of future soil drying.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263744/",
+        "pub_date": null,
+        "authors": [
+          "Zhang Q",
+          "Zhang Y",
+          "Ying J",
+          "Liu W",
+          "Miao C",
+          "Huang Y",
+          "Ma Y",
+          "Xu D",
+          "Sun Y",
+          "Xiang Y",
+          "Yu L",
+          "Chen D",
+          "Huang X"
+        ],
+        "doi": "10.1016/j.scib.2026.12.035",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263744",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Electroweak baryogenesis from collapsing domain walls.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263743/",
+        "pub_date": null,
+        "authors": [
+          "Bai Y",
+          "Lyu KF",
+          "Zhao Y"
+        ],
+        "doi": "10.1016/j.scib.2026.12.022",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263743",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "We propose a novel mechanism for electroweak baryogenesis. Collapsing axion-like domain walls play the dynamical role normally served by bubble walls in conventional electroweak baryogenesis, without requiring a strong first-order electroweak phase transition. The axion-like particle coupling to the Higgs mass term allows domain walls to separate regions with distinct electroweak phases, while the electroweak crossover induces a potential-energy bias that triggers their collapse. The directed wall motion, through the axion-like particle coupling to the electroweak topological term, acts as an effective baryon chemical potential and generates an asymmetry via electroweak sphaleron processes. We show that the observed baryon asymmetry can be obtained from either late-time entropy injection or sphaleron suppression in a weakly broken electroweak domain. The wall collapse also produces a stochastic gravitational-wave background with features distinct from standard electroweak-scale first-order-transition spectra."
+      },
+      {
+        "title": "A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li(+) transport enabling solid-state Li-S batteries.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263745/",
+        "pub_date": null,
+        "authors": [
+          "Zhang Y",
+          "Wang W",
+          "Ye M",
+          "Ding C",
+          "Jia Z",
+          "Wang G",
+          "Li C"
+        ],
+        "doi": "10.1016/j.scib.2026.12.007",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263745",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Solid-state lithium-sulfur batteries (SSLSBs) have attracted considerable attention due to their high specific energy and intrinsic safety. However, the sluggish solid-phase conversion of sulfur species and persistent interfacial contact failure severely limit their rate performance and cycling stability. Herein, we propose a strategy for constructing a bidirectional-bridging self-adaptive cathodic interphase with mediated catalysis and enhanced Li+ transport based on a molecular-bridging binder (LAQS-B). The LAQS-B integrates the multifunctional groups of anthraquinone, lithium sulfonate, and epoxy onto the backbone of styrene-acrylic rubber, which forms a precursor of the bidirectional-bridging interphase in the sulfur cathode. Furthermore, with epoxy anchoring sites, a polyether electrolyte (PFDO) is in-situ grafted, establishing an \"active material-binder interphase-polymer electrolyte\" bridging architecture (LAQS-B-PFDO). By virtue of anthraquinone-mediated catalysis, enhanced Li+ transport by sulfonate groups and anchored polyether chains, the solid-phase reaction kinetics of sulfur species are synergistically accelerated. By anchoring PFDO onto an elastic rubber skeleton, the interphase dynamically adapts to the volume changes of cathode. The assembled SSLSB exhibits a low redox overpotential (174 mV), excellent rate performance, and long-term cycling stability (77.7% capacity retention after 800 cycles at 1 C). This work provides a novel approach for tackling the interfacial challenges of sulfur cathodes in SSLSBs."
       }
     ],
     "Water Research": [
@@ -376,71 +443,1003 @@
         "abstract": "Pesticide wastewater remains difficult to treat because of its high organic strength, variable composition, low biodegradability, toxic parent compounds and persistent transformation products. Although anaerobic processes are attractive for high-strength wastewater owing to low sludge yield and energy recovery potential, their functional boundary in pesticide wastewater treatment remains unclear. This review develops a boundary-oriented framework that evaluates anaerobic treatment according to three principal functions: bulk organic load reduction, carbon conversion and methane recovery, and partial pesticide transformation. These functions are supported by biomass retention, sludge physiological activity, microbial acclimation, and electron flow regulation. Pesticide use pressure, environmental occurrence, receptor-based toxicity thresholds, and engineering cases are first linked to explain the need for risk-oriented evaluation. Evidence from single anaerobic reactors shows that bulk removal indicators alone cannot demonstrate pesticide mineralization or risk reduction; carbon conversion, methane recovery, process stability, sludge physiological status, transformation evidence, pollutant fate, and residual toxicity should be jointly assessed. Anaerobic treatability is further interpreted according to representative structural features and transformation pathways, while distinguishing direct pesticide evidence from mechanistic insights derived from structural analogues. Microbial self-regulation and electron flow reconstruction are discussed as internal constraints on sustained transformation and methanogenesis under pesticide stress. Coupled systems are then evaluated as functional compensation strategies, including downstream oxidation, oxidative pretreatment, membrane coupling, and electron supply enhancement. Finally, future directions are proposed around reactor reconstruction, closed loop control, agentic decision support, and integrated process design. This review supports safer, more resource efficient, and functionally coordinated treatment trains for complex pesticide wastewater."
       }
     ],
-    "Science Bulletin": [
+    "Environmental Science & Technology": [
       {
-        "title": "Physics-guided deep learning reveals overestimation of future soil drying.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43263744/",
-        "pub_date": null,
+        "title": "Triclosan Induces Retinal Damage and Impairs Visual Function in the Goldfish Carassius auratus.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265351/",
+        "pub_date": "2027-01-01",
         "authors": [
-          "Zhang Q",
-          "Zhang Y",
-          "Ying J",
-          "Liu W",
-          "Miao C",
-          "Huang Y",
-          "Ma Y",
-          "Xu D",
-          "Sun Y",
-          "Xiang Y",
-          "Yu L",
-          "Chen D",
-          "Huang X"
+          "Shan C",
+          "Hu K",
+          "Zhang W",
+          "Tong D",
+          "Yu Y",
+          "Gong C",
+          "Shu Y",
+          "Zhang X",
+          "Liu G",
+          "Shi W"
         ],
-        "doi": "10.1016/j.scib.2026.12.035",
-        "journal": "Science Bulletin",
+        "doi": "10.1021/acs.est.6c08103",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43263744",
+        "pmid": "43265351",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": null
+        "abstract": "Triclosan (TCS) is widely detected in aquatic environments, yet its effects on fish visual function remain unclear. In this study, the visual toxicity of environmentally relevant TCS concentrations was assessed in goldfish Carassius auratus. TCS accumulated in ocular tissues and caused loss of red color preference, attenuated optomotor and optokinetic performance, and reduced electroretinogram (ERG) responses under scotopic and photopic conditions. First, TCS impaired photoreceptor-mediated light capture and phototransduction, as evidenced by reduced rhodopsin and opn1sw immunolabeling, a lower outer-to-inner nuclear layer ratio, and transcriptomic perturbations in phototransduction genes. Second, TCS disrupted retinoid homeostasis, characterized by decreased all-trans-retinol and all-trans-retinoic acid levels, increased all-trans-retinal accumulation, and altered retinoid metabolism-related proteins, potentially impairing visual pigment regeneration. Third, TCS compromised inner retinal signal processing, as indicated by increased inner plexiform layer thickness, reduced ion-transport ATPase activities, transcriptomic perturbation of calcium signaling and neuroactive ligand-receptor interaction pathways, and targeted neurotransmitter evidence of decreased γ-aminobutyric acid (GABA) levels and an altered glutamate/GABA balance. Moreover, oxidative stress, inflammatory responses, and apoptosis may further aggravate retinal injury and functional impairment. Overall, TCS impairs goldfish vision by disrupting photoreceptor activity, retinoid homeostasis, and intraretinal signal transmission."
       },
       {
-        "title": "Electroweak baryogenesis from collapsing domain walls.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43263743/",
-        "pub_date": null,
+        "title": "Unifying Reactivity and Selectivity in nZVI via a Hydrophobic Bimetallic Core-Shell Architecture for SCCP Dechlorination.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265350/",
+        "pub_date": "2027-01-01",
         "authors": [
-          "Bai Y",
-          "Lyu KF",
-          "Zhao Y"
+          "Zou B",
+          "Zhu Y",
+          "Ni Z",
+          "Wang Y",
+          "Zhang S",
+          "Wang Y",
+          "Lin Q",
+          "Rijnaarts H",
+          "Qiu R"
         ],
-        "doi": "10.1016/j.scib.2026.12.022",
-        "journal": "Science Bulletin",
+        "doi": "10.1021/acs.est.6c12321",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43263743",
+        "pmid": "43265350",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "We propose a novel mechanism for electroweak baryogenesis. Collapsing axion-like domain walls play the dynamical role normally served by bubble walls in conventional electroweak baryogenesis, without requiring a strong first-order electroweak phase transition. The axion-like particle coupling to the Higgs mass term allows domain walls to separate regions with distinct electroweak phases, while the electroweak crossover induces a potential-energy bias that triggers their collapse. The directed wall motion, through the axion-like particle coupling to the electroweak topological term, acts as an effective baryon chemical potential and generates an asymmetry via electroweak sphaleron processes. We show that the observed baryon asymmetry can be obtained from either late-time entropy injection or sphaleron suppression in a weakly broken electroweak domain. The wall collapse also produces a stochastic gravitational-wave background with features distinct from standard electroweak-scale first-order-transition spectra."
+        "abstract": "Short-chain chlorinated paraffins (SCCPs) are persistent organic pollutants of major environmental concern. Their remediation using nanoscale zerovalent iron (nZVI) is severely constrained by poor target selectivity attributed to the hydrophilic surface that repels hydrophobic SCCPs and the high electron demand required for extensive dechlorination. Conventional single-modification strategies are facing a selectivity-reactivity dilemma. Herein, we developed a sulfur and palladium co-doped nZVI architecture (S-Pd/Fe) featuring a hydrophobic FeSx shell and an electronically conductive Pd/Fe core to regulate interfacial electron utilization. The FeSx shell enhanced pollutant accessibility to reactive interfaces and suppressed water-drived side reaction and hydrogen evolution, whereas the Pd/Fe core promoted electron transfer and accelerated C-Cl bond cleavage. This dual-regulation strategy achieved 97.5% SCCP removal within 24 h and a high electron selectivity of 86%, substantially outperforming pristine and singly doped nZVI. Mechanistic and electrochemical results suggest an important role for surface-mediated pathways in SCCP dechlorination. S-Pd/Fe also exhibited excellent stability and low secondary-release risk, retaining approximately 80% of its initial Fe0 content after 90 days of air exposure with negligible Pd leaching after long-term aqueous aging. This work provides a tailored nZVI design strategy that reconciles the selectivity-electron transfer trade-off in the remediation of hydrophobic and highly chlorinated pollutants."
       },
       {
-        "title": "A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li(+) transport enabling solid-state Li-S batteries.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43263745/",
-        "pub_date": null,
+        "title": "Phase-Resolved Tracking of Beryllium and Thallium Occurrence in Hard-Rock Lithium Processing: Implications for Environmental Risk.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265348/",
+        "pub_date": "2027-01-01",
         "authors": [
+          "Wang Q",
+          "Wang Z",
+          "Lin Y",
+          "Chen S",
+          "Yang L",
+          "Wang X",
+          "Gou H",
           "Zhang Y",
-          "Wang W",
-          "Ye M",
-          "Ding C",
-          "Jia Z",
-          "Wang G",
-          "Li C"
+          "Li H",
+          "Ding F",
+          "Luo X",
+          "Lin Z"
         ],
-        "doi": "10.1016/j.scib.2026.12.007",
-        "journal": "Science Bulletin",
+        "doi": "10.1021/acs.est.6c09023",
+        "journal": "Environmental Science & Technology",
         "source": "pubmed",
-        "pmid": "43263745",
+        "pmid": "43265348",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Solid-state lithium-sulfur batteries (SSLSBs) have attracted considerable attention due to their high specific energy and intrinsic safety. However, the sluggish solid-phase conversion of sulfur species and persistent interfacial contact failure severely limit their rate performance and cycling stability. Herein, we propose a strategy for constructing a bidirectional-bridging self-adaptive cathodic interphase with mediated catalysis and enhanced Li+ transport based on a molecular-bridging binder (LAQS-B). The LAQS-B integrates the multifunctional groups of anthraquinone, lithium sulfonate, and epoxy onto the backbone of styrene-acrylic rubber, which forms a precursor of the bidirectional-bridging interphase in the sulfur cathode. Furthermore, with epoxy anchoring sites, a polyether electrolyte (PFDO) is in-situ grafted, establishing an \"active material-binder interphase-polymer electrolyte\" bridging architecture (LAQS-B-PFDO). By virtue of anthraquinone-mediated catalysis, enhanced Li+ transport by sulfonate groups and anchored polyether chains, the solid-phase reaction kinetics of sulfur species are synergistically accelerated. By anchoring PFDO onto an elastic rubber skeleton, the interphase dynamically adapts to the volume changes of cathode. The assembled SSLSB exhibits a low redox overpotential (174 mV), excellent rate performance, and long-term cycling stability (77.7% capacity retention after 800 cycles at 1 C). This work provides a novel approach for tackling the interfacial challenges of sulfur cathodes in SSLSBs."
+        "abstract": "Beryllium (Be) and thallium (Tl) commonly occur in hard-rock lithium ores, but their distribution among mineral phases during processing remains difficult to quantify. We examined concentrates, roasted clinkers, and leaching residues from lepidolite and spodumene processing systems. Mineralogical characterization, in situ trace-element analysis, mineral-constrained non-negative least-squares fitting, and elemental allocation were integrated to estimate phase-specific concentrations. Analysis of approximately 1050 microanalytical points revealed that the median Be and Tl concentrations in lepidolite domains from the concentrate were 32.44 and 50.66 mg/kg, respectively. Following roasting, Be was associated with Ca-bearing phases, including anorthite and cuspidine, whereas Tl was associated with leucite and K-feldspar. In the leaching residue, estimated median Be concentrations were 76.74 mg/kg in anorthite and 66.25 mg/kg in gypsum, while estimated median Tl in leucite reached 82.18 mg/kg. In the spodumene-assigned domains, median Be concentrations increased from 2.39 mg/kg in the concentrate to 16.00 mg/kg after roasting and was 14.49 mg/kg after leaching. These findings reveal distinct mineral associations and concentration changes across the sampled processing stages, providing a mineralogical basis for targeted release and recovery studies. The framework complements bulk measurements and could potentially be adapted to trace-element characterization in other heterogeneous metallurgical residues."
+      }
+    ],
+    "Science Advances": [
+      {
+        "title": "Rare species advantage in Antarctic lakes",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5603?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Emily R. Reynebeau, Cristina D. Takacs-Vesbach, Davorka Gulisija, Mitchell G. Newberry"
+        ],
+        "doi": "10.1126/sciadv.aeg5603",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Thirteen years later, fault deformation and persistent low stress in the maximum slip area of the 2011 Mw 9.1 Tohoku-Oki earthquake",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4793?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Marianne Conin, Kaitlin Schaible, Patrick Fulton, Shuichi Kodaira, Srisharan Shreedharan, Mai-Linh Doan, Hiroki Sone, James D. Kirkpatrick, Christine Regalla, Kohtaro Ujiie, Weiren Lin, Nur Schuba, Pei Pei, Uisdean Nicholson, Maria-Jose Jurado, Jonathan Ford, Yasuyuki Nakamura, Lena Maeda, Natsumi Okutsu, Sean Toczko, Nobu Eguchi, Erwan Le Ber, Marisa Rydzy, Adam Wspanialy, Tomokazu Saruhashi, Noriaki Sakurai, Masanori Kyo, Takahiro Yokoyama, Piero Bellanova, Cameron Brown, Morgane Brunet, M. René Castillo, Yu-Chun Chang, Jenna Everard, Alysa Fintel, Rina Fukuchi, Amy Gough, Huiyun Guo, Derya Gürer, Ron Hackney, Minori Hagino, Yohei Hanamada, Hinako Hosono, Akira Ijiri, Matt Ikari, Tsuyoshi Ishikawa, Masao Iwai, Tamara Jeppson, Nana Kamiya, Toshiya Kanamatsu, Aubrey LaPlante, Ayumu Miyakawa, Yuki Morono, Hanaya Okuda, Charlotte Pizer, Troy Rasbury, Rebecca Robertson, Catherine Ross, Sara Satolli, Heather M. Savage, Chijun Sun, Taizo Uchida, Paola Vannucchi, Asuka Yamaguchi, Yuzuru Yamamoto, Takeru Yoshimoto, Junli Zhang"
+        ],
+        "doi": "10.1126/sciadv.aeh4793",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Multiomics analysis identifies intrinsic Trp53-driven metastatic breast cancer subtypes",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeb5815?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Joy M. McDaniel, Rhiannon L. Morrissey, Gilda P. Chau, Xiaoping Su, Zach Von Ruff, Anil Korkut, Vidhi Chandra, Lei Huo, Adel K. El-Naggar, Guillermina Lozano"
+        ],
+        "doi": "10.1126/sciadv.aeb5815",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Metamorphic dehydration reactions trigger slow slip events in subduction zones",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed9019?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jorge Jara, Matthieu Soret, Romain Jolivet, Nadaya Cubas, Andrei Maksymowicz, Fabrice Cotton"
+        ],
+        "doi": "10.1126/sciadv.aed9019",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "An interferon-γ pulse induces a mitotically heritable switch to increase transcription probability of innate immune genes",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aee7870?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Anna Kogan, Pawel Mikulski, Ben L. Carty, Sahar S. H. Tehrani, Lachlan Stewart, Alice Robinson, Louise James, Izma Abdul-Zani, Guillaume Macneil, Dominika T. Gruszka, Lars E. T. Jansen"
+        ],
+        "doi": "10.1126/sciadv.aee7870",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef0968?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Grigory Loginov, Jonathan R. Sedano, Joseph W. Arthurs, Elora K. Reilly, Allison N. Brezinski, William Atkinson, Nathan A. Baertsch"
+        ],
+        "doi": "10.1126/sciadv.aef0968",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Origin and gene regulatory landscape of developing zebrafish meninges",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2255?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Ayyappa Raja Desingu Rajan, Aswini Babu, Jan Stundl, Yuanyun Huang, Olivia Eliopoulos, Marianne E. Bronner"
+        ],
+        "doi": "10.1126/sciadv.aef2255",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "A mechanical theory for the formation of short association fibers in the brain",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Akbar Solhtalab, Jixin Hou, Lana Pierotich, Kara E. Garcia, Xianqiao Wang, Mir Jalil Razavi"
+        ],
+        "doi": "10.1126/sciadv.aef8487",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Step-flow epitaxy of ultraflat multilayer 2D Bi2O2Se single-crystalline films",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2081?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Wanqing Liu, Chengyuan Xue, Ye Li, Weiyu Sun, Yuling Yin, Boyang Fu, Lingya Yu, Xin Gao, Jiade Li, Zhiyi Yang, Mengdi Wang, Qijia Xu, Jiandong Guo, Xuetao Zhu, Feng Ding, Congwei Tan, Hailin Peng"
+        ],
+        "doi": "10.1126/sciadv.aeg2081",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Osmium isotope evidence for enhanced oxidative weathering of sedimentary rocks in the early Paleogene hothouse world",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5467?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yusuke Kuwahara, Kakeru Ikegami, Kazutaka Yasukawa, Moei Yano, Erika Tanaka, Kazuhide Mimura, Junichiro Ohta, Akira Ishikawa, Kentaro Nakamura, Yasuhiro Kato"
+        ],
+        "doi": "10.1126/sciadv.aeg5467",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg6802?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Charlotte N. Miller, Ying Sun, Ashish B. Rajurkar, Ryan C. Lynch, Anthony Alyward, Ling Zhang, Marieken Shaner, Nadia S. Copeland, Sean Jarrell-Hurtado, Heng Ye, Henry T. Nguyen, Wolfgang Busch, Todd P. Michael"
+        ],
+        "doi": "10.1126/sciadv.aeg6802",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Heterotypic osteoclast-tumor syncytia contribute to bone metastasis via RANKL-JAK/STAT signaling",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7535?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Chih-Wei Chou, Li-Ying Wu, Chien-Chin Chen, Hung-Chun Liao, Chiou-Miin Wang, Zhao Lai, Zhijie Liu, Pawel Osmulski, Maria E. Gaczynska, Lillian Lin-Smith, Jean X. Jiang, Addanki P. Kumar, Chun-Liang Chen, Faqian Li, Paolo Casali, Zhao Zhang, Tim Hui-Ming Huang, Chia-Nung Hung"
+        ],
+        "doi": "10.1126/sciadv.aeg7535",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Structure of HIV-1 Env glycoprotein on virions reveals an alternative gp41 subunit organization and native membrane coupling",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg7829?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jacob T. Croft, Hung N. Do, Daniel P. Leaman, Klaus N. Lovendahl, Pooja Ralli-Jain, Katelyn J. Chase, Chengbo Chen, Vidya Mangala Prasad, Cynthia A. Derdeyn, Michael B. Zwick, S. Gnanakaran, Kelly K. Lee"
+        ],
+        "doi": "10.1126/sciadv.aeg7829",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Uncovering hydraulic discontinuities in global rivers with SWOT",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4091?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yue Xu, Peirong Lin, Xiao Yang, Guoqiang Tang, Zimin Yuan, George H. Allen, Chunqiao Song, Colin J. Gleason, Dai Yamazaki, Frédéric Frappart, Jie Xu, Ziqiang Ma, Wei Wan, Yang Hong"
+        ],
+        "doi": "10.1126/sciadv.aeh4091",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Landscape evolution equations inferred from repeat topography measurements",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4482?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yuanwei Lin, Anastasiia Kazakova, Yuxin Liu, Xin Gao, Andrew Gunn"
+        ],
+        "doi": "10.1126/sciadv.aeh4482",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "A BNST CRH circuit gates defensive state transitions via phasic serotonin signaling",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4491?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Hebi Wu, Xinyi Gao, Rong Liu, Ruinan Liu, Mu Li, Huilin Hong, Lei Li, Zhiming Li, Rongxin Wang, Weiwei Lu, Jun Zhang, Weisheng Wang"
+        ],
+        "doi": "10.1126/sciadv.aeh4491",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Crystallinity-controlled nanocapsules enable sustained delivery of bioactive volatile compounds for plant defense",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6073?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Suppanat Puangpathumanond, Song Wang, Di Shen, Sivamathini Rajappa, Tedrick Thomas Salim Lew"
+        ],
+        "doi": "10.1126/sciadv.aeh6073",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "ALDH2 drives immunotherapy resistance in colorectal cancer by inducing SPP1 secretion to regulate macrophage polarization",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6178?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Lu Cai, Jiawei Zhang, Hongfeng Shen, Yonglong Cao, Zepeng Guo, Ying Peng, Zihao Yu, Xuyang Zhong, Min Luo, Aimin Li, Hong Zhang"
+        ],
+        "doi": "10.1126/sciadv.aeh6178",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Loneliness in two forager-farmer populations of the Bolivian Amazon: A test of the modernization-mismatch hypothesis",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6527?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "M. Katherine Sayre, Erwin Gutierrez Cayuba, Daniel Cummings, Daniel Eid Rodriguez, Margaret Gatz, Paul L. Hooper, Hillard Kaplan, Benjamin C. Trumble, Jonathan Stieglitz, Michael D. Gurven"
+        ],
+        "doi": "10.1126/sciadv.aeh6527",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Seasonal ice breakup increases the seismically measured force of waterfalls",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh8941?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Qicheng Zeng, Loring P. Schaible, Brandon Schmandt, Jamie Farrell, Fan-Chi Lin, Victor C. Tsai, Keith D. Koper"
+        ],
+        "doi": "10.1126/sciadv.aeh8941",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Staged diffusion in urban mobility and its quantum walk characterization",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9104?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Zhaoyuan Yu, Luojian Tan, Hongbo Li, Ruiyun Li, Teng Zhong, Changchun Huang, Linwang Yuan"
+        ],
+        "doi": "10.1126/sciadv.aeh9104",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Beyond the 100- and 41-kyr dichotomy: ∼76- and ∼52-kyr signals and forbidden periodicities in Quaternary glacial cycles",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei2979?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Takahito Mitsui"
+        ],
+        "doi": "10.1126/sciadv.aei2979",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "FBH1 reverses stalled replication forks via sequential unwinding of nascent strands",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei4788?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Javier Mendia-García, Emma M. Peacock, Clara Aicart-Ramos, Sander K. Haigh, David Cortez, Brandt F. Eichman, Fernando Moreno-Herrero"
+        ],
+        "doi": "10.1126/sciadv.aei4788",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Monitoring sphingomyelin biosynthesis at nanoscale resolution by expansion microscopy",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei5806?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Fabienne Wagner, Arpita Mohanty, Fabian Schumacher, Julian Fink, Louise Kersting, Burkhard Kleuser, Jürgen Seibel, Vera Kozjak-Pavlovic, Thomas Rudel, Marcel Rühling"
+        ],
+        "doi": "10.1126/sciadv.aei5806",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Shape-shifting amorphous spherules drive human pathological calcification",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei6270?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Mayandi Sivaguru, Kyle W. Fouke, Ashok Z. Samuel, Mark E. Sherman, John C. Lieske, Kalyanam Shivkumar, Rohit Bhargava, Bruce W. Fouke"
+        ],
+        "doi": "10.1126/sciadv.aei6270",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Women in male-dominated fields experience greater “lived tightness”",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei8598?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jing Lin, Morgan Weaving, Mo Wang, Michele J. Gelfand"
+        ],
+        "doi": "10.1126/sciadv.aei8598",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Siglec-G on B cells restrains the germinal center response by controlling T cell help during positive selection",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei9245?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jhon R. Enterina, Sung-Yao Lin, Liany Luna-Dulcey, Susmita Sarkar, Edward N. Schmidt, Zeinab Jame-Chenarboo, Kennedy Chisholm, Fahima Mozaneh, Arbab Ul Haq, Shu Y. Luo, Marcos I. Petersen, Erik Gomez-Cardona, Chris D. St. Laurent, Theodore Ataei, Maju Joe, Colin C. Anderson, Fabrizio Giuliani, Olivier Julien, Matthew S. Macauley"
+        ],
+        "doi": "10.1126/sciadv.aei9245",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Precession dominates hydroclimate variability at the edge of the tropics",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej0236?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Trang T. Tran, Jessica E. Tierney, Ann Holbourn, David S. Battisti"
+        ],
+        "doi": "10.1126/sciadv.aej0236",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej1766?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Julie Fangran Wang, Rachel Yu, Jacob Edelson, Junyoung Park, Yann Le Guen, Xiaoxia Liu, Iuliana Ionita-Laza, Michael E. Belloy, Michael D. Greicius, Hua Tang, Zihuai He"
+        ],
+        "doi": "10.1126/sciadv.aej1766",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "An epitranscriptomic barrier to antigen presentation disrupts coordinated tumor immunity in osteosarcoma",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej2660?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Daisy Medina, Deepika Singh, Victoria Mai, Nicolas T. Ryujin, Santosh Timilsina, Jian Yu Huang, Panneerdoss Subbarayalu, Prabhakar Pitta Venkata, Pooja Yadav, Aadil M. Rehan, Suryavathi Viswanadhapalli, Angel Dominguez, Carlos Rivera, Frank Wang, Chris T. Do, Jae-Hoon Ji, Patrick Sung, Yogesh K. Gupta, Jean Jiang, Anne-Marie Langevin, Ratna K. Vadlamudi, Yidong Chen, Jason Yustein, Paolo Casali, Alex M. Jaeger, Spencer R. Rosario, Nu Zhang, Manjeet K. Rao"
+        ],
+        "doi": "10.1126/sciadv.aej2660",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Hepatic FBXO21 integrates nutritional and circadian dynamics to control glucose homeostasis",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej6797?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Laura Tribouillard, Romain Devillers, Moloud Akbarzadeh, Maxime Fréchette, Nolwenn Samson, Gwendoline Marbach, Alona Kolnohuz, Olivier Lavoie, Sarra Beji, Ottilie Le Doeuff, Émilie Gobeil, Romain Villot, Audrey Poirier, Yves Gélinas, Mathilde Mouchiroud, Mylène Bastien, Romane Manceau, Dominique Lévesque, Line Berthiaume, Sophie Plante, Michèle Orain, Amélie Fradet-Turcotte, Benoit J. Arsenault, Philippe Joubert, Étienne Audet-Walsh, François-Michel Boisvert, Alexandre Caron, Mathieu Laplante"
+        ],
+        "doi": "10.1126/sciadv.aej6797",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "A frequency-agile microwave-optical interface for superconducting qubits",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej9536?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yufeng Wu, Yiyu Zhou, Haoqi Zhao, Danqing Wang, Matthew D. LaHaye, Daniel L. Campbell, Hong X. Tang"
+        ],
+        "doi": "10.1126/sciadv.aej9536",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Stepwise assembly and mechanical stability of nsP3 helical scaffolds in Chikungunya virus",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek0479?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Natalia Martín-González, Andrei Karpov, Juan Reguera, Ignacio Casuso"
+        ],
+        "doi": "10.1126/sciadv.aek0479",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Testing the superradiant phase transition in Dirac Landau polaritons",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek1372?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Elsa Jöchl, Felix Helmrich, Frieder Lindel, Lucy Hale, Lorenzo Graziotto, Mona Jarrahi, Tobia F. Nova, Jérôme Faist, Giacomo Scalari"
+        ],
+        "doi": "10.1126/sciadv.aek1372",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "An unrecognized host response to microbial exposure resets circadian timing",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek1492?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Devons Mo, Ti (Dung Ngoc) Lam, Cameron Scacheri, Ella Baker, Olivia P. Fraser, Jack Dorling, John S. O’Neill, Gerben van Ooijen, Antony N. Dodd, Carrie L. Partch, Priya Crosby, Jacqueline M. Kimmey"
+        ],
+        "doi": "10.1126/sciadv.aek1492",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing drive superior CD8+ T cell quality and tumor rejection",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek1797?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Tanner D. Fink, Tonatiuh A. Ocampo, Sneha Kumari, Vinzenz Mayer, Janice Kang, Taokun Luo, Young Jun Kim, Bin Zhang, Chad A. Mirkin"
+        ],
+        "doi": "10.1126/sciadv.aek1797",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Eunho Jang, Ki-Tae Park, Young Jun Yoon"
+        ],
+        "doi": "10.1126/sciadv.aek2635",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Functional diversification of LC3B and LC3C depends on distinct cellular and biophysical properties",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek3753?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Puck N. Norell, Jagan Mohan, Jennica Träger, Arthur Lensen, Jost Enninga, Abdou Rachid Thiam, Thomas Wollert"
+        ],
+        "doi": "10.1126/sciadv.aek3753",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Bioinspired programmable soft actuators with orthogonal morphology and stiffness regulation",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek4041?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jiahai Ma, Huyue Chen, Junqi Jiang, Zhenzhou Nie, Lingqi Tang, Yishen Zhao, Weida Kang, Changyue Liu, Zhijian Wang, Hongmiao Tian, Fuzhou Niu, Li Zhang, Xudong Liang, Qiguang He"
+        ],
+        "doi": "10.1126/sciadv.aek4041",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Codon-specific tRNA hydroxylation by ALKBH8 drives chronic inflammation and represents a senomorphic target for healthy aging",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek6211?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jie Xu, Delin Min, Haidong Huang, Xiaoxuan Chen, Yue Dai, Yue Zhang, Ruobin Ren, Lingzhi Zhu, Xincheng Yang, Li Yang, Xiaofeng Jia, Meilin Tang, Fuming Li, Pingyu Liu"
+        ],
+        "doi": "10.1126/sciadv.aek6211",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Physics-prior fusion learning empowers super-resolution tactile sensing with a spider-inspired array-free architecture",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek7884?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Hui Wu, Zicheng Shen, Geng Yang, Yibo Li, Qincheng Sheng, Yangtian Ye, Chengqian Xie, Junchi Ma, Yuyao Lu, Jian Tang, Shichao Niu, Wei You, Yongqiang Xiao, Jun Zou, Huayong Yang, Kaichen Xu"
+        ],
+        "doi": "10.1126/sciadv.aek7884",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Distinct conformational features characterize the functional states of the catalytic core of the bacterial tyrosine kinase Wzc",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek9785?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Sébastien Alphonse, Shibani Bhattacharya, Ranajeet Ghose"
+        ],
+        "doi": "10.1126/sciadv.aek9785",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Subaerial volcanism promoted ocean oxygenation 2.65 billion years ago by enhancing pyrite burial",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael2317?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Wang Zheng, Brandon J. Hasty, Yaqiu Zhao, Theodore R. Them, Chadlin M. Ostrander, Xinming Chen, Jeremy D. Owens, Corinne K. Luksch, Marisa D. Knight, Dan Sullivan, Kathryn I. Rico, Ariel D. Anbar"
+        ],
+        "doi": "10.1126/sciadv.ael2317",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Endogenous protein cross-links reveal conserved molecular signatures of oxidative aging and covalent network formation in historical paint binders",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael2347?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Francesca Galluzzi, Katell Bathany, Aleksandra Popowich, Julie Arslanoglu, Caroline Tokarski"
+        ],
+        "doi": "10.1126/sciadv.ael2347",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Finite-particle thermodynamics predicts molecular crystal polymorphism",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael6952?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Amrita Chattopadhyay, Louis O. Jones, Marta Brocca, Fragkoulis Theodosiou, Pietro Sacchi, Aurora J. Cruz-Cabeza"
+        ],
+        "doi": "10.1126/sciadv.ael6952",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Discovery of an ancient fluoride channel regulatory subunit that links fluoride permeability to cellular energy state",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aem0043?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Carla Marie Peralta, Chia-Yu Kang, Aditya Banerjee, Randy B. Stockbridge"
+        ],
+        "doi": "10.1126/sciadv.aem0043",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "IFN-γ drives ZBP1-dependent death of alveolar macrophages during influenza infection",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aen1491?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Laura I. Fisch, Irina R. Iten, Takeshi Suzuki, Ivan Berest, Jeanne Ji-In Kim, Stefan Krautwald, Fengqi Li, Yohei Yamauchi, Manfred Kopf"
+        ],
+        "doi": "10.1126/sciadv.aen1491",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Self-purification amplification of Earth’s surface water through ordered upcycling of biological resources",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei3591?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yuhang Liu, Pengyu Chen, Yingtao Sun, Xin Luo, Wenxuan Deng, Dongxuan Yang, Wenrui Cao, Yaning Zhang, Qian Fang, Muen Han, Jinjun Li, Xuhui Mao, Feng Wu, Chun Hu, Lai Lyu"
+        ],
+        "doi": "10.1126/sciadv.aei3591",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Low-power nonlinear photopolymerization via triplet-triplet annihilation in aqueous solutions and deep biological tissues",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej5035?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jia-Yao Li, Hong-Juan Feng, Juan-Mei Wang, Lin-Han Jiang, Ming-Yu Zhang, Ling Huang"
+        ],
+        "doi": "10.1126/sciadv.aej5035",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "CPT2 acts as lysine succinyltransferase to suppress renal cell carcinoma progression",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej4026?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Lifeng Ding, Yudong Lin, Yiwei Zhu, Fan Li, Wenqin Luo, Ruyue Wang, Zhehao Xu, Xudong Mao, Xianjiong Chen, Yi Lu, Yang Li, Zeyi Lu, Haohua Lu, Ziwei Zhu, Huan Wang, Haiyun Xie, Qiming Zheng, Dingwei Xue, Zhenwei Zhou, Chenhao Yu, Danyang Shen, Sheng Cheng, Mingchao Wang, Liqing Shangguan, Liqun Xia, Gonghui Li"
+        ],
+        "doi": "10.1126/sciadv.aej4026",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Hybrid magnetometry using diamond nitrogen-vacancy centers and rubidium cells",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek6516?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Ittai Shalev, Kfir Levi, Rotem Malkinson, Amir Hen, Liron Stern, Nir Bar-Gill"
+        ],
+        "doi": "10.1126/sciadv.aek6516",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Variational low-energy subspaces for chemically accurate excited states",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek4515?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Clemens Giuliani, Rocco Martinazzo, Giuseppe Carleo, Riccardo Rossi"
+        ],
+        "doi": "10.1126/sciadv.aek4515",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Quantum fluid wave patterns in soap-film flows",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2657?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Yu Zhao and Haitao Xu"
+        ],
+        "doi": "10.1126/sciadv.aeh2657",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Myeloid Gi signaling acts as a weight-independent immunometabolic switch controlling systemic insulin sensitivity",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei5174?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Seema Kuldeep, Harender Yadav, Seema Riyaz, Soumita Bhaumik, Shruti Agarwal, Aishi S. Satapathy, Simran Singh, Ashish Kumar, Sudipta Paul, Monika Patel, Mriganka Sarkar, Raashidha Farhath, Sonal Amit, Rashmi Parihar, Hamim Zafar, Prem N. Yadav, Suresh Kumar, Sai P. Pydi"
+        ],
+        "doi": "10.1126/sciadv.aei5174",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "GluN2D-containing NMDA receptors support dentate granule cell excitability, synaptic plasticity, and memory",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej8632?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Coralie Berthoux, Kaoutsar Nasrallah, Alma Rodenas-Ruano, Laxman Bist, Maryann Castillo, Gajanan P. Shelkar, Shashank M. Dravid, Sharon A. Swanger, Pablo E. Castillo"
+        ],
+        "doi": "10.1126/sciadv.aej8632",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca2+ channel CaV1.2 by amyloid β",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aee6269?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Peter Bartels, Sarah L. S. Rougé, James D. Scripter, Zhuoer Zeng, Mayra I. Torres-Flores, Zoila Maribel Estrada-Tobar, Jennifer Price, Ariel A. Jacobi, Ruben A. Berumen, Justin C. Weiner, Atheer F. Nisan, Aritra Bej, Sheng-Yang Ho, Andranik Avedisyan, Yang K. Xiang, Chao-Yin Chen, Madeline Nieves-Cintron, Manuel F. Navedo, John A. Gray, Mary C. Horne, Martin Hruska, Johannes W. Hell"
+        ],
+        "doi": "10.1126/sciadv.aee6269",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Alpha cell inflammation during human pancreas aging and type 2 diabetes and its reversal by calorie restriction in mice",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh7290?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Michael Schleh, Jean-Philippe Cartailler, Shristi Shrestha, Amanda Cambraia, Aliyah Habashy, Cara Ellis, Melanie Cutler, Gabriel Ferguson, Alvin Powers, Rafael Arrojo e Drigo"
+        ],
+        "doi": "10.1126/sciadv.aeh7290",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "The conundrum of Holocene East Asian summer monsoon evolution",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei9645?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [
+          "Jianbao Liu, Xiaokang Liu, Shengqian Chen, Jianhui Chen, Jie Chen, Yanwu Duan, Hai Cheng, Fahu Chen"
+        ],
+        "doi": "10.1126/sciadv.aei9645",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Erratum for the Research Article “Reversed functional gradient in primate prefrontal cortex: Posterior dominance and frontopolar task-related deactivation”",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo7940?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [],
+        "doi": "10.1126/sciadv.aeo7940",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Erratum for the Research Article “General ab initio framework for electronic-order–induced lattice-dynamics symmetry breaking”",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo9317?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [],
+        "doi": "10.1126/sciadv.aeo9317",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Erratum for the Research Article “Material-architecture-manufacture integrated strategy for piezoelectric metamaterials with mechanical protection and self-powered sensing”",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo9595?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [],
+        "doi": "10.1126/sciadv.aeo9595",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
+      },
+      {
+        "title": "Erratum for the Research Article “Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects”",
+        "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo9603?af=R",
+        "pub_date": "2027-01-01",
+        "authors": [],
+        "doi": "10.1126/sciadv.aeo9603",
+        "journal": "Science Advances",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Science Advances, Volume 13, Issue 1, January 2027."
       }
     ]
   }
