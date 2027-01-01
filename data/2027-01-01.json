@@ -1,0 +1,447 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T12:14:54.490538+00:00",
+  "total_journals": 3,
+  "total_articles": 20,
+  "journals": {
+    "Microbiological Research": [
+      {
+        "title": "The phage-resistant live attenuated vaccine ΔToxins-manC of pathogenic Aeromonas veronii exhibits promising synergistic control effect with phage Avs-1 in crucian carp.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262993/",
+        "pub_date": null,
+        "authors": [
+          "Li C",
+          "Qi H",
+          "Fan R",
+          "Long X",
+          "Cai H",
+          "Wang J",
+          "He Y",
+          "Jang M",
+          "Hu S"
+        ],
+        "doi": "10.1016/j.micres.2026.128916",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262993",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Aeromonas veronii, a widely distributed pathogen with multiple hosts, has caused enormous economic losses in aquaculture. Live attenuated vaccines and bacteriophages are two eco-friendly prevention strategies with inherent synergistic effects: vaccines trigger host immune responses while phages lyse pathogenic bacteria in a targeted manner. However, conventional attenuated vaccine strains derived from wild A. veronii can also be lysed by homologous bacteriophages, which blocks the combined application of the two strategies. In this study, we constructed a five-gene deletion attenuated strain ΔToxins. Compared with the wild strain AV1212, ΔToxins exhibited consistent growth performance, complete loss of hemolytic activity, and significantly reduced cytotoxicity and virulence in crucian carp. Besides, phage Avs-1 showed identical proliferation efficiency in ΔToxins and AV1212, indicating that ΔToxins could serve as both a potential live attenuated vaccine and a safe host for phage production. In addition, we further generated a phage-resistant live attenuated vaccine ΔToxins-manC via additional manC gene deletion. Both intraperitoneal injection and immersion immunization with ΔToxins-manC significantly enhanced the activities of serum non-specific immune and antioxidant enzymes (ACP, AKP, CAT, SOD, GSH), and upregulated the expression of immune-related genes (IL-1β, IL-8, TNF-α, IgM, LZM, C3) in the liver, head kidney, spleen and intestine of crucian carp. ΔToxins-manC paired with Avs-1 achieved relative survival rates of 100% and 73.3% under two application modes, and alleviated pathological tissue lesions effectively. This study provides a novel gene-editing strategy for aquatic pathogenic bacteria AV1212 and offers a feasible synergistic prevention scheme against fish bacterial diseases."
+      },
+      {
+        "title": "Bifidobacterium infantis Z009 attenuates food allergy in mice via gut metabolite remodeling, an effect partially dependent on ldh.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262992/",
+        "pub_date": null,
+        "authors": [
+          "Wan X",
+          "Liu K",
+          "Yang Q",
+          "Zhang Z",
+          "Mo Z",
+          "Niu H",
+          "He J",
+          "Jiang Y",
+          "Chen J",
+          "Bai Y",
+          "Yang H",
+          "Liu W",
+          "Liu Z"
+        ],
+        "doi": "10.1016/j.micres.2026.128920",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262992",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Numerous cohort studies have demonstrated associations between gut microbiota and food allergy (FA), identifying gut microbiota as a promising therapeutic target for food-allergy amelioration. Notably, Bifidobacterium, among the earliest colonizers of the human gut, its absence may impair infant immune maturation and predispose individuals to persistent allergic disorders. Animal-model studies have consistently demonstrated that Bifidobacterium intervention mitigates food allergies, yet few studies validate such efficacy across multiple distinct experimental models within a single investigation. Furthermore, owing to the recalcitrance of Bifidobacterium to genetic manipulation, mechanistic evidence underlying its anti-allergic effects remains scarce. In this study, we performed high-throughput screening of 474 Bifidobacterium strains for in vitro IgE-inhibitory activity and evaluated candidate strains for probiotic properties and genetic transformability. We isolated Bifidobacterium infantis Z009, a genetically tractable probiotic strain with notable anti-allergic potential. In two food allergy mouse models, Z009 alleviated allergic manifestations by restoring intestinal barrier integrity and modulating immune homeostasis, and its major anti-allergic components resided in the bacterial culture supernatant. We further investigated its underlying mechanisms using genetic manipulation and multi-omics analyses. ldh gene knockout reduced supernatant concentrations of aromatic amino-acid derivatives and partially weakened the strain's anti-allergic capacity both in vitro and in vivo. Combining jejunal transcriptomics and fecal metabolomics, we identified four candidate functional metabolites and observed significant enrichment of Fc epsilon RI (FcεRI) signaling and lipoxygenase pathways, which suggests multiple potential anti-allergic modes of action. Collectively, this study delivers methodological guidance and mechanistic insights for investigating anti-allergic Bifidobacterium and underscores the strain-specific functionality of gut commensals."
+      },
+      {
+        "title": "The fungicide propineb exacerbates tomato bacterial wilt and weakens disease suppression by rhizosphere bacterial isolates.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262991/",
+        "pub_date": null,
+        "authors": [
+          "Li M",
+          "Wang N",
+          "Sun P",
+          "Ge J",
+          "Li Y",
+          "Feng F",
+          "Ma L",
+          "Chen J",
+          "Wei Z",
+          "Jousset A",
+          "Yu X"
+        ],
+        "doi": "10.1016/j.micres.2026.128912",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262991",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pesticides can perturb rhizosphere microbiomes, but whether such disturbances exacerbate non-target soil-borne diseases remains unclear. Here, we assessed nine commonly used pesticides for their effects on tomato bacterial wilt caused by Ralstonia solanacearum and investigated whether rhizosphere bacteria contribute to disease promotion by propineb. Of the nine pesticides, five reduced disease severity, two had no detectable effect, and propineb and chlorothalonil increased disease severity. Propineb increased rhizosphere pathogen density without significantly stimulating R. solanacearum growth in vitro. The results are consistent with a potential contribution of rhizosphere microorganisms to the disease-promoting effect of propineb. 16S rRNA sequencing revealed that propineb reduced bacterial diversity and altered community composition, with Pseudomonas and Flavobacterium significantly associated with untreated rhizospheres and Sphingomonas showing a similar but nonsignificant trend. Nine bacterial isolates from these genera exhibited antagonistic activity against R. solanacearum, whereas propineb inhibited their growth and weakened their suppression of pathogen density and wilt incidence. Together, these findings support a link between altered rhizosphere communities, weakened isolate-mediated protection, and increased bacterial wilt risk, highlighting the need to incorporate non-target microbiome effects into pesticide ecological risk assessment."
+      },
+      {
+        "title": "Effectors of phytopathogenic fungi and oomycetes: Mechanisms of biosynthesis, trafficking and disease management.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262988/",
+        "pub_date": null,
+        "authors": [
+          "Zhang G",
+          "Liu Z",
+          "Ma Z"
+        ],
+        "doi": "10.1016/j.micres.2026.128914",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262988",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "During infection of host plants, phytopathogenic fungi and oomycetes secrete diverse effectors, including proteins, toxins, and small RNAs, to manipulate plant physiology and immunity. These molecules suppress defense responses, reprogram host metabolism, and regulate cell death, thereby facilitating pathogen colonization and disease development. Effective effector function requires precise secretion and targeted delivery to their sites of action. Recent studies reveal that effector secretion occurs through multiple pathways: the conventional endoplasmic reticulum (ER)-Golgi route, which primarily mediates the export of signal peptide-containing effectors, and unconventional pathways, including autophagy-associated and exosome-mediated secretion. These multifaceted secretory processes are critical for pathogen virulence and represent promising targets for disease control. In this review, we summarize recent advances in understanding effector secretion mechanisms in pathogenic fungi and oomycetes, highlighting key processes such as vesicle trafficking, membrane fusion, cargo release, and host internalization. We also discuss how targeting these secretory pathways could inform innovative strategies for crop disease management. Elucidating the trafficking and regulation of effector secretion not only enhances our understanding of plant-pathogen interactions but also provides new avenues for developing durable and sustainable plant disease management strategies."
+      },
+      {
+        "title": "Multi-omics-guided microbial consortia for bioremediation of petroleum hydrocarbon-contaminated soils: Mechanisms, limitations, and field-scale translation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262990/",
+        "pub_date": null,
+        "authors": [
+          "S SR",
+          "Samiappan SC"
+        ],
+        "doi": "10.1016/j.micres.2026.128909",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262990",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Total petroleum hydrocarbons (TPH) are among the most persistent environmental contaminants and a major threat to soil, ecosystem, and human health. Traditional physical and chemical remediation techniques remove petroleum contamination but are expensive, energy-intensive, and do not restore soil ecological functions. Microbial bioremediation has therefore been recognized as a sustainable alternative due to the remarkable metabolic versatility of microorganisms and microbial consortia capable of degrading hydrocarbons. This review discusses microbial degradation mechanisms and functional enzymes, microbial interactions, and environmental factors that affect TPH degradation in soil at a systems level. Special attention is given to the alkane monooxygenases, the ring hydroxylating dioxygenases, and other metabolic pathways associated with the degradation of aliphatic and aromatic hydrocarbons. Recent developments in multi-omics technologies (metagenomics, metatranscriptomics, metaproteomics, and metabolomics) and their applications to understanding microbial community dynamics, functional gene expression, and metabolic networks in the context of in situ bioremediation are critically assessed. The review also covers major issues associated with field-scale application, such as low bioavailability of aged hydrocarbons, accumulation of toxic intermediates and constraints on scale-up from the lab to the field. Finally, emerging strategies include the design of microbial consortia based on omics data, machine-learning-based approaches, metagenome-assembled genomes (MAGs), clustered regularly interspaced short palindromic repeats (CRISPR) based microbial metabolic engineering, and nano-enabled bioremediation, which are highlighted as promising approaches in next-generation precision microbial bioremediation technology. In summary, this review brings together the latest developments in microbial ecology, functional enzymology, and multi-omics to provide a comprehensive framework for developing effective, eco-friendly, and practical TPH bioremediation strategies."
+      },
+      {
+        "title": "RNA m(1)A modification promotes HIV-1 replication by enhancing Gag expression and evading innate immune responses.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262989/",
+        "pub_date": null,
+        "authors": [
+          "Tao L",
+          "Cui F",
+          "Zhou J",
+          "Chen J",
+          "He J",
+          "Zhang Q",
+          "Feng Y",
+          "Zhang G",
+          "Wang X",
+          "Chen Z"
+        ],
+        "doi": "10.1016/j.micres.2026.128911",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43262989",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Epitranscriptomic modifications on RNA, particularly adenine methylation, are now appreciated for their ability to regulate both cellular and viral RNA function. However, the role of N1-methyladenosine (m1A) in viral replication remains elusive. Here, our findings reveal that m1A modification of human immunodeficiency virus type 1 (HIV-1) RNA promotes viral replication by enhancing Gag expression and evading innate immune responses. Mechanistically, m1A methylation at A1291 within the HIV-1 Gag gene regulates viral RNA stability and translation via binding with YTHDF1. Furthermore, m1A modification functions as a molecular signature to evade innate immunity by impairing the viral sensing mediated by retinoic acid-inducible gene-I (RIG-I) and weakening the antiviral responses dependent on type I interferon (IFN-I). Targeting m1A via the methyltransferase inhibitor thiram or by using the dm1ACRISPR system markedly suppresses HIV-1 replication. Our findings unveil an essential function for m1A in promoting HIV-1 replication by coordinated regulation of viral RNA and suppression of antiviral immunity, offering novel avenues for drug development targeting epitranscriptomic pathways in viral infections."
+      }
+    ],
+    "Water Research": [
+      {
+        "title": "Making waves: From complexity dimensions to Water Systems Integration.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262928/",
+        "pub_date": null,
+        "authors": [
+          "Manny L",
+          "Boskovic S",
+          "Dobson B",
+          "Liu L",
+          "Maes-Prior R",
+          "Muhandes S",
+          "Peng F",
+          "Puchol-Salort P",
+          "Rico-Carranza E",
+          "Srivastava S",
+          "Tang J",
+          "Zhang Z",
+          "Zong W",
+          "Mijic A"
+        ],
+        "doi": "10.1016/j.watres.2026.127634",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262928",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Integration is an important principle for addressing complex water challenges, where outcomes emerge from interactions among natural, engineered and human processes. As human actions have become intrinsic to water system dynamics, these interactions have become increasingly difficult to understand, model and manage. In this paper, we propose Water Systems Integration (WSI) as a conceptual framework for examining alignment across three interconnected domains: the terrestrial water system, modelling and management. WSI shifts attention from integration within individual domains to the interfaces between them, asking whether the way a water system is understood, represented and managed is sufficiently aligned for the problem at hand. To examine potential sources of misalignment, we introduce six complexity dimensions: scale and context, components and processes, boundaries, interventions, evolving systems and uncertainty. These dimensions are used to formulate guiding questions for analysing alignment across WSI interfaces and identifying where integration efforts may be most needed. We illustrate their value through an example of wastewater reuse, where interactions among wastewater treatment, reuse, abstraction, river flow and downstream water quality can quickly become difficult to anticipate. The example shows that purposeful integration is not about building the most comprehensive model, but about identifying what needs to be integrated, why it matters and whether the resulting evidence is adequate for the decision at hand. We conclude by identifying open questions for advancing WSI, including how to improve system understanding, develop novel integrated modelling approaches and build trust in model outcomes, which we hope will inspire future WSI research and implementation."
+      },
+      {
+        "title": "Stage-specific regulation of porewater cadmium and arsenic in rice paddies using Fe-biochar microcapsules and alternate wetting and drying.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262924/",
+        "pub_date": null,
+        "authors": [
+          "Yang Z",
+          "Liu S",
+          "Deng W",
+          "Li Y",
+          "Yang H",
+          "Yang J",
+          "Yang D",
+          "Zhou Y",
+          "Liao X"
+        ],
+        "doi": "10.1016/j.watres.2026.127638",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262924",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Controlling cadmium (Cd) and arsenic (As) in paddy systems is challenging because water-regime changes that suppress Cd mobility can enhance As release through reductive Fe transformation. We investigated a paddy soil-rhizosphere system amended with Fe-biochar microcapsules and stage-specific water management. Soil pH, redox potential (Eh), root iron plaque, and rice metal transport were monitored, together with porewater Fe, Cd, and As. Two high-risk periods were identified, corresponding to intensified uptake during weeks 10-11 and reproductive translocation at week 15. Cd transport followed a pH-porewater Cd-root uptake pathway, whereas As transport was more strongly associated with Eh-sensitive Fe cycling and plaque-associated As. Field-derived early-warning values of pH 6.4 for Cd transport and Eh -40 mV for As transport were identified. Although microencapsulation reduced batch As(III) removal from 58.16% for Fe-biochar to 22.53%, combining microcapsules with short-term alternate wetting and drying (AWD) during early grain filling reduced grain inorganic As from 0.335 to 0.230 mg/kg, whereas grain Cd was not significantly lower than in the Control; uncoated Fe-BC produced the lowest grain Cd. The field response was consistent with temporal coupling between microcapsule-associated pH buffering and water-driven redox regulation. These findings demonstrate that synchronizing the amendment function with stage-specific water management can mitigate the Cd-As trade-off in rice paddies, although the warning points require validation across soils and growing seasons."
+      },
+      {
+        "title": "Making waves: Improving agricultural pesticide pressure diagnosis under the EU Water Framework Directive.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262920/",
+        "pub_date": null,
+        "authors": [
+          "Agyekum MK",
+          "Brauns M",
+          "Busch W",
+          "Weitere M",
+          "Schulz R",
+          "Kumar R"
+        ],
+        "doi": "10.1016/j.watres.2026.127636",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262920",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pesticide pressures can constrain ecological recovery in European agricultural catchments but remain under-characterised in routine Water Framework Directive (WFD) monitoring. Although Directive (EU) 2026/805 expands pollutant coverage and enables effect-based monitoring and passive sampling, operational challenges still limit the diagnosis of episodic and mixture-driven pesticide exposures. Evidence from European reporting and targeted monitoring campaigns indicates that these limitations create a diagnostic asymmetry within WFD practice, whereby pesticide contributions to ecological impairment are less consistently resolved than those of nutrients and hydromorphological alteration. We propose risk-triggered diagnostic escalation in high-risk agricultural catchments: explicit screening triggers initiate a tiered combination of event-based, passive and effect-based monitoring, interpreted through an evidence hierarchy that separates detection, risk and contribution to impairment. Linked to multi-stressor assessment, management decisions and cross-sector and transboundary coordination, this approach can strengthen WFD implementation beyond 2027."
+      },
+      {
+        "title": "A structured knowledge base for pollutant degradation in HO(•)-involved advanced oxidation processes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262925/",
+        "pub_date": null,
+        "authors": [
+          "Liu Z",
+          "Zhang K",
+          "Lin C",
+          "Zhang H"
+        ],
+        "doi": "10.1016/j.watres.2026.127625",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262925",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Elucidating the degradation pathways of organic pollutants is central to understanding their environmental fate in water/wastewater treatment and diverse aquatic environments. However, systematic integration of this knowledge is impeded by fragmented literature, time-consuming manual extraction from image data, and limited computational reuse of transformation patterns-the structural change patterns linking degradation reactants to products. This study addresses these challenges through a new data-driven pipeline. Focusing on hydroxyl radical-involved advanced oxidation processes (AOPs), we curated 1,313 degradation schemes from 966 publications. By applying atom-to-atom mapping (AAM) and reaction template extraction, we transformed unstructured pathway diagrams into searchable, analyzable, and transferable patterns, while addressing the unique challenges of applying AAM in the environmental field. The resulting machine-readable database comprises 6,600 reactions and 2,350 reaction templates, one of the most comprehensive resources for chemical degradation pathways to date. Template-based meta-analysis revealed long-tailed template frequencies, dominant degradation patterns, reaction site-specific product distributions, and system-dependent differences in transformation patterns, demonstrating that reaction templates enable rapid statistical analysis and quantitative characterization of transformation patterns. Finally, a template-based predictive framework achieved Top-5 and Top-10 prediction accuracies of 59.7% and 70.9%, respectively. The pipeline establishes the first scalable framework for transforming degradation pathways from static literature records into reusable computational assets, enabling systematic integration, reuse, and quantitative analysis of chemical degradation knowledge and paving the way for next-generation models for predicting transformation products."
+      },
+      {
+        "title": "Amorphous Zn-aminoimidazolate coordination polymer assembled through ZIF chemistry for selective recovery of heavy rare earth elements.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262922/",
+        "pub_date": null,
+        "authors": [
+          "Wu R",
+          "Li Y",
+          "Ma X",
+          "Wang Z",
+          "Shen D",
+          "Lama C",
+          "Zhou D"
+        ],
+        "doi": "10.1016/j.watres.2026.127628",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262922",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The growing demand for heavy rare earth elements (HREEs) has intensified interest in their recovery from secondary resources. However, selective HREEs separation from complex aqueous streams remains challenging because lanthanides have similar coordination chemistry and are accompanied by abundant interfering ions. Here, we report an amorphous Zn-aminoimidazolate coordination polymer (aZAI-CP) assembled through ZIF-like chemistry for selective HREEs recovery. Synchrotron-based structural analysis and density functional theory (DFT) calculations show that Zn2+ adopts a tetrahedral ZnN4 coordination environment, indicating a ZIF-like short-range structure within the amorphous matrix. aZAI-CP exhibited distribution coefficients (Kd) for REEs that were 3-4 orders of magnitude higher than those for interfering ions. Meanwhile, aZAI-CP consistently exhibited preferential adsorption of HREEs over LREEs, with an apparent Dy/Nd separation factor of up to 25.27. The maximum adsorption capacities for Dy3+ reached 447.97 mg·g-1. Spectroscopic characterization and DFT calculations confirmed that HREE selectivity arises from synergistic direct REE-N coordination and hydration-assisted hydrogen bonding. In particular, the amino N sites not only participate in REE binding but also further amplify the intrinsic binding differences between HREEs and LREEs, thereby promoting pronounced selective separation under competitive conditions. aZAI-CP also maintained selective HREEs capture in mining wastewater, REE tailing leachate, and fixed bed breakthrough experiments, highlighting its potential for practical HREEs separation and recovery."
+      },
+      {
+        "title": "Coupled modelling of ozone micro/nanobubble generation and enhanced mass transfer for efficient pollutant oxidation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262927/",
+        "pub_date": null,
+        "authors": [
+          "Wang C",
+          "Zhang Y",
+          "Li B",
+          "Zhang C",
+          "Wang C",
+          "Hou P",
+          "Djellabi R",
+          "Wang J"
+        ],
+        "doi": "10.1016/j.watres.2026.127623",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262927",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The employment of ozone oxidation for wastewater remediation is often limited by the interplay between gas-liquid mass transfer and reaction kinetics. In this work, a coupled numerical framework integrating bubble generation, population balance, ozone mass transfer, and pollutant oxidation was developed to investigate the multiscale behavior of ozone bubbles in a continuous flow reactor. Force balance analysis showed that surface tension governs nanobubble detachment, whereas liquid-phase cross flow shear can overcome interfacial pinning and promote bubble detachment. A dimensionless correlation for bubble departure diameter was subsequently developed to bridge bubble-scale generation with reactor-scale mass transfer and reaction. The model predicted that a 300 nm-pore membrane generated bubbles with a high volumetric mass transfer coefficient. However, rapid ozone dissolution caused localized ozone accumulation and enhanced •OH scavenging, resulting in only 28.5% formate (FA) removal under low liquid-flow conditions. In contrast, bubbles generated using a 3 μm-pore membrane exhibited a more favorable ozone release profile, maintaining a sustained •OH concentration and achieving 95.1% FA removal. These results demonstrate that maximizing ozone mass transfer does not necessarily maximize pollutant removal and that an appropriate balance between bubble size, mass transfer, and reaction kinetics is critical for efficient ozonation. The proposed coupled modelling framework provides a mechanistic basis for optimizing bubble generation and gas-liquid mass transfer in ozone-based wastewater treatment."
+      },
+      {
+        "title": "Non-antibiotic contaminants modulate conjugative transfer of antibiotic resistance plasmids in aquatic environments: a critical review.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262926/",
+        "pub_date": null,
+        "authors": [
+          "Fang X",
+          "Zeng Z",
+          "Rong L",
+          "Wu L",
+          "Mo Y",
+          "Zhou Q",
+          "Chen H",
+          "Zou X",
+          "Luo X"
+        ],
+        "doi": "10.1016/j.watres.2026.127621",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262926",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Antimicrobial resistance poses a major threat to human health, and plasmid conjugation is a principal route by which antibiotic resistance genes (ARGs) spread in aquatic environments. Non-antibiotic contaminants (NACs) are ubiquitous in the environment and can alter plasmid transfer at environmentally relevant concentrations, yet their effects have not been systematically resolved. Here we synthesize nearly 15 years of research (2011-2026) and classify NAC effects into five patterns: no detectable effect, monotonic promotion, monotonic inhibition, biphasic response, and mixed responses, with effects largely dependent on chemical structure, environmental factors, and biological factors. Among 132 verified records, NAC-induced promotion effects range from 1.2-fold to 200-fold. Most records (126) normalize the conjugative transfer endpoint as the ratio of transconjugants to recipients (T/R), with a median maximum enhancement of 7.0-fold per record. Promotion concentrations span eight orders of magnitude, from 0.4 μg/L to 40 g/L. Based on the environmental concentrations of NACs and the promotion window, we develop the first risk assessment framework for NAC-promoted conjugative transfer and rank the risks of commonly detected NACs. Mechanistically, single-NAC exposure converges on oxidative stress, membrane perturbation, SOS signaling, and altered conjugation-gene expression, with interfacial, energy, quorum-sensing, and pheromone-like routes acting in parallel. Combined exposure, in contrast, may affect conjugative transfer through carrier-mediated adsorption and enrichment, co-transport and altered bioavailability, and interactions among multiple stressors, while also influencing the persistence of antibiotic resistance via co-selection. Integrating these findings, we propose several key questions that urgently need to be addressed in this field. This review provides an important theoretical basis for systematically understanding the risks of NACs to resistance plasmid conjugative transfer and for adopting scientific control strategies."
+      },
+      {
+        "title": "Data leakage and validation boundaries in machine learning for water pollutant removal: A critical review.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262929/",
+        "pub_date": null,
+        "authors": [
+          "Phu H",
+          "Thanh PN",
+          "Tran NN",
+          "Thi HP"
+        ],
+        "doi": "10.1016/j.watres.2026.127574",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262929",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Machine learning (ML) models can predict water pollutant removal and assist treatment design, but their practical value depends on the information available at prediction time and on whether evaluation matches the intended application. This critical review appraises selected modeling cases across adsorption, oxidation, electrochemical treatment, membrane separation, and biological systems. Datasets in water treatment often contain related measurements from the same material batch, adsorption isotherm, reactor run, or study. Random observation-level splits test interpolation within that familiar setting, while assessing transfer to unseen materials, contaminants, water matrices, or operating conditions calls for evaluation in those settings. Data leakage arises when preprocessing or model selection uses information reserved for evaluation or beyond what is available when a prediction is made. In selected comparisons using the same dataset, withholding entire studies or chemical structures reduced test performance relative to random splits, and some models performed worse than a mean-based prediction. Changes in the composition of the training and test data may also have contributed to these differences. The modeled response is equally central, because adsorption capacity, contaminant degradation, membrane rejection, and effluent quality describe different treatment outcomes. Feature attribution depends on data structure and task framing and can suggest hypotheses for experimental testing, while mechanistic interpretation requires independent evidence. Model-guided optimization also requires checking energy demand, residual products, and operating constraints alongside removal. To separate these demands, we propose a claim-to-evidence framework that links prediction, transfer, mechanistic interpretation, and treatment decisions to the evaluation and confirmation standards each claim requires."
+      },
+      {
+        "title": "Reassessing the microplastic vector effect: Temperature-dependent toxicokinetic evidence suggests potential overestimation in passive ingesters and higher-trophic-level organisms.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262919/",
+        "pub_date": null,
+        "authors": [
+          "Zhang L",
+          "Lu G",
+          "Zhang P",
+          "Ling X",
+          "Jiang R",
+          "Gao S",
+          "Cao Y"
+        ],
+        "doi": "10.1016/j.watres.2026.127613",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262919",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Microplastics (MPs) can vector organic pollutants, but their net effect on bioaccumulation is debated as pathway contributions remain unquantified. We constructed a three-level aquatic food chain composed of Chironomus riparius larvae, Macrobrachium nipponense, and Lepomis macrochirus, and conducted multi-pathway exposure experiments under a temperature gradient (15-30 °C) to develop a toxicokinetic (TK) model that separates aqueous, dietary, and MP-vector contributions. For the active MP-ingesters (shrimp), MP uptake was efficient and saturable, independent of ambient MP concentration, enabling definition of an uptake threshold (ITMPs) and a vector effect threshold (VTMPs). The model predicts that low MP concentrations can enhance pollutant bioaccumulation, whereas high concentrations can suppress it. For the passive MP-ingesters (fish), MP uptake was inefficient and concentration-dependent, and the vector effect was further diluted by body mass. TK model derivation indicates that equilibrium gut MP accumulation exceeding 10.69 items/g can serve as a screening threshold for significant MP-vector-mediated bioaccumulation. Temperature exerted a stronger influence than MP concentration on modeled aqueous and MP-vector bioaccumulation. This study provides a TK model as a mechanistic tool for assessing the risks of MP-associated pollutants. Risk assessments should prioritize temperature, MP ingestion mode and predator body mass, focusing on aqueous and dietary routes rather than overemphasizing MP‑vector effect. Synopsis: A multi-pathway TK model highlights temperature dependence and suggests potential overestimation of MP-vector contributions in passive ingesters and higher-trophic-level organisms."
+      },
+      {
+        "title": "Warming drives nonlinear sediment phosphorus release under hypoxia, with amplification by bioturbation.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262923/",
+        "pub_date": null,
+        "authors": [
+          "Gao J",
+          "Luo D",
+          "Chen Z",
+          "Liang Z",
+          "Wang Z",
+          "Geng J",
+          "Han L",
+          "Yao J"
+        ],
+        "doi": "10.1016/j.watres.2026.127607",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262923",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Persistent internal phosphorus (P) release impedes the restoration of eutrophic waters. This release is exacerbated by warming, particularly under the hypoxic conditions common in these waters. Hypoxia-tolerant sediment-dwelling macroinvertebrates, such as the oligochaete Branchiura sowerbyi, strongly regulate P cycling, yet how they interact with warming remains unclear. Herein, we conducted a microcosm experiment with reconstructed sediments incubated at three constant temperatures (10, 20 and 30 °C) under hypoxia with and without B. sowerbyi. Warming was associated with a shift in labile P distribution from deeper sediments toward interfacial replenishment, suggesting enhanced P supply to the overlying water, with the overlying-water PO43--P concentration 1.69 times higher during the 10-20 °C interval than during the 20-30 °C interval. This nonlinearity arose from the preferential depletion of bicarbonate-dithionite-extractable P (BD-P) fraction during the 10-20 °C interval, with BD-P depletion accounted for >85% of mobile P loss. Organic P (Org-P) depletion accounted for < 10% but may have contributed to labile P replenishment. Both pathways were mediated by Fe-S-P coupling and enhanced Org-P mineralization, as evidenced suggested by the enrichment of sulfate-reduction-associated Thermodesulfobacteriota and increased phoD abundance. Superimposed on this warming-driven response, the bioturbation amplified P release only during the early stage at 20 and 30 °C and redistributed mobilized P to deeper sediments. These results suggest that internal P control should simultaneously address the warming-driven rapid release and the early-stage bioturbation amplification, providing a reference for stage-specific control of internal P loading under contrasting seasonal thermal conditions and potentially warmer conditions."
+      },
+      {
+        "title": "Anaerobic treatment of pesticide-containing wastewater: functional boundary, risk control, and process integration.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262921/",
+        "pub_date": null,
+        "authors": [
+          "Wang Y",
+          "Jiang L",
+          "Hu D",
+          "Chen Z",
+          "Wang Z",
+          "Zhang P"
+        ],
+        "doi": "10.1016/j.watres.2026.127597",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43262921",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Pesticide wastewater remains difficult to treat because of its high organic strength, variable composition, low biodegradability, toxic parent compounds and persistent transformation products. Although anaerobic processes are attractive for high-strength wastewater owing to low sludge yield and energy recovery potential, their functional boundary in pesticide wastewater treatment remains unclear. This review develops a boundary-oriented framework that evaluates anaerobic treatment according to three principal functions: bulk organic load reduction, carbon conversion and methane recovery, and partial pesticide transformation. These functions are supported by biomass retention, sludge physiological activity, microbial acclimation, and electron flow regulation. Pesticide use pressure, environmental occurrence, receptor-based toxicity thresholds, and engineering cases are first linked to explain the need for risk-oriented evaluation. Evidence from single anaerobic reactors shows that bulk removal indicators alone cannot demonstrate pesticide mineralization or risk reduction; carbon conversion, methane recovery, process stability, sludge physiological status, transformation evidence, pollutant fate, and residual toxicity should be jointly assessed. Anaerobic treatability is further interpreted according to representative structural features and transformation pathways, while distinguishing direct pesticide evidence from mechanistic insights derived from structural analogues. Microbial self-regulation and electron flow reconstruction are discussed as internal constraints on sustained transformation and methanogenesis under pesticide stress. Coupled systems are then evaluated as functional compensation strategies, including downstream oxidation, oxidative pretreatment, membrane coupling, and electron supply enhancement. Finally, future directions are proposed around reactor reconstruction, closed loop control, agentic decision support, and integrated process design. This review supports safer, more resource efficient, and functionally coordinated treatment trains for complex pesticide wastewater."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Physics-guided deep learning reveals overestimation of future soil drying.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263744/",
+        "pub_date": null,
+        "authors": [
+          "Zhang Q",
+          "Zhang Y",
+          "Ying J",
+          "Liu W",
+          "Miao C",
+          "Huang Y",
+          "Ma Y",
+          "Xu D",
+          "Sun Y",
+          "Xiang Y",
+          "Yu L",
+          "Chen D",
+          "Huang X"
+        ],
+        "doi": "10.1016/j.scib.2026.12.035",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263744",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Electroweak baryogenesis from collapsing domain walls.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263743/",
+        "pub_date": null,
+        "authors": [
+          "Bai Y",
+          "Lyu KF",
+          "Zhao Y"
+        ],
+        "doi": "10.1016/j.scib.2026.12.022",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263743",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "We propose a novel mechanism for electroweak baryogenesis. Collapsing axion-like domain walls play the dynamical role normally served by bubble walls in conventional electroweak baryogenesis, without requiring a strong first-order electroweak phase transition. The axion-like particle coupling to the Higgs mass term allows domain walls to separate regions with distinct electroweak phases, while the electroweak crossover induces a potential-energy bias that triggers their collapse. The directed wall motion, through the axion-like particle coupling to the electroweak topological term, acts as an effective baryon chemical potential and generates an asymmetry via electroweak sphaleron processes. We show that the observed baryon asymmetry can be obtained from either late-time entropy injection or sphaleron suppression in a weakly broken electroweak domain. The wall collapse also produces a stochastic gravitational-wave background with features distinct from standard electroweak-scale first-order-transition spectra."
+      },
+      {
+        "title": "A self-adaptive molecular-bridging cathode binder with mediated catalysis and enhanced Li(+) transport enabling solid-state Li-S batteries.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43263745/",
+        "pub_date": null,
+        "authors": [
+          "Zhang Y",
+          "Wang W",
+          "Ye M",
+          "Ding C",
+          "Jia Z",
+          "Wang G",
+          "Li C"
+        ],
+        "doi": "10.1016/j.scib.2026.12.007",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43263745",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Solid-state lithium-sulfur batteries (SSLSBs) have attracted considerable attention due to their high specific energy and intrinsic safety. However, the sluggish solid-phase conversion of sulfur species and persistent interfacial contact failure severely limit their rate performance and cycling stability. Herein, we propose a strategy for constructing a bidirectional-bridging self-adaptive cathodic interphase with mediated catalysis and enhanced Li+ transport based on a molecular-bridging binder (LAQS-B). The LAQS-B integrates the multifunctional groups of anthraquinone, lithium sulfonate, and epoxy onto the backbone of styrene-acrylic rubber, which forms a precursor of the bidirectional-bridging interphase in the sulfur cathode. Furthermore, with epoxy anchoring sites, a polyether electrolyte (PFDO) is in-situ grafted, establishing an \"active material-binder interphase-polymer electrolyte\" bridging architecture (LAQS-B-PFDO). By virtue of anthraquinone-mediated catalysis, enhanced Li+ transport by sulfonate groups and anchored polyether chains, the solid-phase reaction kinetics of sulfur species are synergistically accelerated. By anchoring PFDO onto an elastic rubber skeleton, the interphase dynamically adapts to the volume changes of cathode. The assembled SSLSB exhibits a low redox overpotential (174 mV), excellent rate performance, and long-term cycling stability (77.7% capacity retention after 800 cycles at 1 C). This work provides a novel approach for tackling the interfacial challenges of sulfur cathodes in SSLSBs."
+      }
+    ]
+  }
+}

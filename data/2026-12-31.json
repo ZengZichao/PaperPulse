@@ -1,24 +1,84 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T21:44:51.195498+00:00",
-  "total_journals": 12,
-  "total_articles": 52,
+  "generated_at": "2027-01-01T12:14:54.487799+00:00",
+  "total_journals": 17,
+  "total_articles": 100,
   "journals": {
-    "The Innovation": [
+    "Environmental Science & Technology": [
       {
-        "title": "A superhydrophobic cement-based building coating with large-scalable passive radiative cooling",
-        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00480-7?rss=yes",
+        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
         "pub_date": "2026-12-31",
         "authors": [
-          "Xiang Zhao, Huai-Bin Yang, Bin Zhao, Hua Tu, Zi-Meng Han, Yu-Xiang Zhao, Xiao-Qing Zheng, Gang Pei, Qing-Fang Guan, Shu-Hong Yu"
+          "Ye J",
+          "Wu T",
+          "Chen W",
+          "Zhang H",
+          "Li J",
+          "Weng S",
+          "Zhu M",
+          "Lin Z",
+          "Li X",
+          "Yuan X",
+          "Hong X",
+          "Zheng J",
+          "Huang Z",
+          "Tang J"
         ],
-        "doi": null,
-        "journal": "The Innovation",
-        "source": "rss",
-        "pmid": null,
+        "doi": "10.1021/acs.est.6c10278",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43259385",
         "translation": null,
-        "article_type": null,
-        "abstract": "Passive daytime radiative cooling materials can reduce the increasing energy demand and carbon footprint for building cooling based on solar reflection and thermal radiation through the atmospheric infrared transparency window to the cold universe. However, when considering the availability of radiative cooling materials in buildings, significant challenges remain in sufficiently versatile fabrication, cost-effectiveness, and environmental stability. Here, we developed a new lightweight and superhydrophobic cement-based coating with high thermal emissivity (∼0.97) and high solar reflectance (>0.91) by creating a rough surface using randomly dispersed glass bubbles to increase the carbonation of hydration products due to expanded exposure to external carbon dioxide, enabling superior cooling performance."
+        "article_type": "Journal Article",
+        "abstract": "Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice."
+      },
+      {
+        "title": "Product Context Reframes Aquatic Toxicity and Structural Alerts of Pesticides.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262606/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Wang Q",
+          "Zhang Y",
+          "Chen L",
+          "Mu H",
+          "Zhou H",
+          "Wu X",
+          "Li S",
+          "Bu Y",
+          "Wu B"
+        ],
+        "doi": "10.1021/acs.est.6c09009",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43262606",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Differences in toxicity between pesticide formulations and their active ingredients complicate product-level hazard assessment. However, proprietary formulation compositions limit systematic investigation. To address this gap, we used acute toxicity data for Raphidocelis subcapitata, Daphnia magna, and Danio rerio to develop Toxicity Prediction and Structural Alert Identification (TPSAI), an interpretable machine-learning framework with complementary pathways for active ingredients and formulated products. The formulated-product pathway incorporates formulation type and active-ingredient concentration. 5-Fold cross-validation under record-level random splitting yielded mean test R2 values of 0.576-0.714. In matched prediction scenarios, predicted E(L)C50 values for formulations and their active ingredients differed by more than 3.16-fold in 70.4% of the 734 observed species-specific active ingredient-formulation combinations. Under recorded product conditions, residual uncertainty left the contrast direction unresolved for 295 of 297 records within both models' applicability domains. For interpolation-supported pesticide products registered in China, all point predictions were classified as moderately or highly toxic, and every residual-based interval crossed at least one hazard-category boundary. The analysis identified 562 distinct structural alerts (SAs) across 750 species-SA records. Of 2520 comparisons between formulation types and SAs, 15 met the core criteria. The TPSAI therefore supports product-context aquatic toxicity screening within its applicability domain and identifies structural hypotheses for experimental evaluation."
+      },
+      {
+        "title": "In-Stream Fate of Contaminants of Global Concern: Understanding the Role of Photolysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43262387/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lee D",
+          "Runkel RL",
+          "Alyami I",
+          "Zimila HE",
+          "Quanrud DM",
+          "Arnold RG",
+          "Paretti NV",
+          "Cederberg JR",
+          "Martínez V",
+          "Sáez AE"
+        ],
+        "doi": "10.1021/acs.est.6c13447",
+        "journal": "Environmental Science & Technology",
+        "source": "pubmed",
+        "pmid": "43262387",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Effluent-receiving streams can act as both conduits for anthropogenic contaminants of global concern (CGCs) and environmental buffers that attenuate a subset of these contaminants. This study investigated the fate of CGCs during river transport and the effects of discharge fluctuations on their concentrations in an effluent-dependent stream, employing a Lagrangian sampling scheme. Photolysis, a key natural attenuation process in environmental buffers, was assessed via paired field and laboratory experiments to quantify its contribution to in-stream CGC attenuation and identify the underlying mechanisms. Benzotriazole and sucralose were discharged at high median concentrations (>8600 ng L-1) and remained persistent during river transport, highlighting their potential as wastewater and hydraulic dilution tracers. Hydrochlorothiazide was detected at high concentrations (1200-10 000 ng L-1) but was effectively attenuated via direct photolysis, suggesting that it may serve as an in-stream benchmark indicator for photolysis-driven attenuation. Both rooftop experiments and predictive kinetic modeling confirmed the predominance of direct photolysis in the in-stream hydrochlorothiazide attenuation. Direct and indirect (via 3CDOM*) photolysis also contributed to the in-stream attenuation of ibuprofen and trimethoprim, respectively. Reliable model predictions required time-resolved sunlight irradiance and reach-specific water depth."
       }
     ],
     "Cell Genomics": [
@@ -36,6 +96,23 @@
         "translation": null,
         "article_type": null,
         "abstract": "Alba et al. scanned 1,426 viral proteomes and found an enrichment of stress and inflammation kinase motifs, especially at surface-exposed sites under positive selection. MAP kinase inhibition reduced Sindbis virus protein phosphorylation, and mutating these sites impaired replication, reframing viruses as biosensors of host signaling to tune replication."
+      }
+    ],
+    "The Innovation": [
+      {
+        "title": "A superhydrophobic cement-based building coating with large-scalable passive radiative cooling",
+        "link": "https://www.cell.com/the-innovation/fulltext/S2666-6758(26)00480-7?rss=yes",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Xiang Zhao, Huai-Bin Yang, Bin Zhao, Hua Tu, Zi-Meng Han, Yu-Xiang Zhao, Xiao-Qing Zheng, Gang Pei, Qing-Fang Guan, Shu-Hong Yu"
+        ],
+        "doi": null,
+        "journal": "The Innovation",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Passive daytime radiative cooling materials can reduce the increasing energy demand and carbon footprint for building cooling based on solar reflection and thermal radiation through the atmospheric infrared transparency window to the cold universe. However, when considering the availability of radiative cooling materials in buildings, significant challenges remain in sufficiently versatile fabrication, cost-effectiveness, and environmental stability. Here, we developed a new lightweight and superhydrophobic cement-based coating with high thermal emissivity (∼0.97) and high solar reflectance (>0.91) by creating a rough surface using randomly dispersed glass bubbles to increase the carbonation of hydration products due to expanded exposure to external carbon dioxide, enabling superior cooling performance."
       }
     ],
     "Current Biology": [
@@ -85,221 +162,124 @@
         "abstract": "Wu et al. identify LIN-15B as a sensor of leaked mitochondrial DNA that activates a protective mitochondria-to-nucleus response in C. elegans. This pathway is activated during aging and is required for normal lifespan, revealing a function of leaked mtDNA as a pro-longevity signal."
       }
     ],
-    "Science Bulletin": [
+    "mLife": [
       {
-        "title": "Spatial immunoregulation via cell-state programming and direct architectural intervention.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259052/",
-        "pub_date": null,
+        "title": "Identification and characterization of a novel dual‐function N‐acetylglucosamine‐catabolizing enzyme from a marine Planctomycetota species",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70115?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Guo Y",
-          "Shi J",
-          "Hu P"
+          "Junkai Huang, Yang Liu, Xin Dai, Jie Lv, Li Tan, Wenqian Li, Li Huang"
         ],
-        "doi": "10.1016/j.scib.2026.12.052",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259052",
+        "doi": "10.1002/mlf2.70115",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Research Article",
+        "abstract": "mLife, Volume 5, Issue 6, Page 717-731, December 2026."
       },
       {
-        "title": "A new medical-inspired framework for ecosystem health diagnosis.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259057/",
-        "pub_date": null,
+        "title": "A “Valley‐and‐Peak” chromosome architecture provides insights into the dual adaptive strategies in Vibrio",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70116?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Dong J",
-          "Fang L",
-          "Hou P",
-          "Zhang X",
-          "Ren S",
-          "Ning J",
-          "Li Z",
-          "Wang Q"
+          "Yulin Zhang, Derui Song, Xiaolei Wang, Jiwen Liu, Fabiano L. Thompson, Xiao‐Hua Zhang"
         ],
-        "doi": "10.1016/j.scib.2026.12.041",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259057",
+        "doi": "10.1002/mlf2.70116",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Research Article",
+        "abstract": "mLife, Volume 5, Issue 6, Page 732-746, December 2026."
       },
       {
-        "title": "A small-molecule lycorine derivative reveals Na(+)/K(+)-ATPase α3 as an anti-obesity target.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259051/",
-        "pub_date": null,
+        "title": "Hemin‐aerobic enrichment culturing of marine sediments reveals bacterial community succession and recovery of difficult‐to‐culture bacteria",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70128?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Zhang H",
-          "Zhou Y",
-          "Chen D",
-          "Zhang Y",
-          "Jin F",
-          "Wang S",
-          "Chen Z",
-          "Li C",
-          "Chang B",
-          "Zeng R",
-          "Li J",
-          "Song X",
-          "Chen Y",
-          "Hao X",
-          "Li L"
+          "Yuqi Ye, Mengqi Ye, Dechen Lu, Zhenxing Xu, Qiyun Liang, Zongjun Du"
         ],
-        "doi": "10.1016/j.scib.2026.12.036",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259051",
+        "doi": "10.1002/mlf2.70128",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Research Article",
+        "abstract": "mLife, Volume 5, Issue 6, Page 764-779, December 2026."
       },
       {
-        "title": "Integrative microbiome-metabolome analysis identifies a Phocaeicola-MTA link associated with mitochondrial injury in heart failure.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259055/",
-        "pub_date": null,
+        "title": "Epitranscriptomic profiling of NAD+‐capped RNAs in the oomycete pathogen Phytophthora infestans",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70111?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Gao S",
-          "Yang M",
-          "Sun X",
-          "Lu Y",
-          "Qian Y",
-          "Wang H",
-          "Chen T",
-          "Yang Z",
-          "Du Z",
-          "Ouyang Y",
-          "Weng H",
-          "Yu B",
-          "Wang Y",
-          "Li C",
-          "Wang W"
+          "Liyuan Wang, You Wu, Pengfei Xu, Xiang Yu, Yingnan Hou"
         ],
-        "doi": "10.1016/j.scib.2026.12.025",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259055",
+        "doi": "10.1002/mlf2.70111",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Correspondence",
+        "abstract": "mLife, Volume 5, Issue 6, Page 797-801, December 2026."
       },
       {
-        "title": "When dust reaches the unprepared: forecasting extremes in a warming climate.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259054/",
-        "pub_date": null,
+        "title": "Diel dynamics of pentadecane in Prochlorococcus are coupled to the cell cycle and redirected to extracellular pools by cyanophage infection",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70120?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Huang J"
+          "Xiaokun Liu, Sirui Liu, Rongbiao Tong, Qinglu Zeng"
         ],
-        "doi": "10.1016/j.scib.2026.12.026",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259054",
+        "doi": "10.1002/mlf2.70120",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Correspondence",
+        "abstract": "mLife, Volume 5, Issue 6, Page 792-796, December 2026."
       },
       {
-        "title": "Organic Lewis acidic molten salt etching enables in situ synthesis of sulfide-decorated MXenes for stable electromagnetic shielding.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259056/",
-        "pub_date": null,
+        "title": "Sinefungin biosynthesis featuring B12‐dependent C‐adenosylation and cryptic phosphorylation steps",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70126?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Jiang Z",
-          "Yu X",
-          "Wang F",
-          "Tian F",
-          "Tan Y",
-          "Yang B",
-          "Pang Z",
-          "Li G",
-          "Xu Q",
-          "Hsu HY",
-          "Hu S",
-          "Ji L",
-          "Liu G",
-          "Lu X",
-          "Zou X"
+          "Zhengyuan Wang, Yaqian Wang, Boyu Jin, Tong Zhang, Rong Gong, Le Yu, Liwei Zhou, Ruyi Chen, Yifei Wang, Zixin Deng, Min Dong, Wenqing Chen"
         ],
-        "doi": "10.1016/j.scib.2026.12.024",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259056",
+        "doi": "10.1002/mlf2.70126",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Correspondence",
+        "abstract": "mLife, Volume 5, Issue 6, Page 807-811, December 2026."
       },
       {
-        "title": "Trop2-targeted PET/CT with (68)Ga-MY6349 in craniopharyngioma: a prospective feasibility study.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259053/",
-        "pub_date": null,
-        "authors": [
-          "Song Y",
-          "Zhou X",
-          "Xiang J",
-          "Xie H",
-          "Gao H",
-          "Zhao Y",
-          "Lu P",
-          "Tang J",
-          "Liu Y",
-          "Wang L",
-          "Chen L",
-          "Chang Q",
-          "Gui S",
-          "Zhu Z",
-          "Wang F",
-          "Li D"
-        ],
-        "doi": "10.1016/j.scib.2026.12.021",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259053",
+        "title": "Correction to “Identification of a phenyl ester covalent inhibitor of caseinolytic protease and analysis of the ClpP1P2 inhibition in mycobacteria”",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70131?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1002/mlf2.70131",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": null
+        "article_type": "Correction",
+        "abstract": "mLife, Volume 5, Issue 6, Page 812-812, December 2026."
       },
       {
-        "title": "Atomic-scale regulation of asymmetric Ga-O-Ru Lewis acid pair sites for sustainable acidic water oxidation electrolysis.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259058/",
-        "pub_date": null,
+        "title": "Beyond plaque assays: Phage–host interactions across defense, coexistence, and persistence",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1002/mlf2.70119?af=R",
+        "pub_date": "2026-12-31",
         "authors": [
-          "Ji Q",
-          "Li C",
-          "Li Y",
-          "Zhang X",
-          "Wang H",
-          "Zhao S",
-          "Sun M",
-          "Ma J",
-          "Tang B",
-          "Xu H",
-          "Wang L",
-          "Jin Z"
+          "Li Jiang, Linxin Zhou, Kaihao Tang, Xiaoxue Wang"
         ],
-        "doi": "10.1016/j.scib.2026.12.013",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259058",
+        "doi": "10.1002/mlf2.70119",
+        "journal": "mLife",
+        "source": "rss",
+        "pmid": null,
         "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "Proton exchange membrane water electrolysis (PEMWE) for \"green hydrogen\" production is hindered by the instability of acidic oxygen evolution reaction (OER) catalysts at the anode, particularly due to the structural collapse caused by the excessive participation of lattice oxygen. Here, inspired by theoretical simulations, we report a novel Lewis acid gradient strategy via p-block gallium (Ga) doping in RuO2 to construct atomic-scale asymmetric Ga-O-Ru Lewis acid pair sites (LAPSs), achieving simultaneous enhancement of catalytic activity and stability. The synthesized Ga-RuO2 LAPSs catalyst exhibits superior OER activity (218 mV overpotential at 10 mA cm-2) and durability (600 h stability) in 0.5 mol L-1 H2SO4. In PEMWE, it achieves a current density of 1 A cm-2 at a low cell voltage of 1.66 V, while maintaining stable operation for over 1100 h at 200 mA cm-2 and over 800 h at 500 mA cm-2, highlighting its great potential for practical applications. Experimental and computational analyses demonstrate that the electronic bridge effect of atomic-level Ga-O-Ru LAPSs, characterized by reduced Ga valence and elevated Ru valence, effectively modulates the Ru electrophilicity and enhances the intrinsic catalytic activity. Meanwhile, Ga-O p-p coupling and the gradient Lewis acid pair effect effectively suppress lattice oxygen oxidation, driving the OER pathway toward a more stable oxide pathway mechanism (OPM) and preventing the over-oxidation of Ru under high OER potentials. This work elucidates OPM activation via asymmetric LAPSs, offering a blueprint for durable acidic OER electrocatalysts."
-      },
-      {
-        "title": "Deciphering the cation vacancy site chemistry in spinel ZnMn(2)O(4) for aqueous ammonium-ion batteries.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259059/",
-        "pub_date": null,
-        "authors": [
-          "Lu YX",
-          "Lu M",
-          "Xiao K",
-          "Liu ZQ"
-        ],
-        "doi": "10.1016/j.scib.2026.11.054",
-        "journal": "Science Bulletin",
-        "source": "pubmed",
-        "pmid": "43259059",
-        "translation": null,
-        "article_type": "Journal Article",
-        "abstract": "The spinel structure is a promising cathode candidate for aqueous ammonium-ion batteries because of its three-dimensional diffusion networks and flexible valence tunability. However, how the intrinsic differences between tetrahedral and octahedral sites in coordination symmetry and charge compensation behavior affect NH4+ storage remains unclear. Here, we selectively construct cation vacancies at tetrahedral Zn sites and octahedral Mn sites in ZnMn2O4 via electrochemical extraction. Electrochemical tests reveal that Zn-site vacancies create electron-rich regions that strongly adsorb NH4+ through enhanced electrostatic interactions, promoting capacity to 173 mAh g-1 but anchoring the ion in the lattice and severely restricting rate performance. In contrast, Mn-site vacancies induce local lattice relaxation that expands the migration channels and lowers the diffusion barrier, enabling stable capacity at high rates as evidenced by 72.9% retention from 0.5 to 5 A g-1, albeit with reduced absolute capacity (∼90 mAh g-1) due to the loss of partial Mn redox centers. The result shows that the effect of cation vacancies on NH4+ storage in spinel is determined more by the crystallographic site of the vacancy than by its concentration alone, offering insight into how local structural modulation governs ion transport within the spinel lattice."
+        "article_type": "Review",
+        "abstract": "mLife, Volume 5, Issue 6, Page 693-702, December 2026."
       }
     ],
     "Advanced Science": [
@@ -452,6 +432,497 @@
         "translation": null,
         "article_type": "Research Article",
         "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “4‐Octyl Itaconate Alleviates Myocardial Ischemia‐Reperfusion Injury Through Promoting Angiogenesis via ERK Signaling Activation”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79594?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1002/advs.79594",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Covalent Ceramide Anchoring Modulates Cholesterol Phase Behavior in Skin Barrier Lipid Assemblies",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79498?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Panagiota Velissari, Petra Pullmannová, Petra Svačinová, Lukáš Opálka, Russell R. A. Kitson, Martina Vokřálová Navrátilová, Vladimír Mašín, Iva Hrdinová, Kateřina Vávrová"
+        ],
+        "doi": "10.1002/advs.79498",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "SIRT5 Deficiency Promotes Fibroblast NID1 Secretion to Induce EMT and Aggravate Pulmonary Fibrosis in Rats",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202502059?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lei Zhang, Junyi Wang, Yuanqing Qu, Yao Liu, Manling Jiang, Anying Xiong, Qin Ran, Xiaolan Li, Xiang He, Xiongfei Xu, Yuping Wang, Dingqi Zhang, Ning Ma, Betty Yuen Kwan Law, Shiyue Li, Guoping Li, Vincent Kam Wai Wong"
+        ],
+        "doi": "10.1002/advs.202502059",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Heavy Metal Mixture Exposure Suppresses the PRDM16–UCP1 Thermogenic Axis Associated With Obesity: A Nationwide Multicenter Study of Male Frontline Coal Miners With In Vivo Mechanistic Corroboration",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79156?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lei Chu, Haoxiang Xia, Jingwen Kang, Jie Cui, Sanqiao Yao, Qiong Song, Yuan Wang, Fangze Wan, Shengqiang Zou, Jinlong Li, Hailan He, Heliang Liu"
+        ],
+        "doi": "10.1002/advs.79156",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Echinacoside Mitigates Radiation‐Induced Brain Injury by Suppressing MAPK/Th17‐Driven Neuroinflammation and Preserving Blood‐Brain Barrier Integrity",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79575?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Manqiang Sun, Chao Wang, Shunyao Ma, Xu Chen, Nan Jiang, Guang Yang, Bichun Zhao, Jiafei Xi, Junnian Zhou, Quan Zeng, Wen Yue, Yali Jia"
+        ],
+        "doi": "10.1002/advs.79575",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Systematic Mapping of Protease‐Substrate Specificity Through Geometric Graph Learning",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79548?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Xudong Guo, Zixu Ran, Yue Bi, Tong Pan, Heyun Sun, Yi Hao, Runchang Jia, Cong Wang, Qi Zhang, Lukasz Kurgan, Jiangning Song, Fuyi Li"
+        ],
+        "doi": "10.1002/advs.79548",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Crinis Carbonisatus‐Derived Carbon Dots Promote Hematopoietic Recovery in Cyclophosphamide and N‐Acetylphenylhydrazine‐Induced Anemia",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79606?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Gangcui Li, Wenjun Miao, Hong Wang, Xiaoqing Wu, Kaihua Zheng, Qin Sun, Haiyu Zhao, Jianming Wu, Wei Ren"
+        ],
+        "doi": "10.1002/advs.79606",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Association Between Heatwave Exposure and Disability in Older Adults: The Mediating Role of Intrinsic Capacity Across Heatwave Intensities and Durations in a Chinese Cohort",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79531?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ziyi Liang, Jianxiong Hu, Jiayu Wang, Xiaoxia Fan, Di Wu, Sujuan Chen, Linlin Xie, Keqing Liang, Haoyi Feng, Tao Liu, Ziqiang Lin, Fengrui Jing, Fan Wu, Wenjun Ma, Guanhao He"
+        ],
+        "doi": "10.1002/advs.79531",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Hyperpolarized 13C‐Pyruvate Reveals Enhanced Metabolic Activity in Acid‐Adapted Pancreatic Tumors in Vivo",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79222?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lisa M. Fries, Jakub Mitrega, Theresa L. K. Hune, Joanna Napp, Angela Boshnakovska, Zoltan Pethö, Maria D. Santi, Peter Rehling, Albrecht Schwab, Stine F. Pedersen, Stefan Glöggler, Frauke Alves"
+        ],
+        "doi": "10.1002/advs.79222",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Exosomal circA2ML1 Suppresses ESCC Progression by Decreasing IGF2BP3‐Stabilized AKT1 mRNA and Promoting TRIM25‐Mediated IGF2BP3 Degradation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79396?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yongjia Zhou, Yi Ding, Ning Jiang, Peiwei Li, Junwen Luo, Zhaohua Xiao, Yunfei Zhao, Guoshuo Tang, Qingkun Cui, Guimei Lin, Yankun Zhang, Dechong Kong, Wenhao Zhang, Jie Zhou, Guomeng Sha, Peichao Li, Yunpeng Zhao, Xiaogang Zhao, Zhongxian Tian"
+        ],
+        "doi": "10.1002/advs.79396",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Neutrophil Extracellular Trap‐Inspired Dynamic Hyaluronic Acid Biointerface for Bacterial Capture and Biofilm‐Infected Wound Repair",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79301?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Rong Zhang, Yongchang Tian, Xingjun Zhao, Jinnan Ma, Shuo Jin, Xiaofei Chen, Li Chen"
+        ],
+        "doi": "10.1002/advs.79301",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "DDX1 Safeguards Hematopoietic Stem Cell Homeostasis by Resolving DNA G‐quadruplexes to Coordinate Mitochondrial Quality Control",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79370?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Jiankun Fan, Zhigang Li, Cong Li, Wei Wang, Yalan Xiao, Yuanze Zhou, Sirong Chen, Changlin Zhen, Jianming Wang, Lei Li, Yuxia Wang, Juan Wu, Junbing Pan, Yitian Jiao, Zhangyue Liu, Yali Liu, Ningxuan Wang, Lixiong Xiao, Yuanyuan Liu, Haitao Bai, Diguang Wen, Huijie Zhang, Xueya Zhao, Yu Hou"
+        ],
+        "doi": "10.1002/advs.79370",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “An Adenoviral‐Vectored Tp0326 Vaccine Elicits Robust Functional Antibodies to Prevent Treponema pallidum Dissemination in a Rabbit Model”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78454?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1002/advs.78454",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Synergistic Photocatalysis by BiVO4 and Dual‐Acid‐Sites H2Ti3O7 for C(sp3)–H Cyanation and Oxidative C–C Cleavage",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78691?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yongjie Feng, Xiaomin Zhang, Fukai Xie, Kashif Hussain, Wen Dai"
+        ],
+        "doi": "10.1002/advs.78691",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Calcium‐collagen Coupling Is Vital for Biomineralization Schedule”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79099?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1002/advs.79099",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Wearable Microneedle Biosensing Platform for Longitudinal Monitoring of MMP‐2 During Hepatic Fibrogenesis",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79412?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yao Chen, Qiuting Peng, Kun Yang, Yunxiang Long, Kai Qu"
+        ],
+        "doi": "10.1002/advs.79412",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Correction to “Multifunctional Bioactive Scaffold Facilitating BMSCs‐Driven Osteogenesis and Vascularization in Critical‐Sized Bone Defect Repair”",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79168?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1002/advs.79168",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Correction",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Epigenetic Reprogramming of Microglia Drives Synaptic Pruning and Cognitive Impairment in Fetal Growth Restriction Offspring via the DUSP7/ERK Pathway",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.78327?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Wei Zhu, Wen Chen, Shujuan Chang, Nana Liu, Jiuhong Kang"
+        ],
+        "doi": "10.1002/advs.78327",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Development of Machine Learning Models Using Passive Acoustic Mapping and B‐Mode Imaging to Assess and Predict Focused Ultrasound‐Mediated Blood‐Brain Barrier Opening in Pediatric Patients With Diffuse Midline Glioma",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79187?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Fotios N. Tsitsos, Sua Bae, Sergio Jiménez‐Gambín, Yaocai Huang, Elisa E. Konofagou"
+        ],
+        "doi": "10.1002/advs.79187",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Distinct Neural Ensembles in the Intermediodorsal/Central Medial Thalamic Nuclei Process Sensory and Affective Aspects of Pain",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79481?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ke Xi, Qi‐Yuan Bai, Jin‐Wen Hou, Si‐Qing Cai, Yu‐Xin Xiao, Jie Cai, Yue Tian, Guo‐Gang Xing"
+        ],
+        "doi": "10.1002/advs.79481",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Reconfigurable Ferroelasticity in GdTe3: Programmable Domain Writing via Transient CDW Suppression",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79265?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Woochan Koh, Hyeon‐Sik Kim, Jinu Baek, Hyunjun Park, Jaeyoon Chu, Kwangsik Jeong, Changyoung Kim, Mann‐Ho Cho"
+        ],
+        "doi": "10.1002/advs.79265",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ultrathin Metasurfaces With Low Flow Sensitivity for Broadband Acoustic Attenuation",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79371?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Sidong Zhang, Yijuan Gu, Shaotang Zheng, Shichao Song, Xiaoye Liu, Zhenbo Lu, Hao‐Wen Dong, Xiang Yu, Li Cheng"
+        ],
+        "doi": "10.1002/advs.79371",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Incorporating Rank‐Unconstrained Coupling and External Field via an Incoherent Modulated Spatial Photonic Ising Machine",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79289?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Ze Zheng, Yuegang Li, Hang Xu, Jingzheng Huang, Tailong Xiao, Guihua Zeng"
+        ],
+        "doi": "10.1002/advs.79289",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Transplantation of Human Induced Pluripotent Stem Cell (hiPSC)‐Derived Motor Cortical Neurons Promotes Long‐Term Neuroanatomical Reconstruction of Motor Cortical Pathways After Traumatic Brain Injury",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79184?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Annousha Devi Govindan, Hammam El Hajj, Brice Bouhours, Marie Laure Bonnet, Antoine Retho, Valentin Fernandez, Laure Belnoue, Bérengère Ballion, Sébastien Brot, Afsaneh Gaillard"
+        ],
+        "doi": "10.1002/advs.79184",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Ultrabroadband High‐Polarization‐Sensitivity Photodetection From Intercalation Chemistry‐Enabled Hybrid Perovskite With Constructing Iodine Defects and [BiI6] Octahedral Distortion",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79411?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Shihui Ma, Dingxuan Zhao, Nan Zhou, Yuhao Wang, Hailong Qiu, Guang Peng, Kui Wu, Jiajia Wang, Dazhi Lu, Ning Ye"
+        ],
+        "doi": "10.1002/advs.79411",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Hebbian Plasticity in the Human Third Visual Pathway is Task‐Gated and Expressed as Optimized Neural Processing During Emotion Perception",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79126?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Antonio Cataneo, Simone Battaglia, Marco Zanon, Alice Marra, Sonia Turrini, Sara Lago, Giorgio Arcara, Vincenzo Romei, Marco Tamietto, Sara Borgomaneri, Alessio Avenanti"
+        ],
+        "doi": "10.1002/advs.79126",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Natural Ligand CXCL13‐Based CAR‐T Cells Achieve Selective and Durable Control of CXCR5+ B‐Cell Lymphomas",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79248?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Haifang Zhao, Weifan Geng, Ke Qin, Nanxi Geng, Qianqian Yin, Fei Li, Aoyu Wei, Wei Ning, Dehai Zhang, Enyu Rao, Renjin Chen, Jiang Cao, Xinxin Huang, Huizhong Li, Hongwei Du"
+        ],
+        "doi": "10.1002/advs.79248",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Polyphenol‐Mediated Supraparticle Magnetic Coating Enables Tidal Heating‐Assisted Antibiotic Resensitization for Implant‐Associated Infections",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79186?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Qingxin Fan, Yunsheng Ou, Yidan Hu, Yajing Zhang, Qinling Liu, Gonghua Hong, Yue Wu, Zhencheng Xiong, Jialing Liu, Yu Wang, Chuan Guo, Jingtao Xu, Qingyu Dou, Wei Xiao, Jing Yang, Peng Hao, Junling Guo, Qingquan Kong"
+        ],
+        "doi": "10.1002/advs.79186",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "A Magnetically Driven In Situ Vaccine Enables Concurrent Anti‐Tumor Immune Activation and Counteraction of Secondary Immune Escape",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79506?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yi Luo, Can Cui, Zebing Liu, Lukuan You, Yeshu Mu, Jingbo Wu, Peng Yang, Jie Lei, Zhuang Chen, Zhongliang Wang"
+        ],
+        "doi": "10.1002/advs.79506",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "3D Interconnected Channels in Ultramicroporous Metal–Organic Framework for Boosting Rapid Adsorption Kinetics and Efficient Separation of Xe/Kr",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79513?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Rui Zhang, Zhe Wang, Mengjie Jing, Geng Chen, Yingsi Huo, Yuankun Liu, Yifan Li, Shitian Liang, Mengying Wei, Tonghuan Liu, Kang Kang, Keliang Shi, Xiaolin Hou"
+        ],
+        "doi": "10.1002/advs.79513",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      },
+      {
+        "title": "Nanoscavenger‐Mediated Coordinated Modulation of Biochemical and Biomechanical Checkpoints Potentiates T Cell Cancer Immunotherapy",
+        "link": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.79557?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yong‐Dan Zhao, Yu‐Si Liao, Rui Zheng, Jian‐Xiao Liang, Li‐Ying Wang, Xiao‐Qin Ma, Hao Wang, Yi Wang, Hong‐Wei An"
+        ],
+        "doi": "10.1002/advs.79557",
+        "journal": "Advanced Science",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Advanced Science, EarlyView."
+      }
+    ],
+    "Cell Host & Microbe": [
+      {
+        "title": "Gut microbiota drives pancreatic injury through dendritic cell migration",
+        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00507-X?rss=yes",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Tianqi Lu, Guanqun Li, Can Zhang, Jiafu Wu, Rui Bai, Yuhua Chen, Yuhang Sui, Yan Luo, Binru Zhang, Yiqin Song, Liwei Liu, Shuo Feng, Zehua Zhong, Zhihan Miao, Yongwei Wang, Hongtao Tan, Hua Chen, Rui Kong, Xuewei Bai, Le Li, Bei Sun"
+        ],
+        "doi": null,
+        "journal": "Cell Host & Microbe",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Tianqi Lu et al. show that gut Corynebacterium striatum is carried by dendritic cells to the pancreas in severe acute pancreatitis, where it activates inflammatory macrophages. Its metabolite isovaleric acid promotes this migration. Blocking this route reduces disease, suggesting new biomarkers and treatments."
+      }
+    ],
+    "Cell": [
+      {
+        "title": "Activation of the human sweet taste receptor by a sweet protein",
+        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6?rss=yes",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Zhengyuan Lu, Zhang Juen, Andrew N. Chang, Jakub N. Kubina, Anthony W.P. Fitzpatrick, Charles S. Zuker"
+        ],
+        "doi": null,
+        "journal": "Cell",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": null,
+        "abstract": "Cryo-EM structures capture the human sweet receptor from its resting state to the fully active complex bound to a sweetener and a heterotrimeric G protein. A structure with thaumatin reveals that this large sweet protein binds at sites far from the sweetener pocket yet hijacks the receptor’s own activation logic."
       }
     ],
     "Microbiology Spectrum": [
@@ -684,6 +1155,73 @@
         "abstract": "[UNLABELLED] Nasal carriage of methicillin-resistant Staphylococcus aureus (MRSA) contributes to healthcare-associated infections. Increasing mupirocin resistance necessitates alternative decolonization agents. In this study, we evaluated antibacterial activity and nasal decolonization efficacy of methylene blue (MB) alone and in combination with mupirocin. Minimum inhibitory concentrations (MICs) and minimum bactericidal concentrations (MBCs) of MB and mupirocin were determined by broth microdilution in 66 clinical MRSA isolates and ATCC 43300. Drug interactions were assessed by checkerboard assays and MB-associated changes in mupirocin inhibition zones by disk diffusion and dose-response modeling. Nasal decolonization was evaluated in rat models colonized with ATCC 43300 and high-level mupirocin-resistant MRSA, using MB at different concentrations, mupirocin, and their combination. MB MICs ranged from 16 to 512 µg/mL (MIC₉₀, 64 µg/mL). MBC/MIC ratios ≤4 occurred in 44/66 (66.7%) isolates for MB vs 18/66 (27.3%) for mupirocin. MB increased mupirocin inhibition zones dose dependently, including in resistant isolates, supported by locally weighted scatterplot smoothing and mixed-effects modeling. Checkerboard assays showed no synergy in two of four high-level mupirocin-resistant isolates. In vivo, MB monotherapy at 10,000 µg/mL achieved complete nasal decolonization in both models and was significantly superior to control treatment. Combination therapy and lower MB doses resulted in high decolonization rates but did not consistently reach statistical significance. MB exhibited antimicrobial activity against MRSA in vitro and enhanced the inhibitory effect of mupirocin. High-dose MB monotherapy achieved complete nasal decolonization in both experimental MRSA models. These findings support further evaluation of MB as a low-cost, repurposed alternative agent for MRSA nasal decolonization. [IMPORTANCE] Methicillin-resistant Staphylococcus aureus (MRSA) nasal carriage is an important source of infections in healthcare settings. Mupirocin is commonly used for nasal decolonization, but increasing resistance threatens its effectiveness. This study investigates methylene blue, a widely available compound, as a potential alternative for eliminating MRSA nasal carriage, including strains resistant to mupirocin. Laboratory experiments demonstrated that methylene blue has direct antibacterial activity against MRSA, while animal experiments showed that higher concentrations could successfully eliminate nasal colonization. Unlike previous studies involving photodynamic therapy, these effects were observed without light activation. Given its low cost, widespread availability, and repurposing potential, methylene blue may represent a promising alternative agent for MRSA decolonization, particularly in settings where mupirocin resistance limits treatment effectiveness."
       }
     ],
+    "Genome Research": [
+      {
+        "title": "Engineering genome instability at repetitive elements reveals distinct roles for balanced rearrangements and ploidy in adaptation of a human fungal pathogen.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43078607/",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Shaw M",
+          "Vega-Estevez S",
+          "Price RJ",
+          "Davis J",
+          "Uyl C",
+          "Buscaino A"
+        ],
+        "doi": "10.1101/gr.281873.126",
+        "journal": "Genome Research",
+        "source": "pubmed",
+        "pmid": "43078607",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Genome plasticity is a ubiquitous feature of eukaryotic life, yet how different forms of genome variation contribute to biological adaptation remains poorly understood. Fungal pathogens exploit genome instability for adapting rapidly to stress. In the human fungal pathogen Candida albicans, structural variation frequently arises at repetitive DNA elements and generates balanced chromosomal rearrangements, loss of heterozygosity, and copy number variation. Because these genome alterations often coexist in clinical isolates, their individual contributions to adaptation remain difficult to resolve. Here, we describe repetitive element-directed Cas9 (RED-Cas9), a genome engineering approach that introduces targeted double-strand breaks at two major C. albicans repeat families. By generating multiple classes of structural variation within the same genetic background, RED-Cas9 enables the direct comparison of their biological consequences, avoiding the confounding effects of unrelated genetic variation present in clinical isolates. We show that balanced rearrangements, which rearrange chromosomes without altering gene dosage, produced minimal transcriptional changes and no large-effect phenotypes. In contrast, copy number variation triggered widespread gene dosage-linked transcriptional reprogramming and distinct phenotypic outcomes, including reduced fluconazole sensitivity, impaired filamentation, and reduced virulence. These findings establish RED-Cas9 as a platform to dissect the functional consequences of distinct classes of structural variation and demonstrate that balanced chromosomal rearrangements and chromosome copy number changes make fundamentally different contributions to genome plasticity and adaptation in a human fungal pathogen."
+      }
+    ],
+    "Journal of Ecology": [
+      {
+        "title": "Cover Picture and Issue Information",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70484?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [],
+        "doi": "10.1111/1365-2745.70484",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "COVER PICTURE AND ISSUE INFORMATION",
+        "abstract": "Journal of Ecology, Volume 115, Issue 1, January 2027."
+      },
+      {
+        "title": "Mycorrhizal fungi weaken and rhizobacteria strengthen the plant diversity–invasion resistance relationship",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70537?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Lingna Xu, Mei Ye, Chaofang Sun, Yongjun Liu, Ning Ling, Xue Zhang, Jihua Wu"
+        ],
+        "doi": "10.1111/1365-2745.70537",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 115, Issue 1, January 2027."
+      },
+      {
+        "title": "Above‐ and belowground plant functional composition is linked to biomass under soil and air drought",
+        "link": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2745.70543?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Yuheng Chen, Yann Hautier, Alexandra J. Wright, Hugo de Boer, Jan Lankhorst, Astrid Odé, Vinicius Lube, George A. Kowalchuk, Kathryn E. Barry"
+        ],
+        "doi": "10.1111/1365-2745.70543",
+        "journal": "Journal of Ecology",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Research Article",
+        "abstract": "Journal of Ecology, Volume 115, Issue 1, January 2027."
+      }
+    ],
     "Water Research": [
       {
         "title": "Free-living amoebae as overlooked Trojan horse reservoirs of pathogens in drinking water: Enhanced recovery by an optimized isolation workflow.",
@@ -813,90 +1351,253 @@
         "abstract": "Existing water quality models for water distribution systems (WDSs) cannot simulate the mass transfer of contaminants between dead-end pipes (DEPs) and connected flowing mains, thereby limiting the quantitative assessment of contaminant impacts from DEPs. To address this limitation, a pilot-scale experimental system was established to investigate solute transport from DEPs under varying hydraulic and water quality conditions. A coupled dead-end pipe-main pipe water quality model was developed by incorporating a mass-transfer term into the conventional advection-dispersion-reaction framework and subsequently solved numerically. Model parameters were calibrated using a genetic algorithm, their relationships with hydraulic and geometric variables were established through exponential regression, and computational fluid dynamics (CFD) simulations were conducted to elucidate transport mechanisms. Solute concentrations within DEPs initially remained nearly constant before undergoing exponential decay. In the main pipe downstream of the DEP junction, concentrations rapidly increased to a peak and then gradually declined, with peak values decreasing with distance. Complete cross-sectional mixing was achieved approximately 80 pipe diameters downstream of the dead-end junction. The proposed model reproduced the observed concentration dynamics, with relative errors below 7% and 5% for measured and theoretical solute masses, respectively. Exponential regression captured the relationships between model parameters and hydraulic and geometric variables (R² > 0.96). CFD simulations revealed advection-dominated solute transport and progressive cross-sectional mixing in the main pipe. The proposed framework explicitly accounts for DEP-main pipe interactions and provides a basis for improving water quality simulations and assessing water quality risks associated with dead-end pipes in WDSs."
       }
     ],
-    "Microbiological Research": [
+    "Molecular Ecology Resources": [
       {
-        "title": "Post-translational modifications in bacterial antimicrobial resistance: Mechanisms, crosstalk, and outcomes.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43258414/",
+        "title": "Long‐Range PCR Amplification and Nanopore Sequencing of 8–10 kb Mitochondrial Fragments From Environmental DNA",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.70255?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Stephanie A. Matthews, Olivia M. Scott, Yin Cheong Aden Ip, Elizabeth A. Allan, Ryan P. Kelly"
+        ],
+        "doi": "10.1111/1755-0998.70255",
+        "journal": "Molecular Ecology Resources",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Article",
+        "abstract": "Molecular Ecology Resources, Volume 27, Issue 1, January 2027."
+      },
+      {
+        "title": "Nanopore Sequencing Reaches Amplicon Sequence Variant Resolution",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/1755-0998.70254?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Marie Riisgaard‐Jensen, Stefania Andrea Rosso Villanelo, Kasper Skytte Andersen, Rasmus Kirkegaard, Susan Hove Hansen, Chenjing Jiang, Albert Vejlin Stefansen, Jakob Holm Dalsgaard Thomsen, Per Halkjær Nielsen, Morten Kam Dahl Dueholm"
+        ],
+        "doi": "10.1111/1755-0998.70254",
+        "journal": "Molecular Ecology Resources",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Article",
+        "abstract": "Molecular Ecology Resources, Volume 27, Issue 1, January 2027."
+      }
+    ],
+    "Science Bulletin": [
+      {
+        "title": "Spatial immunoregulation via cell-state programming and direct architectural intervention.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259052/",
         "pub_date": null,
         "authors": [
-          "Zhou B",
-          "Tan L",
-          "Liang Q",
-          "Zhou Y",
-          "Rao X",
-          "Yang Y"
+          "Guo Y",
+          "Shi J",
+          "Hu P"
         ],
-        "doi": "10.1016/j.micres.2026.128910",
-        "journal": "Microbiological Research",
+        "doi": "10.1016/j.scib.2026.12.052",
+        "journal": "Science Bulletin",
         "source": "pubmed",
-        "pmid": "43258414",
-        "translation": null,
-        "article_type": "Review",
-        "abstract": "Bacterial antimicrobial resistance (AMR) represents one of the most formidable threats to global public health. Although genetic variations constitute the core basis of bacterial resistance, accumulating evidence indicates discordance between resistance genotypes and phenotypes, highlighting the substantial contribution of non-genetic regulatory mechanisms. Protein post-translational modifications (PTMs) enable rapid and reversible regulation of protein function without altering genomic sequences, serving as a critical adaptive strategy for bacteria under antibiotic stress. In this review, we systematically summarize the characteristics and major categories of bacterial PTMs, with particular focus on phosphorylation, acetylation, glycosylation, and novel lysine acylations, and discuss their functional roles in regulating antibiotic resistance, tolerance, and persistence. PTMs modulate bacterial survival under antimicrobial stress mainly through five convergent modes: reducing membrane permeability, activating efflux pumps, modifying antibiotic targets, inactivating antibiotics, and promoting biofilm and persister-cell formation. Furthermore, PTM crosstalk, in which distinct modifications at the same residue may compete or act synergistically, adds another layer of complexity to resistance outcomes. Notably, PTM-mediated regulation is tightly coupled to cellular metabolism, because many modification donors are metabolic intermediates. Overall, elucidating PTM-based regulatory mechanisms offers new insights into the resistance network and highlights the potential of PTM-targeted modulation to reverse resistance phenotypes and resensitize bacteria to antibiotics."
-      }
-    ],
-    "Environmental Science & Technology": [
-      {
-        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis.",
-        "link": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
-        "pub_date": "2026-12-31",
-        "authors": [
-          "Ye J",
-          "Wu T",
-          "Chen W",
-          "Zhang H",
-          "Li J",
-          "Weng S",
-          "Zhu M",
-          "Lin Z",
-          "Li X",
-          "Yuan X",
-          "Hong X",
-          "Zheng J",
-          "Huang Z",
-          "Tang J"
-        ],
-        "doi": "10.1021/acs.est.6c10278",
-        "journal": "Environmental Science & Technology",
-        "source": "pubmed",
-        "pmid": "43259385",
+        "pmid": "43259052",
         "translation": null,
         "article_type": "Journal Article",
-        "abstract": "Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice."
-      }
-    ],
-    "Cell Host & Microbe": [
+        "abstract": null
+      },
       {
-        "title": "Gut microbiota drives pancreatic injury through dendritic cell migration",
-        "link": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00507-X?rss=yes",
-        "pub_date": "2026-12-31",
+        "title": "A new medical-inspired framework for ecosystem health diagnosis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259057/",
+        "pub_date": null,
         "authors": [
-          "Tianqi Lu, Guanqun Li, Can Zhang, Jiafu Wu, Rui Bai, Yuhua Chen, Yuhang Sui, Yan Luo, Binru Zhang, Yiqin Song, Liwei Liu, Shuo Feng, Zehua Zhong, Zhihan Miao, Yongwei Wang, Hongtao Tan, Hua Chen, Rui Kong, Xuewei Bai, Le Li, Bei Sun"
+          "Dong J",
+          "Fang L",
+          "Hou P",
+          "Zhang X",
+          "Ren S",
+          "Ning J",
+          "Li Z",
+          "Wang Q"
         ],
-        "doi": null,
-        "journal": "Cell Host & Microbe",
-        "source": "rss",
-        "pmid": null,
+        "doi": "10.1016/j.scib.2026.12.041",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259057",
         "translation": null,
-        "article_type": null,
-        "abstract": "Tianqi Lu et al. show that gut Corynebacterium striatum is carried by dendritic cells to the pancreas in severe acute pancreatitis, where it activates inflammatory macrophages. Its metabolite isovaleric acid promotes this migration. Blocking this route reduces disease, suggesting new biomarkers and treatments."
-      }
-    ],
-    "Cell": [
+        "article_type": "Journal Article",
+        "abstract": null
+      },
       {
-        "title": "Activation of the human sweet taste receptor by a sweet protein",
-        "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01512-6?rss=yes",
-        "pub_date": "2026-12-31",
+        "title": "A small-molecule lycorine derivative reveals Na(+)/K(+)-ATPase α3 as an anti-obesity target.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259051/",
+        "pub_date": null,
         "authors": [
-          "Zhengyuan Lu, Zhang Juen, Andrew N. Chang, Jakub N. Kubina, Anthony W.P. Fitzpatrick, Charles S. Zuker"
+          "Zhang H",
+          "Zhou Y",
+          "Chen D",
+          "Zhang Y",
+          "Jin F",
+          "Wang S",
+          "Chen Z",
+          "Li C",
+          "Chang B",
+          "Zeng R",
+          "Li J",
+          "Song X",
+          "Chen Y",
+          "Hao X",
+          "Li L"
         ],
-        "doi": null,
-        "journal": "Cell",
-        "source": "rss",
-        "pmid": null,
+        "doi": "10.1016/j.scib.2026.12.036",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259051",
         "translation": null,
-        "article_type": null,
-        "abstract": "Cryo-EM structures capture the human sweet receptor from its resting state to the fully active complex bound to a sweetener and a heterotrimeric G protein. A structure with thaumatin reveals that this large sweet protein binds at sites far from the sweetener pocket yet hijacks the receptor’s own activation logic."
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Integrative microbiome-metabolome analysis identifies a Phocaeicola-MTA link associated with mitochondrial injury in heart failure.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259055/",
+        "pub_date": null,
+        "authors": [
+          "Gao S",
+          "Yang M",
+          "Sun X",
+          "Lu Y",
+          "Qian Y",
+          "Wang H",
+          "Chen T",
+          "Yang Z",
+          "Du Z",
+          "Ouyang Y",
+          "Weng H",
+          "Yu B",
+          "Wang Y",
+          "Li C",
+          "Wang W"
+        ],
+        "doi": "10.1016/j.scib.2026.12.025",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259055",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "When dust reaches the unprepared: forecasting extremes in a warming climate.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259054/",
+        "pub_date": null,
+        "authors": [
+          "Huang J"
+        ],
+        "doi": "10.1016/j.scib.2026.12.026",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259054",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Organic Lewis acidic molten salt etching enables in situ synthesis of sulfide-decorated MXenes for stable electromagnetic shielding.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259056/",
+        "pub_date": null,
+        "authors": [
+          "Jiang Z",
+          "Yu X",
+          "Wang F",
+          "Tian F",
+          "Tan Y",
+          "Yang B",
+          "Pang Z",
+          "Li G",
+          "Xu Q",
+          "Hsu HY",
+          "Hu S",
+          "Ji L",
+          "Liu G",
+          "Lu X",
+          "Zou X"
+        ],
+        "doi": "10.1016/j.scib.2026.12.024",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259056",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Trop2-targeted PET/CT with (68)Ga-MY6349 in craniopharyngioma: a prospective feasibility study.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259053/",
+        "pub_date": null,
+        "authors": [
+          "Song Y",
+          "Zhou X",
+          "Xiang J",
+          "Xie H",
+          "Gao H",
+          "Zhao Y",
+          "Lu P",
+          "Tang J",
+          "Liu Y",
+          "Wang L",
+          "Chen L",
+          "Chang Q",
+          "Gui S",
+          "Zhu Z",
+          "Wang F",
+          "Li D"
+        ],
+        "doi": "10.1016/j.scib.2026.12.021",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259053",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": null
+      },
+      {
+        "title": "Atomic-scale regulation of asymmetric Ga-O-Ru Lewis acid pair sites for sustainable acidic water oxidation electrolysis.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259058/",
+        "pub_date": null,
+        "authors": [
+          "Ji Q",
+          "Li C",
+          "Li Y",
+          "Zhang X",
+          "Wang H",
+          "Zhao S",
+          "Sun M",
+          "Ma J",
+          "Tang B",
+          "Xu H",
+          "Wang L",
+          "Jin Z"
+        ],
+        "doi": "10.1016/j.scib.2026.12.013",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259058",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Proton exchange membrane water electrolysis (PEMWE) for \"green hydrogen\" production is hindered by the instability of acidic oxygen evolution reaction (OER) catalysts at the anode, particularly due to the structural collapse caused by the excessive participation of lattice oxygen. Here, inspired by theoretical simulations, we report a novel Lewis acid gradient strategy via p-block gallium (Ga) doping in RuO2 to construct atomic-scale asymmetric Ga-O-Ru Lewis acid pair sites (LAPSs), achieving simultaneous enhancement of catalytic activity and stability. The synthesized Ga-RuO2 LAPSs catalyst exhibits superior OER activity (218 mV overpotential at 10 mA cm-2) and durability (600 h stability) in 0.5 mol L-1 H2SO4. In PEMWE, it achieves a current density of 1 A cm-2 at a low cell voltage of 1.66 V, while maintaining stable operation for over 1100 h at 200 mA cm-2 and over 800 h at 500 mA cm-2, highlighting its great potential for practical applications. Experimental and computational analyses demonstrate that the electronic bridge effect of atomic-level Ga-O-Ru LAPSs, characterized by reduced Ga valence and elevated Ru valence, effectively modulates the Ru electrophilicity and enhances the intrinsic catalytic activity. Meanwhile, Ga-O p-p coupling and the gradient Lewis acid pair effect effectively suppress lattice oxygen oxidation, driving the OER pathway toward a more stable oxide pathway mechanism (OPM) and preventing the over-oxidation of Ru under high OER potentials. This work elucidates OPM activation via asymmetric LAPSs, offering a blueprint for durable acidic OER electrocatalysts."
+      },
+      {
+        "title": "Deciphering the cation vacancy site chemistry in spinel ZnMn(2)O(4) for aqueous ammonium-ion batteries.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43259059/",
+        "pub_date": null,
+        "authors": [
+          "Lu YX",
+          "Lu M",
+          "Xiao K",
+          "Liu ZQ"
+        ],
+        "doi": "10.1016/j.scib.2026.11.054",
+        "journal": "Science Bulletin",
+        "source": "pubmed",
+        "pmid": "43259059",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "The spinel structure is a promising cathode candidate for aqueous ammonium-ion batteries because of its three-dimensional diffusion networks and flexible valence tunability. However, how the intrinsic differences between tetrahedral and octahedral sites in coordination symmetry and charge compensation behavior affect NH4+ storage remains unclear. Here, we selectively construct cation vacancies at tetrahedral Zn sites and octahedral Mn sites in ZnMn2O4 via electrochemical extraction. Electrochemical tests reveal that Zn-site vacancies create electron-rich regions that strongly adsorb NH4+ through enhanced electrostatic interactions, promoting capacity to 173 mAh g-1 but anchoring the ion in the lattice and severely restricting rate performance. In contrast, Mn-site vacancies induce local lattice relaxation that expands the migration channels and lowers the diffusion barrier, enabling stable capacity at high rates as evidenced by 72.9% retention from 0.5 to 5 A g-1, albeit with reduced absolute capacity (∼90 mAh g-1) due to the loss of partial Mn redox centers. The result shows that the effect of cation vacancies on NH4+ storage in spinel is determined more by the crystallographic site of the vacancy than by its concentration alone, offering insight into how local structural modulation governs ion transport within the spinel lattice."
       }
     ],
     "PLOS Computational Biology": [
@@ -1037,6 +1738,45 @@
         "translation": null,
         "article_type": null,
         "abstract": "by Taixing Qiu, Senyu Tang, Jiaqi Deng, Jijun Tang, Xiaoyi Liu Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data. To address this, we propose CancerText, a multimodal hypergraph-enhanced framework for cancer subtype prediction via semantic representation learning, which integrates mRNA, miRNA, DNA methylation, and copy number variation into a unified representation. Omics features are encoded as contextualized textual sequences to enable the modeling of cross-modal dependencies, while patient-specific graphs and hypergraphs are simultaneously constructed to model both pairwise relationships and higher-order correlations. Specifically, the hypergraph framework is further equipped with an adaptive gating mechanism to weight multimodal contributions dynamically. Extensive experiments on breast cancer benchmarks demonstrate that CancerText outperforms the evaluated state-of-the-art methods, notably achieving a 12.44% relative improvement in Macro F1 score for four-class subtyping while maintaining stable performance across multiple evaluation metrics, even in challenging binary tasks involving highly similar subtypes. These results highlight the robustness and effectiveness of CancerText in capturing complex molecular heterogeneity for reliable cancer subtyping."
+      }
+    ],
+    "Journal of Systematics and Evolution": [
+      {
+        "title": "Phylogenomics and the timetree of Hexapoda: Current advances and challenges",
+        "link": "https://onlinelibrary.wiley.com/doi/10.1111/jse.70139?af=R",
+        "pub_date": "2026-12-31",
+        "authors": [
+          "Shiyu Du, Yehao Wang, Changfa Zhou, Bingcai Liu, Diying Huang, Michael S. Engel, Chenyang Cai"
+        ],
+        "doi": "10.1111/jse.70139",
+        "journal": "Journal of Systematics and Evolution",
+        "source": "rss",
+        "pmid": null,
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Journal of Systematics and Evolution, EarlyView."
+      }
+    ],
+    "Microbiological Research": [
+      {
+        "title": "Post-translational modifications in bacterial antimicrobial resistance: Mechanisms, crosstalk, and outcomes.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43258414/",
+        "pub_date": null,
+        "authors": [
+          "Zhou B",
+          "Tan L",
+          "Liang Q",
+          "Zhou Y",
+          "Rao X",
+          "Yang Y"
+        ],
+        "doi": "10.1016/j.micres.2026.128910",
+        "journal": "Microbiological Research",
+        "source": "pubmed",
+        "pmid": "43258414",
+        "translation": null,
+        "article_type": "Review",
+        "abstract": "Bacterial antimicrobial resistance (AMR) represents one of the most formidable threats to global public health. Although genetic variations constitute the core basis of bacterial resistance, accumulating evidence indicates discordance between resistance genotypes and phenotypes, highlighting the substantial contribution of non-genetic regulatory mechanisms. Protein post-translational modifications (PTMs) enable rapid and reversible regulation of protein function without altering genomic sequences, serving as a critical adaptive strategy for bacteria under antibiotic stress. In this review, we systematically summarize the characteristics and major categories of bacterial PTMs, with particular focus on phosphorylation, acetylation, glycosylation, and novel lysine acylations, and discuss their functional roles in regulating antibiotic resistance, tolerance, and persistence. PTMs modulate bacterial survival under antimicrobial stress mainly through five convergent modes: reducing membrane permeability, activating efflux pumps, modifying antibiotic targets, inactivating antibiotics, and promoting biofilm and persister-cell formation. Furthermore, PTM crosstalk, in which distinct modifications at the same residue may compete or act synergistically, adds another layer of complexity to resistance outcomes. Notably, PTM-mediated regulation is tightly coupled to cellular metabolism, because many modification donors are metabolic intermediates. Overall, elucidating PTM-based regulatory mechanisms offers new insights into the resistance network and highlights the potential of PTM-targeted modulation to reverse resistance phenotypes and resensitize bacteria to antibiotics."
       }
     ]
   }
