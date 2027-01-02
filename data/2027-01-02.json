@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:08:24.467803+00:00",
+  "total_journals": 2,
+  "total_articles": 2,
+  "journals": {
+    "Water Research": [
+      {
+        "title": "Online nitrogen measurements track sulfamethoxazole removal: Bayesian-guided reinforcement learning with sparse pharmaceutical assays.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265522/",
+        "pub_date": null,
+        "authors": [
+          "Zhu Z",
+          "Jin W",
+          "Yu Z",
+          "Zeng X",
+          "Wang J",
+          "Ren H"
+        ],
+        "doi": "10.1016/j.watres.2026.127632",
+        "journal": "Water Research",
+        "source": "pubmed",
+        "pmid": "43265522",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Pharmaceutical assay results arrive hours apart, whereas wastewater controllers act every few minutes, leaving pharmaceuticals outside intelligent control. Here we examined two approaches to work within this constraint in an AA'OA' reactor, which was fed with real wastewater and dosed with sulfamethoxazole (SMX) and ibuprofen (IBU) (300 and 600 μg/L, respectively). First, in 20 simulated runs where pharmaceutical results reached the controller at 6 of 24 decisions, a reinforcement-learning controller guided by Bayesian optimization (RL+BO) reached a joint nitrogen-pharmaceutical-cost target 6.4 decisions sooner than RL alone. The advantage persisted even when the pharmaceutical terms were removed from the BO surrogate and shrank to 3.2 decisions when results arrived 1 h after sampling. Second, in three fixed-order campaigns, the tightest nitrogen-control regime was associated with higher apparent SMX and IBU removal than the most relaxed nitrogen-control regime. A dynamic compartment mass balance that corrected for reactor storage gave larger contrasts under all tested model configurations (7.5-9.4 and 3.2-3.9%). An ammonium- and nitrate-based SMX model transferred to the 8 control runs without refitting (RMSE 3.8 μg/L; 43 of 48 assays within 95% prediction intervals), whereas a dissolved-oxygen and recirculation setpoint model did not (RMSE 16.9 μg/L). Each 1 mg/L lower effluent ammonium corresponded to 3.1-3.8% higher apparent SMX removal within and between regimes and within and across control runs. Moreover, differences in the measured nitrogen state statistically accounted for about one-half to two-thirds of the SMX difference between controllers. Nevertheless, the ammonium-IBU relationship differed between experiments, and at storm-flow assays IBU exceeded the nitrogen-based prediction by 14.9 μg/L. The alignment of pharmaceutical and nitrogen objectives meant that online nitrogen measurements captured useful information needed to track SMX between occasional assays."
+      }
+    ],
+    "Genome Biology and Evolution": [
+      {
+        "title": "Expansion of Olfactory Receptor Family 14 Across Fossorial and Insectivorous Mammals.",
+        "link": "https://pubmed.ncbi.nlm.nih.gov/43265798/",
+        "pub_date": "2027-01-02",
+        "authors": [
+          "Ryan L",
+          "Hughes GM"
+        ],
+        "doi": "10.1093/gbe/evag327",
+        "journal": "Genome Biology and Evolution",
+        "source": "pubmed",
+        "pmid": "43265798",
+        "translation": null,
+        "article_type": "Journal Article",
+        "abstract": "Mammals have incredibly diverse olfactory repertoires, reflected in significant copy number variation of olfactory receptor genes across species. As mammals occupy a wide range of habitats and foraging environments, it is expected that such variation will be shaped by ecological niche. Several studies have shown that specific olfactory receptor families are associated with habitat and dietary specialisation. Despite this, there is currently little known about the ecological factors driving variation of olfactory receptor family 14 (OR14) across mammals. Here, we address this gap by mining mammalian genomes to identify and classify OR14 genes across hundreds of species. By mapping OR14 variation onto dietary and habitat variables, in context of the mammalian phylogenetic tree, we identify key factors associated with OR14 evolution across mammals. Specifically, we find that OR14 has undergone repeated expansion across independent lineages of fossorial and insectivorous mammals, suggesting that expansion may be adaptive and driven by convergent ecological pressures. We uncover a significant relationship between terrestrial insectivory and both relative functional OR14 counts and species-specific duplications. By performing principal component analysis and k-means clustering of OR14 subfamilies, we observe that species cluster irrespective of phylogeny. Furthermore, we show that independent myrmecophagous lineages cluster together, providing evidence of convergence at the sequence level, potentially driven by selection for ant/termite rich diets. Together, our results highlight an association between OR14 expansion and fossorial and insectivorous lifestyles, providing a foundation for future studies aimed at deorphaning these receptors and emphasizing the importance of olfaction in ecological niche specialization."
+      }
+    ]
+  }
+}
